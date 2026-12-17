@@ -92,8 +92,7 @@ Depuis `/data/legi/tar`, où se trouve déjà le stock complet sous son nom d’
 `Freemium_legi_global_20261108-140000.tar.gz`, relancer cette commande à volonté.
 
 ```sh
-wget -r -l1 -np -nd -nc -A '*.tar.gz,*.pdf' \
-  https://echanges.dila.gouv.fr/OPENDATA/LEGI/
+wget -r -l1 -np -nd -nc -A '*.tar.gz,*.pdf' https://echanges.dila.gouv.fr/OPENDATA/LEGI/
 ```
 
 - `-r -l1 -np` suit les liens directs de l’index sans remonter au répertoire parent.
@@ -102,9 +101,10 @@ wget -r -l1 -np -nd -nc -A '*.tar.gz,*.pdf' \
 - `-nc` saute tout nom déjà présent. Un nouveau stock portant un autre nom sera
   téléchargé. Les anciens fichiers restent sur disque.
 
-Une correction publiée sous le même nom sera ignorée, tout comme un fichier local
-incomplet. Après une interruption, contrôler l’archive concernée avec `gzip -t`,
-puis déplacer le fichier hors du répertoire si le test échoue avant de relancer.
+L’horodatage à la seconde distingue les livraisons successives. Le risque pratique
+avec `-nc` est de conserver un téléchargement incomplet. Après une interruption,
+contrôler l’archive concernée avec `gzip -t`. Si le test échoue, déplacer le fichier
+hors du répertoire avant de relancer Wget.
 Dans un Makefile, utiliser une cible `.PHONY` pour consulter l’index à chaque appel.
 
 ### Ordre des mises à jour
