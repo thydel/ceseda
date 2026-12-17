@@ -121,6 +121,38 @@ tenir compte des listes de suppression éventuelles, comme le fait l’importate
 - `liste_suppression_legi.dat`
 - `liste_suppression_legi_dossier.dat`
 
+### Appliquer les incréments au stock du 8 novembre 2026
+
+Copier le [Makefile](Makefile) seul dans le dossier `legi/` qui contient directement
+`global/`. Les archives se trouvent dans `../tar/`. Le stock initial est déjà extrait.
+Le Makefile utilise GNU Make, gzip et Python 3 (bibliothèque standard).
+
+```sh
+make check
+```
+
+Ce contrôle lit les incréments en attente sans modifier le stock. Vérifier la liste
+des archives par rapport à l’index DILA, car un fichier absent du disque ne sera
+pas détecté. Une fois le contrôle réussi, lancer en série, sans `-j` ni `-k`.
+
+```sh
+make
+```
+
+La mise à jour concerne tout le stock LEGI. Chaque archive est traitée dans l’ordre
+du nom, avec les retraits après les écritures. Les anciennes données sont déplacées
+dans `.sauvegardes/`. Prévoir de la place pour ces copies et un incrément décompressé.
+Chaque succès crée un témoin vide dans `.cache/` au nom exact de l’archive.
+Conserver ce répertoire avec le stock. Ne pas lancer deux mises à jour concurrentes.
+
+Une interruption peut laisser une archive partiellement appliquée. Corriger la cause
+et relancer `make` avant d’utiliser le stock. Le premier incrément sans témoin sera
+rejoué. Un incrément arrivé après un autre déjà appliqué mais daté plus tôt provoque
+un arrêt pour éviter de remplacer des versions récentes par des versions anciennes.
+
+Tests sur archives synthétiques uniquement. Les formats de suppression sont inspirés
+de [tar2sqlite.py](https://github.com/Legilibre/legi.py/blob/master/legi/tar2sqlite.py).
+
 [pdf]: LEGITEXT000006070158.pdf
 [url]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
 [fop]: https://xmlgraphics.apache.org/fop/2.11/running.html
