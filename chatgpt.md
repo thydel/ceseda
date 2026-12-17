@@ -121,26 +121,71 @@ tenir compte des listes de suppression éventuelles, comme le fait l’importate
 - `liste_suppression_legi.dat`
 - `liste_suppression_legi_dossier.dat`
 
-### Extraire les incréments avec Make
+### Extraction déjà réalisée avec Make
 
-Placer le [Makefile](Makefile) dans `legi/`, à côté de `global/`. Les archives
-sont dans `../tar/`. Le stock initial est déjà extrait. Vérifier le préfixe
-des chemins sur le premier incrément avant de lancer `make`.
+Le [Makefile](Makefile) a été lancé depuis `/data/legi`. Il lit `tar/LEGI_*.tar.gz`
+et crée les témoins dans `.cache/`. Chaque incrément extrait possède son propre
+répertoire horodaté. Les témoins indiquent uniquement le succès de l’extraction.
+Les listes de suppression restent distinctes et le stock extrait reste à consolider.
+
+## Prochaine séance — importer les archives avec Legilibre
+
+Utiliser directement les archives compressées de `/data/legi/tar`, stock et
+incréments ensemble. Laisser en place les répertoires extraits. Cette voie évite
+d’avoir à consolider les XML à la main.
+
+### Installer depuis Git sur Debian 12
+
+Le [dépôt Legilibre](https://github.com/Legilibre/legi.py) fournit le code source.
+Le clonage ne crée aucun environnement Python. Le README propose `venv` et `pip`.
+On peut aussi employer [uv](https://docs.astral.sh/uv/pip/environments/).
+Ici, on garde le Python 3.11 de Debian et on appelle directement le Python du
+venv, sans activation. Le nom `legilibre` évite la confusion avec le script local
+`legi.py` de la première tentative.
+
+Commandes proposées par ChatGPT, à tester sur la machine. Les paquets de
+développement permettent de compiler le module Python Hunspell si nécessaire.
 
 ```sh
-tar -tf ../tar/LEGI_20261108-210452.tar.gz | head
+sudo apt install git python3-venv python3-dev build-essential libarchive13 hunspell hunspell-fr libhunspell-dev sqlite3
+cd /data/legi
+git clone https://github.com/Legilibre/legi.py.git legilibre
+cd legilibre
+git rev-parse HEAD
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m legi.tar2sqlite --help
 ```
 
-La commande `tar -xf ... -C ..` extrait dans le répertoire parent. Elle suppose
-que les chemins XML commencent par `legi/` et correspondent à l’arborescence du
-stock. Si le préfixe diffère, adapter la destination avant toute extraction.
+Conserver le commit affiché pour savoir quelle révision a produit la base.
 
-Lancer `make` en série. GNU Make trie les résultats du motif unique de `wildcard`.
-Chaque extraction réussie crée un témoin vide du même nom dans `.cache/`.
-Les prérequis après `|` évitent de rejouer une archive déjà marquée, même si sa
-date change. Une extraction peut écraser des fichiers existants. Les témoins
-attestent seulement l’extraction. Les listes de suppression restent à traiter
-séparément et peuvent être écrasées si plusieurs archives utilisent le même chemin.
+### Construire puis actualiser la base
+
+Vérifier l’espace disponible. Le premier import porte sur tout le fonds LEGI.
+Prévoir de la marge pour les fichiers temporaires et une éventuelle reconstruction.
+
+```sh
+cd /data/legi/legilibre
+df -h ..
+.venv/bin/python -u -m legi.tar2sqlite ../legi.sqlite ../tar
+sqlite3 -readonly ../legi.sqlite "SELECT value FROM db_meta WHERE key='last_update'"
+```
+
+Le premier argument désigne la base, le second le répertoire des archives.
+L’option `-u` permet de suivre les messages sans attendre le vidage des tampons.
+Après chaque collecte par Wget, relancer la même commande d’import. Le programme
+s’appuie sur `last_update` pour ignorer les archives déjà traitées. Un stock global
+plus récent que ce repère déclenche une reconstruction. Comparer le repère final
+à l’horodatage de la dernière archive attendue.
+
+### Valider le CESEDA avant de produire les fiches
+
+1. Reconstituer en SQL le sommaire de `LEGITEXT000006070158` à la date du PDF,
+   en suivant les liens parent-enfant et la position dans chaque section.
+2. Comparer numéros, ordre et textes avec le PDF du 15 décembre 2026. Vérifier
+   en priorité les 29 articles législatifs absents du premier JSON.
+3. Définir une vue SQL pour les fiches AnkiDroid. Un export intermédiaire en JSON
+   ou en Parquet reste possible si cela facilite les contrôles.
 
 [pdf]: LEGITEXT000006070158.pdf
 [url]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
