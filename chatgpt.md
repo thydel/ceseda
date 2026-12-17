@@ -121,37 +121,26 @@ tenir compte des listes de suppression éventuelles, comme le fait l’importate
 - `liste_suppression_legi.dat`
 - `liste_suppression_legi_dossier.dat`
 
-### Appliquer les incréments au stock du 8 novembre 2026
+### Extraire les incréments avec Make
 
-Copier le [Makefile](Makefile) seul dans le dossier `legi/` qui contient directement
-`global/`. Les archives se trouvent dans `../tar/`. Le stock initial est déjà extrait.
-Le Makefile utilise GNU Make, gzip et Python 3 (bibliothèque standard).
-
-```sh
-make check
-```
-
-Ce contrôle lit les incréments en attente sans modifier le stock. Vérifier la liste
-des archives par rapport à l’index DILA, car un fichier absent du disque ne sera
-pas détecté. Une fois le contrôle réussi, lancer en série, sans `-j` ni `-k`.
+Placer le [Makefile](Makefile) dans `legi/`, à côté de `global/`. Les archives
+sont dans `../tar/`. Le stock initial est déjà extrait. Vérifier le préfixe
+des chemins sur le premier incrément avant de lancer `make`.
 
 ```sh
-make
+tar -tf ../tar/LEGI_20261108-210452.tar.gz | head
 ```
 
-La mise à jour concerne tout le stock LEGI. Chaque archive est traitée dans l’ordre
-du nom, avec les retraits après les écritures. Les anciennes données sont déplacées
-dans `.sauvegardes/`. Prévoir de la place pour ces copies et un incrément décompressé.
-Chaque succès crée un témoin vide dans `.cache/` au nom exact de l’archive.
-Conserver ce répertoire avec le stock. Ne pas lancer deux mises à jour concurrentes.
+La commande `tar -xf ... -C ..` extrait dans le répertoire parent. Elle suppose
+que les chemins XML commencent par `legi/` et correspondent à l’arborescence du
+stock. Si le préfixe diffère, adapter la destination avant toute extraction.
 
-Une interruption peut laisser une archive partiellement appliquée. Corriger la cause
-et relancer `make` avant d’utiliser le stock. Le premier incrément sans témoin sera
-rejoué. Un incrément arrivé après un autre déjà appliqué mais daté plus tôt provoque
-un arrêt pour éviter de remplacer des versions récentes par des versions anciennes.
-
-Tests sur archives synthétiques uniquement. Les formats de suppression sont inspirés
-de [tar2sqlite.py](https://github.com/Legilibre/legi.py/blob/master/legi/tar2sqlite.py).
+Lancer `make` en série. GNU Make trie les résultats du motif unique de `wildcard`.
+Chaque extraction réussie crée un témoin vide du même nom dans `.cache/`.
+Les prérequis après `|` évitent de rejouer une archive déjà marquée, même si sa
+date change. Une extraction peut écraser des fichiers existants. Les témoins
+attestent seulement l’extraction. Les listes de suppression restent à traiter
+séparément et peuvent être écrasées si plusieurs archives utilisent le même chemin.
 
 [pdf]: LEGITEXT000006070158.pdf
 [url]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
