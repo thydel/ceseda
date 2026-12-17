@@ -86,6 +86,41 @@ numéros, leurs identifiants, `ETAT`, `DATE_DEBUT` et `DATE_FIN`. Mettre le stoc
 jour jusqu’à la date cible et contrôler les rattachements au sommaire. Les XML
 bruts ne figurent pas dans ce dossier. La cause de chaque absence reste à établir.
 
+## Récupérer les publications LEGI avec Wget
+
+Depuis `/data/legi/tar`, où se trouve déjà le stock complet sous son nom d’origine
+`Freemium_legi_global_20261108-140000.tar.gz`, relancer cette commande à volonté.
+
+```sh
+wget -r -l1 -np -nd -nc -A '*.tar.gz,*.pdf' \
+  https://echanges.dila.gouv.fr/OPENDATA/LEGI/
+```
+
+- `-r -l1 -np` suit les liens directs de l’index sans remonter au répertoire parent.
+- `-nd` dépose les fichiers dans le répertoire courant.
+- `-A` sélectionne les archives et la documentation PDF.
+- `-nc` saute tout nom déjà présent. Un nouveau stock portant un autre nom sera
+  téléchargé. Les anciens fichiers restent sur disque.
+
+Une correction publiée sous le même nom sera ignorée, tout comme un fichier local
+incomplet. Après une interruption, contrôler l’archive concernée avec `gzip -t`,
+puis déplacer le fichier hors du répertoire si le test échoue avant de relancer.
+Dans un Makefile, utiliser une cible `.PHONY` pour consulter l’index à chaque appel.
+
+### Ordre des mises à jour
+
+Au 17 décembre 2026, l’[index DILA][stock] contient 43 incréments après le stock
+du 8 novembre, soit environ 241 Mio. Le premier est `LEGI_20261108-210452.tar.gz`.
+Pour actualiser le stock, traiter les incréments suivants dans l’ordre des noms
+horodatés. Certains jours comportent plusieurs livraisons.
+
+Wget se limite au téléchargement. Lors de l’application de chaque incrément,
+tenir compte des listes de suppression éventuelles, comme le fait l’importateur
+[legi.py de Legilibre](https://github.com/Legilibre/legi.py).
+
+- `liste_suppression_legi.dat`
+- `liste_suppression_legi_dossier.dat`
+
 [pdf]: LEGITEXT000006070158.pdf
 [url]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
 [fop]: https://xmlgraphics.apache.org/fop/2.11/running.html
