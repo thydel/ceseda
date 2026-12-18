@@ -140,8 +140,7 @@ Le [dépôt Legilibre](https://github.com/Legilibre/legi.py) fournit le code sou
 Le clonage ne crée aucun environnement Python. Le README propose `venv` et `pip`.
 On peut aussi employer [uv](https://docs.astral.sh/uv/pip/environments/).
 Ici, on garde le Python 3.11 de Debian et on appelle directement le Python du
-venv, sans activation. Le nom `legilibre` évite la confusion avec le script local
-`legi.py` de la première tentative.
+venv, sans activation. Le dépôt conserve son nom standard `legi.py`.
 
 Commandes proposées par ChatGPT, à tester sur la machine. Les paquets de
 développement permettent de compiler le module Python Hunspell si nécessaire.
@@ -149,15 +148,16 @@ développement permettent de compiler le module Python Hunspell si nécessaire.
 ```sh
 sudo apt install git python3-venv python3-dev build-essential libarchive13 hunspell hunspell-fr libhunspell-dev sqlite3
 cd /data/legi
-git clone https://github.com/Legilibre/legi.py.git legilibre
-cd legilibre
+git clone https://github.com/Legilibre/legi.py.git
+cd legi.py
 git rev-parse HEAD
 python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m legi.tar2sqlite --help
 ```
 
-Conserver le commit affiché pour savoir quelle révision a produit la base.
+`git rev-parse HEAD` affiche le SHA du commit courant, pour la traçabilité.
+Cette commande est facultative et ne modifie rien.
 
 ### Construire puis actualiser la base
 
@@ -165,7 +165,7 @@ Vérifier l’espace disponible. Le premier import porte sur tout le fonds LEGI.
 Prévoir de la marge pour les fichiers temporaires et une éventuelle reconstruction.
 
 ```sh
-cd /data/legi/legilibre
+cd /data/legi/legi.py
 df -h ..
 .venv/bin/python -u -m legi.tar2sqlite ../legi.sqlite ../tar
 sqlite3 -readonly ../legi.sqlite "SELECT value FROM db_meta WHERE key='last_update'"
