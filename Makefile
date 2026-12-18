@@ -11,3 +11,9 @@ all: $(temoins)
 .cache/%: | tar/% .cache
 	tar -xf tar/$(@F)
 	touch $@
+
+# ChatGPT — télécharger sans extraire
+.PHONY: fetch
+fetch:
+	mkdir -p tar
+	cd tar && wget -r -l1 -np -nd -nc -A '*.tar.gz,*.pdf' https://echanges.dila.gouv.fr/OPENDATA/LEGI/
