@@ -178,6 +178,29 @@ s’appuie sur `last_update` pour ignorer les archives déjà traitées. Un stoc
 plus récent que ce repère déclenche une reconstruction. Comparer le repère final
 à l’horodatage de la dernière archive attendue.
 
+### Mettre à jour la base avec les nouvelles livraisons
+
+Le premier import, terminé le 18 décembre 2026, a produit une base de 150 628
+textes en 3 h 52 min 46 s, avec `last_update = 20261217-214803`.
+La révision de Legilibre utilisée est `3f29cf3640a6f837fdd83f7ab6d5661aac1d470d`.
+
+Commandes proposées par ChatGPT, depuis `/data/legi`, avec le Makefile actualisé :
+
+```sh
+cd /data/legi
+make fetch && (cd legi.py && .venv/bin/python -u -m legi.tar2sqlite ../legi.sqlite ../tar)
+sqlite3 -readonly legi.sqlite "SELECT value FROM db_meta WHERE key='last_update'"
+```
+
+La cible `fetch` télécharge les fichiers manquants sans extraction. L'importateur
+reprend la base existante et traite les nouvelles archives. Ne pas supprimer la
+base ni lancer la cible `all` pour cette opération. En cas de téléchargement
+interrompu, vérifier l'archive concernée avec `gzip -t` avant de reprendre.
+
+Le 18 décembre, la nouvelle livraison disponible est
+`LEGI_20261218-213518.tar.gz`. Le repère attendu après import est donc
+`20261218-213518`, sauf publication ultérieure. La mise à jour reste à tester.
+
 ### Valider le CESEDA avant de produire les fiches
 
 1. Reconstituer en SQL le sommaire de `LEGITEXT000006070158` à la date du PDF,
