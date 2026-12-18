@@ -201,6 +201,95 @@ Le 18 décembre, la nouvelle livraison disponible est
 `LEGI_20261218-213518.tar.gz`. Le repère attendu après import est donc
 `20261218-213518`, sauf publication ultérieure. La mise à jour reste à tester.
 
+### Extraire le CESEDA en JSON depuis SQLite
+
+Le [module export.py][export] de Legilibre fournit déjà un parcours du sommaire.
+Depuis `/data/legi/legi.py`, tester les vingt premiers éléments :
+
+```sh
+.venv/bin/python -m legi.export ../legi.sqlite 20 --cid LEGITEXT000006070158
+```
+
+Cet export parcourt toutes les versions, en largeur, et affiche une succession
+d'objets plutôt qu'un document JSON unique. Il sert ici à explorer les données.
+
+Le [schéma SQL][schema] permet de faire directement une extraction à date donnée
+avec une CTE récursive. Les racines du sommaire sont identifiées par
+`_source = 'struct/' || textes_versions.id`. Les descendants sont reliés par
+`sommaires.parent = sections.id`. Les positions sont locales à chaque parent ;
+leur concaténation avec des zéros initiaux restitue l'ordre documentaire.
+
+Commencer par vérifier les versions du code :
+
+```sh
+sqlite3 -header -column -readonly ../legi.sqlite "SELECT id, etat, date_debut, date_fin FROM textes_versions WHERE cid='LEGITEXT000006070158' ORDER BY date_debut"
+```
+
+Requête proposée par ChatGPT, à tester sur la base réelle. La date cible est
+celle du PDF de référence. Les intervalles sont traités comme semi-ouverts
+(début inclus, fin exclue). Ne pas filtrer uniquement sur l'état VIGUEUR :
+une abrogation différée peut laisser un article applicable.
+
+Depuis `/data/legi/legi.py` :
+
+```sh
+sqlite3 -bail -readonly -json ../legi.sqlite > ceseda-sql.json <<'SQL'
+WITH RECURSIVE
+  params(cid, jour) AS (
+    VALUES ('LEGITEXT000006070158', '2026-12-15')
+  ),
+  version AS (
+    SELECT v.id, v.cid
+    FROM textes_versions v JOIN params p USING (cid)
+    WHERE coalesce(nullif(v.date_debut, ''), '0001-01-01') <= p.jour
+      AND p.jour < coalesce(nullif(v.date_fin, ''), '9999-12-31')
+  ),
+  liens_valides AS (
+    SELECT s.*
+    FROM sommaires s JOIN params p USING (cid)
+    WHERE coalesce(nullif(s.debut, ''), '0001-01-01') <= p.jour
+      AND p.jour < coalesce(nullif(s.fin, ''), '9999-12-31')
+  ),
+  arbre(cid, element, chemin, ordre, visites) AS (
+    SELECT s.cid, s.element, json_array(), printf('%010d', s.position),
+           '/' || s.element || '/'
+    FROM liens_valides s JOIN version v USING (cid)
+    WHERE s._source = 'struct/' || v.id AND s.parent IS NULL
+    UNION ALL
+    SELECT s.cid, s.element, json_insert(a.chemin, '$[#]', t.titre_ta),
+           a.ordre || '.' || printf('%010d', s.position),
+           a.visites || s.element || '/'
+    FROM arbre a
+    JOIN sections t ON t.id = a.element AND t.cid = a.cid
+    JOIN liens_valides s ON s.parent = t.id AND s.cid = a.cid
+    WHERE s._source = 'section_ta_liens'
+      AND instr(a.visites, '/' || s.element || '/') = 0
+  )
+SELECT r.ordre, a.id, a.num AS numero, r.chemin,
+       a.etat, a.date_debut, a.date_fin, a.bloc_textuel AS html, a.nota
+FROM arbre r
+JOIN articles a ON a.id = r.element AND a.cid = r.cid
+CROSS JOIN params p
+WHERE coalesce(nullif(a.date_debut, ''), '0001-01-01') <= p.jour
+  AND p.jour < coalesce(nullif(a.date_fin, ''), '9999-12-31')
+ORDER BY r.ordre;
+SQL
+```
+
+Le mode JSON de sqlite3 représente le chemin JSON interne comme une chaîne.
+Le convertir en tableau avec jq, puis contrôler le nombre d'articles :
+
+```sh
+jq 'map(.chemin |= fromjson)' ceseda-sql.json > ceseda-sql-structure.json
+jq 'length' ceseda-sql-structure.json
+jq -r '.[].numero' ceseda-sql-structure.json | sort | uniq -d
+```
+
+Vérifier qu'une seule version du code couvre la date cible et comparer la liste,
+l'ordre et le contenu au PDF (2 498 articles et annexes). La requête est une
+première hypothèse : les bornes, états particuliers, rattachements manquants
+et éventuels doublons restent à contrôler. Ne pas masquer les écarts avec DISTINCT.
+
 ### Valider le CESEDA avant de produire les fiches
 
 1. Reconstituer en SQL le sommaire de `LEGITEXT000006070158` à la date du PDF,
@@ -219,3 +308,6 @@ Le 18 décembre, la nouvelle livraison disponible est
 [legi]: https://echanges.dila.gouv.fr/OPENDATA/LEGI/DILA_LEGI_Presentation_20170824.pdf
 [etat]: https://huggingface.co/datasets/AgentPublic/legi/blob/main/README.md
 [loi]: https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000049040318
+
+[export]: https://github.com/Legilibre/legi.py/blob/3f29cf3640a6f837fdd83f7ab6d5661aac1d470d/legi/export.py
+[schema]: https://github.com/Legilibre/legi.py/blob/3f29cf3640a6f837fdd83f7ab6d5661aac1d470d/legi/sql/schema.sql
