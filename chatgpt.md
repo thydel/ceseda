@@ -187,3 +187,6 @@ de projection ne sont pas des JSON Schema formels.
 
 - [Importance pédagogique — lot partiel](md/importance.md) : 158/2498 articles, sortie
   intermédiaire `out/importance-partiel.json` ; reste à traiter.
+
+- [Fréquence présumée — lot partiel](md/frequence.md) : 158/2498 articles, sortie
+  intermédiaire `out/frequence-partiel.json` ; reste à traiter.
