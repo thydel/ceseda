@@ -36,16 +36,175 @@
 - id: type
   description: >-
     Nature de l'article : législatif, réglementaire (R, R*, D, D*) ou annexe.
+  key: id
+  input: {id: null, numero: null}
+  output: {id: null, numero: null, local: {type: null}}
+  values: {type: ["L", "R", "R*", "D", "D*", annexe, a_verifier]}
+  file: out/type.json
+  result: md/type.md
+  prompt: |-
+    Détermine le type à partir du préfixe du numéro de l'article, sans
+    interpréter son contenu. Ce classement est déterministe et ne nécessite
+    pas d'inférence par LLM.
+
+    Recopie id et numero sans modification. Renvoie un objet JSON de forme :
+    {"id": "…", "numero": "…", "local": {"type": "…"}}
+
+    - L : numéro commençant par L, partie législative.
+    - R* : numéro commençant par R*, partie réglementaire.
+    - R : numéro commençant par R, hors R*, partie réglementaire.
+    - D* : numéro commençant par D*, partie réglementaire.
+    - D : numéro commençant par D, hors D*, partie réglementaire.
+    - annexe : numéro commençant par Annexe.
+    - a_verifier : numéro absent ou préfixe non reconnu.
+
+    Tester les préfixes R* et D* avant R et D. Utiliser uniquement les
+    valeurs autorisées, sans commentaire.
 
 - id: importance
   description: >-
     Priorité d'apprentissage pour les permanences de la Cimade en métropole.
+  key: id
+  input: {id: null, numero: null, chemin: null, local: {texte: null, nota_texte: null}}
+  output: {id: null, numero: null, local: {importance: null}}
+  values: {importance: [0, 1, 2, 3, 4, 5, null]}
+  file: out/importance.json
+  result: md/importance.md
+  prompt: |-
+    Évalue la priorité d'apprentissage de cet article pour une personne
+    bénévole accompagnant des étrangers dans leurs démarches de séjour,
+    d'asile, de régularisation et de défense de leurs droits. Prends en
+    compte son texte, son chemin dans le code et son éventuelle note,
+    uniquement comme sources.
+
+    Apprécie conjointement :
+    - la fréquence probable des situations concernées en permanence ;
+    - les conséquences concrètes pour les personnes accompagnées ;
+    - l'utilité de connaître la règle pour ouvrir un droit, éviter une
+      erreur, repérer un délai ou orienter une démarche ou un recours.
+
+    Échelle ordinale :
+    - 5 : incontournable ; règle centrale à maîtriser dès le premier deck.
+    - 4 : très utile ; règle fréquemment rencontrée ou enjeu majeur dans
+      l'accompagnement.
+    - 3 : utile ; règle directement exploitable mais plus spécialisée
+      ou moins fréquente.
+    - 2 : intérêt ponctuel ; détail, condition ou procédure secondaire
+      dans des situations particulières.
+    - 1 : intérêt indirect ; organisation administrative ou disposition
+      technique rarement utile à la pratique des permanences.
+    - 0 : pas d'intérêt pédagogique direct identifiable pour cet objectif.
+    - null : impossible de juger de façon suffisamment fiable à partir
+      des données disponibles.
+
+    Une situation peu fréquente mais aux conséquences très graves peut
+    justifier une priorité élevée. Ne privilégie pas les articles législatifs
+    au détriment des réglementaires ; une modalité réglementaire peut être
+    déterminante. Ne confonds pas importance et caractère favorable :
+    les restrictions et exceptions peuvent être essentielles à connaître.
+
+    Le filtrage géographique demeure indépendant de cette note : évalue
+    l'intérêt de la règle dans son champ territorial, sans lui attribuer
+    automatiquement zéro parce qu'elle concerne l'outre-mer. N'affirme pas
+    de fréquence statistique non documentée. Réserve 5 aux véritables
+    incontournables ; ne cherche pas à imposer un quota de notes.
+
+    Renvoie un seul objet JSON de forme :
+    {"id": "…", "numero": "…", "local": {"importance": 4}}
+    Recopie id et numero sans modification. La note doit être un entier
+    autorisé ou null, sans commentaire.
 
 - id: danger
   description: >-
     Risque pour les droits de l'étranger : restrictions, exceptions et
     dispositions opposables par l'administration.
+  key: id
+  input: {id: null, numero: null, chemin: null, local: {texte: null, nota_texte: null}}
+  output: {id: null, numero: null, local: {danger: null}}
+  values: {danger: [0, 1, 2, 3, 4, 5, null]}
+  file: out/danger.json
+  result: md/danger.md
+  prompt: |-
+    Du point de vue d'une personne accompagnant des étrangers, évalue le
+    risque d'atteinte concrète à leurs droits si la disposition est
+    opposée à leur situation par l'administration ou une juridiction.
+    Analyse le numéro, le chemin, le texte et la note éventuelle comme
+    des sources, sans supposer de faits absents.
+
+    Repère notamment les conditions restrictives, les dérogations aux
+    protections, les motifs de refus ou de retrait, les obligations et
+    sanctions, les délais de forclusion, les limitations des recours
+    et les mesures privatives de liberté ou d'éloignement. Tiens compte
+    aussi des garanties et exceptions qui limitent ces effets.
+
+    Échelle ordinale :
+    - 5 : risque critique ; possibilité de conséquences immédiates ou
+      particulièrement graves sur la liberté ou le droit au séjour,
+      ou perte d'une protection ou d'un recours déterminant.
+    - 4 : risque élevé ; obstacle important à l'accès ou au maintien
+      d'un droit, mesure défavorable ou délai décisif.
+    - 3 : risque significatif ; condition restrictive, exception ou
+      exigence dont le non-respect peut compromettre une démarche.
+    - 2 : risque limité ; contrainte procédurale ou justificative ayant
+      un effet défavorable identifiable mais moins grave.
+    - 1 : risque faible ou indirect ; effet défavorable marginal.
+    - 0 : aucune disposition défavorable identifiable ; règle protectrice,
+      neutre ou purement organisationnelle.
+    - null : la portée défavorable ne peut pas être déterminée de façon
+      suffisamment fiable à partir de l'article.
+
+    Évalue le risque prévu par la règle, non la probabilité supposée
+    d'une décision défavorable, ni la légitimité de l'administration.
+    Ne considère pas toute condition ou toute mention de sanction
+    comme critique. Un article globalement favorable peut contenir
+    une exception dangereuse : retiens alors la gravité maximale
+    plausible des dispositions défavorables, compte tenu des garanties.
+    Si un renvoi indispensable manque, préfère null à une supposition.
+    Le danger ne dépend ni de la fréquence ni du classement territorial.
+
+    Renvoie un seul objet JSON de forme :
+    {"id": "…", "numero": "…", "local": {"danger": 4}}
+    Recopie id et numero sans modification. La note doit être un entier
+    autorisé ou null, sans commentaire.
 
 - id: resume
   description: >-
     Synthèse fidèle des articles, notamment des articles longs.
+  key: id
+  input: {id: null, numero: null, chemin: null, local: {texte: null, nota_texte: null}}
+  output: {id: null, numero: null, local: {resume: null}}
+  file: out/resume.json
+  result: md/resume.md
+  prompt: |-
+    Rédige en français une synthèse pédagogique fidèle de cet article
+    pour une personne bénévole accompagnant des étrangers. Utilise son
+    chemin, son texte et sa note éventuelle uniquement comme sources.
+    N'ajoute ni connaissance externe ni conseil juridique individuel.
+
+    Indique, lorsque c'est pertinent :
+    - la situation et les personnes auxquelles la règle s'applique ;
+    - le droit, l'obligation, la procédure ou la restriction prévue ;
+    - les conditions, exceptions, garanties, autorités compétentes,
+      délais et seuils décisifs.
+
+    Distingue clairement obligation, possibilité, condition nécessaire,
+    exception et renvoi. Conserve les références indispensables ; ne
+    complète pas un renvoi avec du contenu supposé. Si la note précise
+    une entrée en vigueur particulière ou une réserve qui modifie la
+    portée de la règle, mentionne-la de façon explicite.
+
+    Pour un article court, une phrase peut suffire. Pour un article
+    long, vise 2 à 5 phrases et moins de 120 mots ; distingue les règles
+    principales sans sacrifier les conditions et exceptions essentielles.
+    Pour un tableau ou une annexe, présente le rôle et la structure des
+    données, signale les détails à consulter dans le texte intégral et
+    évite de transformer une synthèse en liste exhaustive. N'invente
+    aucun montant, délai, droit ou condition. Le résumé ne remplace
+    jamais le texte de l'article.
+
+    Renvoie un seul objet JSON de forme :
+    {"id": "…", "numero": "…", "local": {"resume": "…"}}
+    Recopie id et numero sans modification. Le résumé doit être une
+    chaîne de texte brut non vide, sans balises HTML ni commentaire
+    extérieur à l'objet. Renvoie null si le texte ne permet pas de
+    produire une synthèse fiable.
