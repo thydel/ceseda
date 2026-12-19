@@ -271,14 +271,17 @@ occurrences de table, 6 476 de tr et 11 705 de td. Un parseur HTML est donc
 préférable à une suppression des balises par expressions régulières.
 
 Le script [textualize.py](textualize.py) (code ChatGPT, sans dépendance externe)
-conserve tous les champs sources, notamment html et le tableau chemin, et ajoute
-texte. Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
+conserve tous les champs sources, notamment html, nota et le tableau chemin.
+Il ajoute texte et nota_texte avec le même parseur HTML. Une note absente donne
+une chaîne vide. La projection TXT ajoute les notes non vides après le corps
+de chaque article, sans les confondre avec le texte normatif.
+Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
 
 Toujours depuis `/data/legi` :
 
 ```sh
 python3 cmd/textualize.py < ceseda-sql-structure.json | jq . > ceseda-text.json
-jq -r '.[] | "Article \(.numero)\n\n\(.texte)\n"' ceseda-text.json > ceseda-text.txt
+jq -r '.[] | "Article \(.numero)\n\n\(.texte)\n" + (if .nota_texte != "" then "\nNota :\n\(.nota_texte)\n" else "" end)' ceseda-text.json > ceseda-text.txt
 ```
 
 Le parseur décode les entités HTML et conserve le contenu des exposants.
