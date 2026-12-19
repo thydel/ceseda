@@ -193,3 +193,6 @@ de projection ne sont pas des JSON Schema formels.
 
 - [Danger — lot partiel](md/danger.md) : 158/2498 articles, sortie
   intermédiaire `out/danger-partiel.json` ; reste à traiter.
+
+- [Résumé — lot partiel](md/resume.md) : 158/2498 articles, sortie
+  intermédiaire `out/resume-partiel.json` ; reste à traiter.
