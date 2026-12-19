@@ -124,50 +124,51 @@ Traiter la reconstruction de SQLite séparément. À terme, documenter dans
 
 [pdf]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
 
-## Enrichissement — territorialité
+## Protocole d'enrichissement
 
-19 décembre 2026 — ChatGPT.
+Les enrichissements de `local` sont décrits dans
+[ceseda-prompt.yaml](src/ceseda-prompt.yaml). Une entrée limitée à `id` et
+`description` identifie une tâche à préparer, pas une consigne exécutable.
 
-Entrée : [ceseda-text.json](out/ceseda-text.json), blob Git
-`394b6764479dbef9fe9db095e82d73ea4ed82aea`.
-Consigne : [ceseda-prompt.yaml](src/ceseda-prompt.yaml), blob Git
-`8931a38541a6603a4407ce6d1102c9b0dbcdffce`.
+### Préparer une entrée
 
-La projection suit le schéma `input` du YAML ; la sortie
-[territorialite.json](out/territorialite.json) suit `output` et `values`.
-Elle contient un objet par article, dans le même ordre, sans duplication des
-textes. La jointure se fera sur `id`.
+- `id` : nom du nouveau champ dans `local` ; `description` : objectif
+  pédagogique et sens du champ.
+- `key` : clé de jointure, `id` (identifiant LEGIARTI de la version).
+- `input` : gabarit de projection du JSON d'entrée, limité aux champs
+  nécessaires ; les feuilles `null` désignent les champs à conserver.
+- `output` : gabarit d'une réponse par article, comprenant `id`, `numero`
+  et le nouveau champ dans `local`.
+- `values` : valeurs autorisées pour chaque nouveau champ, lorsqu'il a
+  un domaine discret.
+- `file` : chemin du JSON produit, normalement `out/<id>.json`.
+- `result` : chemin du bilan, normalement `md/<id>.md`.
+- `prompt` : consigne autonome, critères de décision, traitement des cas
+  ambigus et forme attendue de la réponse.
 
-Première qualification assistée par ChatGPT : préclassement des titres
-relatifs à l'outre-mer (424 articles), recherche de mentions territoriales
-dans les chemins, textes et notas, puis examen ciblé des cas particuliers.
-Il ne s'agit pas de 2 498 inférences indépendantes par LLM. Les mentions
-institutionnelles sans restriction de portée (ministre des outre-mer, etc.)
-ne suffisent pas à changer la qualification. Les dispositions qui ont des
-effets en métropole malgré un chemin ultramarin ne sont pas exclues d'emblée.
-Les renvois et la portée juridique implicite n'ont pas tous été vérifiés :
-c'est un classement pédagogique initial, non une validation juridique.
+Les chemins du YAML sont relatifs à la racine du projet. Les gabarits
+de projection ne sont pas des JSON Schema formels.
 
-| Valeur | Articles |
-| --- | ---: |
-| `outre_mer` | 402 |
-| `mixte` | 34 |
-| `metropole` | 11 |
-| `general` | 2042 |
-| `a_verifier` | 9 |
-| Total | 2498 |
+### Exécuter et contrôler
 
-Il reste 2 096 articles si l'on exclut uniquement `outre_mer`. Les neuf
-`a_verifier` restent dans le corpus à examiner. Aucun enrichissement n'a été
-fusionné dans le JSON source.
+1. Vérifier la clé et projeter uniquement les champs du schéma `input`
+   (par exemple avec jq), sans transmettre inutilement l'intégralité
+   du corpus au modèle.
+2. Appliquer la consigne aux articles. Privilégier un calcul déterministe
+   lorsque le champ peut en être déduit ; si un classement combine calcul
+   et examen sémantique, distinguer les deux méthodes.
+3. Produire un tableau JSON conforme à `output`, sans recopier les textes.
+   Formater le JSON avec jq pour faciliter sa lecture.
+4. Contrôler l'unicité des clés, la correspondance des couples
+   `id` / `numero`, la couverture attendue, les valeurs autorisées et
+   les cas non résolus. Conserver l'ordre du corpus dans la sortie.
+5. Écrire le bilan dans `md/` : versions des entrées et de la consigne
+   (blobs ou commits Git), méthode effectivement employée, effectifs,
+   contrôles, cas ambigus et limites. Ajouter un lien dans le journal.
+6. Conserver le corpus source intact. La fusion des enrichissements sur
+   `id` dans `local` fera l'objet d'une étape distincte.
 
-Contrôles : 2 498 identifiants uniques, correspondance exacte des couples
-`id` / `numero` avec l'entrée, ordre conservé, valeurs autorisées uniquement.
-Le fichier a été relu depuis GitHub et comparé à la sortie produite.
+### Enrichissements réalisés
 
-Depuis le dépôt, pour retrouver les effectifs et les cas à vérifier :
-
-```sh
-jq 'group_by(.local.territorialite) | map({territorialite: .[0].local.territorialite, n: length})' out/territorialite.json
-jq -r '.[] | select(.local.territorialite == "a_verifier") | .numero' out/territorialite.json
-```
+- [Territorialité](md/territorialite.md) — bilan et contrôles du
+  classement des 2 498 articles.

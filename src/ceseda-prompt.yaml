@@ -9,6 +9,7 @@
   output: {id: null, numero: null, local: {territorialite: null}}
   values: {territorialite: [outre_mer, mixte, metropole, general, a_verifier]}
   file: out/territorialite.json
+  result: md/territorialite.md
   prompt: |-
     Examine un seul article à partir de son numéro (numero), de sa place
     dans le code (chemin), de son texte (local.texte) et, si elle existe,
@@ -31,3 +32,20 @@
     La simple mention d’un territoire ultramarin ne suffit pas à classer
     l’article comme exclusivement ultramarin. En cas de doute, choisis
     "a_verifier".
+
+- id: type
+  description: >-
+    Nature de l'article : législatif, réglementaire (R, R*, D, D*) ou annexe.
+
+- id: importance
+  description: >-
+    Priorité d'apprentissage pour les permanences de la Cimade en métropole.
+
+- id: danger
+  description: >-
+    Risque pour les droits de l'étranger : restrictions, exceptions et
+    dispositions opposables par l'administration.
+
+- id: resume
+  description: >-
+    Synthèse fidèle des articles, notamment des articles longs.
