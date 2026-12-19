@@ -233,7 +233,8 @@ une abrogation différée peut laisser un article applicable.
 Depuis `/data/legi/legi.py` :
 
 ```sh
-sqlite3 -bail -readonly -json ../legi.sqlite > ceseda-sql.json <<'SQL'
+set -o pipefail
+sqlite3 -bail -readonly -json ../legi.sqlite <<'SQL' | jq . > ceseda-sql.json
 WITH RECURSIVE
   params(cid, jour) AS (
     VALUES ('LEGITEXT000006070158', '2026-12-15')
@@ -289,6 +290,73 @@ Vérifier qu'une seule version du code couvre la date cible et comparer la liste
 l'ordre et le contenu au PDF (2 498 articles et annexes). La requête est une
 première hypothèse : les bornes, états particuliers, rattachements manquants
 et éventuels doublons restent à contrôler. Ne pas masquer les écarts avec DISTINCT.
+
+### Enrichir le JSON avec le texte des articles
+
+La CTE a produit 2 498 articles, soit exactement la cardinalité du PDF.
+L'inventaire des balises HTML effectué par Thierry montre notamment 218
+occurrences de table, 6 476 de tr et 11 705 de td. Un parseur HTML est donc
+préférable à une suppression des balises par expressions régulières.
+
+Première version de `textualize.py` (code ChatGPT, sans dépendance externe) :
+
+```python
+#!/usr/bin/env python3
+
+import json
+import sys
+from html.parser import HTMLParser
+
+
+class Text(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.parts = []
+
+    def handle_data(self, data):
+        self.parts.append(data)
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "br":
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in ("p", "div", "tr", "table"):
+            self.parts.append("\n")
+        elif tag in ("td", "th"):
+            self.parts.append("\t")
+
+
+def textualize(html):
+    parser = Text()
+    parser.feed(html or "")
+    parser.close()
+    return "".join(parser.parts).strip()
+
+
+articles = json.load(sys.stdin)
+
+for article in articles:
+    article["texte"] = textualize(article["html"])
+
+json.dump(articles, sys.stdout, ensure_ascii=False)
+print()
+```
+
+Conserver tous les champs sources, notamment html, et ajouter texte.
+Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
+Depuis le répertoire où se trouvent le script et les fichiers extraits :
+
+```sh
+set -o pipefail
+python3 textualize.py < ceseda-sql-structure.json | jq . > ceseda-text.json
+jq -r '.[] | "Article \(.numero)\n\n\(.texte)\n"' ceseda-text.json > ceseda-text.txt
+```
+
+Le parseur décode les entités HTML et conserve le contenu des exposants.
+Les tabulations séparent les cellules des tableaux. Cette première projection
+ne reproduit pas encore les titres hiérarchiques ni la mise en page du PDF.
+La textualisation et la comparaison restent à tester.
 
 ### Valider le CESEDA avant de produire les fiches
 
