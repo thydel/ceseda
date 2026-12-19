@@ -272,16 +272,20 @@ préférable à une suppression des balises par expressions régulières.
 
 Le script [textualize.py](textualize.py) (code ChatGPT, sans dépendance externe)
 conserve tous les champs sources, notamment html, nota et le tableau chemin.
-Il ajoute texte et nota_texte avec le même parseur HTML. Une note absente donne
-une chaîne vide. La projection TXT ajoute les notes non vides après le corps
-de chaque article, sans les confondre avec le texte normatif.
+Depuis le 19 décembre 2026, le sous-objet `local` regroupe nos enrichissements.
+Le même parseur HTML produit `local.texte` et `local.nota_texte`. Pour migrer,
+recopier les deux scripts Python dans `/data/legi/cmd/` et régénérer le JSON
+depuis le fichier de structure avec la commande ci-dessous.
+
+Une note absente donne une chaîne vide. La projection TXT ajoute les notes non
+vides après le corps de chaque article, séparément du texte normatif.
 Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
 
 Toujours depuis `/data/legi` :
 
 ```sh
 python3 cmd/textualize.py < ceseda-sql-structure.json | jq . > ceseda-text.json
-jq -r '.[] | "Article \(.numero)\n\n\(.texte)\n" + (if .nota_texte != "" then "\nNota :\n\(.nota_texte)\n" else "" end)' ceseda-text.json > ceseda-text.txt
+jq -r '.[] | "Article \(.numero)\n\n\(.local.texte)\n" + (if .local.nota_texte != "" then "\nNota :\n\(.local.nota_texte)\n" else "" end)' ceseda-text.json > ceseda-text.txt
 ```
 
 Le parseur décode les entités HTML et conserve le contenu des exposants.
