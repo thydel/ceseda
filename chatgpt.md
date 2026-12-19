@@ -4,101 +4,92 @@
 
 19 décembre 2026 — Notes de ChatGPT d’après les choix de Thierry.
 
-L’objectif est de limiter les copies manuelles entre le dépôt et `/data/legi`.
-Les archives LEGI et la base SQLite restent sur la machine de travail.
+### Première étape — rangement du dépôt
 
-### Organisation prévue dans le dépôt
+- `src/` contient `ceseda.sql`, `textualize.py`, `compare-text.py` et l’ancien
+  Makefile renommé `fetch-tar.mk`. Le contenu des quatre fichiers est inchangé.
+- `data/` est réservé aux données sources à conserver dans Git.
+- `out/` contient le [PDF de référence](out/LEGITEXT000006070158.pdf) et
+  [son extraction texte](out/LEGITEXT000006070158.txt).
+- `tmp/` est réservé aux intermédiaires. Git ignore les fichiers de travail.
+- `attic/` conserve `gemini.md`, `legi.py`, `ceseda.json` et `ceseda.parquet`.
+  La copie `ceseda-jq.json` a été retirée. Elle reste dans l’historique Git.
 
-- `src/` regroupe les scripts Python, `ceseda.sql` et les règles Make spécialisées.
-  Le Makefile consacré aux archives devient `src/fetch-tar.mk`.
-- `data/` accueille les données sources à conserver dans Git, si nécessaire.
-- `tmp/` contient les intermédiaires régénérables et reste exclu de Git.
-- `out/` accueille les résultats à partager, dont le PDF Légifrance et le TXT
-  extrait avec `pdftotext`. Le Makefile de tête décrit ces deux étapes.
-- `attic/` conserve provisoirement `gemini.md`, `legi.py` et ses anciens exports
-  `ceseda.json` et `ceseda.parquet`.
+### Deux contextes indépendants
 
-### Échanges avec la machine de travail
+Exporter une fois par shell deux chemins absolus. Remplacer les exemples par
+les chemins locaux. `CESEDA_REPO` désigne le dossier du projet contenant ce
+journal. `LEGI_WORK` désigne le dossier contenant `legi.sqlite`. Les deux
+peuvent se trouver sur des disques différents.
 
-Depuis le dépôt, `make install` copiera les sources modifiées dans
-`/data/legi/cmd/`. Après traitement, une cible d’export permettra de ramener
-dans `out/` les seuls résultats choisis pour le partage.
-
-Pour préparer les enrichissements, on pourra commencer par exporter un
-échantillon de `ceseda-text.json` avec sa structure et quelques articles réels.
-Les prompts seront versionnés séparément. Chaque prompt désignera le champ
-qu’il renseigne sous `local`.
+```sh
+export CESEDA_REPO=/chemin/vers/4llm/2026-12-17-ceseda
+export LEGI_WORK=/autre/disque/legi
+```
 
 ### Plan de restructuration à relire
 
-Proposition du 19 décembre 2026. Les cibles Make ci-dessous restent à écrire.
-On part de `/data/legi/legi.sqlite` en lecture seule. On conserve son chemin et
-celui des archives. Aucune cible ordinaire ne doit reconstruire la base, même
-si elle manque. Dans ce cas, Make doit s’arrêter et signaler le fichier absent.
+Les étapes suivantes restent à réaliser après vérification du rangement.
 
-#### 1. Ranger le dépôt
+1. Écrire un Makefile de tête court. Depuis le projet, `make install` installera
+   les seuls fichiers modifiés de `src/` dans `$LEGI_WORK/cmd/`. Vérifier les
+   variables nécessaires avant toute copie.
+2. Partir d’un espace de travail contenant `legi.sqlite`. Les archives `tar/`
+   et le dépôt Legilibre `legi.py` peuvent y rester. La génération du CESEDA
+   doit fonctionner avec la base seule, ouverte en lecture seule. Si elle
+   manque, arrêter le traitement. Ne jamais la recréer implicitement.
+3. Prévoir un `src/ceseda.mk` installé comme exécutable avec le shebang
+   `#!/usr/bin/make -f`. Sa cible par défaut produira `out/ceseda-text.json`
+   dans l’espace de travail. Créer les répertoires nécessaires à la demande.
+4. Prévoir un export sélectif de `$LEGI_WORK/out/` vers `$CESEDA_REPO/out/`,
+   sans commit automatique. Échantillon pour préparer les prompts, articles
+   complets pour effectuer les qualifications.
+5. Versionner `src/ceseda-prompts.yaml` séparément du JSON. Commencer par la
+   territorialité. Décrire les entrées, la consigne, les valeurs admises et
+   le champ de sortie sous `local`. Garder la version textualisée pour rejouer
+   une qualification.
 
-- Déplacer `ceseda.sql`, `textualize.py` et `compare-text.py` dans `src/`.
-  Renommer le Makefile actuel en `src/fetch-tar.mk` sans changer ses règles.
-- Ranger les anciens travaux dans `attic/` comme indiqué plus haut. Vérifier
-  le nom de la copie JSON mise en forme par jq avant de la retirer.
-- Conserver les journaux datés en l’état. Exclure `tmp/` dans `.gitignore`.
-- Placer `LEGITEXT000006070158.pdf` et son TXT dans `out/`. Prévoir une règle
-  pour [télécharger le PDF][pdf] et une autre pour produire le TXT avec
-  `pdftotext -nopgbrk -layout`. Garder la référence du 15 décembre 2026
-  pour la comparaison. L’URL ne précise pas la date de version.
+### Commandes minimales prévues après la deuxième étape
 
-#### 2. Installer depuis le dépôt
-
-Le nouveau Makefile de tête proposera `make install` pour installer uniquement
-les fichiers modifiés de `src/` dans `/data/legi/cmd/`. Cette étape ne lance
-aucun téléchargement ni traitement du corpus.
-
-#### 3. Rejouer le CESEDA dans /data/legi
-
-Après installation, la séquence proposée est la suivante.
+Ces commandes seront utilisables quand les deux nouveaux Makefiles existeront.
 
 ```sh
-cd /data/legi
-make -f cmd/ceseda.mk texte
+cd "$CESEDA_REPO" && make install
+cd "$LEGI_WORK" && ./cmd/ceseda.mk
 ```
 
-La cible `texte` enchaînera les étapes nécessaires. Chaque cible pourra aussi
-être appelée séparément. Les chemins ci-dessous sont relatifs à `/data/legi/`.
+Depuis le dossier de travail, `make -f cmd/ceseda.mk texte` sera équivalent.
 
-1. `extraction` produit `out/ceseda-sql.json` avec SQLite en lecture seule
-   et `cmd/ceseda.sql`. La requête fixe actuellement la date au 15 décembre 2026.
+### Production attendue dans le dossier de travail
+
+1. `extraction` produit `out/ceseda-sql.json` avec SQLite et `cmd/ceseda.sql`.
 2. `structure` produit `out/ceseda-sql-structure.json` avec
    `jq 'map(.chemin |= fromjson)'`. Le chemin devient un tableau JSON.
 3. `texte` produit `out/ceseda-text.json` avec `cmd/textualize.py`. Chaque
-   article conserve ses champs sources et reçoit `local.texte` et
-   `local.nota_texte`.
+   article conserve ses champs et reçoit `local.texte` et `local.nota_texte`.
 
-Contrôler les effectifs et les numéros en double. Les 2 498 éléments observés
-servent de repère pour cette extraction. Pour la comparaison facultative,
-proposer de lancer `src/compare-text.py` depuis le dépôt après export du JSON
-complet. Le TXT du PDF y est déjà disponible. Garder les projections dans `tmp/`.
+La requête actuelle fixe encore le 15 décembre 2026 pour la comparaison au PDF.
+Pour la suite, lever cette date fixe. Hypothèse à valider pour le deck :
+retenir tout le CESEDA en vigueur à la date du traitement, sans mélanger les
+versions historiques et futures. Consigner la date effective et la version de
+la base. Contrôler les effectifs et les doublons. Les 2 498 éléments observés
+sont un repère pour l’ancienne extraction.
 
-#### 4. Rapporter les résultats dans le dépôt
+### Opérations indépendantes
 
-Depuis `/data/legi`, une cible `export` de `cmd/ceseda.mk` copiera les résultats
-choisis dans le répertoire `out/` du dépôt, sans commit automatique. Préciser
-le chemin du dépôt à l’installation ou à l’export. Un échantillon suffit pour
-préparer les prompts. Pour qualifier tout le corpus, le modèle devra avoir
-accès au contenu de chaque article à traiter.
+Prévoir dans le Makefile de tête le [téléchargement du PDF][pdf] et la production
+du TXT avec `pdftotext -nopgbrk -layout`. L’URL ne fixe pas la date du document.
+Conserver le PDF de référence pour reproduire la comparaison historique.
+Après export du JSON complet, utiliser `src/compare-text.py` dans le projet
+et placer les projections dans `tmp/`.
 
-#### 5. Préparer les qualifications
+Après installation, télécharger les archives uniquement sur demande.
 
-Versionner les prompts dans `src/ceseda-prompts.yaml` (nom proposé). Commencer
-par la territorialité. Décrire les champs lus, la consigne, les valeurs admises
-et le champ écrit sous `local`. Conserver le JSON textualisé pour pouvoir
-rejouer une qualification après modification du prompt.
+```sh
+cd "$LEGI_WORK" && make -f cmd/fetch-tar.mk fetch
+```
 
-#### Opérations indépendantes et suite
-
-Depuis `/data/legi`, réserver `make -f cmd/fetch-tar.mk fetch` au téléchargement
-des archives. La reconstruction de SQLite fera l’objet d’une commande distincte,
-hors du premier essai. À terme, documenter dans `HOWTO.md` la séquence testée
-depuis un clone propre et proposer une cible globale pour les étapes courantes.
+Traiter la reconstruction de SQLite séparément. À terme, documenter dans
+`HOWTO.md` la séquence testée depuis un clone propre.
 
 [pdf]: https://www.legifrance.gouv.fr/download/file/pdf/LEGITEXT000006070158.pdf/LEGI
