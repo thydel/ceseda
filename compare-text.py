@@ -14,7 +14,7 @@ def normalize(text):
 
 def from_json(articles):
     for article in articles:
-        yield article["numero"], normalize(article["texte"])
+        yield article["numero"], normalize(article["local"]["texte"])
 
 
 def from_pdf(articles, text):
