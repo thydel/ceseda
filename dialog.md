@@ -53,3 +53,35 @@ Aucun enrichissement n'a encore été exécuté.
 - valide et commente avant action
 
 ### You
+
+Je valide. Je propose les précisions suivantes avant de modifier le dépôt.
+
+- `md/territorialite.md` recevra la section existante, avec ses liens relatifs
+  adaptés au déplacement. Le journal gardera un lien vers ce document.
+- `result: md/territorialite.md` désignera le bilan de l'enrichissement ;
+  `file: out/territorialite.json` restera le résultat exploitable par machine.
+  Les deux chemins du YAML seront relatifs à la racine du projet.
+- Le protocole commun sera décrit dans une section de `chatgpt.md` :
+  définition de la consigne et des schémas, projection de l'entrée, méthode
+  d'application, contrôle des clés et des valeurs, production du JSON séparé
+  et bilan dans `md/`. Le bilan indiquera les versions des entrées, la
+  méthode effectivement utilisée, les effectifs et les limites. La fusion
+  dans le corpus sera une étape distincte.
+
+Je propose les entrées suivantes, chacune limitée à `id` et `description`
+pour l'instant :
+
+| id | description |
+| --- | --- |
+| `type` | Nature de l'article : législatif, réglementaire (R, R*, D, D*) ou annexe. |
+| `importance` | Priorité d'apprentissage pour les permanences de la Cimade en métropole. |
+| `danger` | Risque pour les droits de l'étranger : restrictions, exceptions et dispositions opposables par l'administration. |
+| `resume` | Synthèse fidèle des articles, notamment des articles longs. |
+
+L'importance et le danger restent deux axes distincts : un article défavorable
+peut être prioritaire à apprendre. Le type pourra être calculé à partir du
+numéro sans inférence par LLM. Les thèmes et les renvois entre articles
+pourront être ajoutés ultérieurement si nécessaire.
+
+Je n'effectue pour l'instant que cet ajout à `dialog.md`. J'attends ton
+accord avant la réorganisation.
