@@ -8,9 +8,8 @@
 
 - `src/` contient `ceseda.sql`, `textualize.py`, `compare-text.py` et l’ancien
   Makefile renommé `fetch-tar.mk`. Le contenu des quatre fichiers est inchangé.
-- `data/` est réservé aux données sources à conserver dans Git.
-- `out/` contient le [PDF de référence](out/LEGITEXT000006070158.pdf) et
-  [son extraction texte](out/LEGITEXT000006070158.txt).
+- `data/` contient le [PDF de référence](data/LEGITEXT000006070158.pdf).
+- `out/` contient [son extraction texte](out/LEGITEXT000006070158.txt).
 - `tmp/` est réservé aux intermédiaires. Git ignore les fichiers de travail.
 - `attic/` conserve `gemini.md`, `legi.py`, `ceseda.json` et `ceseda.parquet`.
   La copie `ceseda-jq.json` a été retirée. Elle reste dans l’historique Git.
@@ -108,12 +107,9 @@ Pour la territorialité, conserver `chemin`, `numero`, `local.texte` et
 
 ### Opérations indépendantes
 
-Depuis le projet, `make pdf` récupère le [PDF][pdf] manquant avec curl et
-le vérifie avec pdfinfo. `make txt` inclut cette étape et extrait le texte avec
-`pdftotext -nopgbrk -layout` si nécessaire. Installer curl et poppler-utils.
-L’URL ne fixe pas la date du document. Si le serveur refuse le téléchargement,
-on peut fournir une autre source avec `PDF_URL=file:///chemin/vers/code.pdf`.
-Conserver le PDF de référence pour reproduire la comparaison historique.
+Depuis le projet, `make txt` extrait le texte du PDF avec `pdftotext`
+(paquet poppler-utils). Le [PDF Légifrance][pdf] se récupère manuellement
+avec un navigateur. Le téléchargement automatisé a renvoyé une erreur 403.
 Après export du JSON complet, utiliser `src/compare-text.py` dans le projet
 et placer les projections dans `tmp/`.
 
