@@ -35,8 +35,9 @@ def textualize(html):
 articles = json.load(sys.stdin)
 
 for article in articles:
-    article["texte"] = textualize(article["html"])
-    article["nota_texte"] = textualize(article["nota"])
+    local = article.setdefault("local", {})
+    local["texte"] = textualize(article["html"])
+    local["nota_texte"] = textualize(article["nota"])
 
 json.dump(articles, sys.stdout, ensure_ascii=False)
 print()
