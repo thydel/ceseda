@@ -39,7 +39,7 @@ cd "$LEGI_WORK" && ./cmd/legi.mk
 ```
 
 Le Makefile de tête crée `cmd/` et utilise `install -C` pour éviter les copies
-inutiles. Il installe `ceseda.sql`, `textualize.py`, `fetch-tar.mk` et `legi.mk`.
+inutiles. Il installe `ceseda.sql`, `textualize.py`, `fetch-tar.mk`, `controle.jq` et `legi.mk`.
 Le script de comparaison reste dans le dépôt. Code et commandes de ChatGPT.
 
 Depuis le dossier de travail, `./cmd/legi.mk` équivaut à
@@ -88,10 +88,23 @@ cd "$LEGI_WORK/legi.py" && .venv/bin/python -u -m legi.tar2sqlite ../legi.sqlite
 Le 18 décembre 2026, le premier import a produit 150 628 textes en 3 h 52 min 46 s.
 Le repère relevé était `last_update = 20261217-214803`.
 
-### Suite prévue
+### Contrôler et exporter le JSON intégral
 
-Préparer l’export sélectif vers `$CESEDA_REPO/out/` et les qualifications
-dans `src/ceseda-prompts.yaml`, en commençant par la territorialité.
+Après `make install`, avec les deux variables définies, lancer au choix :
+
+```sh
+cd "$LEGI_WORK" && ./cmd/legi.mk controle
+cd "$LEGI_WORK" && ./cmd/legi.mk export
+```
+
+La cible `export` inclut le contrôle. Elle copie le fichier complet dans
+`$CESEDA_REPO/out/ceseda-text.json` sans commit. Les anomalies sont signalées
+sans filtrage. Vérifier que `numeros_absents` vaut zéro et `doublons` est vide
+avant d’utiliser `numero` comme clé pour cette extraction. Le SQL applique
+un intervalle de validité dont la date de fin est exclue.
+
+Pour la territorialité, conserver `chemin`, `numero`, `local.texte` et
+`local.nota_texte` selon `src/ceseda-prompt.yaml`. Garder `id` pour la jointure.
 
 ### Opérations indépendantes
 

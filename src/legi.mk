@@ -29,3 +29,11 @@ ifneq ($(shell date +%F),$(shell date -r out/ceseda-sql.json +%F 2>/dev/null))
 .PHONY: out/ceseda-sql.json
 endif
 out/ceseda-sql.json: $(wildcard legi.sqlite-wal)
+
+.PHONY: controle export
+controle: out/ceseda-text.json
+	jq -e --arg jour "$$(date +%F)" -f cmd/controle.jq $<
+
+export: controle
+	@test -f "$(CESEDA_REPO)/src/ceseda.sql" && test -n "$(strip $(CESEDA_REPO))" || { echo "Vérifier CESEDA_REPO" >&2; exit 1; }
+	install -C -D -m 644 out/ceseda-text.json "$(CESEDA_REPO)/out/ceseda-text.json"
