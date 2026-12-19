@@ -203,11 +203,25 @@ Le 18 décembre, la nouvelle livraison disponible est
 
 ### Extraire le CESEDA en JSON depuis SQLite
 
-Le [module export.py][export] de Legilibre fournit déjà un parcours du sommaire.
-Depuis `/data/legi/legi.py`, tester les vingt premiers éléments :
+Toutes les commandes suivantes sont lancées depuis `/data/legi`, après
+obtention de la base. Les archives DILA sont dans `tar/`, le dépôt externe
+Legilibre dans `legi.py/`, notre code dans `cmd/` et les résultats dans
+le répertoire courant.
+
+Depuis le répertoire du projet CESEDA dans notre dépôt Git, préparer le code
+local (à refaire après une modification des scripts) :
 
 ```sh
-.venv/bin/python -m legi.export ../legi.sqlite 20 --cid LEGITEXT000006070158
+mkdir -p /data/legi/cmd
+cp ceseda.sql textualize.py /data/legi/cmd/
+cd /data/legi
+```
+
+Le [module export.py][export] de Legilibre fournit déjà un parcours du sommaire.
+Tester les vingt premiers éléments :
+
+```sh
+PYTHONPATH=legi.py legi.py/.venv/bin/python -m legi.export legi.sqlite 20 --cid LEGITEXT000006070158
 ```
 
 Cet export parcourt toutes les versions, en largeur, et affiche une succession
@@ -222,26 +236,21 @@ leur concaténation avec des zéros initiaux restitue l'ordre documentaire.
 Commencer par vérifier les versions du code :
 
 ```sh
-sqlite3 -header -column -readonly ../legi.sqlite "SELECT id, etat, date_debut, date_fin FROM textes_versions WHERE cid='LEGITEXT000006070158' ORDER BY date_debut"
+sqlite3 -header -column -readonly legi.sqlite "SELECT id, etat, date_debut, date_fin FROM textes_versions WHERE cid='LEGITEXT000006070158' ORDER BY date_debut"
 ```
 
-Requête proposée par ChatGPT, à tester sur la base réelle. La date cible est
-celle du PDF de référence. Les intervalles sont traités comme semi-ouverts
+La requête [ceseda.sql](ceseda.sql) (code ChatGPT) sélectionne les articles au
+15 décembre 2026, date du PDF de référence. Les intervalles sont semi-ouverts
 (début inclus, fin exclue). Ne pas filtrer uniquement sur l'état VIGUEUR :
 une abrogation différée peut laisser un article applicable.
 
-Depuis `/data/legi/legi.py`, après avoir copié le fichier SQL dans ce répertoire
-(ou adapté son chemin) :
-
-Requête : [ceseda.sql](ceseda.sql) (code ChatGPT).
-
 ```sh
 set -o pipefail
-sqlite3 -bail -readonly -json ../legi.sqlite < ceseda.sql | jq . > ceseda-sql.json
+sqlite3 -bail -readonly -json legi.sqlite < cmd/ceseda.sql | jq . > ceseda-sql.json
 ```
 
 Le mode JSON de sqlite3 représente le chemin JSON interne comme une chaîne.
-Le convertir en tableau avec jq, puis contrôler le nombre d'articles :
+Le convertir en tableau avec jq avant de poursuivre :
 
 ```sh
 jq 'map(.chemin |= fromjson)' ceseda-sql.json > ceseda-sql-structure.json
@@ -249,29 +258,26 @@ jq 'length' ceseda-sql-structure.json
 jq -r '.[].numero' ceseda-sql-structure.json | sort | uniq -d
 ```
 
+La CTE a produit 2 498 articles, soit exactement la cardinalité du PDF.
 Vérifier qu'une seule version du code couvre la date cible et comparer la liste,
-l'ordre et le contenu au PDF (2 498 articles et annexes). La requête est une
-première hypothèse : les bornes, états particuliers, rattachements manquants
-et éventuels doublons restent à contrôler. Ne pas masquer les écarts avec DISTINCT.
+l'ordre et le contenu au PDF. Les bornes, états particuliers, rattachements
+manquants et éventuels doublons restent à contrôler. Ne pas masquer les écarts
+avec DISTINCT.
 
 ### Enrichir le JSON avec le texte des articles
 
-La CTE a produit 2 498 articles, soit exactement la cardinalité du PDF.
 L'inventaire des balises HTML effectué par Thierry montre notamment 218
 occurrences de table, 6 476 de tr et 11 705 de td. Un parseur HTML est donc
 préférable à une suppression des balises par expressions régulières.
 
-Première version de `textualize.py` (code ChatGPT, sans dépendance externe) :
+Le script [textualize.py](textualize.py) (code ChatGPT, sans dépendance externe)
+conserve tous les champs sources, notamment html et le tableau chemin, et ajoute
+texte. Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
 
-Voir [textualize.py](textualize.py).
-
-Conserver tous les champs sources, notamment html, et ajouter texte.
-Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
-Depuis le répertoire où se trouvent le script et les fichiers extraits :
+Toujours depuis `/data/legi` :
 
 ```sh
-set -o pipefail
-python3 textualize.py < ceseda-sql-structure.json | jq . > ceseda-text.json
+python3 cmd/textualize.py < ceseda-sql-structure.json | jq . > ceseda-text.json
 jq -r '.[] | "Article \(.numero)\n\n\(.texte)\n"' ceseda-text.json > ceseda-text.txt
 ```
 
