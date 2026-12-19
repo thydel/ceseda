@@ -299,7 +299,10 @@ Le script [compare-text.py](compare-text.py) (code ChatGPT) produit une ligne
 par article, numéro puis texte séparés par une tabulation. Il normalise les
 espaces et Unicode NFC, sans modifier la ponctuation. Côté PDF, il retire les
 pieds de page identifiés et les titres hiérarchiques connus en fin de bloc.
-Les notes sont incluses côté JSON, sans ajouter de libellé artificiel.
+Les notes sont exclues de la projection comparative JSON : le PDF ne les
+reproduit pas systématiquement. Elles restent dans le JSON enrichi et dans
+la projection TXT complète, notamment pour les conditions d'application et
+les réserves d'interprétation constitutionnelles.
 
 Après git pull, depuis le répertoire du projet dans notre dépôt :
 
@@ -317,6 +320,10 @@ python3 cmd/compare-text.py ceseda-text.json LEGITEXT000006070158.txt > ceseda-c
 wc -l ceseda-compare-{json,pdf}.txt
 diff -u ceseda-compare-{json,pdf}.txt > ceseda-compare.diff
 ```
+
+Après correction de la conversion PDF avec -nopgbrk, les deux projections
+comportent 2 498 lignes. Le diff des premières colonnes est vide : les numéros
+et leur ordre concordent exactement. La comparaison des corps reste à faire.
 
 Diff retourne 1 en présence d'écarts. Vérifier les cardinalités avant
 d'interpréter le diff. Cette première version ne reconnaît que les numéros
