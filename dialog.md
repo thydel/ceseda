@@ -4,7 +4,9 @@ ajoute aussi un nom de fichier de sortie (out/territorialite.json
 
 # Update `src/ceseda-prompt.yaml`
 
-## ME
+## One
+
+### ME
 
 - les champs `input` et `output` doivent etre des *schema*
 - les valeurs des nouveauté sont dans `values`
@@ -18,7 +20,7 @@ file: out/territorialite.json
 ```
 - comment on proposal
 
-## You
+### You
 
 La proposition me convient : les deux schémas décrivent la structure des
 objets, indépendamment des valeurs autorisées. Ils peuvent servir à construire
@@ -37,3 +39,17 @@ les projections jq et à contrôler les réponses.
 Ce sont des gabarits de projection, pas des JSON Schema formels.
 Le YAML a été modifié dans le commit `e0854dec6016963774bfc0f392ae3b79270faf2d`.
 Aucun enrichissement n'a encore été exécuté.
+
+## Two
+
+### ME
+
+- ajoute un dossier `md`
+- deplace le contenu section `Enrichissement — territorialité` de `chatgpt.md` dans `md/territorialite.md`
+- ajoute un lien sur `md/territorialite.md` dans `chatgpt.md`
+- ajoute un champ `result` dans `src/ceseda-prompt.yaml` avec un lien vers `md/territorialite.md`
+- ajoute une section décrivant de protocole pour les prochaines entrées de `src/ceseda-prompt.yaml`
+- ajoute une entrée pour chacuns des enrichissement dont on a parlé avec seulement `id` et `description` pour le moment
+- valide et commente avant action
+
+### You
