@@ -27,53 +27,71 @@ export CESEDA_REPO=/chemin/vers/4llm/2026-12-17-ceseda
 export LEGI_WORK=/autre/disque/legi
 ```
 
-### Plan de restructuration à relire
+### Produire le CESEDA depuis la base existante
 
-Les étapes suivantes restent à réaliser après vérification du rangement.
-
-1. Écrire un Makefile de tête court. Depuis le projet, `make install` installera
-   les seuls fichiers modifiés de `src/` dans `$LEGI_WORK/cmd/`. Vérifier les
-   variables nécessaires avant toute copie.
-2. Partir d’un espace de travail contenant `legi.sqlite`. Les archives `tar/`
-   et le dépôt Legilibre `legi.py` peuvent y rester. La génération du CESEDA
-   doit fonctionner avec la base seule, ouverte en lecture seule. Si elle
-   manque, arrêter le traitement. Ne jamais la recréer implicitement.
-3. Prévoir un `src/ceseda.mk` installé comme exécutable avec le shebang
-   `#!/usr/bin/make -f`. Sa cible par défaut produira `out/ceseda-text.json`
-   dans l’espace de travail. Créer les répertoires nécessaires à la demande.
-4. Prévoir un export sélectif de `$LEGI_WORK/out/` vers `$CESEDA_REPO/out/`,
-   sans commit automatique. Échantillon pour préparer les prompts, articles
-   complets pour effectuer les qualifications.
-5. Versionner `src/ceseda-prompts.yaml` séparément du JSON. Commencer par la
-   territorialité. Décrire les entrées, la consigne, les valeurs admises et
-   le champ de sortie sous `local`. Garder la version textualisée pour rejouer
-   une qualification.
-
-### Commandes minimales prévues après la deuxième étape
-
-Ces commandes seront utilisables quand les deux nouveaux Makefiles existeront.
+Prérequis : GNU Make, Bash, GNU coreutils, sqlite3, jq et Python 3.
+Le dossier de travail doit exister et contenir `legi.sqlite`. Les archives
+et Legilibre ne sont pas nécessaires pour cette étape.
 
 ```sh
 cd "$CESEDA_REPO" && make install
-cd "$LEGI_WORK" && ./cmd/ceseda.mk
+cd "$LEGI_WORK" && ./cmd/legi.mk
 ```
 
-Depuis le dossier de travail, `make -f cmd/ceseda.mk texte` sera équivalent.
+Le Makefile de tête crée `cmd/` et utilise `install -C` pour éviter les copies
+inutiles. Il installe `ceseda.sql`, `textualize.py`, `fetch-tar.mk` et `legi.mk`.
+Le script de comparaison reste dans le dépôt. Code et commandes de ChatGPT.
 
-### Production attendue dans le dossier de travail
+Depuis le dossier de travail, `./cmd/legi.mk` équivaut à
+`make -f cmd/legi.mk texte`. Les cibles se succèdent dans cet ordre.
 
-1. `extraction` produit `out/ceseda-sql.json` avec SQLite et `cmd/ceseda.sql`.
-2. `structure` produit `out/ceseda-sql-structure.json` avec
-   `jq 'map(.chemin |= fromjson)'`. Le chemin devient un tableau JSON.
-3. `texte` produit `out/ceseda-text.json` avec `cmd/textualize.py`. Chaque
-   article conserve ses champs et reçoit `local.texte` et `local.nota_texte`.
+1. `extraction` produit `out/ceseda-sql.json` avec SQLite en lecture seule.
+2. `structure` produit `out/ceseda-sql-structure.json` en décodant `chemin`
+   avec jq pour obtenir un tableau.
+3. `texte` produit `out/ceseda-text.json` avec `local.texte` et
+   `local.nota_texte`. C’est la cible par défaut.
 
-La requête actuelle fixe encore le 15 décembre 2026 pour la comparaison au PDF.
-Pour la suite, lever cette date fixe. Hypothèse à valider pour le deck :
-retenir tout le CESEDA en vigueur à la date du traitement, sans mélanger les
-versions historiques et futures. Consigner la date effective et la version de
-la base. Contrôler les effectifs et les doublons. Les 2 498 éléments observés
-sont un repère pour l’ancienne extraction.
+Le 15 décembre 2026 servait à comparer le code au PDF. Désormais, SQLite
+sélectionne les versions en vigueur au jour local de l’extraction parmi celles
+présentes dans la base. Make renouvelle l’extraction au changement de jour.
+Cela ne télécharge aucune mise à jour. Pour vérifier le résultat et le dernier
+import depuis le dossier de travail :
+
+```sh
+jq length out/ceseda-text.json
+sqlite3 -readonly legi.sqlite "SELECT value FROM db_meta WHERE key='last_update'"
+```
+
+### Installation de Legilibre et premier import — reconstitution a posteriori
+
+Étapes déjà réalisées sous Debian 12, résumées d’après le journal précédent.
+Commandes adaptées aux chemins actuels, sans nouvelle exécution. Ne pas les
+relancer pour produire le CESEDA depuis la base existante.
+
+```sh
+sudo apt install git python3-venv python3-dev build-essential libarchive13 hunspell hunspell-fr libhunspell-dev sqlite3
+cd "$LEGI_WORK" && git clone https://github.com/Legilibre/legi.py.git
+cd "$LEGI_WORK/legi.py"
+git checkout 3f29cf3640a6f837fdd83f7ab6d5661aac1d470d
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m legi.tar2sqlite --help
+```
+
+Premier import depuis les archives déjà présentes dans `tar/`. Cette commande
+écrit dans la base et peut la reconstruire lors d’un changement de stock.
+
+```sh
+cd "$LEGI_WORK/legi.py" && .venv/bin/python -u -m legi.tar2sqlite ../legi.sqlite ../tar
+```
+
+Le 18 décembre 2026, le premier import a produit 150 628 textes en 3 h 52 min 46 s.
+Le repère relevé était `last_update = 20261217-214803`.
+
+### Suite prévue
+
+Préparer l’export sélectif vers `$CESEDA_REPO/out/` et les qualifications
+dans `src/ceseda-prompts.yaml`, en commençant par la territorialité.
 
 ### Opérations indépendantes
 

@@ -1,7 +1,7 @@
 -- Code ChatGPT
 WITH RECURSIVE
   params(cid, jour) AS (
-    VALUES ('LEGITEXT000006070158', '2026-12-15')
+    VALUES ('LEGITEXT000006070158', date('now', 'localtime'))
   ),
   version AS (
     SELECT v.id, v.cid
