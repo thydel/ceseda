@@ -230,51 +230,14 @@ celle du PDF de référence. Les intervalles sont traités comme semi-ouverts
 (début inclus, fin exclue). Ne pas filtrer uniquement sur l'état VIGUEUR :
 une abrogation différée peut laisser un article applicable.
 
-Depuis `/data/legi/legi.py` :
+Depuis `/data/legi/legi.py`, après avoir copié le fichier SQL dans ce répertoire
+(ou adapté son chemin) :
+
+Requête : [ceseda.sql](ceseda.sql) (code ChatGPT).
 
 ```sh
 set -o pipefail
-sqlite3 -bail -readonly -json ../legi.sqlite <<'SQL' | jq . > ceseda-sql.json
-WITH RECURSIVE
-  params(cid, jour) AS (
-    VALUES ('LEGITEXT000006070158', '2026-12-15')
-  ),
-  version AS (
-    SELECT v.id, v.cid
-    FROM textes_versions v JOIN params p USING (cid)
-    WHERE coalesce(nullif(v.date_debut, ''), '0001-01-01') <= p.jour
-      AND p.jour < coalesce(nullif(v.date_fin, ''), '9999-12-31')
-  ),
-  liens_valides AS (
-    SELECT s.*
-    FROM sommaires s JOIN params p USING (cid)
-    WHERE coalesce(nullif(s.debut, ''), '0001-01-01') <= p.jour
-      AND p.jour < coalesce(nullif(s.fin, ''), '9999-12-31')
-  ),
-  arbre(cid, element, chemin, ordre, visites) AS (
-    SELECT s.cid, s.element, json_array(), printf('%010d', s.position),
-           '/' || s.element || '/'
-    FROM liens_valides s JOIN version v USING (cid)
-    WHERE s._source = 'struct/' || v.id AND s.parent IS NULL
-    UNION ALL
-    SELECT s.cid, s.element, json_insert(a.chemin, '$[#]', t.titre_ta),
-           a.ordre || '.' || printf('%010d', s.position),
-           a.visites || s.element || '/'
-    FROM arbre a
-    JOIN sections t ON t.id = a.element AND t.cid = a.cid
-    JOIN liens_valides s ON s.parent = t.id AND s.cid = a.cid
-    WHERE s._source = 'section_ta_liens'
-      AND instr(a.visites, '/' || s.element || '/') = 0
-  )
-SELECT r.ordre, a.id, a.num AS numero, r.chemin,
-       a.etat, a.date_debut, a.date_fin, a.bloc_textuel AS html, a.nota
-FROM arbre r
-JOIN articles a ON a.id = r.element AND a.cid = r.cid
-CROSS JOIN params p
-WHERE coalesce(nullif(a.date_debut, ''), '0001-01-01') <= p.jour
-  AND p.jour < coalesce(nullif(a.date_fin, ''), '9999-12-31')
-ORDER BY r.ordre;
-SQL
+sqlite3 -bail -readonly -json ../legi.sqlite < ceseda.sql | jq . > ceseda-sql.json
 ```
 
 Le mode JSON de sqlite3 représente le chemin JSON interne comme une chaîne.
@@ -300,48 +263,7 @@ préférable à une suppression des balises par expressions régulières.
 
 Première version de `textualize.py` (code ChatGPT, sans dépendance externe) :
 
-```python
-#!/usr/bin/env python3
-
-import json
-import sys
-from html.parser import HTMLParser
-
-
-class Text(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.parts = []
-
-    def handle_data(self, data):
-        self.parts.append(data)
-
-    def handle_starttag(self, tag, attrs):
-        if tag == "br":
-            self.parts.append("\n")
-
-    def handle_endtag(self, tag):
-        if tag in ("p", "div", "tr", "table"):
-            self.parts.append("\n")
-        elif tag in ("td", "th"):
-            self.parts.append("\t")
-
-
-def textualize(html):
-    parser = Text()
-    parser.feed(html or "")
-    parser.close()
-    return "".join(parser.parts).strip()
-
-
-articles = json.load(sys.stdin)
-
-for article in articles:
-    article["texte"] = textualize(article["html"])
-
-json.dump(articles, sys.stdout, ensure_ascii=False)
-print()
-```
+Voir [textualize.py](textualize.py).
 
 Conserver tous les champs sources, notamment html, et ajouter texte.
 Utiliser systématiquement jq pour rendre les fichiers JSON lisibles.
