@@ -318,12 +318,18 @@ Puis, depuis /data/legi :
 python3 cmd/compare-text.py ceseda-text.json > ceseda-compare-json.txt
 python3 cmd/compare-text.py ceseda-text.json LEGITEXT000006070158.txt > ceseda-compare-pdf.txt
 wc -l ceseda-compare-{json,pdf}.txt
-diff -u ceseda-compare-{json,pdf}.txt > ceseda-compare.diff
+diff -w ceseda-compare-{json,pdf}.txt > ceseda-compare.diff
 ```
 
 Après correction de la conversion PDF avec -nopgbrk, les deux projections
 comportent 2 498 lignes. Le diff des premières colonnes est vide : les numéros
 et leur ordre concordent exactement. La comparaison des corps reste à faire.
+
+Le diff sans contexte et avec -w ignore les différences d'espacement.
+Le parseur PDF tolère désormais les espaces dans les titres hiérarchiques
+et retire les répétitions de l'en-tête « Articles applicables / Dans leur
+rédaction résultant de », en conservant sa première occurrence par article.
+Ces corrections restent à vérifier sur le corpus complet.
 
 Diff retourne 1 en présence d'écarts. Vérifier les cardinalités avant
 d'interpréter le diff. Cette première version ne reconnaît que les numéros
