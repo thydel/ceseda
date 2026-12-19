@@ -108,8 +108,11 @@ Pour la territorialité, conserver `chemin`, `numero`, `local.texte` et
 
 ### Opérations indépendantes
 
-Prévoir dans le Makefile de tête le [téléchargement du PDF][pdf] et la production
-du TXT avec `pdftotext -nopgbrk -layout`. L’URL ne fixe pas la date du document.
+Depuis le projet, `make pdf` récupère le [PDF][pdf] manquant avec curl et
+le vérifie avec pdfinfo. `make txt` inclut cette étape et extrait le texte avec
+`pdftotext -nopgbrk -layout` si nécessaire. Installer curl et poppler-utils.
+L’URL ne fixe pas la date du document. Si le serveur refuse le téléchargement,
+on peut fournir une autre source avec `PDF_URL=file:///chemin/vers/code.pdf`.
 Conserver le PDF de référence pour reproduire la comparaison historique.
 Après export du JSON complet, utiliser `src/compare-text.py` dans le projet
 et placer les projections dans `tmp/`.
