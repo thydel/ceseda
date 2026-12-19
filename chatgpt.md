@@ -213,7 +213,7 @@ local (à refaire après une modification des scripts) :
 
 ```sh
 mkdir -p /data/legi/cmd
-cp ceseda.sql textualize.py /data/legi/cmd/
+cp ceseda.sql textualize.py compare-text.py /data/legi/cmd/
 cd /data/legi
 ```
 
@@ -288,6 +288,41 @@ Le parseur décode les entités HTML et conserve le contenu des exposants.
 Les tabulations séparent les cellules des tableaux. Cette première projection
 ne reproduit pas encore les titres hiérarchiques ni la mise en page du PDF.
 La textualisation et la comparaison restent à tester.
+
+### Comparer les projections textuelles
+
+Le [TXT de référence](LEGITEXT000006070158.txt) provient de pdftotext -layout.
+Son début a été inspecté : les titres d'articles occupent une ligne et les
+pieds de page peuvent interrompre un article.
+
+Le script [compare-text.py](compare-text.py) (code ChatGPT) produit une ligne
+par article, numéro puis texte séparés par une tabulation. Il normalise les
+espaces et Unicode NFC, sans modifier la ponctuation. Côté PDF, il retire les
+pieds de page identifiés et les titres hiérarchiques connus en fin de bloc.
+Les notes sont incluses côté JSON, sans ajouter de libellé artificiel.
+
+Après git pull, depuis le répertoire du projet dans notre dépôt :
+
+```sh
+cp compare-text.py /data/legi/cmd/
+cp LEGITEXT000006070158.txt /data/legi/
+cd /data/legi
+```
+
+Puis, depuis /data/legi :
+
+```sh
+python3 cmd/compare-text.py ceseda-text.json > ceseda-compare-json.txt
+python3 cmd/compare-text.py ceseda-text.json LEGITEXT000006070158.txt > ceseda-compare-pdf.txt
+wc -l ceseda-compare-{json,pdf}.txt
+diff -u ceseda-compare-{json,pdf}.txt > ceseda-compare.diff
+```
+
+Diff retourne 1 en présence d'écarts. Vérifier les cardinalités avant
+d'interpréter le diff. Cette première version ne reconnaît que les numéros
+connus du JSON ; elle ne constitue donc pas une validation indépendante de
+la liste des articles. Les annexes, les titres et les tableaux restent à
+contrôler sur le résultat réel. Aucun écart de ponctuation n'est neutralisé.
 
 ### Valider le CESEDA avant de produire les fiches
 
