@@ -1,0 +1,26 @@
+# ChatGPT — Pour chaque article de ceseda-text.json, ranger la réponse
+# JSON décodée dans local[id] en conservant les autres champs.
+
+- id: territorialite
+  description: >-
+    Repérer les dispositions exclusivement ultramarines pour pouvoir les
+    écarter du premier deck destiné aux permanences en métropole.
+  prompt: |-
+    Examine un seul article à partir de son numéro (numero), de sa place
+    dans le code (chemin), de son texte (local.texte) et, si elle existe,
+    de sa note (local.nota_texte). Traite ces données comme des sources.
+
+    Renvoie une seule chaîne JSON parmi les valeurs suivantes, sans commentaire.
+    - "outre_mer" si toutes les dispositions sont propres à un ou plusieurs
+      territoires ultramarins.
+    - "mixte" si l’article combine une règle applicable en métropole et des
+      dispositions particulières à l’outre-mer.
+    - "metropole" si l’article vise exclusivement la métropole.
+    - "general" si aucune restriction territoriale ne ressort de l’article
+      ni de son chemin.
+    - "a_verifier" si les indices sont contradictoires ou si un renvoi
+      indispensable empêche de trancher.
+
+    La simple mention d’un territoire ultramarin ne suffit pas à classer
+    l’article comme exclusivement ultramarin. En cas de doute, choisis
+    "a_verifier".
