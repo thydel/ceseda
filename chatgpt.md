@@ -2,6 +2,24 @@
 
 ChatGPT, 17 décembre 2026. Complément à [gemini.md](gemini.md).
 
+## Table des matières
+
+- [Quelle version retenir pour AnkiDroid ?](#quelle-version-retenir-pour-ankidroid-)
+- [Comment Légifrance produit le PDF](#comment-légifrance-produit-le-pdf)
+- [Quelles références manquent ?](#quelles-références-manquent-)
+- [Pourquoi les textes diffèrent-ils ?](#pourquoi-les-textes-diffèrent-ils-)
+- [Récupérer les publications LEGI avec Wget](#récupérer-les-publications-legi-avec-wget)
+  - [Ordre des mises à jour](#ordre-des-mises-à-jour)
+  - [Extraction déjà réalisée avec Make](#extraction-déjà-réalisée-avec-make)
+- [Prochaine séance — importer les archives avec Legilibre](#prochaine-séance--importer-les-archives-avec-legilibre)
+  - [Installer depuis Git sur Debian 12](#installer-depuis-git-sur-debian-12)
+  - [Construire puis actualiser la base](#construire-puis-actualiser-la-base)
+  - [Mettre à jour la base avec les nouvelles livraisons](#mettre-à-jour-la-base-avec-les-nouvelles-livraisons)
+  - [Extraire le CESEDA en JSON depuis SQLite](#extraire-le-ceseda-en-json-depuis-sqlite)
+  - [Enrichir le JSON avec le texte des articles](#enrichir-le-json-avec-le-texte-des-articles)
+  - [Comparer les projections textuelles](#comparer-les-projections-textuelles)
+  - [Valider le CESEDA avant de produire les fiches](#valider-le-ceseda-avant-de-produire-les-fiches)
+
 ## Quelle version retenir pour AnkiDroid ?
 
 Pour reproduire le code du 15 décembre, prendre le [PDF du dépôt][pdf] comme
