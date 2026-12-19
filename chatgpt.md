@@ -27,7 +27,7 @@ document déjà produit. Conserver la copie datée pour reproduire la comparaiso
 
 ## Quelles références manquent ?
 
-Comparaison des en-têtes « Article » extraits par `pdftotext -layout` avec le champ
+Comparaison des en-têtes « Article » extraits par `pdftotext -nopgbrk -layout` avec le champ
 `numero` de [ceseda.json](ceseda.json). Les deux listes sont sans doublon. Chaque
 numéro du JSON figure dans le PDF.
 
@@ -291,7 +291,7 @@ La textualisation et la comparaison restent à tester.
 
 ### Comparer les projections textuelles
 
-Le [TXT de référence](LEGITEXT000006070158.txt) provient de pdftotext -layout.
+Le [TXT de référence](LEGITEXT000006070158.txt) provient de `pdftotext -nopgbrk -layout`.
 Son début a été inspecté : les titres d'articles occupent une ligne et les
 pieds de page peuvent interrompre un article.
 
