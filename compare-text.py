@@ -20,7 +20,7 @@ def from_json(articles):
 def from_pdf(articles, text):
     numbers = {normalize(a["numero"]) for a in articles}
     headings = sorted({
-        normalize(h) for a in articles for h in a["chemin"] if h
+        "".join(normalize(h).split()) for a in articles for h in a["chemin"] if h
     }, key=len, reverse=True)
 
     text = re.sub(
@@ -38,11 +38,18 @@ def from_pdf(articles, text):
         body = normalize(text[match.end():end])
         # Section headings between articles belong to the following article.
         while True:
+            compact = "".join(body.split())
             for heading in headings:
-                pattern = r"\s+" + r"\s*".join(map(re.escape, "".join(heading.split()))) + r"$"
-                suffix = re.search(pattern, body)
-                if suffix:
-                    body = body[:suffix.start()].rstrip()
+                if compact.endswith(heading):
+                    remaining = len(heading)
+                    i = len(body)
+                    while remaining:
+                        i -= 1
+                        if not body[i].isspace():
+                            remaining -= 1
+                    if i and not body[i - 1].isspace():
+                        continue
+                    body = body[:i].rstrip()
                     break
             else:
                 break
