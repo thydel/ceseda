@@ -190,3 +190,6 @@ de projection ne sont pas des JSON Schema formels.
 
 - [Fréquence présumée — lot partiel](md/frequence.md) : 158/2498 articles, sortie
   intermédiaire `out/frequence-partiel.json` ; reste à traiter.
+
+- [Danger — lot partiel](md/danger.md) : 158/2498 articles, sortie
+  intermédiaire `out/danger-partiel.json` ; reste à traiter.
