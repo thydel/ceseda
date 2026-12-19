@@ -20,5 +20,9 @@ out/$(code).txt: data/$(code).pdf | out
 	mv $@.tmp $@
 
 .PHONY: json
-json: | out
-	install -C -m 644 "$(LEGI_WORK)/out/ceseda-text.json" out/
+json: out/ceseda-text.json
+
+espace := $(subst ,, )
+out/ceseda-text.json: $(subst $(espace),\ ,$(LEGI_WORK))/out/ceseda-text.json | out
+	install -C -m 644 "$<" "$@"
+	touch -r "$<" "$@"
