@@ -27,6 +27,7 @@ def from_pdf(articles, text):
         r"(?m)^[ \t]*Code de l'entrée et du séjour des étrangers et du droit d'asile\."
         r" - Dernière modification le [^\n]* - Document généré le [^\n]*$",
         "", text)
+    text = text.replace("\f", "\n")
     # Only recognize article headings with a known number.
     matches = [
         m for m in re.finditer(r"(?m)^[ \t]*Article[ \t]+([^\n\f]+)$", text)
@@ -38,11 +39,18 @@ def from_pdf(articles, text):
         # Section headings between articles belong to the following article.
         while True:
             for heading in headings:
-                if body.endswith(" " + heading):
-                    body = body[:-len(heading)].rstrip()
+                pattern = r"\s+" + r"\s*".join(map(re.escape, "".join(heading.split()))) + r"$"
+                suffix = re.search(pattern, body)
+                if suffix:
+                    body = body[:suffix.start()].rstrip()
                     break
             else:
                 break
+        # FOP repeats this table header on subsequent pages.
+        header = "Articles applicables Dans leur rédaction résultant de"
+        if header in body:
+            before, after = body.split(header, 1)
+            body = normalize(before + header + after.replace(header, " "))
         yield normalize(match[1]), body
 
 
