@@ -1,4 +1,5 @@
 # ChatGPT
+LEGI_WORK ?= /data/legi
 .PHONY: install
 install:
 	@test -n "$(strip $(LEGI_WORK))" && test -d "$(LEGI_WORK)" || { echo "LEGI_WORK doit désigner un dossier existant" >&2; exit 1; }
