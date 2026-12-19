@@ -9,8 +9,8 @@ install:
 
 code := LEGITEXT000006070158
 
-.PHONY: txt
-txt: out/$(code).txt
+.PHONY: texte txt
+texte txt: out/$(code).txt
 
 out:
 	mkdir -p $@
