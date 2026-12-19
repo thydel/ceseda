@@ -5,6 +5,8 @@
   description: >-
     Repérer les dispositions exclusivement ultramarines pour pouvoir les
     écarter du premier deck destiné aux permanences en métropole.
+  key: numero
+  input: [numero, chemin, local.texte, local.nota_texte]
   output: [outre_mer, mixte, metropole, general, a_verifier]
   prompt: |-
     Examine un seul article à partir de son numéro (numero), de sa place
