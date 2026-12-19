@@ -1,0 +1,1108 @@
+[
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776906",
+    "numero": "L411-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776904",
+    "numero": "L411-3",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000051562069",
+    "numero": "L411-4",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049059458",
+    "numero": "L411-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776891",
+    "numero": "L412-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776882",
+    "numero": "L412-3",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042776874",
+    "numero": "L412-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043972196",
+    "numero": "L412-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049055588",
+    "numero": "L412-7",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049055590",
+    "numero": "L412-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049055592",
+    "numero": "L412-9",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049055594",
+    "numero": "L412-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776867",
+    "numero": "L413-1",
+    "local": {
+      "importance": 2
+    }
+  },
+  {
+    "id": "LEGIARTI000049052372",
+    "numero": "L413-2",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049052369",
+    "numero": "L413-3",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776859",
+    "numero": "L413-4",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776853",
+    "numero": "L413-6",
+    "local": {
+      "importance": 2
+    }
+  },
+  {
+    "id": "LEGIARTI000049052366",
+    "numero": "L413-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776841",
+    "numero": "L414-1",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776837",
+    "numero": "L414-2",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776835",
+    "numero": "L414-3",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776833",
+    "numero": "L414-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776831",
+    "numero": "L414-5",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776829",
+    "numero": "L414-6",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042776827",
+    "numero": "L414-7",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000049052716",
+    "numero": "L414-8",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042776823",
+    "numero": "L414-9",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776819",
+    "numero": "L414-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776815",
+    "numero": "L414-12",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049048961",
+    "numero": "L414-13",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776811",
+    "numero": "L414-14",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776809",
+    "numero": "L414-15",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000043982327",
+    "numero": "L423-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982330",
+    "numero": "L423-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776643",
+    "numero": "L423-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776641",
+    "numero": "L423-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982336",
+    "numero": "L423-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776637",
+    "numero": "L423-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982324",
+    "numero": "L423-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776631",
+    "numero": "L423-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776629",
+    "numero": "L423-9",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982321",
+    "numero": "L423-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776625",
+    "numero": "L423-11",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776621",
+    "numero": "L423-12",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776617",
+    "numero": "L423-13",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776613",
+    "numero": "L423-14",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776611",
+    "numero": "L423-15",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776609",
+    "numero": "L423-16",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776607",
+    "numero": "L423-17",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776605",
+    "numero": "L423-18",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776603",
+    "numero": "L423-19",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776601",
+    "numero": "L423-20",
+    "local": {
+      "importance": 2
+    }
+  },
+  {
+    "id": "LEGIARTI000042776597",
+    "numero": "L423-21",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000045137531",
+    "numero": "L423-22",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982318",
+    "numero": "L423-23",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776530",
+    "numero": "L425-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042776526",
+    "numero": "L425-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776524",
+    "numero": "L425-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776522",
+    "numero": "L425-5",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042776518",
+    "numero": "L425-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776514",
+    "numero": "L425-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042776510",
+    "numero": "L425-9",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049048587",
+    "numero": "L425-9-1",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042776508",
+    "numero": "L425-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049043851",
+    "numero": "L425-11",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982311",
+    "numero": "L435-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043982307",
+    "numero": "L435-2",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000045137527",
+    "numero": "L435-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775930",
+    "numero": "L541-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775928",
+    "numero": "L541-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775926",
+    "numero": "L541-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049051418",
+    "numero": "L542-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049051276",
+    "numero": "L542-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775914",
+    "numero": "L542-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775576",
+    "numero": "L611-2",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049050381",
+    "numero": "L611-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775568",
+    "numero": "L612-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775566",
+    "numero": "L612-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775562",
+    "numero": "L612-4",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042775560",
+    "numero": "L612-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049051162",
+    "numero": "L612-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049051158",
+    "numero": "L612-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049051154",
+    "numero": "L612-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775550",
+    "numero": "L612-9",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775546",
+    "numero": "L612-11",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775542",
+    "numero": "L612-12",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049050376",
+    "numero": "L613-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775533",
+    "numero": "L613-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775529",
+    "numero": "L613-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775527",
+    "numero": "L613-4",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042775525",
+    "numero": "L613-5",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049046678",
+    "numero": "L613-5-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775517",
+    "numero": "L613-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775515",
+    "numero": "L613-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049044515",
+    "numero": "L613-9",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000049056408",
+    "numero": "L614-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049056405",
+    "numero": "L614-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049056402",
+    "numero": "L614-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049056399",
+    "numero": "L614-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775465",
+    "numero": "L614-16",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775463",
+    "numero": "L614-17",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042775461",
+    "numero": "L614-18",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049056456",
+    "numero": "L614-19",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042807010",
+    "numero": "R431-1",
+    "local": {
+      "importance": 2
+    }
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043292784",
+    "numero": "R431-3",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000043292780",
+    "numero": "R431-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043292776",
+    "numero": "R431-5",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000051747479",
+    "numero": "R431-6",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042806994",
+    "numero": "D431-7",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043292772",
+    "numero": "R431-8",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806988",
+    "numero": "R431-9",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042806986",
+    "numero": "R431-10",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000051747527",
+    "numero": "R431-11",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806980",
+    "numero": "R431-12",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806974",
+    "numero": "R431-15",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043288895",
+    "numero": "R431-15-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000051747524",
+    "numero": "R431-15-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043288901",
+    "numero": "R431-15-3",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000043288903",
+    "numero": "R431-15-4",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000051747516",
+    "numero": "R431-16",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806968",
+    "numero": "R431-17",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000051747510",
+    "numero": "R431-18",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042806964",
+    "numero": "D431-19",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000043292812",
+    "numero": "R431-20",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042806956",
+    "numero": "R431-22",
+    "local": {
+      "importance": 2
+    }
+  },
+  {
+    "id": "LEGIARTI000042806954",
+    "numero": "R431-23",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042806952",
+    "numero": "R431-24",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042806786",
+    "numero": "R435-1",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042806784",
+    "numero": "R435-2",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042805812",
+    "numero": "R613-1",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000049988200",
+    "numero": "R613-2",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042805806",
+    "numero": "R613-3",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000042805800",
+    "numero": "R613-4",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042805798",
+    "numero": "R613-5",
+    "local": {
+      "importance": 4
+    }
+  },
+  {
+    "id": "LEGIARTI000042805794",
+    "numero": "R613-6",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000042805792",
+    "numero": "R613-7",
+    "local": {
+      "importance": 3
+    }
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000049975992",
+    "numero": "R614-2",
+    "local": {
+      "importance": 5
+    }
+  },
+  {
+    "id": "LEGIARTI000054212523",
+    "numero": "R614-3",
+    "local": {
+      "importance": 5
+    }
+  }
+]
