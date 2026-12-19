@@ -1,7 +1,6 @@
-# Enrichissement — type d'article : étude préparatoire
+# Enrichissement — type d'article
 
-19 décembre 2026 — ChatGPT. Proposition à valider avant production de
-`out/type.json`.
+19 décembre 2026 — ChatGPT. Nomenclature standard retenue par Thierry.
 
 ## Signification juridique
 
@@ -54,18 +53,16 @@ et numéros de l'extraction. Blob Git : `bf852d31c1e3f1da708eb084ccdc965e195c641
 | Annexe | 13 |
 | **Total** | **2 498** |
 
-Tous les préfixes de cette extraction sont reconnus. Ce relevé ne constitue
-pas encore la production de l'enrichissement. Les variantes des autres codes
+Tous les préfixes de cette extraction sont reconnus. Ce relevé correspond au classement effectivement produit. Les variantes des autres codes
 (LO, anciennes conventions de numérotation, etc.) ne sont pas incluses dans
 notre nomenclature CESEDA.
 
-## Recommandation
+## Décision
 
-Préférer les valeurs explicites du premier tableau, avec `a_verifier` pour
-les numéros absents ou non reconnus, plutôt que les lettres seules. Les
-valeurs sont univoques, lisibles par une personne non juriste et exploitables
-par jq ou SQL. Le préfixe officiel subsiste dans `numero` : inutile de le
-dupliquer dans un champ supplémentaire.
+Les préfixes standards `L`, `R`, `R*`, `D`, `D*` sont conservés dans
+`local.type`, ainsi que les valeurs `annexe` et `a_verifier` prévues dans
+le YAML. Les libellés explicites ci-dessus servent de documentation,
+non de valeurs de sortie.
 
 La classification ne nécessite aucun LLM : reconnaître les préfixes étoilés
 avant les autres, contrôler le numéro et conserver `id` pour la jointure.
@@ -78,8 +75,18 @@ réglementaire sur un délai ou des pièces à fournir peut être indispensable
 en permanence ; un article législatif d'organisation peut l'être beaucoup
 moins.
 
-La nomenclature actuelle du YAML reste inchangée en attendant validation
-de cette proposition.
+## Production et contrôles
+
+- Entrée : [ceseda-text.json](../out/ceseda-text.json), blob Git
+  `394b6764479dbef9fe9db095e82d73ea4ed82aea`.
+- Consigne : [ceseda-prompt.yaml](../src/ceseda-prompt.yaml), blob Git
+  `1b1e646c12b7b693537acd4fcba43d9ab6205fe6`.
+- Sortie : [type.json](../out/type.json), 2 498 objets en ordre source.
+- Contrôles : 2 498 identifiants uniques ; couples `id` / `numero` identiques
+  à l'entrée et à la territorialité ; valeurs autorisées exclusivement ;
+  aucun cas `a_verifier`.
+
+Méthode déterministe de ChatGPT, sans inférence par LLM.
 
 ## Sources officielles
 

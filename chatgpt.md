@@ -173,10 +173,11 @@ de projection ne sont pas des JSON Schema formels.
 - [Territorialité](md/territorialite.md) — bilan et contrôles du
   classement des 2 498 articles.
 
+- [Type d'article](md/type.md) — classification déterministe des 2 498 articles ;
+  préfixes officiels conservés selon le choix de Thierry.
+
 ### Enrichissements en préparation
 
-- [Type d'article](md/type.md) — signification juridique des préfixes,
-  inventaire et proposition de nomenclature explicite à valider.
 - Importance et fréquence : deux champs indépendants dans le YAML.
   La fréquence est une hypothèse qualitative issue de l'analyse juridique
   et sémantique du texte, pas une statistique de dossiers de permanence.
