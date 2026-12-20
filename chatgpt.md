@@ -345,3 +345,126 @@ du livre VI ont reçu 2 pour leur effet sur le diagnostic initial des mesures,
 les garanties immédiates ou les possibilités de contestation et d’abrogation.
 Au total 488 notes 2, 207 notes 1 et 55 notes 0. Dernier article L613-8,
 reprise à L613-9 (`LEGIARTI000049044515`), 1 748 articles restants.
+
+### Priorité, fin du livre VI — Codex
+
+Points contrôlés à 761, 772, 780, 795 et 810 sur 2 498. Les 85 articles du
+livre VI comptent 75 notes 2, 8 notes 1 et 2 notes 0. Le choix du recours
+selon la contrainte relève du premier entretien (L614-2), la représentation
+devant la commission après cinq ans de la préparation du dossier (L632-4).
+Les tableaux L652-1 et L653-1 se lisent sous réserve des exceptions expresses
+de L652-3 et L653-3. Plusieurs adaptations citent L614-11 absent du corpus.
+Reprise à L700-1, identifiants et versions dans md/priorite.md.
+
+### Priorité, fin du livre VII — Codex
+
+Points contrôlés à 822, 837, 844, 859, 868, 877, 887, 893, 901, 909, 919,
+930, 939, 946, 955, 965, 978, 994 et 1 004 sur 2 498. Vérification des
+couples, de l’ordre, des valeurs et des justifications à chaque écriture.
+Les délais de saisine sont distingués des délais pour statuer (L741-10,
+L743-4, L764-2). La suspension a des effets différents sur la rétention
+selon L752-12 et L753-11. Les bornes « L. 752- » et « L. 753- » du tableau
+L763-1 sont incomplètes et n’ont pas été extrapolées. L761-8 vise à L743-16
+des termes absents de sa rédaction fournie. Reprise à L810-1.
+
+### Priorité, fin du livre VIII — Codex
+
+Points contrôlés à 1 012, 1 021, 1 031, 1 041, 1 055, 1 066, 1 078, 1 097
+et 1 110 sur 2 498. Les 106 articles du livre VIII se répartissent entre
+53 notes 2, 39 notes 1 et 14 notes 0. La contestation sous 48 heures
+d’une destruction est prioritaire dans chacune des collectivités visées.
+Les amendes propres aux transporteurs relèvent du suivi spécialisé.
+L824-1 porte « trois d'emprisonnement » sans unité. La justification retient
+la peine complémentaire explicite. Reprise à L900-1.
+
+### Priorité, partie législative complète — Codex
+
+Points contrôlés à 1 119 et 1 131. Les 1 131 articles législatifs du corpus
+ont une note (735 prioritaires, 313 secondaires, 83 différés). L911-1 et
+L921-2 renvoient au décret pour la saisine. Les délais de jugement ne leur
+ont pas été substitués. Les 1 367 articles réglementaires commencent par
+D110-1. Comparaison historique réservée à la fin de la couverture.
+
+### Priorité, livre I réglementaire — Codex
+
+Points contrôlés à 1 144, 1 154, 1 170, 1 180, 1 193, 1 206, 1 212, 1 221,
+1 227, 1 236, 1 246, 1 249, 1 258, 1 264, 1 271, 1 276, 1 287 et 1 302.
+Les 171 articles incluent des compétences utiles dès l’accueil (R121-35),
+des modalités de rectification (R142-24) et des habilitations internes
+(R142-28). R152-1 et R153-1 comportent « R. 42-42 ». R154-2, R155-2 et
+R156-2 évoquent une annexe 7 pour R142-44 qui renvoie à l’annexe 6.
+Aucune correction du corpus. Suite à R210-1.
+
+### Priorité, livre II réglementaire — Codex
+
+Points contrôlés à 1 311, 1 321, 1 333, 1 344 et 1 361. Sur les 59 articles
+du livre, 35 prioritaires et 24 secondaires. R233-15 comporte un délai de
+dépôt déterminant, contrairement aux simples listes de pièces de R233-13.
+R286-2 cite R223-4, absent du corpus. Suite à R311-1.
+
+### Priorité, livre III réglementaire — Codex
+
+Points contrôlés à 1 375, 1 387, 1 399, 1 408, 1 419, 1 431, 1 444, 1 460,
+1 473, 1 492 et 1 509. Le dernier lot inclut les trois premiers articles
+du livre IV. R342-9 et R342-22 ont le même texte et la même priorité.
+Le délai d’appel de R342-10 est adapté à quatre jours par R364-4, R365-4
+et R366-4. Plusieurs renvois à R351-1 et R351-3 sont sans texte correspondant
+dans le corpus. Reprise à R412-3.
+
+### Priorité, livre IV réglementaire en cours — Codex
+
+Points contrôlés à 1 519, 1 528, 1 538, 1 548, 1 558, 1 567, 1 578,
+1 591, 1 603, 1 615, 1 627, 1 639, 1 651, 1 662, 1 674, 1 686, 1 696,
+1 704 et 1 717 sur 2 498. À ce stade, 956 prioritaires, 546 secondaires
+et 215 différés. R421-43 donne un délai de notification, R432-2 distingue
+la notification du rejet implicite. R431-6 et R431-15-1 renvoient à un 4°
+de R431-5 alors que le texte fourni ne numérote que trois cas et traite
+séparément la perte de nationalité. Aucun renvoi corrigé par supposition.
+Suite à R432-6.
+
+### Priorité, fin du livre IV réglementaire — Codex
+
+Points contrôlés à 1 730, 1 743, 1 757, 1 770, 1 782, 1 791, 1 802 et 1 809.
+Les avis tacites de R434-23 et R434-24 ont des effets différents. Les variantes
+territoriales ont été confrontées mot à mot, notamment les délais de R445-4
+et R446-4. R442-2 répète des lignes sur R431-11 à R431-15 et cite R436-43.
+R445-3 cite R426-58 et R446-3 cite R426-36, sans article correspondant dans
+le corpus. Reprise à R510-1.
+
+### Priorité, livre V réglementaire — Codex
+
+Points contrôlés à 1 819, 1 829, 1 841, 1 851, 1 860, 1 870, 1 882, 1 894,
+1 906, 1 918, 1 929, 1 941, 1 954, 1 966, 1 978, 1 990, 2 001, 2 013,
+2 026, 2 039, 2 051, 2 063, 2 076, 2 088, 2 107 et 2 126 sur 2 498.
+R532-10 distingue un mois et dix jours selon la décision. Les notes de
+juin 2026 distinguent présentation, enregistrement et introduction. Les
+régimes conditionnels de R591-4, R591-7 et R591-11 sont distingués du texte
+mahorais R591-12-1. D591-9 vise l’annexe 7 alors que D553-10 vise l’annexe 8.
+R552-11 cite R521-23 et D553-24 cite R573-2, absents du corpus.
+
+### Priorité, fin des articles numérotés — Codex
+
+Le point à 2 137 termine le livre V avec R597-1 à R597-3 et commence le VI.
+Contrôles suivants à 2 149, 2 161, 2 173, 2 186, 2 198, 2 205, 2 217,
+2 229, 2 241, 2 253, 2 265, 2 277, 2 289, 2 301, 2 314, 2 327, 2 339,
+2 351, 2 364, 2 376, 2 392, 2 404, 2 418, 2 436, 2 449, 2 461, 2 474
+et 2 485. Restent les treize annexes. Les adaptations de R742-1 dans le
+Pacifique visent des rédactions différentes du texte général fourni.
+Les renvois à R822-2 à R822-5 ne trouvent pas de texte correspondant.
+Le libellé de fin du bilan était resté à R421-21 B à cause de l’espace
+dans le numéro. Correction à R931-5 et adaptation du contrôle de reprise.
+Les couples et le prochain identifiant étaient à jour dans les contrôles.
+
+### Priorité achevée le 20 décembre 2026 — Codex
+
+Points contrôlés à 2 487, 2 495 puis 2 498 articles. Le fichier
+`out/priorite.json` et le dernier point de reprise sont identiques.
+Le [bilan](md/priorite.md) détaille les sources, les limites de lecture
+de l’annexe 10 et les précisions apportées à R523-8 et R922-17.
+Contrôles des couples ordonnés, de l’unicité, de la structure, des valeurs
+et des justifications après relecture du JSON formaté avec jq.
+
+Sur 1 287 prioritaires, 134 appartiennent au premier lot et 1 153
+s’y ajoutent. Les 24 autres articles historiques comptent 23 secondaires
+et un différé. Les fichiers partiels sont conservés. Restent importance,
+fréquence, danger et résumé. Aucun commit à la demande de Thierry.
