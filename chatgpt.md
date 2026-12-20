@@ -495,3 +495,12 @@ compactions. Preserve previous results and stop after the complete validated
 importance output and report, or at a documented actual blocker. Do not run
 git add, commit or push, and do not start another enrichment.
 ```
+
+## Calibration des tâches Codex
+
+La politique précédente est remplacée par des tâches bornées de 100
+articles pour commencer, avec arrêt et mesure du quota après chaque tâche.
+Voir [tasks.md](tasks.md) et [resume-001](tasks/resume-001.md).
+Le résumé intrinsèque précède désormais les critères comparatifs restants.
+Les artefacts de travail sont conservés dans codex/YYYY-MM-DD-<task_id>/.
+Le prompt précédent sur l'importance complète est historique, non actif.
