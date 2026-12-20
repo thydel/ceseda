@@ -488,5 +488,175 @@
         "justification": "Une demande d’exercice des droits sur un fichier nécessite de consulter le décret propre au traitement concerné."
       }
     }
+  },
+  {
+    "id": "LEGIARTI000042777480",
+    "numero": "L151-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "L’application de plein droit du livre I dans les six collectivités invite à vérifier les adaptations de la procédure retenue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777478",
+    "numero": "L151-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Pour vérifier la langue de procédure dans ces collectivités, il faut retrancher le transfert en matière d’asile des cas visés par L141-2."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049043551",
+    "numero": "L151-3",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La substitution des références au RGPD à Saint-Pierre-et-Miquelon relève d’une vérification technique des sources."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913207",
+    "numero": "L152-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Saint-Barthélemy, le tableau permet de distinguer les règles de la CNDA applicables de plein droit des versions à consulter pour l’OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777472",
+    "numero": "L152-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Saint-Barthélemy, le contrôle des mentions linguistiques suppose de tenir compte du retrait du transfert de la liste de L141-2."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913202",
+    "numero": "L153-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Saint-Martin, le tableau précise quelle rédaction des règles d’interprétariat consulter après identification de la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777466",
+    "numero": "L153-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Saint-Martin, la suppression du transfert dans L141-2 délimite les cas où vérifier la déclaration de langue sur ce fondement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913212",
+    "numero": "L154-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Wallis et Futuna, le tableau guide la vérification des règles d’organisation de la CNDA en désignant la rédaction de 2024."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777460",
+    "numero": "L154-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "À Wallis et Futuna, la rédaction locale de L142-2 précise quand le défaut de documents permet de consulter les empreintes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913197",
+    "numero": "L155-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En Polynésie française, le tableau permet de vérifier les dispositions sur les fichiers applicables en relevant notamment l’absence de L142-4."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777454",
+    "numero": "L155-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En Polynésie française, la délivrance d’un visa impose un relevé biométrique à prévoir au cours de la démarche consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913192",
+    "numero": "L156-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En Nouvelle-Calédonie, la liste des missions applicables des offices permet de vérifier le fondement d’une démarche auprès de l’OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777448",
+    "numero": "L156-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En Nouvelle-Calédonie, la rédaction locale de L142-1 précise les possibilités de relevé des empreintes lors d’une demande de titre par un ressortissant hors Union."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051913187",
+    "numero": "L157-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Dans les Terres australes et antarctiques françaises, le tableau permet de vérifier la version applicable des procédures administratives de L141-1 à L141-9."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777442",
+    "numero": "L157-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Dans les Terres australes et antarctiques françaises, il faut vérifier les renvois supprimés de L140-1 avant d’invoquer les règles sur les fichiers."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777438",
+    "numero": "L158-1",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Les propositions des observatoires au Gouvernement concernent la politique migratoire collective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777436",
+    "numero": "L158-2",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le délai du 1er octobre concerne le rapport parlementaire de l’observatoire de l’asile et ne commande aucune démarche individuelle."
+      }
+    }
   }
 ]

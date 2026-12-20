@@ -298,3 +298,9 @@ cas à vérifier, sans nouvelle expertise territoriale exhaustive.
 
 [Priorité en cours](md/priorite.md) — 49 décisions sauvegardées sur 2 498.
 Reprendre à L151-1 par identifiant. Les fichiers historiques restent intacts.
+
+### Livre I législatif — Codex, priorité partielle
+
+Ajout de 17 articles, soit 66 sur 2 498 après contrôle des couples, de
+l’ordre, des valeurs et des justifications. L157-1 mentionne L121-18,
+absent du corpus, sans extrapolation de son contenu. Reprendre à L200-1.
