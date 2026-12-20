@@ -200,7 +200,7 @@ de projection ne sont pas des JSON Schema formels.
 ## Priorité de traitement et justification des classements
 
 20 décembre 2026 — Synthèse de la discussion entre Thierry et ChatGPT.
-**Plan proposé, en attente de validation par Thierry.**
+**Plan validé par Thierry jusqu’aux contrôles des sorties séparées.**
 
 ### Comment les 158 articles ont été choisis
 
@@ -254,13 +254,14 @@ Cette première appréciation doit pouvoir se faire avant les autres classements
 Elle pourra être révisée après enrichissement. La sélection des articles pour
 le diaporama reste une décision distincte.
 
-### Plan d'action à valider
+### Plan d’action
 
 1. Réordonner [les consignes](src/ceseda-prompt.yaml) selon le tableau,
    renseigner la méthode et la portée de chaque entrée et définir les trois
    niveaux de priorité avec des exemples pour les cas limites.
 2. Pour chaque critère comparatif, remplacer la note seule par deux champs,
-   `valeur` et `justification`. Conserver les échelles de 0 à 5 pour
+   `valeur` et `justification` sous le nom du critère. On lit par exemple
+   `.local.danger.valeur` et `.local.danger.justification`. Conserver les échelles de 0 à 5 pour
    l'importance, la fréquence et le danger. Exiger une phrase courte, même
    pour zéro, reliant un élément précis de l'article au niveau retenu.
    Adapter les contrôles et préserver les sorties initiales pour comparaison.
@@ -276,10 +277,12 @@ le diaporama reste une décision distincte.
 5. Avant la fusion, vérifier que chaque fichier contient exactement une entrée
    pour chaque `id` de `out/ceseda-text.json`, sans identifiant supplémentaire.
    Contrôler les valeurs, les justifications et les résumés. Distinguer une
-   valeur absente d'un zéro. Fusionner par `id` dans un nouveau JSON intégral
-   en conservant la source. Vérifier que les 2 498 articles sont présents
-   avec tous leurs enrichissements. Comparer les cas similaires entre lots
-   et réexaminer les priorités en conservant la première évaluation.
-6. Filtrer uniquement lors de la production du diaporama. Par exemple,
+   valeur absente d'un zéro. **Arrêt avant la fusion.**
+
+### Étapes ultérieures, hors de cette exécution
+
+6. Fusionner par `id` dans un nouveau JSON intégral en conservant la source.
+   Comparer les cas similaires et réexaminer les priorités.
+7. Filtrer uniquement lors de la production du diaporama. Par exemple,
    extraire les articles de priorité 2 pour une première version. D'autres
    sélections resteront possibles sans relancer les enrichissements.
