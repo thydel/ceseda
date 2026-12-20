@@ -1,0 +1,702 @@
+[
+  {
+    "id": "LEGIARTI000042777619",
+    "numero": "L110-1",
+    "local": {
+      "resume": "Le code régit l’entrée, le séjour et l’éloignement des étrangers en France ainsi que l’exercice du droit d’asile, sous réserve du droit de l’Union européenne et des conventions internationales."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777617",
+    "numero": "L110-2",
+    "local": {
+      "resume": "Le code s’applique sur tout le territoire de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777615",
+    "numero": "L110-3",
+    "local": {
+      "resume": "Le code considère comme étrangère toute personne qui n’a pas la nationalité française, qu’elle possède une autre nationalité ou qu’elle soit sans nationalité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777613",
+    "numero": "L110-4",
+    "local": {
+      "resume": "Sous réserve du droit de l’Union européenne, le livre II régit l’entrée, le séjour, l’éloignement et l’exercice du droit d’asile des citoyens de l’Union, des étrangers assimilés et des étrangers membres de leur famille ou ayant avec eux des liens privés et familiaux. Les autres livres s’appliquent uniquement dans les conditions fixées par le livre II et rappelées dans chacun d’eux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777611",
+    "numero": "L110-5",
+    "local": {
+      "resume": "Pour les agents diplomatiques et les consuls de carrière, seules les dispositions du livre V relatives à l’asile s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777609",
+    "numero": "L110-6",
+    "local": {
+      "resume": "Quelle que soit sa catégorie de séjour en France, tout étranger peut acquérir la nationalité française dans les conditions du titre Ier bis du livre Ier du code civil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777599",
+    "numero": "L121-1",
+    "local": {
+      "resume": "L’Office français de l’immigration et de l’intégration (OFII), établissement public administratif de l’État, accueille sur tout le territoire les premiers titulaires d’un titre de séjour durable et coordonne l’hébergement prévu à l’article L552-1. Il participe à l’entrée et aux séjours de trois mois au plus, à l’accueil et à l’allocation des demandeurs d’asile, aux arrivées familiales ou professionnelles de ressortissants hors Union européenne, au retour et à la réinsertion. Il contribue aux visites médicales pour les séjours dépassant trois mois et à l’instruction des demandes pour soins (L425-9). Son action d’intégration dure au plus cinq ans après le premier titre durable, sans limite de séjour pour l’apprentissage du français."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777595",
+    "numero": "L121-2",
+    "local": {
+      "resume": "Le conseil d’administration de l’OFII comprend un président nommé par décret, un député, un sénateur, des représentants de l’État et du personnel ainsi que des personnalités qualifiées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777593",
+    "numero": "L121-3",
+    "local": {
+      "resume": "Le conseil d’administration de l’OFII délibère sur le rapport annuel présenté par le directeur général. Ce rapport comporte des données quantitatives et qualitatives par sexe et décrit les formations des agents, notamment sur le sexe et la vulnérabilité dans l’accueil des demandeurs d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000046874553",
+    "numero": "L121-4",
+    "local": {
+      "resume": "L’OFII dispose d’un service médical. L’article L556-11-1 du code général de la fonction publique s’applique aux médecins contractuels recrutés pour les missions prévues aux 4° et 7° de l’article L121-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777589",
+    "numero": "L121-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les règles d’organisation et de fonctionnement de l’OFII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777585",
+    "numero": "L121-6",
+    "local": {
+      "resume": "Les ressources de l’OFII proviennent de taxes, de redevances et de subventions de l’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777579",
+    "numero": "L121-7",
+    "local": {
+      "resume": "L’Office français de protection des réfugiés et apatrides (OFPRA) est un établissement public doté de la personnalité civile et d’une autonomie financière et administrative, placé auprès du ministre chargé de l’asile. Il reconnaît la qualité de réfugié ou d’apatride ou accorde la protection subsidiaire selon les conditions du livre V (titre I ou titre VIII, chapitre II). Il assure la protection juridique et administrative des bénéficiaires et exerce ces missions impartialement, sans recevoir d’instructions."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777577",
+    "numero": "L121-8",
+    "local": {
+      "resume": "Avec les autorités compétentes, l’OFPRA veille au respect des garanties nationales et des engagements internationaux protégeant les réfugiés en France, notamment la convention de Genève de 1951 et le protocole de New York de 1967. Il coopère avec le haut-commissaire des Nations unies pour les réfugiés et facilite sa mission de surveillance selon les accords internationaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777575",
+    "numero": "L121-9",
+    "local": {
+      "resume": "L’OFPRA peut délivrer aux réfugiés, apatrides et bénéficiaires de la protection subsidiaire, après enquête si nécessaire, les pièces utiles à la vie civile ou à leur protection, notamment celles remplaçant les actes d’état civil manquants du pays d’origine. Son directeur général authentifie les documents soumis et ceux qu’il établit valent actes authentiques. Les pièces délivrées par l’Office sont dispensées d’enregistrement et de droit de timbre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777573",
+    "numero": "L121-10",
+    "local": {
+      "resume": "L’OFPRA garantit l’anonymat des agents qui instruisent les demandes d’asile et mènent les entretiens. Tout le personnel est tenu au secret professionnel. Toutefois, le directeur général transmet au procureur les renseignements utiles ayant conduit au rejet d’une demande d’asile ou d’apatridie pour les exclusions visées par la convention de Genève (article 1er, F), l’article L512-2 (1° à 3°) ou la convention de New York de 1954 (article 1er, 2, iii)."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777571",
+    "numero": "L121-11",
+    "local": {
+      "resume": "L’OFPRA peut mener des missions déconcentrées dans les territoires."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777569",
+    "numero": "L121-12",
+    "local": {
+      "resume": "L’OFPRA publie chaque année un rapport d’activité transmis au Parlement. Il présente des données quantitatives et qualitatives par sexe sur l’asile et l’apatridie et décrit les formations des agents, notamment sur les persécutions liées au sexe et la vulnérabilité des demandeurs d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777565",
+    "numero": "L121-13",
+    "local": {
+      "resume": "Le conseil d’administration de l’OFPRA fixe les orientations générales, délibère sur les modalités d’octroi des protections et du statut d’apatride et établit la liste des pays d’origine sûrs (L531-25). Il réunit des parlementaires nationaux et européens, des représentants de l’État et un représentant du personnel. Son président est nommé parmi ses membres par décret sur proposition du ministre chargé de l’asile. Le délégué du haut-commissaire des Nations unies pour les réfugiés et trois personnalités qualifiées peuvent présenter des observations et propositions. Ces trois personnalités, dont au moins une représente les organismes d’accueil et de prise en charge, votent sur la liste des pays sûrs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777563",
+    "numero": "L121-14",
+    "local": {
+      "resume": "Le directeur général qui gère l’OFPRA est nommé par décret sur proposition conjointe des ministres chargés des affaires étrangères et de l’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777561",
+    "numero": "L121-15",
+    "local": {
+      "resume": "Les locaux, archives et documents détenus par l’OFPRA ou lui appartenant sont inviolables. Après leur gestion courante, les dossiers d’asile définitivement rejetés sont confiés aux services du ministre chargé de l’asile. Leur consultation est réservée aux personnes autorisées par le directeur général de l’OFPRA jusqu’à l’expiration des délais de l’article L213-2 du code du patrimoine."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777559",
+    "numero": "L121-16",
+    "local": {
+      "resume": "Une subvention de l’État couvre les dépenses de l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "local": {
+      "resume": "Après trois sites pilotes, les pôles France asile peuvent être déployés progressivement en France. L’autorité compétente y enregistre la demande et l’OFII y accorde les conditions matérielles d’accueil et évalue la vulnérabilité et les besoins particuliers. La demande est introduite auprès de l’OFPRA, dont les agents restent indépendants, sans le délai de la première phrase de L531-2. Elle peut être complétée jusqu’à l’entretien, qui intervient au moins 21 jours après l’introduction, sauf irrecevabilité (L531-32, 1° ou 2°) ou procédures des articles L531-24, L531-26 et L531-27. Le pôle accueille l’entretien par liaison audiovisuelle (L531-21) ou en mission déconcentrée."
+    }
+  },
+  {
+    "id": "LEGIARTI000049048925",
+    "numero": "L123-1",
+    "local": {
+      "resume": "Le texte signale une censure constitutionnelle du 25 janvier 2024 (décision 2023-863 DC). Avant le 1er juin de chaque année, le Gouvernement remet au Parlement un rapport commentant dix ans de données en métropole et outre-mer. Les vingt rubriques couvrent notamment visas, séjour, travail, asile, accueil des mineurs, éloignements, rétention, intégration, nationalité et accords internationaux. Le Gouvernement présente aussi le contexte, les capacités d’accueil de la France et les actions européennes et territoriales. Les observations de l’OFII et de l’OFPRA sont jointes, ce dernier décrivant l’évolution des pays d’origine sûrs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777543",
+    "numero": "L131-1",
+    "local": {
+      "resume": "La Cour nationale du droit d’asile (CNDA) est une juridiction administrative présidée par un conseiller d’État désigné par le vice-président du Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "local": {
+      "resume": "La CNDA examine les recours contre les décisions visées aux articles L532-1 et L532-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000054603989",
+    "numero": "L131-3",
+    "local": {
+      "resume": "Les formations de jugement de la CNDA sont regroupées en chambres, elles-mêmes réunies en sections. La Cour peut avoir des chambres territoriales hors de son siège. Son président affecte les membres aux chambres et peut spécialiser celles-ci selon le pays d’origine et les langues utilisées."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052170",
+    "numero": "L131-4",
+    "local": {
+      "resume": "Les membres de la CNDA ne peuvent exercer au-delà de 75 ans. Un décret en Conseil d’État fixe la durée de leur mandat. Chaque membre d’une formation de jugement participe à plus de douze journées d’audience par an."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045457",
+    "numero": "L131-5",
+    "local": {
+      "resume": "Chaque formation de jugement de la CNDA est présidée par un magistrat permanent de la Cour ou un magistrat non permanent ayant au moins six mois d’expérience en formation collégiale à la Cour. Selon son corps, ce dernier est nommé par le vice-président du Conseil d’État, le premier président de la Cour des comptes ou le ministre de la justice. Les catégories admises comprennent des magistrats en activité, dont ceux du siège pour l’ordre judiciaire, des honoraires et des retraités ayant une compétence particulière en droit d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045459",
+    "numero": "L131-6",
+    "local": {
+      "resume": "En formation collégiale, deux membres siègent avec le président de la formation de jugement de la CNDA. Le premier relève des catégories de L131-5 (1° à 3°) ou est une personnalité qualifiée française. Le second est une personnalité qualifiée française proposée par le représentant en France du haut-commissaire des Nations unies pour les réfugiés. Le vice-président du Conseil d’État nomme les personnalités qualifiées pour leurs compétences juridiques ou géopolitiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045461",
+    "numero": "L131-7",
+    "local": {
+      "resume": "À la CNDA, le président de la formation de jugement statue en principe seul. À tout moment, le président de la Cour ou le président de formation désigné peut, de sa propre initiative ou à la demande du requérant, confier l’affaire à une formation collégiale s’il estime qu’une question le justifie."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045463",
+    "numero": "L131-8",
+    "local": {
+      "resume": "Le rapport public d’activité de la CNDA présente notamment des données quantitatives et qualitatives par sexe et les formations des agents et des membres des formations de jugement, en particulier sur les persécutions liées au sexe."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045465",
+    "numero": "L131-9",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’application des règles d’organisation et de fonctionnement de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777523",
+    "numero": "L140-1",
+    "local": {
+      "resume": "Conformément à L210-1, les étrangers relevant du livre II sont soumis aux articles L141-1 à L141-9, aux seuls 3° et 4° de L142-1 et aux articles L142-2 à L142-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777516",
+    "numero": "L141-1",
+    "local": {
+      "resume": "Les échanges entre le public et l’administration doivent se faire en français conformément à la loi du 4 août 1994, sous réserve des dispositions du code."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777514",
+    "numero": "L141-2",
+    "local": {
+      "resume": "En cas de refus d’entrée, de placement en rétention ou en zone d’attente, de retenue pour vérifier le droit de circulation ou de séjour ou de transfert vers l’État responsable de l’asile, l’étranger qui ne parle pas français indique dès le début une langue comprise et précise s’il sait lire. Ces mentions figurent sur la décision ou le procès-verbal de L813-13 et font foi jusqu’à preuve contraire. La langue déclarée sert jusqu’à la fin de la procédure. En cas de refus d’indiquer une langue, le français est utilisé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777512",
+    "numero": "L141-3",
+    "local": {
+      "resume": "Quand le code impose une communication dans une langue comprise, un formulaire dans cette langue ou un interprète peut être utilisé. L’interprète est obligatoire si la personne ne parle pas français et ne sait pas lire. En cas de nécessité, l’interprétation à distance est possible uniquement avec un interprète inscrit sur la liste du procureur ou un organisme agréé par l’administration. Le nom et les coordonnées de l’interprète, le jour et la langue utilisée sont alors communiqués par écrit à la personne."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777510",
+    "numero": "L141-4",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’application de L141-2 et L141-3, notamment les conditions d’inscription et de radiation des interprètes-traducteurs sur la liste prévue par L141-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777506",
+    "numero": "L141-5",
+    "local": {
+      "resume": "Pour transporter les personnes placées ou maintenues en zone d’attente ou en centre de rétention administrative, l’État peut passer des marchés publics avec des personnes de droit public ou des personnes privées agréées au titre du livre VI, titre Ier, du code de la sécurité intérieure."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777504",
+    "numero": "L141-6",
+    "local": {
+      "resume": "Les marchés de transport prévus par L141-5 couvrent uniquement la conduite et la sécurité qui s’y rattache. L’État conserve la surveillance des personnes pendant le trajet."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777502",
+    "numero": "L141-7",
+    "local": {
+      "resume": "Pour les missions de transport de L141-6, chaque agent doit être désigné par l’entreprise titulaire du marché et agréé au préalable par l’autorité administrative compétente et le procureur de la République pour une durée limitée. Il bénéficie d’une formation adaptée et doit avoir réussi un examen technique."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777500",
+    "numero": "L141-8",
+    "local": {
+      "resume": "Si la moralité ou le comportement paraît incompatible avec les missions, l’agrément prévu à L141-5 est refusé ou retiré. Avant tout retrait par l’administration ou le procureur, la personne doit pouvoir présenter ses observations. Une suspension immédiate reste possible en urgence. En cas de risques particuliers d’évasion ou de troubles à l’ordre public, l’autorité publique peut décider, en général ou au cas par cas, que les agents de l’État assurent le transport seuls ou avec d’autres intervenants."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777498",
+    "numero": "L141-9",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les modalités de ces transports et les conditions dans lesquelles les agents de sécurité privée chargés des missions de L141-6 peuvent éventuellement être armés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777494",
+    "numero": "L142-1",
+    "local": {
+      "resume": "Pour protéger le séjour régulier et lutter contre l’entrée et le séjour irréguliers, les empreintes digitales et la photographie peuvent être recueillies, conservées et traitées automatiquement sous les garanties du RGPD et de la loi Informatique et Libertés. Sont concernés les demandeurs de visa au consulat ou à la frontière extérieure Schengen, avec relevé obligatoire si le visa est délivré. Pour les titres de L411-1, seuls les demandeurs hors UE, Islande, Liechtenstein, Norvège et Suisse sont concernés. Sont aussi visés les étrangers en situation irrégulière, sous décision d’éloignement, contrôlés à la frontière depuis un pays hors Schengen sans remplir les conditions d’entrée ou bénéficiaires de l’aide au retour de L711-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777492",
+    "numero": "L142-2",
+    "local": {
+      "resume": "Les agents expressément habilités du ministère de l’intérieur peuvent consulter ses fichiers d’empreintes pour identifier un étranger qui n’a pas justifié des documents de L812-1. Cette possibilité vaut aussi en l’absence de documents de voyage présentés à l’administration ou, à défaut, de renseignements permettant d’exécuter un refus d’entrée, une interdiction administrative ou judiciaire du territoire, une expulsion, une reconduite, une obligation de quitter la France ou une interdiction de retour. Le RGPD et la loi Informatique et Libertés encadrent la consultation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777490",
+    "numero": "L142-3",
+    "local": {
+      "resume": "Dès qu’un étranger se déclare mineur privé temporairement ou définitivement de protection familiale, ses empreintes et sa photographie peuvent être recueillies, conservées et traitées automatiquement pour protéger l’enfance et lutter contre l’entrée et le séjour irréguliers. Le RGPD et la loi Informatique et Libertés s’appliquent, sans reconnaissance faciale. Pour les personnes reconnues mineures, la conservation est limitée au temps strictement nécessaire à leur prise en charge et à leur orientation selon leur situation personnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045881",
+    "numero": "L142-3-1",
+    "local": {
+      "resume": "Pour identifier les mineurs se déclarant privés de protection familiale ou relier plusieurs infractions d’un même mineur, des indices graves ou concordants doivent rendre vraisemblable leur participation comme auteurs ou complices. Dès la déclaration de minorité, empreintes et photographie peuvent être recueillies selon les articles L413-16 et L413-17 du code de la justice pénale des mineurs et traitées automatiquement sous les garanties du RGPD et de la loi Informatique et Libertés, sans reconnaissance faciale. Pour les mineurs reconnus, la conservation se limite au temps strictement nécessaire à leur prise en charge et à leur orientation selon leur situation personnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777488",
+    "numero": "L142-4",
+    "local": {
+      "resume": "Pour coordonner l’hébergement, l’OFII gère un traitement automatisé des capacités, de leur occupation et des demandeurs d’asile accueillis, soumis au RGPD et à la loi Informatique et Libertés. Les organismes gestionnaires des lieux de L552-1 doivent y déclarer les places disponibles. Ils doivent alerter l’administration compétente en cas d’absence injustifiée et prolongée des personnes orientées pour la durée de la procédure, de comportement violent ou de manquement grave au règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777486",
+    "numero": "L142-5",
+    "local": {
+      "resume": "Pour chaque traitement de données prévu aux articles L142-1 à L142-4, un décret en Conseil d’État pris après avis de la CNIL précise notamment la durée de conservation, la mise à jour, les personnes autorisées à accéder aux données, leur habilitation et l’exercice des droits des intéressés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777480",
+    "numero": "L151-1",
+    "local": {
+      "resume": "Le livre I s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777478",
+    "numero": "L151-2",
+    "local": {
+      "resume": "En Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, l’article L141-2 s’applique sans la mention du transfert vers l’État responsable de l’examen de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000049043551",
+    "numero": "L151-3",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, les références du livre I au RGPD sont remplacées par un renvoi aux règles en vigueur en métropole en application de ce règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913207",
+    "numero": "L152-1",
+    "local": {
+      "resume": "À Saint-Barthélemy, le tableau énumère par titre les articles applicables du livre I, sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Consulter le tableau pour les autres articles retenus."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777472",
+    "numero": "L152-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, L141-2 ne mentionne pas le transfert vers l’État responsable de la demande d’asile. Dans L142-1 à L142-4, les références au RGPD et à la loi Informatique et Libertés sont remplacées par un renvoi aux règles métropolitaines prises en application du RGPD."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913202",
+    "numero": "L153-1",
+    "local": {
+      "resume": "À Saint-Martin, le tableau indique par titre les articles applicables du livre I, sous réserve des adaptations locales. Sauf indication contraire, la version retenue est celle de l’ordonnance du 16 décembre 2020. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Le tableau précise les autres articles concernés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777466",
+    "numero": "L153-2",
+    "local": {
+      "resume": "À Saint-Martin, l’article L141-2 s’applique sans la mention du transfert vers l’État responsable de l’examen de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913212",
+    "numero": "L154-1",
+    "local": {
+      "resume": "À Wallis et Futuna, le tableau précise par titre les articles du livre I applicables sous réserve des adaptations locales, en principe dans la rédaction de l’ordonnance du 16 décembre 2020. L123-1 s’applique de plein droit et L131-3 à L131-9 dans la rédaction de la loi du 26 janvier 2024. Consulter le tableau pour les limites exactes, notamment en matière de traitements de données."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777460",
+    "numero": "L154-2",
+    "local": {
+      "resume": "À Wallis et Futuna, L141-2 omet le transfert vers l’État responsable de l’asile et les renvois à L142-4 disparaissent. Empreintes et photographie peuvent être recueillies et traitées pour les visas consulaires pour la France (relevé obligatoire à la délivrance), les demandes de titre de L411-1 hors UE, le séjour irrégulier, l’éloignement ou le défaut des conditions d’entrée de L311-1. Les agents habilités de l’intérieur peuvent consulter les fichiers d’empreintes pour identifier une personne sans justificatifs, documents de voyage ou renseignements nécessaires à l’exécution des mesures visées, ou revenue sans autorisation après expulsion ou interdiction du territoire. L142-3 renvoie aux règles métropolitaines d’application du RGPD."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913197",
+    "numero": "L155-1",
+    "local": {
+      "resume": "En Polynésie française, le tableau énumère par titre les articles applicables du livre I, sous réserve des adaptations locales, dans la rédaction de l’ordonnance du 16 décembre 2020 sauf indication contraire. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Le tableau précise les articles retenus, notamment pour les traitements de données."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777454",
+    "numero": "L155-2",
+    "local": {
+      "resume": "En Polynésie française, L141-2 omet le transfert vers l’État responsable de l’asile et les renvois à L142-4 disparaissent. Empreintes et photographie peuvent être recueillies et traitées pour les visas consulaires pour la France (relevé obligatoire à la délivrance), les demandes de titre de L411-1 hors UE, le séjour irrégulier, l’éloignement ou le défaut des conditions d’entrée de L311-1. Les agents habilités de l’intérieur peuvent consulter les fichiers d’empreintes pour identifier une personne sans justificatifs, documents de voyage ou renseignements nécessaires à l’exécution des mesures visées, ou revenue sans autorisation après expulsion ou interdiction du territoire. L142-3 renvoie aux règles métropolitaines d’application du RGPD."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913192",
+    "numero": "L156-1",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, le tableau indique par titre les articles applicables du livre I, sous réserve des adaptations locales et dans la rédaction de l’ordonnance du 16 décembre 2020 sauf indication contraire. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Consulter le tableau pour les autres articles retenus."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777448",
+    "numero": "L156-2",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, L141-2 omet le transfert vers l’État responsable de l’asile et les renvois à L142-4 disparaissent. Empreintes et photographie peuvent être recueillies et traitées pour les visas consulaires pour la France (relevé obligatoire à la délivrance), les demandes de titre de L411-1 hors UE, le séjour irrégulier, l’éloignement ou le défaut des conditions d’entrée de L311-1. Les agents habilités de l’intérieur peuvent consulter les fichiers d’empreintes pour identifier une personne sans justificatifs, documents de voyage ou renseignements nécessaires à l’exécution des mesures visées, ou revenue sans autorisation après expulsion ou interdiction du territoire. Dans L142-3, les règles métropolitaines d’application du RGPD remplacent les références au règlement et à la loi de 1978."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913187",
+    "numero": "L157-1",
+    "local": {
+      "resume": "Dans les Terres australes et antarctiques françaises, le tableau précise par titre les articles applicables du livre I, sous réserve des adaptations locales, en principe dans la rédaction de l’ordonnance du 16 décembre 2020. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Consulter les plages indiquées, notamment L121-7 à L121-18 et, au titre IV, L140-1 et L141-1 à L141-9."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777442",
+    "numero": "L157-2",
+    "local": {
+      "resume": "Dans les Terres australes et antarctiques françaises, L140-1 ne renvoie ni aux 3° et 4° de L142-1 ni aux articles L142-2 à L142-5. L141-2 omet le transfert vers l’État responsable de l’examen de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777438",
+    "numero": "L158-1",
+    "local": {
+      "resume": "En Guadeloupe, Martinique, Guyane, à Mayotte et à La Réunion, chaque observatoire de l’immigration évalue les conditions locales d’immigration et la régulation des flux migratoires. Il réunit chaque semestre parlementaires et représentants de l’État, des collectivités et des milieux économiques et sociaux. Il peut proposer au Gouvernement des adaptations aux contraintes locales. Celui de Guadeloupe couvre aussi Saint-Barthélemy et Saint-Martin."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777436",
+    "numero": "L158-2",
+    "local": {
+      "resume": "L’observatoire de l’asile évalue la politique d’asile dans les collectivités visées à l’article 72-3 de la Constitution et transmet son rapport au Parlement avant le 1er octobre de chaque année. Il réunit des représentants des ministres chargés de l’intérieur, de l’asile, de l’outre-mer et du budget, de l’OFPRA et de l’OFII, ainsi que trois députés et trois sénateurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777432",
+    "numero": "L200-1",
+    "local": {
+      "resume": "Le livre II régit l’entrée, le séjour et l’éloignement des citoyens de l’Union européenne, des étrangers assimilés, des membres de leur famille et des étrangers ayant avec eux des liens privés et familiaux. Les articles L200-2 à L200-5 définissent ces quatre catégories."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "local": {
+      "resume": "Toute personne ayant la nationalité d’un État membre est citoyenne de l’Union européenne. Elle peut circuler et séjourner librement en France dans les conditions et limites du traité sur le fonctionnement de l’Union européenne (articles 20 et 21) et de ses textes d’application."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777428",
+    "numero": "L200-3",
+    "local": {
+      "resume": "Dans les conditions du livre II, les ressortissants suisses et ceux des États de l’Espace économique européen hors Union européenne (Islande, Liechtenstein et Norvège) sont assimilés aux citoyens de l’Union."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777426",
+    "numero": "L200-4",
+    "local": {
+      "resume": "Quelle que soit sa nationalité, le conjoint étranger d’un citoyen de l’Union est membre de sa famille. Sont aussi concernés les descendants directs étrangers de ce citoyen ou de son conjoint âgés de moins de 21 ans ou à charge, ainsi que leurs ascendants directs étrangers à charge."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777424",
+    "numero": "L200-5",
+    "local": {
+      "resume": "Après examen individuel, un étranger de toute nationalité hors des catégories de L200-4 peut relever des liens privés et familiaux avec un citoyen de l’Union. Sont visés le membre de famille à charge ou faisant partie du ménage dans le pays de provenance, le parent dont le citoyen doit nécessairement s’occuper personnellement pour des raisons graves de santé et la personne justifiant de liens privés et familiaux durables autres que matrimoniaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777422",
+    "numero": "L200-6",
+    "local": {
+      "resume": "Pour les étrangers relevant du livre II, seule une menace réelle, actuelle et suffisamment grave pour un intérêt fondamental de la société, résultant du comportement de la personne au regard de l’ordre et de la sécurité publics, peut justifier une restriction à la libre circulation ou au séjour. Cette exigence vaut même après une interdiction judiciaire ou administrative du territoire, une expulsion ou une interdiction de circulation en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777418",
+    "numero": "L210-1",
+    "local": {
+      "resume": "Les étrangers relevant du livre II sont soumis aux articles L141-1 à L141-9, aux 3° et 4° de L142-1 et aux articles L142-2 à L142-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777412",
+    "numero": "L221-1",
+    "local": {
+      "resume": "Pour entrer en France, les étrangers relevant du livre II doivent avoir les documents fixés par décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777410",
+    "numero": "L221-2",
+    "local": {
+      "resume": "Avant tout refoulement, les étrangers relevant du livre II sans les documents d’entrée de L221-1 doivent bénéficier de tous les moyens raisonnables pour les obtenir dans un délai raisonnable ou faire confirmer ou prouver autrement leur droit de circuler et de séjourner librement en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777406",
+    "numero": "L222-1",
+    "local": {
+      "resume": "Un étranger relevant du livre II, absent de France et n’y résidant pas habituellement, peut faire l’objet de l’interdiction administrative du territoire prévue à L321-1. Du fait de son comportement personnel, sa présence en France doit constituer une menace réelle, actuelle et suffisamment grave pour un intérêt fondamental de la société au regard de l’ordre ou de la sécurité publics."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777404",
+    "numero": "L222-2",
+    "local": {
+      "resume": "Si l’interdiction administrative du territoire est notifiée en France à un étranger visé par L222-1, le délai de départ court dès la notification et ne peut être inférieur à un mois sauf urgence. Si un délai est accordé, aucune reconduite d’office à la frontière ne peut intervenir avant son expiration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777400",
+    "numero": "L223-1",
+    "local": {
+      "resume": "Aux règles d’entrée du livre II s’ajoutent les articles L311-2, L321-1 à L323-2, L331-1 à L331-3, L332-1 et L332-2, L333-1 et L333-2, L341-1 à L343-11 et L351-1 à L352-9. Sont exclues les dispositions relatives au règlement européen 604/2013 et à la décision de transfert de L572-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777394",
+    "numero": "L231-1",
+    "local": {
+      "resume": "Les citoyens de l’Union européenne ne sont pas obligés de détenir un titre de séjour mais en obtiennent un sur demande."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777392",
+    "numero": "L231-2",
+    "local": {
+      "resume": "Les citoyens de l’Union souhaitant établir leur résidence habituelle en France doivent se faire enregistrer auprès du maire de leur commune de résidence dans les trois mois suivant leur arrivée. À défaut, ils sont réputés résider en France depuis moins de trois mois."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777390",
+    "numero": "L231-3",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les conditions d’application des dispositions communes du livre II sur le séjour en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777386",
+    "numero": "L232-1",
+    "local": {
+      "resume": "Les citoyens de l’Union et les personnes visées aux articles L200-4 et L200-5 qui les accompagnent ou les rejoignent peuvent séjourner en France jusqu’à trois mois avec les seules conditions et formalités d’entrée. Ce droit suppose de ne pas devenir une charge déraisonnable pour le système d’assistance sociale visé par la directive 2004/38. Un décret en Conseil d’État précise les modalités."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "local": {
+      "resume": "Au-delà de trois mois, un citoyen de l’Union peut séjourner en France s’il y travaille ou dispose pour sa famille et lui d’une assurance maladie et de ressources suffisantes pour éviter de dépendre de l’assistance sociale. Un membre de famille qui l’accompagne ou le rejoint bénéficie aussi de ce droit. Pour étudier à titre principal ou suivre une formation professionnelle dans ce cadre, il faut une inscription dans un établissement conforme et garantir assurance maladie et ressources suffisantes pour soi et les proches concernés. Le conjoint et les descendants directs à charge rejoignant ou accompagnant l’étudiant sont visés. Le Conseil d’État a annulé l’exclusion des autres enfants à charge le 24 février 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777380",
+    "numero": "L233-2",
+    "local": {
+      "resume": "Les ressortissants de pays tiers membres de la famille d’un citoyen de l’Union remplissant les conditions de L233-1 (1° ou 2°) ont droit au séjour en France au-delà de trois mois. Pour un citoyen relevant du 3°, ce droit bénéficie au conjoint et aux descendants directs à charge qui l’accompagnent ou le rejoignent. Le 24 février 2022, le Conseil d’État a annulé l’exclusion de l’enfant à charge qui n’est pas descendant direct du citoyen venu étudier ou suivre une formation professionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777378",
+    "numero": "L233-3",
+    "local": {
+      "resume": "Les étrangers visés à L200-5 peuvent obtenir la reconnaissance d’un droit au séjour de plus de trois mois sur tout le territoire français dans les mêmes conditions qu’à L233-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777376",
+    "numero": "L233-4",
+    "local": {
+      "resume": "Sauf disposition contraire du traité d’adhésion de leur pays, les citoyens de l’Union souhaitant travailler en France doivent détenir un titre de séjour pendant les éventuelles mesures transitoires applicables. La situation de l’emploi ne peut leur être opposée pour un emploi salarié dans un métier en difficulté de recrutement inscrit sur la liste nationale, sous réserve de L5221-2 du code du travail. La réussite dans un établissement supérieur habilité nationalement d’un cycle conduisant à un diplôme au moins équivalent au master dispense de titre pour travailler."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777374",
+    "numero": "L233-5",
+    "local": {
+      "resume": "Sauf mesures transitoires du traité d’adhésion de leur pays, les ressortissants de pays tiers visés à L200-4 ou L200-5 doivent détenir un titre de séjour s’ils ont plus de 18 ans ou, pour travailler, dès 16 ans. La « Carte de séjour de membre de la famille d’un citoyen de l’Union » autorise une activité professionnelle. Sa validité correspond au séjour envisagé du citoyen accompagné ou rejoint, dans la limite de cinq ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777372",
+    "numero": "L233-6",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les modalités d’application des règles du livre II sur le séjour de plus de trois mois."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777368",
+    "numero": "L234-1",
+    "local": {
+      "resume": "Les citoyens de l’Union visés à L233-1 acquièrent le droit au séjour permanent dans toute la France après cinq années consécutives de résidence légale et ininterrompue en France immédiatement avant cette acquisition. Les membres de leur famille ressortissants de pays tiers acquièrent ce droit s’ils ont résidé légalement et sans interruption en France avec eux pendant ces cinq années. Ils reçoivent une carte de séjour de dix ans renouvelable de plein droit."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777366",
+    "numero": "L234-2",
+    "local": {
+      "resume": "Une absence de France de plus de deux années consécutives fait perdre le droit au séjour permanent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777364",
+    "numero": "L234-3",
+    "local": {
+      "resume": "Les citoyens de l’Union qui ont cessé leur activité professionnelle en France et les membres de leur famille peuvent acquérir le droit au séjour permanent par dérogation aux conditions de cinq ans et de continuité du séjour de L234-1. Un décret en Conseil d’État fixe les modalités."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "local": {
+      "resume": "Les étrangers relevant du livre II qui ne peuvent justifier d’un droit au séjour au titre de ces dispositions risquent, selon le cas, un refus de séjour, un refus de délivrance ou de renouvellement de carte ou son retrait. Une décision d’éloignement est également possible selon le renvoi au titre IV. Un décret en Conseil d’État fixe les modalités."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777356",
+    "numero": "L236-1",
+    "local": {
+      "resume": "Le mineur étranger résidant en France a droit au document de circulation s’il est descendant direct d’un citoyen de l’Union relevant du 1° ou du 2° de L233-1, ou descendant direct à charge du conjoint de ce citoyen. Si le citoyen relève du 3°, son enfant à charge bénéficie aussi de cette délivrance de plein droit. Un décret en fixe les conditions."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777352",
+    "numero": "L237-1",
+    "local": {
+      "resume": "Les étrangers relevant du livre II sont aussi soumis aux articles L414-2, L414-4 à L414-9, L424-1 à L424-4, L424-6, L424-7, L424-9 à L424-13, L424-15 et L424-16. Les articles L436-4 et L436-5 s’appliquent en outre aux étrangers visés à L200-4 et L200-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "local": {
+      "resume": "Pour les étrangers relevant du livre II, le livre V s’applique sauf les dispositions de L521-1 sur la détermination de l’État responsable de la demande d’asile, les articles L521-2, L521-5, L522-1 à L522-5, le 1° de L531-27 et le titre VII. Les titres V et VIII sont aussi exclus pour les citoyens de l’Union. Le chapitre II du titre VIII est également exclu pour les ressortissants de pays tiers visés à L200-3, L200-4 et L200-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777340",
+    "numero": "L251-1",
+    "local": {
+      "resume": "L’administration compétente peut, par décision motivée, obliger un étranger relevant du livre II à quitter la France s’il ne justifie plus d’aucun droit au séjour selon L232-1 ou L233-1 à L233-3, en cas d’abus de droit ou si son comportement menace de façon réelle, actuelle et suffisamment grave un intérêt fondamental de la société au regard de l’ordre ou de la sécurité publics. L’abus consiste à répéter des séjours de moins de trois mois pour rester sans remplir les conditions du séjour plus long ou à séjourner principalement pour bénéficier de l’assistance sociale. L’administration doit examiner toute la situation personnelle, familiale et économique, l’intégration et les liens au pays d’origine."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777338",
+    "numero": "L251-2",
+    "local": {
+      "resume": "Les citoyens de l’Union et les membres de leur famille qui bénéficient du droit au séjour permanent de L234-1 ne peuvent faire l’objet d’une obligation de quitter le territoire français sur le fondement de L251-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777332",
+    "numero": "L251-3",
+    "local": {
+      "resume": "Les étrangers relevant du livre II disposent d’un mois à compter de la notification de l’obligation de quitter la France pour partir volontairement. L’administration ne peut réduire ce délai qu’en cas d’urgence et ne peut le prolonger qu’à titre exceptionnel."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777328",
+    "numero": "L251-4",
+    "local": {
+      "resume": "Lorsque l’obligation de quitter la France repose sur le 2° ou le 3° de L251-1, l’administration peut y ajouter, par décision motivée, une interdiction de circulation en France de trois ans au maximum."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777326",
+    "numero": "L251-5",
+    "local": {
+      "resume": "L’administration peut à tout moment abroger l’interdiction de circulation en France. Pour que sa demande d’abrogation soit recevable, l’étranger doit justifier d’au moins un an de résidence hors de France. Cette condition ne s’applique pas pendant l’exécution en France d’une peine de prison ferme ni en cas d’assignation à résidence au titre de L262-1."
+    }
+  }
+]

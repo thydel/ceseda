@@ -504,3 +504,12 @@ Voir [tasks.md](tasks.md) et [resume-001](tasks/resume-001.md).
 Le résumé intrinsèque précède désormais les critères comparatifs restants.
 Les artefacts de travail sont conservés dans codex/YYYY-MM-DD-<task_id>/.
 Le prompt précédent sur l'importance complète est historique, non actif.
+
+## Pilote resume-001 du 20 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-20-resume-001/resume.json) de L110-1 à L251-5.
+Sept checkpoints, 100 synthèses sur 100, 79 011 caractères en entrée,
+3 min 34 s du relevé initial au contrôle de l’assemblage. Quota et crédits
+non observés. Le [bilan](md/resume.md) précise les contrôles et renvois
+à vérifier. Aucun recoupement avec les 158 identifiants historiques.
+Arrêt avant L251-6, sans production du fichier global.

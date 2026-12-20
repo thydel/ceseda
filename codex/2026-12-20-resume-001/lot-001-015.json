@@ -1,0 +1,107 @@
+[
+  {
+    "id": "LEGIARTI000042777619",
+    "numero": "L110-1",
+    "local": {
+      "resume": "Le code régit l’entrée, le séjour et l’éloignement des étrangers en France ainsi que l’exercice du droit d’asile, sous réserve du droit de l’Union européenne et des conventions internationales."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777617",
+    "numero": "L110-2",
+    "local": {
+      "resume": "Le code s’applique sur tout le territoire de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777615",
+    "numero": "L110-3",
+    "local": {
+      "resume": "Le code considère comme étrangère toute personne qui n’a pas la nationalité française, qu’elle possède une autre nationalité ou qu’elle soit sans nationalité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777613",
+    "numero": "L110-4",
+    "local": {
+      "resume": "Sous réserve du droit de l’Union européenne, le livre II régit l’entrée, le séjour, l’éloignement et l’exercice du droit d’asile des citoyens de l’Union, des étrangers assimilés et des étrangers membres de leur famille ou ayant avec eux des liens privés et familiaux. Les autres livres s’appliquent uniquement dans les conditions fixées par le livre II et rappelées dans chacun d’eux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777611",
+    "numero": "L110-5",
+    "local": {
+      "resume": "Pour les agents diplomatiques et les consuls de carrière, seules les dispositions du livre V relatives à l’asile s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777609",
+    "numero": "L110-6",
+    "local": {
+      "resume": "Quelle que soit sa catégorie de séjour en France, tout étranger peut acquérir la nationalité française dans les conditions du titre Ier bis du livre Ier du code civil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777599",
+    "numero": "L121-1",
+    "local": {
+      "resume": "L’Office français de l’immigration et de l’intégration (OFII), établissement public administratif de l’État, accueille sur tout le territoire les premiers titulaires d’un titre de séjour durable et coordonne l’hébergement prévu à l’article L552-1. Il participe à l’entrée et aux séjours de trois mois au plus, à l’accueil et à l’allocation des demandeurs d’asile, aux arrivées familiales ou professionnelles de ressortissants hors Union européenne, au retour et à la réinsertion. Il contribue aux visites médicales pour les séjours dépassant trois mois et à l’instruction des demandes pour soins (L425-9). Son action d’intégration dure au plus cinq ans après le premier titre durable, sans limite de séjour pour l’apprentissage du français."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777595",
+    "numero": "L121-2",
+    "local": {
+      "resume": "Le conseil d’administration de l’OFII comprend un président nommé par décret, un député, un sénateur, des représentants de l’État et du personnel ainsi que des personnalités qualifiées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777593",
+    "numero": "L121-3",
+    "local": {
+      "resume": "Le conseil d’administration de l’OFII délibère sur le rapport annuel présenté par le directeur général. Ce rapport comporte des données quantitatives et qualitatives par sexe et décrit les formations des agents, notamment sur le sexe et la vulnérabilité dans l’accueil des demandeurs d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000046874553",
+    "numero": "L121-4",
+    "local": {
+      "resume": "L’OFII dispose d’un service médical. L’article L556-11-1 du code général de la fonction publique s’applique aux médecins contractuels recrutés pour les missions prévues aux 4° et 7° de l’article L121-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777589",
+    "numero": "L121-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les règles d’organisation et de fonctionnement de l’OFII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777585",
+    "numero": "L121-6",
+    "local": {
+      "resume": "Les ressources de l’OFII proviennent de taxes, de redevances et de subventions de l’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777579",
+    "numero": "L121-7",
+    "local": {
+      "resume": "L’Office français de protection des réfugiés et apatrides (OFPRA) est un établissement public doté de la personnalité civile et d’une autonomie financière et administrative, placé auprès du ministre chargé de l’asile. Il reconnaît la qualité de réfugié ou d’apatride ou accorde la protection subsidiaire selon les conditions du livre V (titre I ou titre VIII, chapitre II). Il assure la protection juridique et administrative des bénéficiaires et exerce ces missions impartialement, sans recevoir d’instructions."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777577",
+    "numero": "L121-8",
+    "local": {
+      "resume": "Avec les autorités compétentes, l’OFPRA veille au respect des garanties nationales et des engagements internationaux protégeant les réfugiés en France, notamment la convention de Genève de 1951 et le protocole de New York de 1967. Il coopère avec le haut-commissaire des Nations unies pour les réfugiés et facilite sa mission de surveillance selon les accords internationaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777575",
+    "numero": "L121-9",
+    "local": {
+      "resume": "L’OFPRA peut délivrer aux réfugiés, apatrides et bénéficiaires de la protection subsidiaire, après enquête si nécessaire, les pièces utiles à la vie civile ou à leur protection, notamment celles remplaçant les actes d’état civil manquants du pays d’origine. Son directeur général authentifie les documents soumis et ceux qu’il établit valent actes authentiques. Les pièces délivrées par l’Office sont dispensées d’enregistrement et de droit de timbre."
+    }
+  }
+]

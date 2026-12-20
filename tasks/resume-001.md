@@ -4,9 +4,9 @@
 
 - Estimation ChatGPT : 5 % de la limite de cinq heures (hypothèse de
   calibration, confiance très faible ; plage indicative 2 à 10 %).
-- Mesure Thierry : à renseigner.
-- Quota restant avant / après : à renseigner.
-- Heure de réinitialisation avant / après : à renseigner.
+- Mesure Thierry : 5%
+- Quota restant avant / après : 99% / 94% (5-hour limit)
+- Heure de réinitialisation avant / après : ... / Resets in 4h 52m
 - Modèle, durée et crédits débités : à renseigner.
 
 L'estimation n'est pas dérivée d'une mesure fiable : la priorité a épuisé
@@ -44,3 +44,16 @@ Read AGENTS.md and execute only task resume-001 in tasks/resume-001.md.
 Stop after the 100 validated summaries or a documented actual blocker.
 Do not start another task or run git add, commit or push.
 ```
+
+## Exécution du 20 décembre 2026 — Codex
+
+[Dossier de travail](../codex/2026-12-20-resume-001/) avec sept checkpoints,
+script et [résultat](../codex/2026-12-20-resume-001/resume.json).
+100 résumés validés sur 100, de L110-1 à L251-5, sans valeur nulle.
+Volume vérifié de 79 011 caractères, texte et notes compris.
+[Bilan des contrôles et limites](../md/resume.md).
+
+Modèle GPT-6. Du relevé initial à la validation de l’assemblage,
+de 17 h 40 min 21 s à 17 h 43 min 55 s (heure de Paris), soit 3 min 34 s.
+Quota, réinitialisation et crédits débités non observables par Codex.
+Aucun blocage. Arrêt à la borne prévue.

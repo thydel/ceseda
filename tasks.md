@@ -4,7 +4,7 @@ Une tâche par paquet de 100 articles, sauf le dernier (98). Les prochaines
 fiches sont préparées après mesure du pilote afin de recalibrer le quota.
 Ne lancer que la tâche explicitement demandée.
 
-- [ ] Résumé, articles 1 à 100 — [resume-001](tasks/resume-001.md)
+- [x] Résumé, articles 1 à 100 — [resume-001](tasks/resume-001.md)
 
 ## Mesure du quota
 

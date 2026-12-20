@@ -1,0 +1,86 @@
+[
+  {
+    "id": "LEGIARTI000042777490",
+    "numero": "L142-3",
+    "local": {
+      "resume": "Dès qu’un étranger se déclare mineur privé temporairement ou définitivement de protection familiale, ses empreintes et sa photographie peuvent être recueillies, conservées et traitées automatiquement pour protéger l’enfance et lutter contre l’entrée et le séjour irréguliers. Le RGPD et la loi Informatique et Libertés s’appliquent, sans reconnaissance faciale. Pour les personnes reconnues mineures, la conservation est limitée au temps strictement nécessaire à leur prise en charge et à leur orientation selon leur situation personnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000049045881",
+    "numero": "L142-3-1",
+    "local": {
+      "resume": "Pour identifier les mineurs se déclarant privés de protection familiale ou relier plusieurs infractions d’un même mineur, des indices graves ou concordants doivent rendre vraisemblable leur participation comme auteurs ou complices. Dès la déclaration de minorité, empreintes et photographie peuvent être recueillies selon les articles L413-16 et L413-17 du code de la justice pénale des mineurs et traitées automatiquement sous les garanties du RGPD et de la loi Informatique et Libertés, sans reconnaissance faciale. Pour les mineurs reconnus, la conservation se limite au temps strictement nécessaire à leur prise en charge et à leur orientation selon leur situation personnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777488",
+    "numero": "L142-4",
+    "local": {
+      "resume": "Pour coordonner l’hébergement, l’OFII gère un traitement automatisé des capacités, de leur occupation et des demandeurs d’asile accueillis, soumis au RGPD et à la loi Informatique et Libertés. Les organismes gestionnaires des lieux de L552-1 doivent y déclarer les places disponibles. Ils doivent alerter l’administration compétente en cas d’absence injustifiée et prolongée des personnes orientées pour la durée de la procédure, de comportement violent ou de manquement grave au règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777486",
+    "numero": "L142-5",
+    "local": {
+      "resume": "Pour chaque traitement de données prévu aux articles L142-1 à L142-4, un décret en Conseil d’État pris après avis de la CNIL précise notamment la durée de conservation, la mise à jour, les personnes autorisées à accéder aux données, leur habilitation et l’exercice des droits des intéressés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777480",
+    "numero": "L151-1",
+    "local": {
+      "resume": "Le livre I s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777478",
+    "numero": "L151-2",
+    "local": {
+      "resume": "En Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, l’article L141-2 s’applique sans la mention du transfert vers l’État responsable de l’examen de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000049043551",
+    "numero": "L151-3",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, les références du livre I au RGPD sont remplacées par un renvoi aux règles en vigueur en métropole en application de ce règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913207",
+    "numero": "L152-1",
+    "local": {
+      "resume": "À Saint-Barthélemy, le tableau énumère par titre les articles applicables du livre I, sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Consulter le tableau pour les autres articles retenus."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777472",
+    "numero": "L152-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, L141-2 ne mentionne pas le transfert vers l’État responsable de la demande d’asile. Dans L142-1 à L142-4, les références au RGPD et à la loi Informatique et Libertés sont remplacées par un renvoi aux règles métropolitaines prises en application du RGPD."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913202",
+    "numero": "L153-1",
+    "local": {
+      "resume": "À Saint-Martin, le tableau indique par titre les articles applicables du livre I, sous réserve des adaptations locales. Sauf indication contraire, la version retenue est celle de l’ordonnance du 16 décembre 2020. L123-1 et L131-1 à L131-9 s’appliquent de plein droit. Le tableau précise les autres articles concernés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777466",
+    "numero": "L153-2",
+    "local": {
+      "resume": "À Saint-Martin, l’article L141-2 s’applique sans la mention du transfert vers l’État responsable de l’examen de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913212",
+    "numero": "L154-1",
+    "local": {
+      "resume": "À Wallis et Futuna, le tableau précise par titre les articles du livre I applicables sous réserve des adaptations locales, en principe dans la rédaction de l’ordonnance du 16 décembre 2020. L123-1 s’applique de plein droit et L131-3 à L131-9 dans la rédaction de la loi du 26 janvier 2024. Consulter le tableau pour les limites exactes, notamment en matière de traitements de données."
+    }
+  }
+]

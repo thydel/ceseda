@@ -57,3 +57,35 @@ Le renvoi est conservé tel quel, sans correction supposée.
 
 La priorité de sélection du deck ne doit pas être calculée comme si le
 corpus avait été entièrement enrichi.
+
+## Pilote resume-001 du 20 décembre 2026 — Codex
+
+Le nouveau parcours suit l’ordre source, indépendamment du lot historique.
+Corpus inchangé, consigne `resume` du YAML au blob
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+Au jalon de 57 articles sur 100, reprise à L154-2, `LEGIARTI000042777460`.
+La date commune du 1er mai 2021 mentionnée par les notes renvoyant à
+l’article 20 de l’ordonnance du 16 décembre 2020 est consignée ici.
+
+[Résultat du pilote](../codex/2026-12-20-resume-001/resume.json) validé de
+L110-1 à L251-5, soit 100 sur 100 et 100 sur 2 498 du nouveau parcours.
+Le premier article hors périmètre est L251-6, `LEGIARTI000042777324`.
+Aucun identifiant commun avec les 158 résumés historiques, donc aucune
+révision historique dans ce lot.
+
+Codex a rédigé chaque synthèse à partir du chemin, du texte et de la note.
+Les sept lots ont été contrôlés puis écrits atomiquement avec formatage jq.
+Le script `lot.py verifier` lancé avec Python 3 depuis le projet via son
+chemin dans le dossier du pilote contrôle l’assemblage, l’ordre des couples
+id/numero, l’unicité des identifiants, les clés et le texte brut.
+Un second contrôle jq et cmp confirme la couverture et l’identité avec la
+concaténation des lots. Les 100 chaînes sont non vides, sans valeur nulle,
+avec un maximum de 113 mots séparés par des espaces.
+
+La relecture distingue notamment les versions territoriales des tableaux
+et la portée de la décision du Conseil d’État du 24 février 2022 dans
+L233-1 et L233-2. Les tableaux exigent de consulter le texte pour le détail.
+L157-1 cite une plage allant à L121-18, absent de la séquence fournie.
+L235-1 renvoie au titre IV pour l’éloignement alors que le chemin de
+L251-1 indique le titre V. Ces renvois sont conservés sans correction.
+Les contrôles ne constituent pas une validation juridique indépendante.
