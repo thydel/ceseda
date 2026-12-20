@@ -1,0 +1,492 @@
+[
+  {
+    "id": "LEGIARTI000042777619",
+    "numero": "L110-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "La réserve des conventions internationales guide la vérification du régime applicable une fois la question de séjour ou d’asile précisée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777617",
+    "numero": "L110-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Le champ national du code donne un cadre pour examiner ensuite les règles propres au lieu de résidence."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777615",
+    "numero": "L110-3",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Vérifier la nationalité française dès l’accueil permet de déterminer si la personne, même apatride, relève de la définition d’étranger."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777613",
+    "numero": "L110-4",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Un lien familial avec un citoyen de l’Union impose de consulter d’abord le livre II avant d’appliquer le régime commun."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777611",
+    "numero": "L110-5",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "La qualité de diplomate ou de consul de carrière écarte d’emblée le code sauf pour l’asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777609",
+    "numero": "L110-6",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Une demande d’acquisition de la nationalité française oriente vers le code civil quelle que soit la catégorie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777599",
+    "numero": "L121-1",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Les missions de l’OFII permettent d’identifier dès l’accueil l’interlocuteur pour l’allocation d’asile ou l’aide au retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777595",
+    "numero": "L121-2",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La composition du conseil de l’OFII ne conditionne aucune démarche individuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777593",
+    "numero": "L121-3",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le suivi des formations sur la vulnérabilité dans le rapport de l’OFII relève du contrôle interne."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046874553",
+    "numero": "L121-4",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le statut des médecins contractuels de l’OFII peut attendre une recherche sur le fonctionnement du service médical."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777589",
+    "numero": "L121-5",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le renvoi au décret d’organisation de l’OFII sert à approfondir son fonctionnement interne."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777585",
+    "numero": "L121-6",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Les sources de financement de l’OFII ne déterminent aucune somme à verser dans un dossier individuel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777579",
+    "numero": "L121-7",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "La compétence de l’OFPRA permet d’orienter immédiatement une personne cherchant une protection ou la reconnaissance de son apatridie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777577",
+    "numero": "L121-8",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La coopération de l’OFPRA avec le HCR concerne la surveillance des garanties internationales sans définir de démarche individuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777575",
+    "numero": "L121-9",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "L’absence d’actes d’état civil du pays d’origine peut conduire à orienter directement une personne protégée vers l’OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777573",
+    "numero": "L121-10",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Le secret professionnel et la transmission au procureur en cas de certains rejets pour exclusion précisent les limites de confidentialité du dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777571",
+    "numero": "L121-11",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La faculté de mener des missions déconcentrées ne suffit pas à localiser un entretien de l’OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777569",
+    "numero": "L121-12",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Les données publiées sur l’apatridie dans le rapport annuel servent à une étude d’ensemble des demandes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777565",
+    "numero": "L121-13",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La répartition des voix pour fixer la liste des pays sûrs intéresse surtout l’examen de son adoption."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777563",
+    "numero": "L121-14",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La proposition ministérielle conjointe de nomination du directeur de l’OFPRA relève de la gestion de l’établissement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777561",
+    "numero": "L121-15",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Après un rejet définitif, les restrictions de consultation précisent les possibilités d’accès au dossier archivé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777559",
+    "numero": "L121-16",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La subvention de l’État couvre les dépenses de l’OFPRA sans fixer de condition pour les demandeurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Identifier un passage par un pôle France asile change dès l’accueil les délais à vérifier pour introduire et compléter la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048925",
+    "numero": "L123-1",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le rapport annuel sur les dix années précédentes remis au Parlement fournit des données agrégées sans ouvrir de démarche individuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777543",
+    "numero": "L131-1",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La désignation du président de la CNDA ne guide pas le dépôt d’un recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Les renvois aux décisions contestables devant la CNDA permettent de vérifier immédiatement quelle juridiction saisir."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054603989",
+    "numero": "L131-3",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La spécialisation possible des chambres par langue ou pays relève de la répartition interne des affaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052170",
+    "numero": "L131-4",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La limite d’âge et le minimum de journées d’audience concernent les membres de la Cour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045457",
+    "numero": "L131-5",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Les six mois d’expérience collégiale exigés du président non permanent intéressent un contrôle spécialisé de la formation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045459",
+    "numero": "L131-6",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La nomination d’un membre sur proposition du représentant du HCR sert à vérifier la composition du collège."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045461",
+    "numero": "L131-7",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Une fois le recours identifié, le requérant peut envisager de demander un examen collégial au lieu du juge unique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045463",
+    "numero": "L131-8",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La publication des formations sur les persécutions liées au sexe renseigne sur l’activité générale de la CNDA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045465",
+    "numero": "L131-9",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le renvoi au décret sur l’organisation de la Cour sert aux recherches institutionnelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777523",
+    "numero": "L140-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Une fois le régime du livre II identifié, les renvois délimitent les règles applicables aux empreintes et à l’interprétariat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777516",
+    "numero": "L141-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Le principe d’emploi du français sous réserve des exceptions du code guide la préparation des échanges administratifs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777514",
+    "numero": "L141-2",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "La langue déclarée au début d’une rétention ou d’un transfert vaut jusqu’au terme de la procédure et doit être vérifiée immédiatement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777512",
+    "numero": "L141-3",
+    "local": {
+      "priorite": {
+        "valeur": 2,
+        "justification": "Pour une notification devant être comprise, il faut repérer immédiatement qui ne parle pas français et ne sait pas lire car un interprète est alors obligatoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777510",
+    "numero": "L141-4",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le décret sur la radiation des interprètes intéresse un contrôle spécialisé de leur inscription."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777506",
+    "numero": "L141-5",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "L’agrément des prestataires de transport en zone d’attente relève de la commande publique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777504",
+    "numero": "L141-6",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En cas d’incident de transport, la surveillance réservée à l’État aide à distinguer les responsabilités du conducteur et des agents publics."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777502",
+    "numero": "L141-7",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le double agrément et l’examen technique des agents de transport relèvent du contrôle du prestataire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777500",
+    "numero": "L141-8",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "La suspension d’agrément et le recours aux agents publics en cas de risque d’évasion concernent l’organisation du transport."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777498",
+    "numero": "L141-9",
+    "local": {
+      "priorite": {
+        "valeur": 0,
+        "justification": "Le renvoi au décret sur l’armement des agents privés sert à examiner des conditions particulières de transport."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777494",
+    "numero": "L142-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "La liste des situations autorisant le relevé biométrique permet de vérifier cette formalité une fois la demande de visa ou de titre identifiée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777492",
+    "numero": "L142-2",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "En cas de défaut de documents, les conditions de consultation des empreintes précisent comment contrôler les opérations d’identification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777490",
+    "numero": "L142-3",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Lors de l’examen du fichier des jeunes se déclarant mineurs isolés, il faut distinguer la collecte possible dès la déclaration et la conservation limitée après reconnaissance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049045881",
+    "numero": "L142-3-1",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Les indices graves ou concordants de participation à une infraction sont à vérifier pour examiner le fichage pénal d’un mineur se déclarant isolé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777488",
+    "numero": "L142-4",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Pour comprendre un signalement en hébergement d’asile, il faut notamment vérifier si une absence était à la fois prolongée et injustifiée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777486",
+    "numero": "L142-5",
+    "local": {
+      "priorite": {
+        "valeur": 1,
+        "justification": "Une demande d’exercice des droits sur un fichier nécessite de consulter le décret propre au traitement concerné."
+      }
+    }
+  }
+]

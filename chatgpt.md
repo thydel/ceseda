@@ -286,3 +286,15 @@ le diaporama reste une décision distincte.
 7. Filtrer uniquement lors de la production du diaporama. Par exemple,
    extraire les articles de priorité 2 pour une première version. D'autres
    sélections resteront possibles sans relancer les enrichissements.
+
+## Reprise du 20 décembre 2026 — Codex
+
+Le contrôle du corpus au 20 décembre donne 2 498 identifiants et numéros
+uniques, aucun article hors période, dont 32 abrogations différées dans
+le corpus. Les deux sorties existantes respectent les couples, l’ordre,
+les structures et les domaines attendus. Les préfixes recalculés concordent.
+Les effectifs territoriaux concordent avec le bilan, y compris les neuf
+cas à vérifier, sans nouvelle expertise territoriale exhaustive.
+
+[Priorité en cours](md/priorite.md) — 49 décisions sauvegardées sur 2 498.
+Reprendre à L151-1 par identifiant. Les fichiers historiques restent intacts.
