@@ -1,0 +1,702 @@
+[
+  {
+    "id": "LEGIARTI000042777031",
+    "numero": "L343-5",
+    "local": {
+      "resume": "Les députés, sénateurs et parlementaires européens élus en France peuvent visiter les zones d’attente à tout moment, accompagnés s’ils le souhaitent d’un ou plusieurs journalistes titulaires de la carte professionnelle prévue à L7111-6 du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777029",
+    "numero": "L343-6",
+    "local": {
+      "resume": "Le délégué du Haut-Commissariat des Nations unies pour les réfugiés ou ses représentants, les associations humanitaires et celles qui aident les étrangers à exercer leurs droits peuvent accéder aux zones d’attente."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777027",
+    "numero": "L343-7",
+    "local": {
+      "resume": "Les journalistes titulaires de la carte professionnelle peuvent être autorisés à entrer en zone d’attente sous réserve de respecter la dignité des personnes, la sécurité et le bon fonctionnement de la zone. La captation et la diffusion des images et des sons exigent l’accord préalable des étrangers, personnels et intervenants concernés. Leur nom et leur apparence doivent rester anonymes, sauf accord exprès contraire des majeurs pour eux-mêmes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777025",
+    "numero": "L343-8",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les conditions d’accès aux zones d’attente du délégué du Haut-Commissariat des Nations unies pour les réfugiés ou de ses représentants, des associations humanitaires ou d’aide à l’exercice des droits des étrangers et des journalistes titulaires de la carte professionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777021",
+    "numero": "L343-9",
+    "local": {
+      "resume": "Si le départ est impossible depuis la gare, le port ou l’aéroport de la zone d’attente, l’étranger peut être transféré dans une autre zone permettant son départ effectif. Un transfert est aussi possible, en cas de nécessité, vers une zone remplissant les conditions requises pour le placement ou le maintien."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086443",
+    "numero": "L343-10",
+    "local": {
+      "resume": "Dans les 96 heures suivant la décision de placement en zone d’attente, le transfert prévu à L343-9 se décide selon L341-2. Passé ce délai, l’administration informe le tribunal judiciaire du transfert envisagé lorsqu’elle le saisit selon le chapitre II. Cette rédaction entre en vigueur à une date fixée par décret en Conseil d’État, au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000048447011",
+    "numero": "L343-11",
+    "local": {
+      "resume": "Depuis le 1er septembre 2024, si le maintien a été prolongé ou renouvelé, l’administration informe le tribunal judiciaire et le procureur de la nécessité du transfert et y procède sans interrompre la prolongation ou le renouvellement. Elle signale immédiatement l’arrivée dans la nouvelle zone au tribunal judiciaire et au procureur territorialement compétents."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777013",
+    "numero": "L350-1",
+    "local": {
+      "resume": "Selon L223-1, les articles L351-1 à L352-9 sur l’asile à la frontière s’appliquent aux étrangers relevant du livre II, sauf les dispositions relatives au règlement européen 604/2013 et à la décision de transfert de L572-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777009",
+    "numero": "L351-1",
+    "local": {
+      "resume": "La personne demandant à entrer en France au titre de l’asile peut être placée en zone d’attente selon le titre IV, sauf L341-1. Le placement se limite au temps strictement nécessaire pour vérifier la compétence éventuelle d’un autre État selon le règlement européen 604/2013 ou des engagements identiques, la recevabilité de la demande ou son éventuel caractère manifestement infondé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "local": {
+      "resume": "Le placement ou le maintien d’un mineur non accompagné en zone d’attente pour vérifier si sa demande d’asile est irrecevable ou manifestement infondée reste exceptionnel et limité au temps strictement nécessaire. Seuls les cas prévus aux 1° et 2° de L531-24, au 1° de L531-26 et au 5° de L531-27 le permettent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777005",
+    "numero": "L351-3",
+    "local": {
+      "resume": "Lors de l’examen de la recevabilité ou du caractère manifestement infondé de la demande, le séjour en zone d’attente prend fin si l’OFPRA juge nécessaires des garanties procédurales incompatibles avec cette présence, notamment en raison de la minorité, de tortures, d’un viol ou de violences graves. La personne reçoit un visa de régularisation de huit jours. Dans ce délai, l’administration lui délivre sur demande une attestation permettant d’introduire sa demande d’asile auprès de l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777003",
+    "numero": "L351-4",
+    "local": {
+      "resume": "La personne admise en France au titre de l’asile reçoit immédiatement un visa de régularisation de huit jours. Dans ce délai, l’administration lui délivre sur demande une attestation de demande d’asile permettant de saisir l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777001",
+    "numero": "L351-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise comment appliquer L351-1 à L351-3 et prendre en compte la vulnérabilité du demandeur d’asile et ses éventuels besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776997",
+    "numero": "L352-1",
+    "local": {
+      "resume": "À la frontière, l’entrée au titre de l’asile ne peut être refusée que si un autre État est compétent selon le règlement européen 604/2013 ou des engagements identiques, si la demande est irrecevable selon L531-32 ou si elle est manifestement infondée. Dans ce dernier cas, les déclarations et éventuels documents sont manifestement sans pertinence pour l’octroi de l’asile ou manifestement dépourvus de crédibilité quant au risque de persécutions ou d’atteintes graves."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776995",
+    "numero": "L352-2",
+    "local": {
+      "resume": "Sauf compétence d’un autre État, un refus d’entrée au titre de l’asile exige la consultation préalable de l’OFPRA. L’Office rend son avis dans le délai réglementaire en respectant les garanties du titre III du livre V et en tenant compte de la vulnérabilité. L’avocat ou le représentant associatif désigné peut entrer en zone d’attente pour accompagner le demandeur à l’entretien selon L531-15. L’avis favorable à l’entrée lie le ministre chargé de l’immigration, sauf menace grave pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776993",
+    "numero": "L352-3",
+    "local": {
+      "resume": "Le refus d’entrée au titre de l’asile doit être écrit et motivé. La notification indique le droit de prévenir ou de faire prévenir l’hôte déclaré, le consulat ou le conseil choisi, les voies et délais du recours en annulation prévu à L352-4 et le droit de refuser un rapatriement avant l’expiration d’un jour franc. La décision et les droits sont communiqués dans une langue comprise par l’intéressé. Une attention particulière est due aux personnes vulnérables, notamment aux mineurs accompagnés ou non."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "local": {
+      "resume": "Pour les décisions prises à compter du 15 juillet 2024, le refus d’entrée au titre de l’asile et l’éventuelle décision de transfert de L572-1 qui l’accompagne peuvent être contestés devant le tribunal administratif selon L921-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "local": {
+      "resume": "Si le recours en annulation de L352-4 est déposé dans les quatre derniers jours de la dernière période de maintien fixée en zone d’attente, celle-ci est prolongée d’office de 96 heures à compter du dépôt. La prorogation est enregistrée et signalée au procureur selon L341-2. Le tribunal judiciaire est immédiatement informé et son magistrat du siège peut y mettre fin. Cette rédaction entre en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776983",
+    "numero": "L352-8",
+    "local": {
+      "resume": "Le refus d’entrée au titre de l’asile et l’éventuel transfert ne peuvent être exécutés avant 48 heures après notification ou, si le président du tribunal administratif est saisi, avant sa décision ou celle du magistrat désigné. Les dispositions du titre IV s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "local": {
+      "resume": "Le jugement du président du tribunal administratif ou de son délégué peut faire l’objet d’un appel non suspensif dans les quinze jours devant le président de la cour administrative d’appel compétente ou son délégué. L’annulation du refus d’entrée au titre de l’asile et de l’éventuel transfert met immédiatement fin au maintien en zone d’attente et permet l’entrée avec un visa de régularisation de huit jours. Dans ce délai, l’administration délivre sur demande l’attestation permettant de saisir l’OFPRA. Elle peut exécuter d’office les décisions non contestées dans le délai indiqué ou non annulées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776975",
+    "numero": "L361-1",
+    "local": {
+      "resume": "Le livre III s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050035",
+    "numero": "L361-2",
+    "local": {
+      "resume": "En Guadeloupe, Guyane, Martinique, à La Réunion, à Mayotte et à Saint-Pierre-et-Miquelon, les références au code frontières Schengen disparaissent sauf disposition contraire. Les conventions internationales et règlements en vigueur régissent L312-1 et L331-2. Les adaptations concernent aussi l’hébergement et écartent notamment le 2° de L311-2, L312-7, L331-1, L331-3 et L332-3. Pour l’asile à la frontière, les mentions de compétence d’un autre État et de transfert sont supprimées. L352-4 est abrogé en Guadeloupe, Guyane et à Mayotte et limité au refus d’entrée dans les trois autres collectivités."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776971",
+    "numero": "L361-3",
+    "local": {
+      "resume": "En Guyane, la section 1 du chapitre I et le chapitre II du titre IV s’appliquent aussi aux étrangers arrivant par voie fluviale ou terrestre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776969",
+    "numero": "L361-4",
+    "local": {
+      "resume": "À Mayotte, la chambre d’appel de la cour d’appel de Saint-Denis de La Réunion à Mamoudzou remplace la cour d’appel dans les références du livre III. Les refus d’entrée notifiés dans la collectivité échappent à la seconde phrase du deuxième alinéa de L332-2 et à L333-2. La seconde phrase de L341-5 est écartée pour cinq ans à compter de la publication de la loi du 10 septembre 2018."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776967",
+    "numero": "L361-5",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, les renvois du livre III à la cour d’appel et au tribunal judiciaire visent respectivement le tribunal supérieur d’appel et le tribunal de première instance."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564231",
+    "numero": "L362-1",
+    "local": {
+      "resume": "À Saint-Barthélemy, le tableau classe par titre les dispositions applicables du livre III sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. Le tableau signale notamment L352-4 et L352-9 comme applicables de plein droit et précise les versions issues des lois de 2023 à 2025 à vérifier article par article. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913434",
+    "numero": "L362-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, les références au code frontières Schengen sont supprimées sauf disposition contraire et le 2° de L311-2 est écarté. L312-1 et L331-2 renvoient aux conventions internationales et règlements en vigueur, et les mentions de Schengen sont retirées de L313-1 et L313-2. Pour l’asile à la frontière, les 1° de L351-1 et L352-1 sont écartés, l’exception de compétence d’un autre État disparaît de L352-2 et les références au transfert de L352-8 et L352-9 sont supprimées. Le texte abroge localement L352-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564263",
+    "numero": "L363-1",
+    "local": {
+      "resume": "À Saint-Martin, le tableau classe par titre les dispositions applicables du livre III sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. Le tableau signale notamment L352-4 et L352-9 comme applicables de plein droit et précise les versions issues des lois de 2023 à 2025 à vérifier article par article. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051913430",
+    "numero": "L363-2",
+    "local": {
+      "resume": "À Saint-Martin, les références au code frontières Schengen disparaissent sauf disposition contraire et le 2° de L311-2 est écarté. L312-1 et L331-2 renvoient aux conventions internationales et règlements en vigueur et L313-1 et L313-2 sont adaptés. En matière d’asile, les 1° de L351-1 et L352-1 sont écartés, l’exception de compétence d’un autre État disparaît de L352-2 et les références au transfert sont supprimées de L352-8 et L352-9. Le texte abroge localement L352-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564255",
+    "numero": "L364-1",
+    "local": {
+      "resume": "À Wallis et Futuna, le tableau énumère par titre les articles applicables du livre III sous réserve des adaptations locales, dans la rédaction de l’ordonnance du 16 décembre 2020 sauf indication contraire. Vérifier les versions précises dans le tableau, notamment celle de L352-4 issue de la loi du 26 janvier 2024 et celle de L352-7 issue de la loi du 11 août 2025. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564283",
+    "numero": "L364-2",
+    "local": {
+      "resume": "À Wallis et Futuna, le chef de circonscription valide l’attestation d’accueil et l’assemblée territoriale est consultée avant tout visa de L312-2 conférant les droits d’un titre de séjour. Un titre de séjour ou document de circulation pour mineur accompagné d’un document de voyage suffit pour entrer. En zone d’attente, L342-1 prévoit 96 heures au maximum renouvelables une fois, puis dix jours au lieu de huit. L342-4 retient dix-huit jours, dix jours, les quatre derniers jours et 96 heures, et L342-5 fixe 48 heures. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés dès le 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564247",
+    "numero": "L365-1",
+    "local": {
+      "resume": "En Polynésie française, le tableau classe par titre les dispositions applicables du livre III sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. Le tableau signale notamment L352-4 et L352-9 comme applicables de plein droit et précise les versions issues des lois de 2023 à 2025 à vérifier article par article. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564277",
+    "numero": "L365-2",
+    "local": {
+      "resume": "En Polynésie française, le maire valide l’attestation d’accueil et le gouvernement local est consulté avant le visa du deuxième alinéa de L312-2 conférant les droits d’un titre de séjour. Un titre de séjour ou document de circulation pour mineur accompagné d’un document de voyage suffit pour entrer. En zone d’attente, L342-1 prévoit 96 heures au maximum renouvelables une fois, puis dix jours au lieu de huit. L342-4 retient dix-huit jours, dix jours, les quatre derniers jours et 96 heures, et L342-5 fixe 48 heures. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés dès le 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564239",
+    "numero": "L366-1",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, le tableau classe par titre les dispositions applicables du livre III sous réserve des adaptations locales. La rédaction de l’ordonnance du 16 décembre 2020 prévaut sauf indication contraire. Le tableau signale notamment L352-4 et L352-9 comme applicables de plein droit et précise les versions issues des lois de 2023 à 2025 à vérifier article par article. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564271",
+    "numero": "L366-2",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, le maire valide l’attestation d’accueil et le haut-commissaire consulte le gouvernement local avant la délivrance du visa du deuxième alinéa de L312-2. Un titre de séjour ou document de circulation pour mineur accompagné d’un document de voyage suffit pour entrer. En zone d’attente, L342-1 prévoit 96 heures au maximum renouvelables une fois, puis dix jours au lieu de huit. L342-4 retient dix-huit jours, dix jours, les quatre derniers jours et 96 heures, et L342-5 fixe 48 heures. Cette rédaction vise les assignations à résidence, placements et maintiens en zone d’attente ou en rétention décidés dès le 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776928",
+    "numero": "L367-1",
+    "local": {
+      "resume": "L’entrée dans les Terres australes et antarctiques françaises exige les documents et visas prévus par les conventions internationales et règlements en vigueur. Tout visa requis suppose l’accord préalable de l’administrateur supérieur. Ce chapitre ne s’applique pas aux agents diplomatiques ni aux consuls de carrière."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776926",
+    "numero": "L367-2",
+    "local": {
+      "resume": "L’accord prévu à L367-1 doit être demandé au moins un mois avant l’arrivée dans les Terres australes et antarctiques françaises. En urgence, l’autorité diplomatique ou consulaire peut demander un délai réduit. L’administrateur supérieur précise la durée et les conditions du séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776924",
+    "numero": "L367-3",
+    "local": {
+      "resume": "Si l’étranger débarque dans les Terres australes et antarctiques sans les documents et visas de L367-1, le chef de district peut refuser son admission et l’invite alors à repartir dès que possible."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776922",
+    "numero": "L367-4",
+    "local": {
+      "resume": "Après un refus d’admission dans les Terres australes et antarctiques françaises, le transporteur doit, à la demande de l’administrateur supérieur, ramener immédiatement l’étranger à ses frais au point où celui-ci a commencé à utiliser son transport. À défaut, le retour s’effectue dans l’État ayant délivré le document de voyage utilisé ou dans tout autre lieu où la personne peut être admise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776920",
+    "numero": "L367-5",
+    "local": {
+      "resume": "Si la personne refusée dans les Terres australes et antarctiques françaises n’a pas pu débarquer à l’étranger selon L367-4, les autorités du bord doivent la remettre aux services de contrôle aux frontières à la prochaine escale française."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776918",
+    "numero": "L367-6",
+    "local": {
+      "resume": "Si nécessaire, les ministres chargés de l’intérieur et de l’outre-mer précisent par arrêtés conjoints les modalités d’application du chapitre sur les Terres australes et antarctiques françaises."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776912",
+    "numero": "L410-1",
+    "local": {
+      "resume": "Conformément à L237-1, les articles L414-2 et L414-4 à L414-9 s’appliquent aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "local": {
+      "resume": "Sous réserve des engagements internationaux de la France et du livre II, l’étranger de plus de 18 ans souhaitant rester plus de trois mois doit avoir un document de séjour. Sont admis les visas de long séjour, les cartes temporaires, pluriannuelles, de résident, de résident de longue durée-UE ou de retraité et les autorisations provisoires de L425-4, L425-10 ou L426-21. Le 2° précise quels visas confèrent les droits d’une carte, notamment pour L421-26 et L421-28 lorsque le séjour prévu ne dépasse pas un an."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776906",
+    "numero": "L411-2",
+    "local": {
+      "resume": "À l’expiration de son document de séjour, l’étranger doit quitter la France sauf renouvellement ou délivrance d’un autre document. Le départ est également obligatoire en cas de refus de délivrance ou de renouvellement ou de retrait d’un titre de séjour ou d’une autorisation provisoire de séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776904",
+    "numero": "L411-3",
+    "local": {
+      "resume": "Les visas de long séjour des 1° et 2° de L411-1 et la carte temporaire sont valables au maximum un an, la carte pluriannuelle au maximum quatre ans. La carte de résident est valable dix ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562069",
+    "numero": "L411-4",
+    "local": {
+      "resume": "La carte pluriannuelle dure normalement quatre ans. Pour L421-11, elle suit le contrat dans cette limite si celui-ci dure au moins deux ans, sinon elle couvre au moins le contrat augmenté de trois mois, dans la limite de deux ans. D’autres cas suivent le titre du conjoint ou parent, le détachement ou la mission, avec certains plafonds de trois ans. Les études réelles et sérieuses couvrent le cycle restant, un redoublement par cycle ne suffisant pas à exclure le sérieux. Vérifier les onze exceptions, notamment L422-6 (programme ou convention d’au moins deux ans), L423-1, L423-7 et L423-23 (deux ans) et L425-9 (durée des soins)."
+    }
+  },
+  {
+    "id": "LEGIARTI000049059458",
+    "numero": "L411-5",
+    "local": {
+      "resume": "La carte de résident expire après plus de trois années consécutives de résidence à l’étranger. Pour la carte française « résident de longue durée-UE », ce seuil concerne la résidence hors de l’Union européenne. Cette carte expire aussi après six années consécutives de résidence hors de France ou si son titulaire acquiert ensuite le même statut dans un autre État membre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776891",
+    "numero": "L412-1",
+    "local": {
+      "resume": "La première délivrance d’une carte de séjour temporaire ou pluriannuelle exige la présentation du visa de long séjour prévu au 1° ou au 2° de L411-1, sous réserve des engagements internationaux de la France et des exceptions de L412-2 et L412-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "local": {
+      "resume": "La première délivrance des douze catégories de cartes énumérées dispense de présenter le visa de long séjour de L412-1. Sont notamment visées certaines cartes « vie privée et familiale », les cartes prévues pour certaines admissions selon L435-1 à L435-3, les mobilités ICT, la carte bleue européenne du dernier alinéa de L421-11 et la carte « talent (famille) » de L421-23. Vérifier dans la liste la mention et le fondement exact de la carte, notamment pour les titres de L426-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776882",
+    "numero": "L412-3",
+    "local": {
+      "resume": "L’administration peut délivrer sans exiger le visa de long séjour de L412-1 les cartes temporaires « étudiant » (L422-1) ou « stagiaire » (L426-23) et la carte pluriannuelle « étudiant-programme de mobilité » (L422-6)."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "local": {
+      "resume": "Quand l’autorité diplomatique ou consulaire délivre le visa du 2° de L411-1 conférant les droits d’une des cartes pluriannuelles énumérées, le préfet délivre la carte correspondante. Sont visés certains titres talent, y compris santé, recherche et famille (L421-9, L421-13-1, L421-14, L421-16 à L421-22 et L421-24), les titres ICT de L421-26 et L421-28 et la carte « étudiant-programme de mobilité » de L422-6."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776874",
+    "numero": "L412-5",
+    "local": {
+      "resume": "Une présence en France menaçant l’ordre public empêche la délivrance et le renouvellement des cartes temporaires ou pluriannuelles et des autorisations provisoires de L425-4 ou L425-10. Elle empêche également la délivrance des cartes de résident et de résident de longue durée-UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000043972196",
+    "numero": "L412-6",
+    "local": {
+      "resume": "L’étranger vivant en France en état de polygamie ne peut recevoir aucun document de séjour et tout document de séjour déjà détenu lui est retiré. L’administration examine individuellement la situation du conjoint et tient compte de l’absence de consentement à la polygamie pour statuer sur son droit au séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000049055588",
+    "numero": "L412-7",
+    "local": {
+      "resume": "En demandant un document de séjour, l’étranger souscrit un contrat l’engageant à respecter les libertés personnelle, d’expression et de conscience, l’égalité entre femmes et hommes, la dignité humaine, la devise et les symboles de la République et l’intégrité territoriale. Il s’engage aussi à ne pas invoquer ses convictions pour échapper aux règles communes des relations avec les services publics. Un décret en Conseil d’État précise les modalités."
+    }
+  },
+  {
+    "id": "LEGIARTI000049055590",
+    "numero": "L412-8",
+    "local": {
+      "resume": "Le refus de souscrire le contrat de respect des principes de la République ou un comportement manifestant son non-respect empêche toute délivrance d’un document de séjour. Le manquement suppose des actes délibérés portant gravement atteinte à un ou plusieurs principes et troublant l’ordre public. Sauf décision contraire de l’administration, la gravité est présumée si les actes entravent l’exercice par autrui des droits et libertés de L412-7."
+    }
+  },
+  {
+    "id": "LEGIARTI000049055592",
+    "numero": "L412-9",
+    "local": {
+      "resume": "En cas de non-respect du contrat d’engagement au respect des principes de la République, l’administration peut refuser le renouvellement du document de séjour ou retirer tout document de séjour détenu par l’intéressé."
+    }
+  },
+  {
+    "id": "LEGIARTI000049055594",
+    "numero": "L412-10",
+    "local": {
+      "resume": "Avant de retirer ou de refuser de renouveler une carte pluriannuelle ou de résident pour manquement au contrat de respect des principes de la République, l’administration doit tenir compte de la gravité ou de la répétition des manquements et de la durée du séjour sous document de séjour en France. Elle doit recueillir l’avis de la commission du titre de séjour prévue à L432-14. Cette décision est exclue pour les bénéficiaires de L424-1, L424-9, L424-13 ou L611-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776867",
+    "numero": "L413-1",
+    "local": {
+      "resume": "Dans le pays d’origine, l’État fournit à l’étranger souhaitant s’installer durablement en France des informations sur la vie en France et les droits et devoirs associés, dans une langue qu’il comprend."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052372",
+    "numero": "L413-2",
+    "local": {
+      "resume": "L’étranger admis au séjour pour la première fois ou entré régulièrement en France entre 16 et 18 ans révolus qui souhaite y rester durablement s’engage dans un parcours personnalisé d’intégration républicaine. Ce parcours vise la compréhension des principes républicains, l’apprentissage du français, l’insertion sociale et professionnelle et l’autonomie. Sauf exceptions de L413-5, il signe avec l’État un contrat l’engageant à suivre les formations et accompagnements prescrits. Les parents s’engagent aussi à respecter les valeurs républicaines dans l’éducation de leur enfant et à favoriser son intégration, notamment linguistique. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052369",
+    "numero": "L413-3",
+    "local": {
+      "resume": "Le parcours comprend des formations civique et linguistique, une orientation professionnelle et un accompagnement adapté à l’accueil et à l’intégration. L’État finance la formation civique et cet accompagnement adapté. L’examen civique peut être repassé sur demande à tout moment sous les seuils de L413-7 et L433-4 (2°), et la formation en français, suffisante pour travailler et s’intégrer, peut être certifiée. L’accompagnement professionnel exige assiduité et participation sérieuse aux formations, avec dispense possible du conseil d’orientation sur demande motivée. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776859",
+    "numero": "L413-4",
+    "local": {
+      "resume": "L’étranger qui n’a pas conclu le contrat d’intégration républicaine lors de sa première admission au séjour en France peut demander à le signer plus tard selon les conditions réglementaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "local": {
+      "resume": "Les titulaires des dix-sept catégories de cartes énumérées sont dispensés de signer le contrat d’intégration républicaine. Vérifier la mention et le fondement précis, notamment pour le travail temporaire ou saisonnier, les études, la vie privée et familiale, les visiteurs, stagiaires, talents, détachements ICT et la carte de résident de L426-3. La dispense vaut aussi après au moins trois années scolaires dans un établissement secondaire français ou une année universitaire d’études supérieures en France. Elle couvre également les jeunes de 16 à 18 ans révolus pouvant prétendre à un titre et relevant de L426-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776853",
+    "numero": "L413-6",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe notamment la durée du contrat d’intégration républicaine, les formations et leurs modalités de suivi et de validation. Il précise comment reconnaître une maîtrise satisfaisante du français et remettre à l’étranger un document attestant son assiduité."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052366",
+    "numero": "L413-7",
+    "local": {
+      "resume": "La première délivrance des cartes de résident, de résident de longue durée-UE et de résident permanent énumérées suppose une intégration républicaine. Elle s’apprécie notamment par un résultat à l’examen civique supérieur au seuil réglementaire et un français permettant de comprendre des conversations claires, de parler simplement et avec cohérence de sujets courants et d’exposer brièvement une idée. Les plus de 65 ans sont dispensés de la condition linguistique. L’administration tient compte du respect de l’engagement de L413-2 si souscrit et consulte le maire, dont l’avis est réputé favorable après deux mois. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776841",
+    "numero": "L414-1",
+    "local": {
+      "resume": "Les documents de L411-1 autorisent le séjour en France pendant toute leur validité, sauf les cartes « travailleur saisonnier » de L421-34 et « retraité » de L426-8, exclues de cette règle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776837",
+    "numero": "L414-2",
+    "local": {
+      "resume": "Tout étranger résidant en France peut quitter librement le territoire, quel que soit son titre de séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776835",
+    "numero": "L414-3",
+    "local": {
+      "resume": "Les étrangers en séjour régulier circulent librement en France sous réserve du titre IV."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776833",
+    "numero": "L414-4",
+    "local": {
+      "resume": "Le document de circulation est délivré selon les conditions réglementaires au mineur étranger résidant en France dans l’un des huit cas énumérés. Sont notamment visés les enfants d’un titulaire de carte temporaire, pluriannuelle ou de résident, ceux de Français ou d’un parent devenu français et certains descendants ou enfants à charge liés à des ressortissants européens selon les 2° et 3°. S’ajoutent les mineurs relevant de L423-22 hors majorité, réfugiés ou protégés subsidiaires. Un visa de plus de trois mois ouvre aussi droit au document pour l’enfant de Français ou adopté, ou le visiteur entré avant 13 ans justifiant depuis d’une résidence habituelle en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776831",
+    "numero": "L414-5",
+    "local": {
+      "resume": "Le titulaire du document de circulation pour étranger mineur prévu à L414-4 peut être réadmis en France sans visa en présentant ce document avec un document de voyage valide."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776829",
+    "numero": "L414-6",
+    "local": {
+      "resume": "Dans les cas des 2° à 8° de L414-4, le document de circulation pour étranger mineur est valable cinq ans et renouvelé pour cinq ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776827",
+    "numero": "L414-7",
+    "local": {
+      "resume": "Dans le cas du 1° de L414-4, le document de circulation du mineur est valable cinq ans lorsqu’au moins un parent détient une carte absente de la liste de L414-8. Le texte prévoit aussi une durée réduite, jamais inférieure à un an, alignée sur l’échéance de la carte figurant sur cette liste si un parent en détient une, ou sur l’échéance la plus tardive si les deux en détiennent une."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052716",
+    "numero": "L414-8",
+    "local": {
+      "resume": "Pour appliquer L414-7, la liste distingue seize catégories de cartes parentales, notamment travail temporaire, stages et détachements ICT et leurs familles, études, recherche d’emploi ou création d’entreprise, visiteur et stagiaire. Vérifier les fondements précis dans la liste, notamment L425-1 ou L425-9 pour « vie privée et familiale » et L422-13 pour « talent (famille) »."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776823",
+    "numero": "L414-9",
+    "local": {
+      "resume": "Le document de circulation du mineur peut être retiré si une condition de délivrance cesse d’être remplie. Avant la décision, son représentant légal doit pouvoir présenter ses observations selon L121-1 et L121-2 du code des relations entre le public et l’administration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776819",
+    "numero": "L414-10",
+    "local": {
+      "resume": "L’étranger résidant en métropole avec une carte temporaire, pluriannuelle ou de résident peut y exercer une activité professionnelle selon la législation en vigueur, sauf exceptions de L414-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "resume": "Le droit de travailler prévu à L414-10 ne découle pas des cartes « stagiaire ICT », « stagiaire mobile ICT », « visiteur », « stagiaire » ou « retraité ». La carte « vie privée et familiale » de L426-12 est également exclue pendant l’année suivant sa première délivrance."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776815",
+    "numero": "L414-12",
+    "local": {
+      "resume": "Les cartes « salarié », « travailleur temporaire » et « travailleur saisonnier » nécessitent une autorisation de travail préalable délivrée selon L5221-2 et suivants du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000049048961",
+    "numero": "L414-13",
+    "local": {
+      "resume": "Quand le titre exige l’autorisation préalable de travail de L5221-2 du code du travail, la situation de l’emploi peut être opposée au demandeur sauf exception prévue par le code, notamment pour un métier et une zone géographique connaissant des difficultés de recrutement. L’administration établit et actualise cette liste au moins une fois par an après consultation des organisations syndicales représentatives des employeurs et des salariés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776811",
+    "numero": "L414-14",
+    "local": {
+      "resume": "Un employeur obligé de quitter la France en raison du retrait de sa carte de résident selon L432-11 peut se voir refuser le droit de travailler en France pendant les trois années suivant la décision d’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776809",
+    "numero": "L414-15",
+    "local": {
+      "resume": "Un décret en Conseil d’État peut soumettre à autorisation certaines activités professionnelles non salariées exercées par des étrangers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776805",
+    "numero": "L420-1",
+    "local": {
+      "resume": "Selon L237-1, les articles L424-1 à L424-4, L424-6, L424-7, L424-9 à L424-13, L424-15 et L424-16 s’appliquent aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776797",
+    "numero": "L421-1",
+    "local": {
+      "resume": "L’étranger salarié en contrat à durée indéterminée reçoit une carte temporaire « salarié » d’un an au maximum, sous condition d’autorisation préalable de travail selon L5221-2 et suivants du code du travail. En cas de perte involontaire d’emploi, la carte est prolongée d’un an par dérogation à L433-1. Au renouvellement suivant, si la personne est toujours sans emploi, son droit au séjour est examiné pour une durée équivalente à celle de ses droits acquis à l’allocation d’assurance de L5422-1 du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052363",
+    "numero": "L421-2",
+    "local": {
+      "resume": "Par dérogation à L433-6, le titulaire d’une carte pour un autre motif qui demande une carte pluriannuelle « salarié » reçoit d’abord une carte temporaire « salarié » d’un an s’il remplit les conditions. À son expiration, il obtient sur demande la carte pluriannuelle s’il remplit toujours ces conditions. Pour une première carte pluriannuelle, il doit aussi justifier des conditions des 1° et 2° de L433-4. Cette rédaction entre en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776791",
+    "numero": "L421-3",
+    "local": {
+      "resume": "Un salarié en contrat à durée déterminée ou détaché selon L1262-1, L1262-2 et L1262-2-1 du code du travail reçoit une carte « travailleur temporaire » sous réserve d’une autorisation préalable de travail selon L5221-2 et suivants du même code. La durée initiale suit le contrat ou le détachement dans la limite d’un an. Le renouvellement correspond à la durée du contrat ou du détachement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776787",
+    "numero": "L421-4",
+    "local": {
+      "resume": "La situation de l’emploi n’est pas opposable pour les cartes de L421-1 et L421-3 si le métier et la zone connaissent des difficultés de recrutement. Même dispense pour l’étudiant diplômé d’un établissement supérieur habilité nationalement, avec un diplôme au moins équivalent au master ou figurant sur une liste réglementaire. Il doit présenter un CDI ou CDD lié à sa formation et rémunéré au-dessus d’un seuil fixé par décret, éventuellement modulé selon le diplôme."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776783",
+    "numero": "L421-5",
+    "local": {
+      "resume": "Une activité indépendante légale, économiquement viable et procurant des moyens d’existence suffisants donne droit à une carte temporaire « entrepreneur/profession libérale » valable au maximum un an."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052360",
+    "numero": "L421-6",
+    "local": {
+      "resume": "Par dérogation à L433-6, le titulaire d’une carte pour un autre motif demandant une carte pluriannuelle « entrepreneur/profession libérale » reçoit d’abord une carte temporaire de même mention pour un an si les conditions sont remplies. À son expiration, il obtient sur demande la carte pluriannuelle si les conditions restent remplies. Pour une première carte pluriannuelle, il doit aussi justifier des conditions des 1° et 2° de L433-4. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562098",
+    "numero": "L421-7",
+    "local": {
+      "resume": "Les cartes pluriannuelles « talent », « talent-carte bleue européenne », « talent-chercheur » et « talent-chercheur-programme de mobilité » prévues à L421-9, L421-11 et L421-13-1 à L421-21 peuvent être délivrées dès la première admission au séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052400",
+    "numero": "L421-8",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les modalités d’application de L421-9, L421-11 et L421-14 à L421-21, notamment les conditions de délivrance des cartes pour les catégories de L421-16, L421-20 et L421-21."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "local": {
+      "resume": "Sous condition de rémunération réglementaire, la carte « talent-salarié qualifié » autorise l’emploi concerné pour quatre ans maximum. Elle vise le salarié diplômé d’un établissement supérieur habilité nationalement (master au moins ou diplôme listé par décret), ou la recrue d’une entreprise innovante répondant au 2° pour des fonctions liées à la recherche ou au développement de l’entreprise. Une mission interne à l’entreprise ou au groupe exige trois mois minimum d’ancienneté à l’étranger et un contrat avec l’entreprise française. Pour les deux premiers cas, le chômage involontaire au renouvellement entraîne une prolongation correspondant aux droits acquis à l’assurance chômage."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "local": {
+      "resume": "La carte bleue européenne exige un emploi hautement qualifié de six mois minimum, le seuil réglementaire (au moins 1,5 fois le salaire annuel brut moyen) et un diplôme supérieur (trois ans minimum), cinq ans d’expérience comparable ou trois ans pertinents sur sept selon décret. Durée du contrat (maximum quatre ans), majorée d’au moins trois mois si contrat inférieur à deux ans (plafond deux ans). Au renouvellement, le chômage involontaire ouvre une durée équivalente aux droits acquis. Mobilité sans L412-1 sur demande sous un mois après un an sous carte identique ailleurs dans l’UE, six mois dès la deuxième mobilité. Vérifier les motifs de refus obligatoire ou facultatif et de retrait liés à l’employeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562055",
+    "numero": "L421-12",
+    "local": {
+      "resume": "La carte « résident de longue durée-UE » de dix ans peut être délivrée après deux ans sous carte « talent-carte bleue européenne » précédés d’au moins trois ans de séjour régulier ininterrompu en France ou dans un autre État membre avec une carte bleue européenne, un titre national pour emploi hautement qualifié, une carte chercheur ou un titre de réfugié ou bénéficiaire de protection subsidiaire. Les absences hors UE ne suspendent pas le calcul des cinq ans si elles ne dépassent ni douze mois consécutifs ni dix-huit mois cumulés. L’intégration prévue à L413-7 et des ressources stables, régulières et suffisantes selon L426-17 sont exigées."
+    }
+  },
+  {
+    "id": "LEGIARTI000049043280",
+    "numero": "L421-13-1",
+    "local": {
+      "resume": "La carte « talent-profession médicale et de la pharmacie » est délivrée pour quatre ans au maximum à l’étranger employé dans une profession de L4111-1 ou L4221-12-1 du code de la santé publique. Il doit disposer d’une décision d’affectation, d’une attestation d’exercice temporaire ou d’une autorisation d’exercice visée à L4111-2 ou L4221-12 du même code, respecter le seuil réglementaire de rémunération et signer la charte des valeurs de la République et du principe de laïcité. La carte autorise l’activité ayant motivé sa délivrance."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052698",
+    "numero": "L421-14",
+    "local": {
+      "resume": "Le titulaire d’un diplôme équivalent au master qui mène des recherches ou enseigne au niveau universitaire sous convention d’accueil avec un organisme agréé de recherche ou d’enseignement supérieur reçoit une carte « talent-chercheur » de quatre ans au maximum. La mention devient « talent-chercheur-programme de mobilité » si la convention indique cette participation. La carte autorise une activité salariée dans le cadre de la convention. En cas de chômage involontaire au renouvellement, elle est renouvelée pour la durée des droits acquis à l’assurance chômage."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776755",
+    "numero": "L421-15",
+    "local": {
+      "resume": "Après notification de sa mobilité aux autorités compétentes, le chercheur admis dans un autre État membre selon la directive 2016/801 peut poursuivre une partie de ses travaux en France sous la convention d’accueil initiale, avec des ressources suffisantes et sans condition de L412-1. La mobilité longue est limitée à douze mois, la courte à 180 jours sur toute période de 360 jours."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052499",
+    "numero": "L421-16",
+    "local": {
+      "resume": "La carte « talent-porteur de projet » est délivrée pour quatre ans au maximum à l’étranger qui crée une entreprise en France avec un projet économique réel et sérieux et un diplôme équivalent au master ou au moins cinq ans d’expérience comparable. Deux autres voies sont possibles indépendamment de cette première situation, un projet économique innovant reconnu par un organisme public ou un investissement économique direct en France. La carte autorise une activité commerciale liée au projet retenu."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052693",
+    "numero": "L421-19",
+    "local": {
+      "resume": "Le représentant légal d’un établissement ou d’une société en France reçoit une carte pluriannuelle « talent » de quatre ans au maximum s’il est salarié ou mandataire social dans un établissement ou une société du même groupe et justifie du seuil de rémunération fixé par décret en Conseil d’État. Elle autorise l’activité commerciale ayant motivé sa délivrance."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052688",
+    "numero": "L421-20",
+    "local": {
+      "resume": "L’artiste-interprète ou l’auteur d’une œuvre littéraire ou artistique visé respectivement à L212-1 ou L112-2 du code de la propriété intellectuelle reçoit une carte « talent » de quatre ans au maximum sous condition de rémunération réglementaire. Pour un salarié, les contrats d’engagement doivent atteindre la durée minimale réglementaire et être conclus avec une structure dont l’activité principale comprend la création ou l’exploitation d’une œuvre de l’esprit. La carte autorise l’activité professionnelle ayant motivé sa délivrance."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052683",
+    "numero": "L421-21",
+    "local": {
+      "resume": "L’étranger venant exercer en France une activité scientifique, littéraire, artistique, artisanale, intellectuelle, éducative ou sportive reçoit une carte « talent » de quatre ans au maximum si sa renommée nationale ou internationale est établie ou s’il peut contribuer significativement et durablement au développement économique, à l’aménagement du territoire ou au rayonnement de la France. La carte autorise toute activité professionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562049",
+    "numero": "L421-22",
+    "local": {
+      "resume": "Le conjoint âgé d’au moins 18 ans d’un titulaire visé à L421-9, L421-11 ou L421-13-1 à L421-21 obtient une carte « passeport talent (famille) » pour la validité restante du titre du conjoint. Les enfants du couple entrés mineurs la reçoivent pour la durée restante du titre parental dans l’année suivant leurs 18 ans ou selon L421-35. Après cinq ans au moins en France, le renouvellement est de droit pour quatre ans. Il est aussi de droit après cinq ans de résidence légale continue dans différents États membres comme famille d’un titulaire de carte bleue européenne, dont les deux derniers en France. L432-5 ne s’applique pas."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052678",
+    "numero": "L421-23",
+    "local": {
+      "resume": "Si la famille était déjà constituée et admise au séjour dans un État membre de l’Union, le conjoint et les enfants du titulaire de la carte « talent-carte bleue européenne » de L421-11 obtiennent la carte « talent (famille) » de L421-22 sur demande dans le mois suivant leur entrée en France. La condition de L412-1 ne leur est pas opposable."
+    }
+  }
+]

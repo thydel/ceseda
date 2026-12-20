@@ -6,6 +6,7 @@
 - [Résultats du lot](#résultats-du-lot)
 - [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
+- [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -124,3 +125,35 @@ alors que le chemin de L251-7 indique le titre V. Plusieurs adaptations
 suppriment un renvoi à L332-4 absent de L223-1 dans le corpus du pilote.
 L286-1 répète le titre VI pour L270-1. Aucune correction supposée ni
 validation juridique indépendante.
+
+## Resume-003 du 20 décembre 2026 — Codex
+
+Corpus et consigne du pilote vérifiés par le script partagé.
+Jalon de 53 sur 100, reprise à L412-7, `LEGIARTI000049055588`.
+La date commune du 1er mai 2021 est consignée ici. Les résumés précisent
+les dates particulières et distinguent les versions territoriales.
+
+[Résultat](../codex/2026-12-20-resume-003/resume.json) de L343-5 à L421-23,
+100 sur 100, soit 300 sur 2 498 avec les deux premiers lots. Arrêt avant
+L421-24, `LEGIARTI000042776727`. Sources vérifiées au démarrage, corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea` et YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+
+Lecture individuelle du chemin, du texte et des notes avec l’outil partagé.
+Neuf checkpoints atomiques formatés avec jq. Après précision de L421-11,
+nouvelle validation du schéma, du texte brut et des identifiants uniques,
+comparaison des couples ordonnés avec le corpus et de l’assemblage avec
+les checkpoints par cmp. Aucun résumé nul ou vide, maximum de 113 mots.
+
+Les 37 articles de L411-1 à L414-15 communs aux 158 résumés historiques
+ont été reformulés puis comparés. L411-4 précise le minimum de trois mois
+ajoutés sous plafond pour les contrats courts. L413-3 distingue le conseil
+de l’accompagnement soumis à assiduité. L414-5 conserve la possibilité de
+réadmission, L414-6 le renouvellement prévu pour la même durée.
+
+Les tableaux de Saint-Barthélemy et de Saint-Martin indiquent L352-4
+applicable de plein droit sous réserve des adaptations qui l’abrogent
+localement. Le tableau de Wallis et Futuna omet L352-9 alors que L364-2
+en adapte la rédaction. Le 3° de L414-4 cite L223-1, renvoi à vérifier.
+Les listes de pièces, adaptations locales et motifs de refus ou de retrait
+de L421-11 nécessitent le texte intégral. Pas de validation juridique externe.

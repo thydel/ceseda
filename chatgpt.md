@@ -10,6 +10,7 @@
 - [Calibration des tâches Codex](#calibration-des-tâches-codex)
 - [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
+- [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -533,3 +534,11 @@ du premier relevé au contrôle de l’assemblage. Outil du pilote généralisé
 dans [le dossier commun](codex/2026-12-20-resume/). Le [bilan](md/resume.md)
 détaille les contrôles et les limites. Aucun recoupement historique.
 Arrêt à 200 sur 2 498 avant L343-5. Quota final et crédits non observés.
+
+## Resume-003 du 20 décembre 2026 — Codex
+
+[Résultat](codex/2026-12-20-resume-003/resume.json) de L343-5 à L421-23.
+Neuf checkpoints, 100 résumés validés, 122 979 caractères en entrée.
+Du premier relevé au contrôle final, 4 min 06 s. Quota final et crédits
+non observés. Le [bilan](md/resume.md) précise les limites territoriales
+et la comparaison avec 37 résumés historiques. Arrêt à 300 sur 2 498.

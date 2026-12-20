@@ -1,0 +1,100 @@
+[
+  {
+    "id": "LEGIARTI000042776831",
+    "numero": "L414-5",
+    "local": {
+      "resume": "Le titulaire du document de circulation pour étranger mineur prévu à L414-4 peut être réadmis en France sans visa en présentant ce document avec un document de voyage valide."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776829",
+    "numero": "L414-6",
+    "local": {
+      "resume": "Dans les cas des 2° à 8° de L414-4, le document de circulation pour étranger mineur est valable cinq ans et renouvelé pour cinq ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776827",
+    "numero": "L414-7",
+    "local": {
+      "resume": "Dans le cas du 1° de L414-4, le document de circulation du mineur est valable cinq ans lorsqu’au moins un parent détient une carte absente de la liste de L414-8. Le texte prévoit aussi une durée réduite, jamais inférieure à un an, alignée sur l’échéance de la carte figurant sur cette liste si un parent en détient une, ou sur l’échéance la plus tardive si les deux en détiennent une."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052716",
+    "numero": "L414-8",
+    "local": {
+      "resume": "Pour appliquer L414-7, la liste distingue seize catégories de cartes parentales, notamment travail temporaire, stages et détachements ICT et leurs familles, études, recherche d’emploi ou création d’entreprise, visiteur et stagiaire. Vérifier les fondements précis dans la liste, notamment L425-1 ou L425-9 pour « vie privée et familiale » et L422-13 pour « talent (famille) »."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776823",
+    "numero": "L414-9",
+    "local": {
+      "resume": "Le document de circulation du mineur peut être retiré si une condition de délivrance cesse d’être remplie. Avant la décision, son représentant légal doit pouvoir présenter ses observations selon L121-1 et L121-2 du code des relations entre le public et l’administration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776819",
+    "numero": "L414-10",
+    "local": {
+      "resume": "L’étranger résidant en métropole avec une carte temporaire, pluriannuelle ou de résident peut y exercer une activité professionnelle selon la législation en vigueur, sauf exceptions de L414-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "resume": "Le droit de travailler prévu à L414-10 ne découle pas des cartes « stagiaire ICT », « stagiaire mobile ICT », « visiteur », « stagiaire » ou « retraité ». La carte « vie privée et familiale » de L426-12 est également exclue pendant l’année suivant sa première délivrance."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776815",
+    "numero": "L414-12",
+    "local": {
+      "resume": "Les cartes « salarié », « travailleur temporaire » et « travailleur saisonnier » nécessitent une autorisation de travail préalable délivrée selon L5221-2 et suivants du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000049048961",
+    "numero": "L414-13",
+    "local": {
+      "resume": "Quand le titre exige l’autorisation préalable de travail de L5221-2 du code du travail, la situation de l’emploi peut être opposée au demandeur sauf exception prévue par le code, notamment pour un métier et une zone géographique connaissant des difficultés de recrutement. L’administration établit et actualise cette liste au moins une fois par an après consultation des organisations syndicales représentatives des employeurs et des salariés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776811",
+    "numero": "L414-14",
+    "local": {
+      "resume": "Un employeur obligé de quitter la France en raison du retrait de sa carte de résident selon L432-11 peut se voir refuser le droit de travailler en France pendant les trois années suivant la décision d’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776809",
+    "numero": "L414-15",
+    "local": {
+      "resume": "Un décret en Conseil d’État peut soumettre à autorisation certaines activités professionnelles non salariées exercées par des étrangers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776805",
+    "numero": "L420-1",
+    "local": {
+      "resume": "Selon L237-1, les articles L424-1 à L424-4, L424-6, L424-7, L424-9 à L424-13, L424-15 et L424-16 s’appliquent aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776797",
+    "numero": "L421-1",
+    "local": {
+      "resume": "L’étranger salarié en contrat à durée indéterminée reçoit une carte temporaire « salarié » d’un an au maximum, sous condition d’autorisation préalable de travail selon L5221-2 et suivants du code du travail. En cas de perte involontaire d’emploi, la carte est prolongée d’un an par dérogation à L433-1. Au renouvellement suivant, si la personne est toujours sans emploi, son droit au séjour est examiné pour une durée équivalente à celle de ses droits acquis à l’allocation d’assurance de L5422-1 du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052363",
+    "numero": "L421-2",
+    "local": {
+      "resume": "Par dérogation à L433-6, le titulaire d’une carte pour un autre motif qui demande une carte pluriannuelle « salarié » reçoit d’abord une carte temporaire « salarié » d’un an s’il remplit les conditions. À son expiration, il obtient sur demande la carte pluriannuelle s’il remplit toujours ces conditions. Pour une première carte pluriannuelle, il doit aussi justifier des conditions des 1° et 2° de L433-4. Cette rédaction entre en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  }
+]

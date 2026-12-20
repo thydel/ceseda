@@ -7,7 +7,7 @@ Ne lancer que la tâche explicitement demandée.
 - [x] Résumé, articles 1 à 100 — [resume-001](tasks/resume-001.md)
 
 - [x] Résumé, articles 101 à 200 — [resume-002](tasks/resume-002.md)
-- [ ] Résumé, articles 201 à 300 — [resume-003](tasks/resume-003.md)
+- [x] Résumé, articles 201 à 300 — [resume-003](tasks/resume-003.md)
 - [ ] Résumé, articles 301 à 400 — [resume-004](tasks/resume-004.md)
 - [ ] Résumé, articles 401 à 500 — [resume-005](tasks/resume-005.md)
 - [ ] Résumé, articles 501 à 1000 — [resume-006](tasks/resume-006.md)
