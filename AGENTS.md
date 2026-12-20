@@ -7,11 +7,22 @@ dans [src/ceseda-prompt.yaml](src/ceseda-prompt.yaml) et son bilan dans md/
 s'il existe. Le YAML fait autorité pour la projection, les consignes, les
 valeurs et les sorties. Ne pas charger les autres entrées inutilement.
 
-Une tâche autorisée porte sur un seul enrichissement complet des 2 498
-articles de out/ceseda-text.json. Ne pas lancer le suivant sans demande.
+Le registre [tasks.md](tasks.md) définit les tâches autorisées et leurs
+fiches dans tasks/. Exécuter uniquement l'id demandé, dans les bornes de
+sa fiche. Un enrichissement complet peut nécessiter plusieurs tâches.
+Commencer par resume, en paquets de 100 articles (98 pour le dernier).
 Type, territorialité et priorité sont déjà produits ; les préserver.
-Restent importance, fréquence, danger et résumé, dans cet ordre proposé.
 Ne pas régénérer le corpus ni télécharger les archives LEGI.
+
+## Espace de travail
+
+Pour chaque tâche, créer codex/YYYY-MM-DD-<task_id>/ à la date de son
+premier lancement. Y conserver scripts, notes, projections utiles,
+checkpoints et résultat du lot ; réutiliser ce dossier lors des reprises.
+Indiquer son chemin dans la fiche. Ces artefacts sont destinés à Git,
+sous réserve de la politique Git de la racine. tmp/ reste jetable.
+Réserver out/ aux résultats finaux complets et conserver les anciens
+artefacts historiques à leur emplacement pour ne pas casser les liens.
 
 ## Lots et reprise
 
@@ -25,7 +36,7 @@ Ne pas régénérer le corpus ni télécharger les archives LEGI.
   statistiques. Ne pas filtrer selon la priorité ou la territorialité.
 - Utiliser des contrôles programmatiques réutilisables, sans réécrire les
   mêmes scripts ni relire l'ensemble des résultats à chaque petit lot.
-- Sauvegarder chaque lot validé dans out/<id>-reprise.json, avec écriture
+- Sauvegarder chaque lot validé dans le dossier de travail de la tâche, avec écriture
   atomique, formatage jq et contrôle des nouveaux couples id/numero,
   de leur unicité, structure et valeurs. Reprendre par id, sans retraiter
   les articles déjà validés. Préserver les anciens fichiers *-partiel.json.
@@ -41,10 +52,21 @@ Ne pas régénérer le corpus ni télécharger les archives LEGI.
   Ne pas engager de dépenses API externes sans autorisation. Ne pas
   supposer connaître le solde de crédits ou le quota restant.
 
+## Budget et arrêt par tâche
+
+Lire l'estimation de quota de la fiche avant exécution. Ne pas acheter
+de crédits ni autoriser de dépenses supplémentaires. Thierry relève
+le quota avant/après ; ne pas inventer ces mesures. Consigner durée,
+effectif, volume traité et éventuel blocage. Arrêter à la borne de la
+tâche, même si le quota permet de poursuivre. Mettre à jour la fiche et
+cocher la tâche dans tasks.md seulement après validation de son périmètre.
+
 ## Validation finale et arrêt
 
-Produire le fichier indiqué par file dans le YAML, dans l'ordre source,
-avec exactement une entrée par article. Contrôler globalement les couples
+Pour chaque tâche, produire son JSON de lot dans le dossier codex, dans
+l'ordre source, avec une entrée par article du périmètre. Ne produire le
+fichier final indiqué par file dans le YAML qu'après couverture complète,
+assemblage et contrôle de tous les lots. Contrôler globalement les couples
 id/numero, l'unicité, la couverture, la structure, les valeurs autorisées,
 les justifications spécifiques non vides et les résumés selon la consigne.
 Distinguer absence de résultat, null autorisé et zéro. Vérifier la cohérence
@@ -52,9 +74,9 @@ sémantique entre lots et signaler les limites, notamment pour les annexes.
 Comparer les 158 résultats historiques du critère, s'ils existent, et
 documenter les révisions sans écraser les fichiers historiques.
 
-Finaliser le bilan indiqué par result dans le YAML : méthode, provenance,
+À la fin de l'enrichissement complet, finaliser le bilan indiqué par result dans le YAML : méthode, provenance,
 effectifs, distribution, contrôles, exemples, révisions et limites.
-Actualiser chatgpt.md. Signaler le temps et la consommation si observables,
+Pour chaque tâche, actualiser sa fiche et chatgpt.md. Signaler le temps et la consommation si observables,
 sans les inventer. Présenter le bilan et s'arrêter, même si d'autres
 enrichissements restent à produire.
 
