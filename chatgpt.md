@@ -304,3 +304,44 @@ Reprendre à L151-1 par identifiant. Les fichiers historiques restent intacts.
 Ajout de 17 articles, soit 66 sur 2 498 après contrôle des couples, de
 l’ordre, des valeurs et des justifications. L157-1 mentionne L121-18,
 absent du corpus, sans extrapolation de son contenu. Reprendre à L200-1.
+
+### Livres II et III législatifs — Codex
+
+Points contrôlés à 78, 98, 115, 130, 150, 166, 187, 205, 219, 232, 235 et
+241 articles sur 2 498. Vérification des deux blobs, relecture intégrale
+du fichier après chaque ajout, ordre et couples identiques au préfixe du
+corpus, schéma strict et justification présente. Les textes voisins L365-2,
+L366-1 et L366-2 ont été lus par comparaison avec les versions précédentes.
+
+Les tableaux L362-1 et L363-1 indiquent une application de plein droit de
+L352-4 sous réserve des adaptations. L362-2 et L363-2 en indiquent
+l’abrogation locale. Vérifier la voie de recours sans en déduire une absence
+de recours. L263-1 renvoie au chapitre I du titre IV alors que les mesures
+citées figurent au titre V. Aucun renvoi corrigé dans la source.
+
+### Livre IV législatif — Codex
+
+Points contrôlés à 260, 276, 290, 306, 318, 335, 350, 372, 387, 402, 420,
+439, 460, 473, 482, 489 et 499 sur 2 498. Même contrôle cumulatif et lecture
+comparée des tableaux et adaptations voisins. L433-3 tient compte de la note
+écartant le deuxième alinéa. L435-4 tient compte du terme du 31 décembre 2026.
+Le tableau L443-1 répète L436-9. L441-6 et L441-7 citent L414-1-1 absent
+du corpus. Les renvois restent inchangés. Suite à L510-1.
+
+### Priorité, fin du livre V — Codex
+
+Points contrôlés à 520, 539, 554, 573, 592, 609, 623, 642, 661, 680, 700,
+711 et 725 sur 2 498. Au dernier point, 463 notes 2, 207 notes 1 et 55 notes 0.
+Les adaptations territoriales ont été comparées mot à mot, y compris les notas.
+L542-1 renvoie à un délai absent du texte fourni de L532-1, dont la nouvelle
+rédaction vise les demandes introduites à compter du 12 juin 2026. Aucun délai
+déduit de ce seul renvoi. L591-4 et L591-5 citent L542-7 absent du corpus.
+Reprise au livre VI par L610-1. Identifiants et versions dans md/priorite.md.
+
+### Priorité, début du livre VI — Codex
+
+Points validés à 731, 739, 744 et 750 sur 2 498. Les 25 premières dispositions
+du livre VI ont reçu 2 pour leur effet sur le diagnostic initial des mesures,
+les garanties immédiates ou les possibilités de contestation et d’abrogation.
+Au total 488 notes 2, 207 notes 1 et 55 notes 0. Dernier article L613-8,
+reprise à L613-9 (`LEGIARTI000049044515`), 1 748 articles restants.
