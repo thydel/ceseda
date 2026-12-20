@@ -1,6 +1,33 @@
-territorialite
-ok, ajoute la liste des champs utilisé par le prompt dans le yml
-ajoute aussi un nom de fichier de sortie (out/territorialite.json
+<!-- markdown-toc-generate-toc -->
+<!-- https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1036359 -->
+<!--
+mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
+< dialog.md pandoc -f gfm -t gfm --toc --toc-depth=6 --template tmp/toc.md --columns=196 | grep -v Table.of.Contents
+
+date -Iminutes
+-->
+
+-   [Update `src/ceseda-prompt.yaml`](#update-srcceseda-promptyaml)
+    -   [One](#one)
+        -   [ME](#me)
+        -   [You](#you)
+    -   [Two](#two)
+        -   [ME](#me-1)
+        -   [You](#you-1)
+-   [tasks and prompts](#tasks-and-prompts)
+    -   [2026-12-20T16:36+01:00](#2026-12-20t16360100)
+        -   [ME](#me-2)
+        -   [You](#you-2)
+    -   [2026-12-20T16:58+01:00](#2026-12-20t16580100)
+        -   [ME](#me-3)
+        -   [You](#you-3)
+-   [tasks and codex artifacts](#tasks-and-codex-artifacts)
+    -   [2026-12-20T17:01+01:00](#2026-12-20t17010100)
+        -   [ME](#me-4)
+        -   [You](#you-4)
+    -   [2026-12-20T18:10+01:00](#2026-12-20t18100100)
+        -   [ME](#me-5)
+        -   [You](#you-5)
 
 # Update `src/ceseda-prompt.yaml`
 
@@ -86,11 +113,17 @@ pourront être ajoutés ultérieurement si nécessaire.
 Je n'effectue pour l'instant que cet ajout à `dialog.md`. J'attends ton
 accord avant la réorganisation.
 
+# tasks and prompts
+
 ## 2026-12-20T16:36+01:00
 
 ### ME
 
-look at last two commits, see how to devise a policy to better manage batches of tasks for codex (la cible devient un enrichissement à la fois, mais complet). note that the last round hit the 5 hour limit and consume ~200 Credits. Revise agent.md accordingly. when requested add prompt (do for this one) in new chatgpt.md section
+look at last two commits, see how to devise a policy to better manage
+batches of tasks for codex (la cible devient un enrichissement à la
+fois, mais complet). note that the last round hit the 5 hour limit and
+consume ~200 Credits. Revise agent.md accordingly. when requested add
+prompt (do for this one) in new chatgpt.md section
 
 ### You
 
@@ -108,7 +141,11 @@ Le prompt utilisateur ci-dessus n'avait pas été reproduit dans le journal.
 ### ME
 
 pas très clair. tu n'as pas inclus mon précédent prompt comme demandé.
-je vais être plus précis : un prompt via le web (vs via le fichier dialog.md) doit générer une nouvelle section dans dialog (nom de section format "date -Iminutes" si demandé ("=dialog" en fin prompt).
+
+je vais être plus précis : un prompt via le web (vs via le fichier
+dialog.md) doit générer une nouvelle section dans dialog (nom de
+section format "date -Iminutes" si demandé ("=dialog" en fin prompt).
+
 update dialog.md for last two prompt =dialog
 
 ### You
@@ -118,6 +155,8 @@ reformulation. Le suffixe =dialog déclenche désormais une nouvelle section
 horodatée au format date -Iminutes dans dialog.md, avec le prompt utilisateur
 sous ME et la réponse sous You. Sans ce suffixe, aucun ajout systématique.
 Le prompt Codex et le prompt utilisateur sont deux objets distincts.
+
+# tasks and codex artifacts
 
 ## 2026-12-20T17:01+01:00
 
@@ -176,7 +215,10 @@ restent à renseigner par Thierry. Les anciennes sorties restent intactes.
 
 ### ME
 
-complète les directives pour préciser que pour les traitements par lots codex peut/doit produire si besoin un .e.g `2026-12-20-resume` en plus des `2026-12-20-resume-[0-9]{3}` destiné à recevoir le code et les données/infos/rapports commun =dialog
+complète les directives pour préciser que pour les traitements par
+lots codex peut/doit produire si besoin un .e.g `2026-12-20-resume` en
+plus des `2026-12-20-resume-[0-9]{3}` destiné à recevoir le code et
+les données/infos/rapports commun =dialog
 
 ### You
 
@@ -186,3 +228,21 @@ sont exécutées à une autre date. Il reçoit le code, les données, les
 informations et les rapports communs ; les checkpoints et résultats
 individuels restent dans les dossiers des tâches. Aucun déplacement des
 artefacts existants ni création anticipée du dossier commun.
+
+# Loop on tasks
+
+## 2026-12-20T18:24+01:00
+
+### ME
+
+1) TOC
+
+- I've added a TOC on this file (useful to catch inconsistencies in growing text flow)
+- See if mentionned bug top of file (still here) can be workedaround
+- always try to andd missing TOC and keep them uptodate (use tools if available in your working env)
+
+2) new tasks
+
+- generate new set of taks for upto 200, 300, 400, 500
+- add a task for 501-1000
+- keep adding codex prompt in each task files
