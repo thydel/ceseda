@@ -1,5 +1,16 @@
 # CESEDA — Journal de travail
 
+**Sommaire**
+
+- [Réorganisation](#réorganisation)
+- [Protocole d'enrichissement](#protocole-denrichissement)
+- [Priorité de traitement et justification des classements](#priorité-de-traitement-et-justification-des-classements)
+- [Reprise du 20 décembre 2026 — Codex](#reprise-du-20-décembre-2026--codex)
+- [Politique de traitement par enrichissement — 20 décembre 2026](#politique-de-traitement-par-enrichissement--20-décembre-2026)
+- [Calibration des tâches Codex](#calibration-des-tâches-codex)
+- [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
+- [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
+
 ## Réorganisation
 
 19 décembre 2026 — Notes de ChatGPT d’après les choix de Thierry.
@@ -513,3 +524,12 @@ Sept checkpoints, 100 synthèses sur 100, 79 011 caractères en entrée,
 non observés. Le [bilan](md/resume.md) précise les contrôles et renvois
 à vérifier. Aucun recoupement avec les 158 identifiants historiques.
 Arrêt avant L251-6, sans production du fichier global.
+
+## Resume-002 du 20 décembre 2026 — Codex
+
+[Résultat](codex/2026-12-20-resume-002/resume.json) validé de L251-6 à L343-4.
+Six checkpoints, 100 synthèses, 67 743 caractères en entrée et 3 min 20 s
+du premier relevé au contrôle de l’assemblage. Outil du pilote généralisé
+dans [le dossier commun](codex/2026-12-20-resume/). Le [bilan](md/resume.md)
+détaille les contrôles et les limites. Aucun recoupement historique.
+Arrêt à 200 sur 2 498 avant L343-5. Quota final et crédits non observés.

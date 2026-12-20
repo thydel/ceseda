@@ -1,0 +1,128 @@
+[
+  {
+    "id": "LEGIARTI000049043441",
+    "numero": "L312-1-1",
+    "local": {
+      "resume": "Un visa de court séjour peut être refusé au titulaire d’un passeport diplomatique ou de service si son État coopère insuffisamment à la réadmission de ses ressortissants en situation irrégulière ou ne respecte pas un accord bilatéral ou multilatéral de gestion des flux migratoires."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562134",
+    "numero": "L312-2",
+    "local": {
+      "resume": "Pour séjourner en France plus de trois mois, l’étranger doit demander aux autorités diplomatiques et consulaires françaises un visa de long séjour valable au maximum un an. Il peut notamment couvrir un séjour familial, de visiteur, d’étudiant, de stagiaire ou professionnel et, plus généralement, les séjours de plus de trois mois conférant les droits d’une carte temporaire ou d’une carte pluriannuelle visée à L421-9, L421-11 ou L421-13-1 à L421-24."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777209",
+    "numero": "L312-3",
+    "local": {
+      "resume": "Le conjoint d’un Français obtient de plein droit un visa de long séjour. Seuls la fraude, l’annulation du mariage ou une menace pour l’ordre public permettent de le refuser."
+    }
+  },
+  {
+    "id": "LEGIARTI000049043444",
+    "numero": "L312-3-1",
+    "local": {
+      "resume": "Sous réserve de L312-3, un visa de long séjour peut être refusé si l’État dont relève le demandeur coopère insuffisamment à la réadmission de ses ressortissants en situation irrégulière ou ne respecte pas un accord bilatéral ou multilatéral de gestion des flux migratoires."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777207",
+    "numero": "L312-4",
+    "local": {
+      "resume": "Les autorités diplomatiques et consulaires françaises délivrent un visa de retour à l’étranger dont le conjoint a volé les documents d’identité et le titre de séjour pendant un séjour à l’étranger. Le titre français doit relever de L423-1, L423-7, L423-13 à L423-15, L423-17, L423-18, L423-21 à L423-23, L425-9 ou L426-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777201",
+    "numero": "L312-5",
+    "local": {
+      "resume": "Par dérogation à L311-1, un document de voyage accompagné d’un titre de séjour ou du document de circulation pour mineur délivré selon L414-4 suffit pour être admis en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777199",
+    "numero": "L312-6",
+    "local": {
+      "resume": "Les documents des 2° et 3° de L311-1 ne sont pas exigés de l’étranger rejoignant son conjoint ou du mineur de moins de 18 ans rejoignant son père ou sa mère, si la personne rejointe est régulièrement autorisée à résider en France. Cette dispense vaut aussi pour les personnes pouvant rendre d’importants services à la France par leurs capacités ou talents ou souhaitant y exercer des activités désintéressées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777195",
+    "numero": "L312-7",
+    "local": {
+      "resume": "Les étrangers dispensés de visa doivent avoir une autorisation de voyage dans les conditions fixées par le règlement européen 2018/1240 créant le système ETIAS."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777189",
+    "numero": "L313-1",
+    "local": {
+      "resume": "Pour une visite familiale ou privée en France de trois mois au plus, l’étranger doit justifier de son hébergement par une attestation d’accueil signée par l’hébergeant ou son représentant légal. Validée par l’administration, elle justifie les conditions du séjour au sens de la convention de Schengen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777187",
+    "numero": "L313-2",
+    "local": {
+      "resume": "L’attestation signée par l’hébergeant et les pièces fixées par décret en Conseil d’État sont soumises au maire du lieu d’hébergement, ou au maire d’arrondissement à Paris, Lyon et Marseille, agissant pour l’État. L’hébergeant s’engage à payer les frais de séjour en France si l’étranger ne le fait pas, pendant la validité du visa ou durant trois mois après l’entrée dans l’espace Schengen. Le plafond correspond aux ressources exigées à l’entrée sans attestation d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777185",
+    "numero": "L313-3",
+    "local": {
+      "resume": "Le maire peut refuser de valider l’attestation d’accueil si des justificatifs manquent, si les mentions sont inexactes ou si le dossier ou la visite du domicile révèle que le logement ne permet pas un accueil normal. Il peut aussi refuser si des attestations antérieures de l’hébergeant révèlent un détournement de procédure, éventuellement après enquête de police ou de gendarmerie demandée par l’autorité de validation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777183",
+    "numero": "L313-4",
+    "local": {
+      "resume": "À la demande du maire, des agents spécialement habilités des services communaux sociaux ou du logement ou de l’OFII peuvent vérifier le logement sur place. Ils ne peuvent entrer qu’avec l’accord écrit de l’hébergeant. En cas de refus, les conditions normales de logement sont réputées non remplies."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777181",
+    "numero": "L313-5",
+    "local": {
+      "resume": "Pour prévenir les détournements de procédure, les demandes de validation des attestations d’accueil peuvent être conservées et traitées automatiquement dans des fichiers mis en place par les maires. Un décret en Conseil d’État pris après avis de la CNIL précise la durée de conservation, la mise à jour, les habilitations de consultation et, le cas échéant, l’exercice du droit d’accès."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777179",
+    "numero": "L313-6",
+    "local": {
+      "resume": "L’hébergeant paie pour chaque demande de validation d’une attestation d’accueil une taxe de 30 euros recouvrée comme un droit de timbre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777177",
+    "numero": "L313-7",
+    "local": {
+      "resume": "Pour les séjours visés par les règles sur l’attestation d’accueil, l’hébergeant peut souscrire au profit de l’étranger une assurance de même portée que celle exigée au 2° de L311-1 pour satisfaire à cette obligation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777175",
+    "numero": "L313-8",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les règles relatives aux attestations d’accueil. Il fixe notamment les conditions d’une dispense possible de justificatif d’hébergement pour un séjour humanitaire, un échange culturel, une urgence médicale, les obsèques ou la maladie grave d’un proche."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777171",
+    "numero": "L320-1",
+    "local": {
+      "resume": "Conformément à L223-1, les dispositions du titre sur l’interdiction administrative du territoire s’appliquent aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777167",
+    "numero": "L321-1",
+    "local": {
+      "resume": "Un étranger qui n’est pas en France et n’y réside pas habituellement peut faire l’objet d’une interdiction administrative du territoire si sa présence constituerait une menace grave pour l’ordre public, la sécurité intérieure ou les relations internationales de la France."
+    }
+  }
+]

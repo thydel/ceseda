@@ -3,10 +3,10 @@
 ## Budget
 
 - Estimation ChatGPT : 4 points de quota cinq heures (provisoire).
-- Mesure Thierry : à renseigner.
-- Quota restant 94% / après : à renseigner.
-- Heure de réinitialisation Resets in 4h 1m / après : à renseigner.
-- Modèle, durée et crédits débités : à renseigner.
+- Mesure Thierry : 5%
+- Quota restant 94% / 89%
+- Heure de réinitialisation Resets in 4h 1m / Resets in 3h 54m
+- Modèle, durée et crédits débités : GPT-6, 3 min 20 s
 
 Extrapolation du pilote : 5 points pour 79 011 caractères, proportionnelle
 au volume texte et nota. Une seule mesure ; recalibrer avant lancement
@@ -38,3 +38,16 @@ in the CESEDA project. Reuse shared tools. Stop after the 100 validated
 summaries or a documented actual blocker. Do not start another task
 or run git add, commit or push.
 ```
+
+## Exécution du 20 décembre 2026 — Codex
+
+[Dossier individuel](../codex/2026-12-20-resume-002/) et
+[outil commun](../codex/2026-12-20-resume/lot.py) adapté du pilote.
+[Résultat](../codex/2026-12-20-resume-002/resume.json) validé sur les
+100 articles prévus, six checkpoints, 67 743 caractères en entrée.
+[Contrôles et limites](../md/resume.md). Aucun blocage.
+
+GPT-6, de 18 h 41 min 20 s à 18 h 44 min 40 s, heure de Paris, soit
+3 min 20 s du premier relevé à la validation de l’assemblage.
+L’extrapolation du pilote donne environ 4,3 points pour ce volume.
+Quota final, réinitialisation et crédits débités non observés par Codex.

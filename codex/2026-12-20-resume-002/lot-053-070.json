@@ -1,0 +1,128 @@
+[
+  {
+    "id": "LEGIARTI000042777165",
+    "numero": "L321-2",
+    "local": {
+      "resume": "L’interdiction administrative du territoire est décidée par écrit après une procédure non contradictoire. La décision doit être motivée sauf si la sûreté de l’État s’y oppose. Si l’étranger entre en France sans avoir reçu notification d’une interdiction déjà prononcée, elle lui est notifiée en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "local": {
+      "resume": "L’étranger sous interdiction administrative du territoire qui s’apprête à entrer en France peut se voir refuser l’entrée selon les conditions du titre III."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777159",
+    "numero": "L322-2",
+    "local": {
+      "resume": "L’étranger présent en France malgré une interdiction administrative du territoire peut être reconduit d’office à la frontière selon le livre VII. Cette disposition ne s’applique pas aux mineurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777155",
+    "numero": "L323-1",
+    "local": {
+      "resume": "L’administration peut abroger à tout moment l’interdiction administrative du territoire. L’étranger peut en demander la levée un an après son édiction. Un silence de plus de quatre mois sur cette demande vaut rejet."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777153",
+    "numero": "L323-2",
+    "local": {
+      "resume": "Les motifs de l’interdiction administrative du territoire sont réexaminés tous les cinq ans à compter de la décision, sans préjudice de L323-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777149",
+    "numero": "L330-1",
+    "local": {
+      "resume": "Conformément à L223-1, les articles L331-1 à L331-3, L332-1, L332-2, L333-1 et L333-2 sur les contrôles aux frontières et les refus d’entrée s’appliquent aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777145",
+    "numero": "L331-1",
+    "local": {
+      "resume": "Selon le code frontières Schengen, les frontières intérieures comprennent les frontières terrestres communes des États membres, y compris fluviales et lacustres, les aéroports pour les vols intérieurs et les ports pour les liaisons intérieures régulières par transbordeur. Les frontières extérieures comprennent les autres frontières terrestres, y compris fluviales et lacustres, les frontières maritimes et les aéroports et ports qui ne constituent pas des frontières intérieures."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777143",
+    "numero": "L331-2",
+    "local": {
+      "resume": "Les contrôles aux frontières extérieures suivent les conditions du chapitre II du titre II du règlement européen 2016/399."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777141",
+    "numero": "L331-3",
+    "local": {
+      "resume": "Des contrôles aux frontières intérieures peuvent être rétablis temporairement dans les cas prévus au chapitre II du titre III du règlement européen 2016/399. Leur déroulement doit respecter ce règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777137",
+    "numero": "L332-1",
+    "local": {
+      "resume": "L’étranger qui ne remplit pas les conditions d’admission du titre I peut se voir refuser l’entrée, sous réserve des règles particulières relatives à l’asile, à la protection internationale ou à la délivrance de visas de long séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777135",
+    "numero": "L332-2",
+    "local": {
+      "resume": "Un agent d’une catégorie définie par règlement décide du refus d’entrée par écrit et le motive. La notification indique le droit de prévenir ou de faire prévenir l’hôte déclaré, le consulat ou le conseil choisi et celui de refuser un rapatriement avant un jour franc selon L333-2. La décision et les droits sont communiqués dans une langue comprise par l’étranger. Une attention particulière est due aux personnes vulnérables, notamment aux mineurs accompagnés ou non."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "local": {
+      "resume": "La procédure de L332-2 s’applique aux refus d’entrée fondés sur l’article 6 du règlement européen 2016/399. En cas de rétablissement temporaire des contrôles aux frontières intérieures, le Conseil d’État a limité le 2 février 2024 les refus d’entrée aux cas visant la réadmission par l’État membre de provenance en vertu d’un accord ou arrangement entre cet État et la France existant le 13 janvier 2009."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777129",
+    "numero": "L333-1",
+    "local": {
+      "resume": "L’administration peut exécuter d’office la décision refusant à un étranger l’entrée en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777127",
+    "numero": "L333-2",
+    "local": {
+      "resume": "Après un refus d’entrée, l’étranger peut refuser son rapatriement avant l’expiration d’un jour franc. Pour un mineur sans représentant légal à ses côtés, ce délai s’impose même sans demande. Ces règles ne s’appliquent pas aux refus notifiés à la frontière terrestre française."
+    }
+  },
+  {
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "local": {
+      "resume": "En cas de refus d’entrée, à la demande des autorités frontalières, le transporteur aérien ou maritime doit ramener sans délai l’étranger au point de départ sur son réseau ou, si impossible, dans l’État ayant délivré le document de voyage utilisé ou ailleurs où il peut être admis. En cas de résistance empêchant le transport, seules ces autorités peuvent le contraindre. Les mêmes règles valent pour les lignes routières internationales régulières, occasionnelles ou par navette, hors trafic frontalier. Sur demande, le transporteur ferroviaire doit fournir aux autorités des places pour le retour au-delà de la frontière française."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777123",
+    "numero": "L333-4",
+    "local": {
+      "resume": "En transit aérien ou maritime, le réacheminement prévu par L333-3 est obligatoire si le transporteur assurant la suite du voyage refuse l’embarquement ou si les autorités du pays de destination refusent l’entrée et renvoient l’étranger en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777121",
+    "numero": "L333-5",
+    "local": {
+      "resume": "Le transporteur ayant amené l’étranger en France paie son réacheminement après un refus d’entrée ou un placement en zone d’attente au titre du deuxième alinéa de L341-1. Sont visés les transports aériens, maritimes, ferroviaires et les liaisons routières internationales régulières, occasionnelles ou par navette, hors trafic frontalier. Le transporteur paie aussi la prise en charge en zone d’attente depuis la décision de placement jusqu’à la fin du placement ou du maintien."
+    }
+  },
+  {
+    "id": "LEGIARTI000042777117",
+    "numero": "L340-1",
+    "local": {
+      "resume": "Conformément à L223-1, les règles du titre IV sur la zone d’attente s’appliquent aux étrangers relevant du livre II."
+    }
+  }
+]

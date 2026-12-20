@@ -1,5 +1,12 @@
 # Enrichissement — résumé (partiel)
 
+**Sommaire**
+
+- [Méthode et périmètre](#méthode-et-périmètre)
+- [Résultats du lot](#résultats-du-lot)
+- [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
+- [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
+
 19 décembre 2026 — ChatGPT.
 
 **État : partiel, 158 articles sur 2498 (6,3 %).** Il ne s'agit pas d'un résultat complet.
@@ -89,3 +96,31 @@ L157-1 cite une plage allant à L121-18, absent de la séquence fournie.
 L235-1 renvoie au titre IV pour l’éloignement alors que le chemin de
 L251-1 indique le titre V. Ces renvois sont conservés sans correction.
 Les contrôles ne constituent pas une validation juridique indépendante.
+
+## Resume-002 du 20 décembre 2026 — Codex
+
+Même corpus et même consigne que pour le pilote, vérifiés par empreintes Git.
+Au jalon de 52 sur 100, reprise à L321-2, `LEGIARTI000042777165`.
+La date commune du 1er mai 2021 reste documentée ici. Les dates particulières
+et les réserves sont précisées dans les synthèses concernées.
+
+[Lot validé](../codex/2026-12-20-resume-002/resume.json) de L251-6 à L343-4.
+Les six checkpoints couvrent les 100 articles demandés, soit 200 sur 2 498
+avec le pilote. Premier article hors périmètre, L343-5, `LEGIARTI000042777031`.
+Aucun identifiant commun avec les 158 résumés historiques.
+
+L’[outil partagé](../codex/2026-12-20-resume/lot.py) reprend le script du
+pilote avec bornes paramétrables et notes identiques numérotées. Chaque
+synthèse vient de la lecture du chemin, du texte et de la note correspondante.
+Contrôle du schéma, des identifiants uniques, des couples ordonnés et du
+texte brut avant sauvegarde atomique avec jq. La comparaison par cmp avec
+les six lots assemblés et le contrôle indépendant des couples par jq
+confirment la couverture. Aucun résumé nul ou vide, maximum de 106 mots.
+
+La relecture distingue les adaptations territoriales, les réserves de
+L312-1 A et la portée de l’annulation partielle de L332-3. Les tableaux
+et listes longues nécessitent le texte intégral. L263-1 cite le titre IV
+alors que le chemin de L251-7 indique le titre V. Plusieurs adaptations
+suppriment un renvoi à L332-4 absent de L223-1 dans le corpus du pilote.
+L286-1 répète le titre VI pour L270-1. Aucune correction supposée ni
+validation juridique indépendante.
