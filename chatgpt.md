@@ -196,3 +196,82 @@ de projection ne sont pas des JSON Schema formels.
 
 - [Résumé — lot partiel](md/resume.md) : 158/2498 articles, sortie
   intermédiaire `out/resume-partiel.json` ; reste à traiter.
+
+## Priorité de traitement et justification des classements
+
+20 décembre 2026 — Synthèse de la discussion entre Thierry et ChatGPT.
+**Plan proposé, en attente de validation par Thierry.**
+
+### Comment les 158 articles ont été choisis
+
+Pour tester les consignes, ChatGPT a choisi des chapitres jugés a priori utiles
+aux intervenants de la Cimade. Le choix portait sur les démarches de séjour
+(L411 à L414), la vie privée et familiale et les protections (L423 et L425),
+l'admission exceptionnelle au séjour (L435), le maintien pendant la demande
+d'asile (L541 et L542) et l'éloignement (L611 à L614). Il incluait aussi des
+dispositions réglementaires associées (R/D431, R435, R613 et R614).
+Le [bilan du résumé](md/resume.md) détaille ce périmètre.
+
+Ce choix thématique a implicitement donné la priorité à certains chapitres.
+Les 158 articles ont ensuite été lus individuellement pour les quatre
+enrichissements sémantiques. Le lot ne représente donc pas la distribution
+du code. On ne peut en déduire ni que chacun de ces articles est prioritaire,
+ni que les 2 340 autres le sont moins.
+
+### Deux axes pour décrire un enrichissement
+
+La **méthode** indique si une règle suffit à produire le résultat ou si une
+interprétation est nécessaire. La **portée** indique si le résultat décrit
+l'article pris isolément ou le situe sur une échelle commune aux articles.
+
+| Enrichissement | Méthode | Portée |
+| --- | --- | --- |
+| Type | Déterministe | Intrinsèque |
+| Résumé | Interprétative | Intrinsèque |
+| Priorité de traitement | Interprétative | Comparative |
+| Importance pédagogique | Interprétative | Comparative |
+| Fréquence présumée | Interprétative | Comparative |
+| Danger | Interprétative | Comparative |
+
+Le résumé demande de choisir ce qu'on retient du texte sans avoir à situer
+l'article par rapport aux autres. Pour les classements, une même valeur doit
+avoir le même sens d'un lot à l'autre. Il faudra en vérifier la cohérence.
+
+### Dans quel ordre traiter les articles ?
+
+La priorité initiale sert à constituer les lots de travail. Elle répond à
+une question pratique. De quels textes les intervenants de la Cimade ont-ils
+besoin en premier pour comprendre une situation et orienter une démarche ?
+
+- **2 — prioritaire**. Traiter dès le premier lot les textes qui permettent
+  de repérer une démarche, un droit ou une décision à examiner en premier.
+- **1 — secondaire**. Traiter ensuite les textes qui précisent les conditions
+  ou les modalités d'une démarche déjà identifiée.
+- **0 — différé**. Réserver pour un lot ultérieur les précisions spécialisées
+  dont l'examen peut attendre. Un zéro ne signifie pas que le texte est inutile.
+
+Cette première appréciation doit pouvoir se faire avant les autres classements.
+Elle pourra être révisée après enrichissement. La sélection des articles pour
+le diaporama reste une décision distincte.
+
+### Plan d'action à valider
+
+1. Réordonner [les consignes](src/ceseda-prompt.yaml) selon le tableau,
+   renseigner la méthode et la portée de chaque entrée et définir les trois
+   niveaux de priorité avec des exemples pour les cas limites.
+2. Pour chaque critère comparatif, remplacer la note seule par deux champs,
+   `valeur` et `justification`. Conserver les échelles de 0 à 5 pour
+   l'importance, la fréquence et le danger. Exiger une phrase courte, même
+   pour zéro, reliant un élément précis de l'article au niveau retenu.
+   Adapter les contrôles et préserver les sorties initiales pour comparaison.
+3. Évaluer la priorité des 2 498 articles sans utiliser l'appartenance au lot
+   initial comme critère. Comparer ensuite le premier lot proposé aux 158
+   articles et examiner les écarts dans les deux sens.
+4. Reprendre les 158 articles pour justifier les notes à partir des textes
+   et signaler les éventuelles révisions. Compléter les enrichissements
+   manquants par ordre de priorité. Garder les valeurs absentes distinctes
+   des zéros.
+5. Contrôler la couverture par identifiant, les plages de valeurs et la
+   présence des justifications. Comparer les cas similaires entre lots,
+   puis réexaminer les priorités sur le JSON enrichi en conservant la
+   première évaluation.
