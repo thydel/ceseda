@@ -165,3 +165,9 @@ donc
 4) valide et commente avant action
 
 ### You
+
+Validé : registre tasks.md, fiches tasks/, journal codex/ daté par tâche.
+Thierry confirme des paquets de 100 pour calibrer le quota. Le pilote
+resume-001 couvre les 100 premiers articles, de L110-1 à L251-5, avec
+une estimation initiale de 5 % (très incertaine). Les mesures constatées
+restent à renseigner par Thierry. Les anciennes sorties restent intactes.
