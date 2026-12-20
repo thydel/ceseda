@@ -468,3 +468,30 @@ Sur 1 287 prioritaires, 134 appartiennent au premier lot et 1 153
 s’y ajoutent. Les 24 autres articles historiques comptent 23 secondaires
 et un différé. Les fichiers partiels sont conservés. Restent importance,
 fréquence, danger et résumé. Aucun commit à la demande de Thierry.
+
+## Politique de traitement par enrichissement — 20 décembre 2026
+
+Retour d'expérience : [transcription Codex](spl/codex-2026-12-20-16:28.txt),
+commits 68e169f et 66a6674. La priorité est complète (2 498 articles).
+Les deux dernières exécutions ont duré 13 min 33 s et 34 min 30 s, avec
+trois compactages de contexte et une reprise effective. Thierry signale
+que le dernier round a atteint la limite d'utilisation sur cinq heures
+et consommé environ 200 crédits. Ce coût observé ne constitue pas un tarif
+ni une estimation fiable pour les autres critères.
+
+Nouvelle unité de travail : un enrichissement complet, puis arrêt pour
+inspection. Les lots restent internes, avec checkpoints validés et reprise
+par id. Limiter les relectures et les contrôles redondants ; conserver les
+contrôles globaux à la fin. Pas de git add, commit ou push sans autorisation.
+Les instructions révisées figurent dans AGENTS.md. Aucun changement du YAML.
+
+### Prompt Codex — importance
+
+```text
+Read the applicable AGENTS.md files. Execute only the importance enrichment
+on all 2,498 articles, using the importance entry in src/ceseda-prompt.yaml.
+Follow the batch and checkpoint policy, continuing across batches and context
+compactions. Preserve previous results and stop after the complete validated
+importance output and report, or at a documented actual blocker. Do not run
+git add, commit or push, and do not start another enrichment.
+```
