@@ -10,7 +10,7 @@ valeurs et les sorties. Ne pas charger les autres entrées inutilement.
 Le registre [tasks.md](tasks.md) définit les tâches autorisées et leurs
 fiches dans tasks/. Exécuter uniquement l'id demandé, dans les bornes de
 sa fiche. Un enrichissement complet peut nécessiter plusieurs tâches.
-Commencer par resume, en paquets de 100 articles (98 pour le dernier).
+Commencer par resume ; les tailles des tâches sont définies dans tasks.md.
 Type, territorialité et priorité sont déjà produits ; les préserver.
 Ne pas régénérer le corpus ni télécharger les archives LEGI.
 
