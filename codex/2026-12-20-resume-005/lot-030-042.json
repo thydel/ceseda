@@ -1,0 +1,93 @@
+[
+  {
+    "id": "LEGIARTI000049059471",
+    "numero": "L433-1",
+    "local": {
+      "resume": "Pour renouveler une carte temporaire ou pluriannuelle, il faut prouver que les conditions de délivrance restent remplies. Les cartes « salarié détaché ICT » de L421-26 et « recherche d’emploi ou création d’entreprise » de L422-10 ne sont pas renouvelables. La carte pluriannuelle exige aussi la preuve de résidence habituelle selon L433-3-1 sauf pour L421-9 à L421-24, L421-34, L422-6, L424-9, L424-11, L424-18 et L424-19. L’administration peut vérifier le droit au séjour et convoquer à plusieurs entretiens. Les cartes de L421-1, L421-9, L421-11 et L421-14 suivent leurs règles propres."
+    }
+  },
+  {
+    "id": "LEGIARTI000049043678",
+    "numero": "L433-1-1",
+    "local": {
+      "resume": "Une carte temporaire de même mention ne peut être renouvelée plus de trois fois consécutivement. Cette limite ne s’applique pas aux personnes dispensées de signer le contrat d’intégration républicaine selon L413-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000049059467",
+    "numero": "L433-2",
+    "local": {
+      "resume": "La carte de résident est renouvelable de plein droit si la résidence habituelle est établie en France et en l’absence de menace grave pour l’ordre public, sous réserve de L411-5 et L432-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "local": {
+      "resume": "En attendant la décision de renouvellement, le titulaire d’une carte pluriannuelle de quatre ans, d’une carte de résident ou d’un titre de plus d’un an prévu par un accord international peut prouver son séjour régulier avec le document expiré pendant trois mois au maximum après expiration. Il conserve ses droits sociaux et son droit au travail. Selon le Conseil d’État (26 juin 2025, décision 499244), le deuxième alinéa étendant ce dispositif dans certains départements aux autres cartes pluriannuelles et aux cartes temporaires demandées en renouvellement avant expiration a cessé de s’appliquer le 31 décembre 2020."
+    }
+  },
+  {
+    "id": "LEGIARTI000049055791",
+    "numero": "L433-3-1",
+    "local": {
+      "resume": "La résidence habituelle suppose d’avoir transféré en France le centre de ses intérêts privés et familiaux et d’y séjourner au moins six mois par année civile. La période examinée couvre les trois années précédant la demande ou toute la validité du titre en cours si elle est inférieure à trois ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052354",
+    "numero": "L433-4",
+    "local": {
+      "resume": "Après un an de séjour régulier sous visa du 2° de L411-1 ou carte temporaire hors exceptions de L433-5, la carte pluriannuelle de même mention est accordée sur demande sous conditions. Il faut participer sérieusement et assidûment, sauf circonstances exceptionnelles pour l’assiduité, aux formations prescrites et atteindre le seuil réglementaire à l’examen de L413-3. Il faut avoir eu accès à des cours gratuits dans son département et, sauf dispense de L413-5, pouvoir communiquer en français sur les besoins courants. Les conditions de la carte temporaire doivent rester remplies, également pour le renouvellement sur demande. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776354",
+    "numero": "L433-5",
+    "local": {
+      "resume": "Le passage à la carte pluriannuelle de L433-4 est exclu pour les cartes temporaires « travailleur temporaire » de L421-3, « vie privée et familiale » de L425-1, L425-6 ou L425-7, « visiteur » de L426-20, « jeune au pair » de L426-22 et « stagiaire » de L426-23."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "local": {
+      "resume": "En cas de changement de motif après une carte de séjour ou un visa du 2° de L411-1, le demandeur obtient la carte temporaire ou pluriannuelle correspondant au nouveau motif s’il en remplit les conditions, sans que L412-1 lui soit opposable. Une première carte pluriannuelle exige aussi les conditions des 1° et 2° de L433-4. Les titres de L421-2 et L421-6 sont exclus de ce dispositif. Entrée en vigueur par décret en Conseil d’État au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776346",
+    "numero": "L433-7",
+    "local": {
+      "resume": "Sous réserve de L426-18, le titulaire d’un visa de long séjour du 2° de L411-1 ou d’une carte temporaire ou pluriannuelle peut demander une des cartes de résident énumérées. Pour la mention « résident de longue durée-UE », les fondements visés sont L421-12, L421-25, L424-5, L424-14 et L426-17. Consulter la liste pour les autres cartes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776340",
+    "numero": "L434-1",
+    "local": {
+      "resume": "Le regroupement familial doit être demandé pour toutes les personnes visées à L434-2 à L434-4. Un regroupement partiel peut être autorisé dans l’intérêt des enfants."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776338",
+    "numero": "L434-2",
+    "local": {
+      "resume": "Après au moins 18 mois de séjour régulier en France sous un titre valable au moins un an prévu par le code ou une convention internationale, l’étranger peut demander le regroupement familial pour son conjoint âgé d’au moins 18 ans et les enfants du couple de moins de 18 ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776336",
+    "numero": "L434-3",
+    "local": {
+      "resume": "Le regroupement familial peut aussi être demandé pour les enfants de moins de 18 ans du demandeur ou de son conjoint si, à la date de la demande, la filiation est établie uniquement envers l’un d’eux ou si l’autre parent est décédé ou déchu de ses droits parentaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776334",
+    "numero": "L434-4",
+    "local": {
+      "resume": "Le regroupement familial peut concerner un enfant de moins de 18 ans du demandeur ou de son conjoint confié à l’un d’eux pour l’exercice de l’autorité parentale par une juridiction étrangère. Il faut produire une copie de la décision et l’autorisation de l’autre parent de laisser venir l’enfant en France."
+    }
+  }
+]

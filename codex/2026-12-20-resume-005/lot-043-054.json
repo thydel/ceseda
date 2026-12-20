@@ -1,0 +1,86 @@
+[
+  {
+    "id": "LEGIARTI000042776332",
+    "numero": "L434-5",
+    "local": {
+      "resume": "Le regroupement familial suppose une filiation légalement établie, y compris par adoption. Si l’adoption a été prononcée à l’étranger, le ministère public vérifie la régularité de la décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776330",
+    "numero": "L434-6",
+    "local": {
+      "resume": "Un membre de la famille peut être exclu du regroupement familial si sa présence menacerait l’ordre public, s’il est atteint d’une maladie inscrite au règlement sanitaire international ou s’il réside en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "local": {
+      "resume": "Le demandeur du regroupement familial doit justifier de ressources stables et suffisantes pour sa famille et disposer, au plus tard à son arrivée, d’un logement normal pour une famille comparable dans la même région. Il doit aussi respecter les principes essentiels régissant la vie familiale en France selon les lois de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776324",
+    "numero": "L434-8",
+    "local": {
+      "resume": "Les ressources du demandeur et de son conjoint sont comptées hors prestations familiales, allocation équivalent retraite et allocations énumérées au premier alinéa. Le seuil réglementaire varie selon la taille de la famille entre le SMIC mensuel et ce montant augmenté d’un cinquième. Ces règles ne s’appliquent pas aux bénéficiaires de l’allocation aux adultes handicapés de L821-1 ou L821-2 ou de l’allocation supplémentaire de L815-24 du code de la sécurité sociale. Elles ne s’appliquent pas non plus au demandeur de plus de 65 ans résidant régulièrement en France depuis au moins 25 ans qui demande à être rejoint par son conjoint après au moins dix ans de mariage."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776322",
+    "numero": "L434-9",
+    "local": {
+      "resume": "Si un étranger polygame réside en France avec un premier conjoint, aucun autre conjoint ne peut bénéficier du regroupement familial. Les enfants d’un autre conjoint sont exclus sauf si celui-ci est décédé ou déchu de ses droits parentaux. Le titre d’un autre conjoint est refusé ou retiré. Le titre de l’étranger polygame est retiré s’il a fait venir plusieurs conjoints ou des enfants autres que ceux du premier conjoint ou d’un conjoint décédé ou déchu de ses droits parentaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776318",
+    "numero": "L434-10",
+    "local": {
+      "resume": "L’administration autorise l’entrée par regroupement familial après vérification des ressources et du logement par le maire de la commune de résidence actuelle ou prévue. Saisi par l’administration, le maire peut donner son avis sur la condition du 3° de L434-7. Cet avis est réputé rendu deux mois après transmission du dossier."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776316",
+    "numero": "L434-11",
+    "local": {
+      "resume": "Si le logement encore indisponible lors de la demande n’a pas pu être contrôlé, le regroupement familial peut être autorisé lorsque les autres conditions sont réunies et que le maire a vérifié sur pièces les caractéristiques du logement et sa date de disponibilité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776314",
+    "numero": "L434-12",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les modalités d’application du chapitre sur le regroupement familial."
+    }
+  },
+  {
+    "id": "LEGIARTI000043982311",
+    "numero": "L435-1",
+    "local": {
+      "resume": "Des considérations humanitaires ou des motifs exceptionnels peuvent justifier une carte temporaire « salarié », « travailleur temporaire » ou « vie privée et familiale » sans condition de L412-1. Si le demandeur prouve par tout moyen une résidence habituelle en France depuis plus de dix ans, l’administration qui envisage un refus doit consulter la commission du titre de séjour prévue à L432-14. Un décret en Conseil d’État précise les modalités."
+    }
+  },
+  {
+    "id": "LEGIARTI000043982307",
+    "numero": "L435-2",
+    "local": {
+      "resume": "La personne accueillie par un organisme visé au premier alinéa de L265-1 du code de l’action sociale et des familles peut obtenir une carte temporaire « salarié », « travailleur temporaire » ou « vie privée et familiale » sans condition de L412-1. Elle doit justifier de trois années d’activité ininterrompue dans cet organisme, du caractère réel et sérieux de cette activité et de ses perspectives d’intégration."
+    }
+  },
+  {
+    "id": "LEGIARTI000045137527",
+    "numero": "L435-3",
+    "local": {
+      "resume": "Dans l’année suivant ses 18 ans, le jeune confié entre 16 et 18 ans à l’aide sociale à l’enfance ou à un tiers digne de confiance peut exceptionnellement obtenir une carte temporaire « salarié » ou « travailleur temporaire » sans condition de L412-1. Il doit suivre depuis au moins six mois une formation professionnelle qualifiante. Sont examinés le suivi réel et sérieux de la formation, ses liens familiaux au pays d’origine et l’avis de la structure ou du tiers sur son insertion en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "local": {
+      "resume": "Jusqu’au 31 décembre 2026, l’administration peut exceptionnellement accorder une carte « salarié » ou « travailleur temporaire » d’un an sans condition de L412-1. Il faut trois ans de résidence continue en France, douze mois salariés cumulés sur les 24 derniers dans les métiers et zones de L414-13 et un tel emploi actuel. Séjours et emplois sous L421-34, L422-1 ou L521-7 sont exclus du calcul. Toute condamnation, incapacité ou déchéance au bulletin n° 2 exclut la carte, dont l’octroi reste discrétionnaire selon l’activité, l’insertion, l’ordre public et l’adhésion aux valeurs républicaines. Après vérification selon L5221-5 du code du travail, la délivrance entraîne celle de l’autorisation de travail sécurisée."
+    }
+  }
+]

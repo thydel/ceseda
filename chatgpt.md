@@ -12,6 +12,7 @@
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
+- [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -551,3 +552,12 @@ Sept checkpoints, 100 synthèses validées, 76 753 caractères en entrée.
 Du premier relevé au contrôle de couverture, 3 min 36 s. Quota final et
 crédits non observés. Le [bilan](md/resume.md) documente la comparaison
 avec 35 résumés historiques et les limites. Arrêt à 400 sur 2 498.
+
+## Resume-005 du 20 décembre 2026 — Codex
+
+[Résultat](codex/2026-12-20-resume-005/resume.json) de L426-19 à L510-1.
+Onze checkpoints et 100 résumés validés en 5 min 16 s jusqu’au contrôle
+du script commun, pour 169 431 caractères en entrée. Quota final et crédits
+non observés. Le [bilan](md/resume.md) détaille les contrôles par jq et cmp,
+les quatre comparaisons historiques et les limites des tableaux territoriaux.
+Arrêt à 500 sur 2 498 avant L511-1.

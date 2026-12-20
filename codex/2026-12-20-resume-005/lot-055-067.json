@@ -1,0 +1,93 @@
+[
+  {
+    "id": "LEGIARTI000053547093",
+    "numero": "L436-1",
+    "local": {
+      "resume": "Depuis le 1er mai 2026, la taxe est de 300 € à la première délivrance et de 200 € au renouvellement, réduite respectivement à 100 € et 50 € pour les titres du deuxième alinéa du I. L426-8 et L426-9 échappent aux deux taxes, les autres titres du 2° du I à la première seulement. L’autorisation provisoire coûte 100 € à la délivrance et au renouvellement, sauf L425-4 et, pour L581-3, première délivrance et premier renouvellement. Le visa de long séjour valant ou dispensant de titre entraîne la taxe du titre remplacé en plus des droits de visa."
+    }
+  },
+  {
+    "id": "LEGIARTI000053547090",
+    "numero": "L436-2",
+    "local": {
+      "resume": "Depuis le 1er mai 2026, la taxe pour un duplicata correspond à celle de la première délivrance d’un titre de séjour pour le même motif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776296",
+    "numero": "L436-3",
+    "local": {
+      "resume": "La délivrance, le renouvellement ou le duplicata du document de circulation pour mineur étranger de L414-4 entraîne une taxe de 50 €."
+    }
+  },
+  {
+    "id": "LEGIARTI000053547087",
+    "numero": "L436-4",
+    "local": {
+      "resume": "Depuis le 1er mai 2026, le visa de régularisation coûte 300 € avant le premier titre, dont 100 € non remboursables perçus dès la demande. Sont concernés les étrangers entrés sans les documents et visas exigés ou ceux de plus de 18 ans sans carte trois mois après leur entrée, sauf délai supérieur fixé par décret en Conseil d’État. Sont exemptés les réfugiés, apatrides, bénéficiaires de la protection subsidiaire et personnes visées à L423-22 et L426-1 à L426-3. Sans préjudice de L412-1, ce visa remplace celui du dernier alinéa de L312-2 si les conditions pour le demander sont remplies."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776292",
+    "numero": "L436-5",
+    "local": {
+      "resume": "Une demande de renouvellement déposée hors délai entraîne un droit de visa de régularisation de 180 €, sauf force majeure ou présentation d’un visa valide, sans préjudice de L411-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776290",
+    "numero": "L436-6",
+    "local": {
+      "resume": "Sauf stipulation internationale contraire, L436-1 à L436-5 s’appliquent selon le cas à la demande, à la délivrance, au renouvellement et aux duplicatas des titres de séjour et documents de circulation pour mineurs étrangers prévus par traité ou accord international."
+    }
+  },
+  {
+    "id": "LEGIARTI000053547084",
+    "numero": "L436-7",
+    "local": {
+      "resume": "Depuis le 1er mai 2026, la délivrance, le renouvellement, le duplicata ou le changement d’une carte de séjour ou d’un titre international équivalent entraîne un droit de timbre de 50 € en plus des taxes applicables de L436-1 à L436-6."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776286",
+    "numero": "L436-8",
+    "local": {
+      "resume": "Les personnes visées à L423-5, L423-17, L423-18, L425-1, L425-3, L425-6 ou L425-8 sont exonérées des taxes de L436-1 à L436-6 et du droit de timbre de L436-7 pour la délivrance, le renouvellement ou le duplicata de leur titre de séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776284",
+    "numero": "L436-9",
+    "local": {
+      "resume": "Un décret précise les modalités d’application des dispositions fiscales de L436-1 à L436-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000046872799",
+    "numero": "L436-10",
+    "local": {
+      "resume": "Depuis le 1er janvier 2023, le visa du contrat ou l’autorisation de travail déclenche la taxe de première admission salariée visée au 2° de L5221-2 du code du travail, due par l’employeur recruteur ou accueillant le salarié détaché en fin du premier mois d’activité en France. Dès douze mois, elle atteint 55 % du salaire mensuel brut plafonné à 2,5 SMIC bruts mensuels. Compter 50 à 300 € pour un emploi temporaire dépassant trois mois mais inférieur à douze ou un jeune professionnel sous accord bilatéral. Par embauche saisonnière, 50 € par mois entamé. Montant nul pour l’assistant temporaire de langue, exonérations à vérifier dans la liste."
+    }
+  },
+  {
+    "id": "LEGIARTI000046855787",
+    "numero": "L436-11",
+    "local": {
+      "resume": "Pour les impositions dont le fait générateur intervient depuis le 1er janvier 2023, le redevable déclare, calcule et paie la taxe aux dates fixées par arrêté du ministre chargé du budget, au moins annuellement et au plus mensuellement. En cas de cessation d’activité, le montant est établi immédiatement. Déclaration, paiement et éventuelle régularisation suivent les modalités de la TVA due ou, à défaut, interviennent dans les 60 jours suivant la cessation."
+    }
+  },
+  {
+    "id": "LEGIARTI000046855789",
+    "numero": "L436-12",
+    "local": {
+      "resume": "Pour les impositions dont le fait générateur intervient à compter du 1er janvier 2023, le redevable de la taxe de L436-10 doit tenir un état récapitulatif des admissions de travailleurs soumises à cette taxe."
+    }
+  },
+  {
+    "id": "LEGIARTI000046855791",
+    "numero": "L436-13",
+    "local": {
+      "resume": "Pour les impositions dont le fait générateur intervient depuis le 1er janvier 2023, le recouvrement et le contrôle de la taxe de L436-10 suivent les procédures, sanctions, garanties, sûretés et privilèges des taxes sur le chiffre d’affaires. Les mêmes règles régissent la présentation, l’instruction et le jugement des réclamations."
+    }
+  }
+]

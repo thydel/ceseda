@@ -8,6 +8,7 @@
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
+- [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -189,3 +190,31 @@ L424-6 conserve la formulation ambiguë sur le retour volontaire, distincte
 de L424-15. L426-12 compte un an depuis la première délivrance pour le
 conjoint, L426-13 un an de séjour pour l’enfant. Les longues énumérations
 nécessitent le texte intégral. Aucune validation juridique indépendante.
+
+## Resume-005 du 20 décembre 2026 — Codex
+
+Le script commun a vérifié le corpus et le YAML, inchangés depuis le pilote.
+Jalon de 54 sur 100, reprise à L436-1, `LEGIARTI000053547093`.
+La date commune du 1er mai 2021 est consignée ici. Les dates particulières
+et la décision du Conseil d’État sur L433-3 figurent dans les synthèses.
+
+[Lot validé](../codex/2026-12-20-resume-005/resume.json) de L426-19 à L510-1.
+Les 11 checkpoints couvrent les articles 401 à 500, soit 169 431 caractères
+de texte et de notes. Le script commun a contrôlé le schéma, les identifiants,
+l’ordre et les résumés non vides (109 mots au maximum). Contrôle indépendant
+par jq des 100 couples id/numero et des 100 identifiants distincts. Le fichier
+est identique à la concaténation des checkpoints vérifiée par cmp.
+
+Les quatre articles communs aux 158 résumés historiques, L435-1 à L435-4,
+ont été reformulés et comparés. Les renvois à L412-1 restent explicites.
+L435-2 rattache les trois ans d’activité à l’organisme d’accueil. L435-4
+précise le cumul des mois salariés, les zones et métiers concernés et la
+date limite du 31 décembre 2026. Les originaux sont conservés.
+
+Les notes de L436-1, L436-2, L436-4 et L436-7 indiquent le 1er mai 2026.
+L441-6 et L441-7 citent L414-1-1, absent du corpus. Le tableau de L443-1
+répète L436-9 après L436-1 à L436-7, sans ajout conjectural de L436-8.
+Les tableaux et adaptations du Pacifique exigent de consulter le texte
+intégral pour chaque exception. Aucune validation juridique indépendante.
+
+Arrêt à 500 sur 2 498. Suivant hors lot, L511-1, LEGIARTI000042776189.
