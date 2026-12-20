@@ -7,6 +7,7 @@
 - [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
+- [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -157,3 +158,34 @@ localement. Le tableau de Wallis et Futuna omet L352-9 alors que L364-2
 en adapte la rédaction. Le 3° de L414-4 cite L223-1, renvoi à vérifier.
 Les listes de pièces, adaptations locales et motifs de refus ou de retrait
 de L421-11 nécessitent le texte intégral. Pas de validation juridique externe.
+
+## Resume-004 du 20 décembre 2026 — Codex
+
+Le script commun a vérifié le corpus et le YAML, inchangés depuis le pilote.
+Au jalon de 55 sur 100, reprise à L424-7, `LEGIARTI000042776568`.
+La seule note non vide du lot indique la date commune du 1er mai 2021.
+
+[Lot validé](../codex/2026-12-20-resume-004/resume.json) de L421-24 à L426-18.
+Sept checkpoints, 100 articles sur 100 et 400 sur 2 498 dans le parcours.
+Arrêt avant L426-19, `LEGIARTI000042776446`. Corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea`, YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+
+Lecture individuelle du chemin, du texte et de la note. L’outil commun
+a contrôlé les couples ordonnés, l’unicité des identifiants, le schéma
+et le texte brut avec sauvegardes atomiques formatées par jq. Vérification
+indépendante des couples par jq et comparaison par cmp avec les checkpoints
+concaténés. Aucun résumé nul ou vide. Maximum de 106 mots.
+
+Les 35 articles communs aux 158 résumés historiques (L423-1 à L423-23
+et L425-1 à L425-11, dont L425-9-1) ont été reformulés puis comparés.
+L423-13 précise la délivrance sous conditions au lieu de la seule faculté
+de demander. L425-1 distingue plainte de la victime et témoignage.
+L425-9 conserve le risque de conséquences exceptionnellement graves.
+Les renvois à L412-1 restent explicites sans compléter leur contenu.
+
+L421-31 mentionne le travail puis exclut expressément l’activité salariée.
+L424-6 conserve la formulation ambiguë sur le retour volontaire, distincte
+de L424-15. L426-12 compte un an depuis la première délivrance pour le
+conjoint, L426-13 un an de séjour pour l’enfant. Les longues énumérations
+nécessitent le texte intégral. Aucune validation juridique indépendante.

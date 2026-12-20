@@ -1,0 +1,93 @@
+[
+  {
+    "id": "LEGIARTI000042776687",
+    "numero": "L422-2",
+    "local": {
+      "resume": "Dès sa première admission au séjour, l’étranger ayant réussi le concours d’entrée d’un établissement supérieur conventionné avec l’État reçoit la carte de L422-1 sans avoir à justifier de ses conditions d’existence ni à remplir la condition de L412-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776685",
+    "numero": "L422-3",
+    "local": {
+      "resume": "Les établissements d’enseignement supérieur assurent le suivi sanitaire préventif des étudiants étrangers. Un décret en Conseil d’État précise notamment les ressources exigées, les conditions d’inscription et les modalités de dispense de L412-1 pour les personnes visées à L422-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776681",
+    "numero": "L422-4",
+    "local": {
+      "resume": "L’étudiant admis dans un autre État membre et inscrit dans un programme de mobilité conforme à la directive 2016/801 peut effectuer une partie de ses études supérieures en France pendant douze mois au maximum. Il doit notifier sa mobilité aux autorités compétentes et disposer de ressources suffisantes, sans que L412-1 lui soit opposable. Le travail salarié accessoire est autorisé dans la limite de 60 % de la durée annuelle de travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776679",
+    "numero": "L422-5",
+    "local": {
+      "resume": "La carte temporaire « étudiant-programme de mobilité », valable un an au maximum et renouvelable, est délivrée aux étudiants relevant d’un programme de l’Union, d’un programme multilatéral de mobilité dans un ou plusieurs États membres ou d’une convention entre au moins deux établissements supérieurs situés dans au moins deux États membres. Elle autorise le travail salarié accessoire dans la limite de 60 % de la durée annuelle de travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776677",
+    "numero": "L422-6",
+    "local": {
+      "resume": "L’étudiant relevant d’un programme de L422-5, entré régulièrement en France et disposant de ressources suffisantes, reçoit une carte pluriannuelle « étudiant-programme de mobilité ». L’administration peut l’accorder dès la première admission et peut écarter la condition de L412-1. Sa validité correspond à la durée du programme ou de la convention, qui doit atteindre au moins deux ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776675",
+    "numero": "L422-7",
+    "local": {
+      "resume": "Les établissements supérieurs assurent le suivi sanitaire préventif des étudiants étrangers. Un décret en Conseil d’État précise les règles de mobilité, notamment les ressources, l’inscription et les conditions applicables aux personnes admises selon la directive 2016/801."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776669",
+    "numero": "L422-8",
+    "local": {
+      "resume": "La carte temporaire « recherche d’emploi ou création d’entreprise » permet une activité salariée jusqu’à la conclusion du contrat ou l’immatriculation de l’entreprise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776667",
+    "numero": "L422-9",
+    "local": {
+      "resume": "Par dérogation à L433-1, la carte « recherche d’emploi ou création d’entreprise » ne se renouvelle pas. L’administration doit attendre trois mois après sa délivrance avant de procéder à des vérifications."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052670",
+    "numero": "L422-10",
+    "local": {
+      "resume": "Avec une assurance maladie, l’ancien titulaire d’une carte étudiant de L422-1, L422-2 ou L422-6 ayant obtenu dans un établissement supérieur habilité nationalement un diplôme au moins équivalent au master ou figurant sur une liste réglementaire reçoit sous conditions une carte « recherche d’emploi ou création d’entreprise » d’un an. L’ancien titulaire d’une carte « talent-chercheur » de L421-14 ayant achevé ses recherches et disposant d’une assurance maladie est aussi concerné. Dans les deux cas, il faut viser une première expérience complétant la formation, sans limitation du nombre d’emplois ou d’employeurs, ou justifier d’un projet d’entreprise lié à la formation ou aux recherches."
+    }
+  },
+  {
+    "id": "LEGIARTI000051562091",
+    "numero": "L422-11",
+    "local": {
+      "resume": "Pendant un an, la carte délivrée au titre du 1° de L422-10 autorise la recherche et l’exercice d’un emploi lié à la formation ou aux recherches, rémunéré au-dessus d’un seuil réglementaire éventuellement modulé selon le diplôme. À l’issue de cette année, un emploi ou une promesse d’embauche répondant aux conditions du même 1° ouvre droit, sans opposition de la situation de l’emploi, à une carte « salarié » ou « travailleur temporaire » ou à une carte pluriannuelle talent visée à L421-9, L421-11, L421-13-1, L421-14 ou L421-20."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052666",
+    "numero": "L422-12",
+    "local": {
+      "resume": "Après un an sous la carte délivrée au titre du 2° de L422-10, l’étranger qui prouve la création et la viabilité d’une entreprise répondant à cette disposition reçoit la carte temporaire « entrepreneur/profession libérale » de L421-5 ou la carte pluriannuelle « talent » de L421-16."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052661",
+    "numero": "L422-13",
+    "local": {
+      "resume": "Lorsque le titulaire d’une carte « talent-chercheur » de L421-14 obtient ensuite la carte temporaire « recherche d’emploi ou création d’entreprise » de L422-10, les membres de sa famille reçoivent une carte pluriannuelle « talent (famille) » pour la durée restante du titre de leur conjoint ou parent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776653",
+    "numero": "L422-14",
+    "local": {
+      "resume": "L’étranger reparti après ses études peut obtenir une carte temporaire « recherche d’emploi ou création d’entreprise » d’un an dans les quatre ans suivant l’obtention en France d’un diplôme au moins équivalent au master ou inscrit sur une liste réglementaire. Le diplôme doit provenir d’un établissement supérieur habilité nationalement."
+    }
+  }
+]

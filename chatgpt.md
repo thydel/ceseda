@@ -11,6 +11,7 @@
 - [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
 - [Resume-002 du 20 décembre 2026 — Codex](#resume-002-du-20-décembre-2026--codex)
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
+- [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -542,3 +543,11 @@ Neuf checkpoints, 100 résumés validés, 122 979 caractères en entrée.
 Du premier relevé au contrôle final, 4 min 06 s. Quota final et crédits
 non observés. Le [bilan](md/resume.md) précise les limites territoriales
 et la comparaison avec 37 résumés historiques. Arrêt à 300 sur 2 498.
+
+## Resume-004 du 20 décembre 2026 — Codex
+
+[Résultat](codex/2026-12-20-resume-004/resume.json) de L421-24 à L426-18.
+Sept checkpoints, 100 synthèses validées, 76 753 caractères en entrée.
+Du premier relevé au contrôle de couverture, 3 min 36 s. Quota final et
+crédits non observés. Le [bilan](md/resume.md) documente la comparaison
+avec 35 résumés historiques et les limites. Arrêt à 400 sur 2 498.
