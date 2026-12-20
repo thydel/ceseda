@@ -9,6 +9,7 @@ qu'il soit encore un sous-dossier ou devenu un dépôt autonome.
 - [Exploiter le corpus fourni](#exploiter-le-corpus-fourni)
 - [Reconstruire le corpus depuis LEGI](#reconstruire-le-corpus-depuis-legi)
 - [Enrichissements et fusion](#enrichissements-et-fusion)
+- [Contrôler les liens Markdown](#contrôler-les-liens-markdown)
 - [Organisation des fichiers](#organisation-des-fichiers)
 
 ## Exploiter le corpus fourni
@@ -156,6 +157,27 @@ Le [plan P2](../tasks/deck-p2.md) prévoit ensuite la comparaison de
 l'évaluation sur texte intégral et sur résumé, puis l'évaluation des
 critères restants sur les articles prioritaires. La fabrication du deck
 Anki est une étape ultérieure.
+
+## Contrôler les liens Markdown
+
+Depuis la racine CESEDA, avec Python 3, Git et Pandoc :
+
+```sh
+make check-links
+```
+
+[Le script](../src/check-links.py) utilise le parseur GFM de Pandoc pour
+contrôler les destinations locales (liens et images, liens de référence,
+ancres de titres Markdown y compris les titres répétés). Il examine les
+Markdown suivis par Git et les nouveaux fichiers non ignorés. Les blocs
+de code ne sont pas interprétés comme des liens. Un résultat non nul indique
+une erreur ; les seules sorties détaillées sont les liens invalides.
+
+Le contrôle ne nécessite ni réseau ni LLM : aucun quota de tokens si la
+commande est lancée directement dans le shell. Les URL externes, les ancres
+dans des fichiers non Markdown et les définitions de référence non utilisées
+ne sont pas vérifiées. Les identifiants de titres sont ceux du lecteur GFM
+de Pandoc ; ils peuvent diverger de GitHub dans des cas particuliers.
 
 ## Organisation des fichiers
 

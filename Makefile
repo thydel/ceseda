@@ -25,3 +25,7 @@ json: out/ceseda-text.json
 out/ceseda-text.json: $(LEGI_WORK)/out/ceseda-text.json | out
 	install -C -m 644 "$<" "$@"
 	touch -r "$<" "$@"
+
+.PHONY: check-links
+check-links:
+	python3 src/check-links.py

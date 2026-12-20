@@ -74,6 +74,12 @@ dupliquer le code ou les données. Les checkpoints et résultats propres
   Ne pas engager de dépenses API externes sans autorisation. Ne pas
   supposer connaître le solde de crédits ou le quota restant.
 
+## Documentation
+
+Après modification de liens, de titres ou réorganisation des fichiers,
+exécuter `make check-links` depuis le projet. Corriger les liens locaux
+invalides avant de présenter le bilan ; contrôle hors ligne, sans LLM.
+
 ## Budget et arrêt par tâche
 
 Lire l'estimation de quota de la fiche avant exécution. Ne pas acheter
