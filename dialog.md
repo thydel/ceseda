@@ -171,3 +171,18 @@ Thierry confirme des paquets de 100 pour calibrer le quota. Le pilote
 resume-001 couvre les 100 premiers articles, de L110-1 à L251-5, avec
 une estimation initiale de 5 % (très incertaine). Les mesures constatées
 restent à renseigner par Thierry. Les anciennes sorties restent intactes.
+
+## 2026-12-20T18:10+01:00
+
+### ME
+
+complète les directives pour préciser que pour les traitements par lots codex peut/doit produire si besoin un .e.g `2026-12-20-resume` en plus des `2026-12-20-resume-[0-9]{3}` destiné à recevoir le code et les données/infos/rapports commun =dialog
+
+### You
+
+Directives complétées dans AGENTS.md et codex/README.md. Le dossier commun
+est daté du début de la série et réutilisé même si les tâches suivantes
+sont exécutées à une autre date. Il reçoit le code, les données, les
+informations et les rapports communs ; les checkpoints et résultats
+individuels restent dans les dossiers des tâches. Aucun déplacement des
+artefacts existants ni création anticipée du dossier commun.
