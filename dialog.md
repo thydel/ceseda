@@ -85,3 +85,36 @@ pourront être ajoutés ultérieurement si nécessaire.
 
 Je n'effectue pour l'instant que cet ajout à `dialog.md`. J'attends ton
 accord avant la réorganisation.
+
+## 2026-12-20T16:36+01:00
+
+### ME
+
+look at last two commits, see how to devise a policy to better manage batches of tasks for codex (la cible devient un enrichissement à la fois, mais complet). note that the last round hit the 5 hour limit and consume ~200 Credits. Revise agent.md accordingly. when requested add prompt (do for this one) in new chatgpt.md section
+
+### You
+
+Les commits 68e169f et 66a6674 confirment la priorité complète après
+48 min 03 s sur les deux dernières exécutions et trois compactages.
+Thierry signale la limite de cinq heures atteinte et environ 200 crédits.
+La politique devient un enrichissement complet par tâche, avec lots
+internes, checkpoints, contrôles et reprise par id, sans commit automatique.
+Les deux AGENTS.md et chatgpt.md ont été modifiés (dernier commit b70ffa9).
+Le prompt de lancement de l'importance figure dans chatgpt.md.
+Le prompt utilisateur ci-dessus n'avait pas été reproduit dans le journal.
+
+## 2026-12-20T16:58+01:00
+
+### ME
+
+pas très clair. tu n'as pas inclus mon précédent prompt comme demandé.
+je vais être plus précis : un prompt via le web (vs via le fichier dialog.md) doit générer une nouvelle section dans dialog (nom de section format "date -Iminutes" si demandé ("=dialog" en fin prompt).
+update dialog.md for last two prompt =dialog
+
+### You
+
+Les deux prompts utilisateur sont reproduits ici intégralement, sans
+reformulation. Le suffixe =dialog déclenche désormais une nouvelle section
+horodatée au format date -Iminutes dans dialog.md, avec le prompt utilisateur
+sous ME et la réponse sous You. Sans ce suffixe, aucun ajout systématique.
+Le prompt Codex et le prompt utilisateur sont deux objets distincts.
