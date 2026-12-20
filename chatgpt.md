@@ -13,6 +13,7 @@
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
+- [Préparation du premier deck par priorité](#préparation-du-premier-deck-par-priorité)
 
 ## Réorganisation
 
@@ -561,3 +562,34 @@ du script commun, pour 169 431 caractères en entrée. Quota final et crédits
 non observés. Le [bilan](md/resume.md) détaille les contrôles par jq et cmp,
 les quatre comparaisons historiques et les limites des tableaux territoriaux.
 Arrêt à 500 sur 2 498 avant L511-1.
+
+## Préparation du premier deck par priorité
+
+20 décembre 2026 — ChatGPT, d'après les choix de Thierry. On termine les
+résumés sur l'ensemble du corpus, puis on traite importance, fréquence
+et danger en premier lieu sur les 1 287 articles de priorité 2.
+La territorialité reste un filtre de sélection du deck, pas un score.
+
+Les cinq premiers lots ont coûté 45 points de quota cinq heures pour
+515 917 caractères, sur 19 min 52 s de travail. Estimation recalibrée de
+resume-006 : 36 points (contre 26 précédemment), fourchette indicative
+30–50. Les fiches resume-007 à resume-012 poursuivent jusqu'au dernier
+article, avec une tâche distincte pour l'annexe 10 (252 132 caractères).
+Recalibrer à chaque mesure, sans lancer plusieurs tâches automatiquement.
+
+La fiche [merge-001](tasks/merge-001.md) prépare l'assemblage et la fusion.
+Le code ChatGPT [merge-local.py](src/merge-local.py) et
+[enrich.mk](src/enrich.mk) valide les couples id/numero et les schémas,
+interdit les collisions, garde l'ordre et produit des JSON par jq ;
+aucun accès à LEGI_WORK. Le manifeste ne sera renseigné qu'après validation
+de tous les résumés. Contrôles effectués : les trois sorties complètes
+et les 500 résumés disponibles sont alignés avec le corpus ; quatre tests
+unitaires et un essai Make sur douze articles réels (réexécution sans
+travail, rejet d'un lot incomplet sans écrasement, identité des sorties
+après restauration). Pas de fabrication du corpus global à ce stade.
+
+Le [plan P2](tasks/deck-p2.md) prévoit un pilote comparatif par critère sur
+100 articles, avec texte intégral et résumé, puis des fiches de production
+adaptées au quota réellement mesuré. Les résultats des pilotes ne sont
+pas une validation juridique. Le YAML canonique est inchangé ; les P1
+et P0 restent en attente. Aucun enrichissement ni deck lancé.

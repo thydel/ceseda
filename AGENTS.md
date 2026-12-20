@@ -5,12 +5,17 @@
 Lire la section pertinente de [chatgpt.md](chatgpt.md), l'entrée demandée
 dans [src/ceseda-prompt.yaml](src/ceseda-prompt.yaml) et son bilan dans md/
 s'il existe. Le YAML fait autorité pour la projection, les consignes, les
-valeurs et les sorties. Ne pas charger les autres entrées inutilement.
+valeurs et les sorties. Une tâche de comparaison explicitement autorisée
+peut tester une projection et un prompt dérivés, sans modifier le YAML
+canonique. Ne pas charger les autres entrées inutilement.
 
 Le registre [tasks.md](tasks.md) définit les tâches autorisées et leurs
 fiches dans tasks/. Exécuter uniquement l'id demandé, dans les bornes de
 sa fiche. Un enrichissement complet peut nécessiter plusieurs tâches.
-Commencer par resume ; les tailles des tâches sont définies dans tasks.md.
+Achever resume sur le corpus complet. Après consolidation et validation
+explicite de l'entrée résumé, traiter les critères comparatifs d'abord sur
+les articles de priorité 2 ; voir [le plan](tasks/deck-p2.md). Les tailles
+et périmètres des tâches sont définis dans tasks.md et dans leurs fiches.
 Type, territorialité et priorité sont déjà produits ; les préserver.
 Ne pas régénérer le corpus ni télécharger les archives LEGI.
 
@@ -23,6 +28,9 @@ Indiquer son chemin dans la fiche. Ces artefacts sont destinés à Git,
 sous réserve de la politique Git de la racine. tmp/ reste jetable.
 Réserver out/ aux résultats finaux complets et conserver les anciens
 artefacts historiques à leur emplacement pour ne pas casser les liens.
+Les résultats d'un seul niveau de priorité restent dans codex/. Un
+instantané du corpus entier portant des champs partiels, explicitement
+nommé et autorisé par une tâche de fusion, peut être placé dans out/.
 
 Pour un enrichissement réparti en plusieurs tâches, créer si nécessaire
 un dossier commun codex/YYYY-MM-DD-<enrichissement>/, daté du début de
@@ -44,7 +52,10 @@ dupliquer le code ou les données. Les checkpoints et résultats propres
   capacité de contexte ; isoler les annexes volumineuses si nécessaire.
 - Analyser réellement chaque article. Aucun classement lexical, par chapitre
   ou par déduction des autres notes. Ne pas inventer de contenu ou de
-  statistiques. Ne pas filtrer selon la priorité ou la territorialité.
+  statistiques. Sélectionner la priorité uniquement si la fiche définit
+  ce périmètre ; ne jamais déduire une note de ce classement. Les rangs
+  sont alors ceux de la projection filtrée, conservée dans l'ordre source.
+  Ne pas filtrer selon la territorialité avant la sélection du deck.
 - Utiliser des contrôles programmatiques réutilisables, sans réécrire les
   mêmes scripts ni relire l'ensemble des résultats à chaque petit lot.
 - Sauvegarder chaque lot validé dans le dossier de travail de la tâche, avec écriture
@@ -80,6 +91,8 @@ fichier final indiqué par file dans le YAML qu'après couverture complète,
 assemblage et contrôle de tous les lots. Contrôler globalement les couples
 id/numero, l'unicité, la couverture, la structure, les valeurs autorisées,
 les justifications spécifiques non vides et les résumés selon la consigne.
+Pour les tâches à périmètre P2, vérifier la couverture exacte de la
+projection, sans exiger celle du corpus complet à ce stade.
 Distinguer absence de résultat, null autorisé et zéro. Vérifier la cohérence
 sémantique entre lots et signaler les limites, notamment pour les annexes.
 Comparer les 158 résultats historiques du critère, s'ils existent, et
@@ -92,4 +105,5 @@ sans les inventer. Présenter le bilan et s'arrêter, même si d'autres
 enrichissements restent à produire.
 
 Respecter la politique Git de la racine : demander avant git add et commit,
-et avant tout push. Ne pas fusionner les enrichissements ni produire le deck.
+et avant tout push. Ne fusionner les enrichissements que sur demande
+explicite d'une tâche de fusion ; ne pas produire le deck sans autorisation.

@@ -2,15 +2,17 @@
 
 ## Budget
 
-- Estimation ChatGPT : 26 points de quota cinq heures (provisoire).
+- Estimation ChatGPT : 36 points de quota cinq heures (fourchette indicative 30–50).
 - Mesure Thierry : à renseigner.
 - Quota restant avant / après : à renseigner.
 - Heure de réinitialisation avant / après : à renseigner.
 - Modèle, durée et crédits débités : à renseigner.
 
-Extrapolation du pilote : 5 points pour 79 011 caractères, proportionnelle
-au volume texte et nota. Une seule mesure ; recalibrer avant lancement
-avec les tâches achevées. Ne pas engager de crédits supplémentaires.
+Recalibrage sur les cinq premiers lots : 45 points pour 515 917 caractères,
+soit 8,72 points par 100 000 caractères. Les 411 727 caractères de ce lot
+représentent environ 36 points ; la fourchette 30–50 est indicative,
+non statistique. Durée indicative : 16 à 20 minutes. Vérifier le quota
+avant lancement. Ne pas engager de crédits supplémentaires.
 
 ## Périmètre
 
