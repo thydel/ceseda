@@ -7,7 +7,7 @@
 - Mesure Thierry : 5%
 - Quota restant avant / après : 99% / 94% (5-hour limit)
 - Heure de réinitialisation avant / après : ... / Resets in 4h 52m
-- Modèle, durée et crédits débités : à renseigner.
+- Modèle, durée et crédits débités : GPT-6, 3 min 34 s, 0 (quota à 94%)
 
 L'estimation n'est pas dérivée d'une mesure fiable : la priorité a épuisé
 une fenêtre déjà entamée et consommé environ 200 crédits. Ne pas extrapoler
