@@ -4,7 +4,7 @@
 
 - Estimation ChatGPT : 4 points de quota cinq heures (provisoire).
 - Mesure Thierry : 7%
-- Quota restant 94% / 87%
+- Quota restant avant / après : 94% / 87%
 - Heure de réinitialisation Resets in 4h 1m / Resets in 3h 54m
 - Modèle, durée et crédits débités : GPT-6, 3 min 20 s
 
