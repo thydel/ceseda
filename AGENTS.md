@@ -24,6 +24,17 @@ sous réserve de la politique Git de la racine. tmp/ reste jetable.
 Réserver out/ aux résultats finaux complets et conserver les anciens
 artefacts historiques à leur emplacement pour ne pas casser les liens.
 
+Pour un enrichissement réparti en plusieurs tâches, créer si nécessaire
+un dossier commun codex/YYYY-MM-DD-<enrichissement>/, daté du début de
+la série, en plus des dossiers individuels. Par exemple :
+codex/2026-12-20-resume/ et codex/2026-12-20-resume-001/.
+Le dossier commun reçoit les scripts réutilisables, données partagées,
+informations de provenance, contrôles et rapports transversaux.
+Réutiliser ce dossier pour les tâches suivantes, même à une autre date ;
+indiquer son chemin dans les fiches concernées. Mutualiser plutôt que
+dupliquer le code ou les données. Les checkpoints et résultats propres
+à chaque tâche restent dans son dossier individuel.
+
 ## Lots et reprise
 
 - Vérifier une fois au démarrage les versions du corpus et du YAML, les
