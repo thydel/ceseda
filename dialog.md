@@ -118,3 +118,50 @@ reformulation. Le suffixe =dialog déclenche désormais une nouvelle section
 horodatée au format date -Iminutes dans dialog.md, avec le prompt utilisateur
 sous ME et la réponse sous You. Sans ce suffixe, aucun ajout systématique.
 Le prompt Codex et le prompt utilisateur sont deux objets distincts.
+
+## 2026-12-20T17:01+01:00
+
+### ME
+
+1) nouvelle contrainte organisationelle pour la gestion des ressource
+   du plan et un découpage maitrisable en lots
+
+- vu qu'on ext obligé découper les tâches pour codex en morceaux de taille limité
+- vu qu'on veut éviter de consommer du crédit
+- vu qu'on se sait pas aujourdhui estimer le coût d'une tâche
+
+donc
+
+- creation d'un fichier `tasks.md` et d'un dossier `tasks`
+- `tasks.md` contient une liste de `[ ] tâche with id foo [foo](tasks/foo.md)`
+- les MD dans tasks contiennent
+
+  - estimation du pourcentage de la "5-hour limit" consomé attendu (by you)
+  - rapport pourcentage de la "5-hour limit" consomé constaté (by me)
+  - desciption de la task avec tous les pointer utiles
+
+pour
+
+- tenter de developper une intuition de la taille des lots compatible
+  avec mon plan
+
+note : toutes propositions d'outils de maitrise (anticipation) de la
+       consomation du plan bievenu en annexe
+
+2) nouvelle contrainte de structuration de l'espace de fichier
+
+- vu les artefacts de codex and tmp (scripts python et notes)
+- vu la production de fichiers d'états temporaires (.e.g. `priorite-reprise.json`)
+
+donc
+
+- creation d'un dossier `codex` pour tous les fichier de travails de codex
+- organisé comme un journal (`codex/$(date +%F)-$task_id` `$task_id` from `tasks.md`)
+- destiné à être conservé (commité), `tmp` reste pour les *vrais* fichiers temporaires
+- modification du `agents.md` pour spécifier ça
+
+3) la prochaine task à spécifier est le résumé (intrinsèque) plutot que l'importance (comparative)
+
+4) valide et commente avant action
+
+### You
