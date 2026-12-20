@@ -29,6 +29,11 @@ date -Iminutes
         -   [ME](#me-5)
         -   [You](#you-5)
 
+-   [Loop on tasks](#loop-on-tasks)
+    -   [2026-12-20T18:24+01:00](#2026-12-20t18240100)
+        -   [ME](#me-6)
+        -   [You](#you-6)
+
 # Update `src/ceseda-prompt.yaml`
 
 ## One
@@ -246,3 +251,18 @@ artefacts existants ni création anticipée du dossier commun.
 - generate new set of taks for upto 200, 300, 400, 500
 - add a task for 501-1000
 - keep adding codex prompt in each task files
+
+### You
+
+Cinq nouvelles fiches créées : resume-002 à resume-005 (100 articles
+chacune), puis resume-006 (501 à 1000). Chaque fiche contient le prompt
+Codex et une estimation provisoire proportionnelle au volume texte et
+nota, calibrée sur les 5 points du pilote. Recalibrer avant lancement.
+Les directives acceptent désormais des tailles variables.
+
+TOC de dialog.md actualisée ; règle de maintenance ajoutée à AGENTS.md
+racine. Le contournement Pandoc avec un template contenant uniquement
+$table-of-contents$ fonctionne sur Pandoc 3.1.11.1 dans mon environnement,
+y compris pour les titres répétés et les dates ISO. Le bug Debian cité
+n'a pas été reproduit sur sa version d'origine ; conserver le contournement.
+Aucun enrichissement exécuté.
