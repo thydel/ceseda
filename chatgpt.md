@@ -264,14 +264,22 @@ le diaporama reste une décision distincte.
    l'importance, la fréquence et le danger. Exiger une phrase courte, même
    pour zéro, reliant un élément précis de l'article au niveau retenu.
    Adapter les contrôles et préserver les sorties initiales pour comparaison.
-3. Évaluer la priorité des 2 498 articles sans utiliser l'appartenance au lot
-   initial comme critère. Comparer ensuite le premier lot proposé aux 158
-   articles et examiner les écarts dans les deux sens.
-4. Reprendre les 158 articles pour justifier les notes à partir des textes
-   et signaler les éventuelles révisions. Compléter les enrichissements
-   manquants par ordre de priorité. Garder les valeurs absentes distinctes
-   des zéros.
-5. Contrôler la couverture par identifiant, les plages de valeurs et la
-   présence des justifications. Comparer les cas similaires entre lots,
-   puis réexaminer les priorités sur le JSON enrichi en conservant la
-   première évaluation.
+3. Produire `out/priorite.json` avec une entrée par article du corpus,
+   identifiée par `id`, avec la valeur et la justification de la priorité.
+   Évaluer les 2 498 articles sans utiliser l'appartenance au lot initial
+   comme critère. Comparer les prioritaires aux 158 articles et examiner
+   les écarts dans les deux sens.
+4. Couvrir les **2 498 articles pour chaque enrichissement**, y compris le
+   résumé. Conserver les types déjà vérifiés, reprendre les notes des 158
+   articles pour les justifier et signaler les révisions. La priorité peut
+   déterminer l'ordre des lots. Même les articles différés seront traités.
+5. Avant la fusion, vérifier que chaque fichier contient exactement une entrée
+   pour chaque `id` de `out/ceseda-text.json`, sans identifiant supplémentaire.
+   Contrôler les valeurs, les justifications et les résumés. Distinguer une
+   valeur absente d'un zéro. Fusionner par `id` dans un nouveau JSON intégral
+   en conservant la source. Vérifier que les 2 498 articles sont présents
+   avec tous leurs enrichissements. Comparer les cas similaires entre lots
+   et réexaminer les priorités en conservant la première évaluation.
+6. Filtrer uniquement lors de la production du diaporama. Par exemple,
+   extraire les articles de priorité 2 pour une première version. D'autres
+   sélections resteront possibles sans relancer les enrichissements.
