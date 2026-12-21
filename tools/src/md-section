@@ -1,0 +1,48 @@
+#!/usr/bin/env perl
+# ChatGPT, 2026-12-21. ATX dialogue headings; preserve all other source bytes.
+use strict;
+use warnings;
+my ($op, $path) = @ARGV;
+die "usage: $0 extract|reply dialog.md\n"
+    unless @ARGV == 2 && $op =~ /\A(?:extract|reply)\z/;
+open my $fh, '<:raw', $path or die "$path: $!\n";
+my @lines = <$fh>;
+close $fh;
+my (@head, $fence, $comment);
+for my $i (0 .. $#lines) {
+    my $line = $lines[$i];
+    if ($comment) { $comment = 0 if $line =~ /-->/; next }
+    if ($fence) {
+        my $char = substr($fence, 0, 1);
+        undef $fence if $line =~ /^ {0,3}\Q$fence\E\Q$char\E*[ \t]*\r?\n?$/;
+        next;
+    }
+    if ($line =~ /^ {0,3}<!--/) {
+        $comment = 1 unless $line =~ /-->/; next;
+    }
+    if ($line =~ /^ {0,3}(\x60{3,}|~{3,})/) { $fence = $1; next }
+    if ($line =~ /^ {0,3}(#{1,6})[ \t]+(.*?)[ \t]*\r?\n?$/) {
+        push @head, [$i, length($1), $2];
+    }
+}
+my @marked = grep { $_->[1] == 2 && $_->[2] =~ /(?:^|[ \t])THIS$/ } @head;
+die "expected exactly one level-2 heading ending in THIS\n" unless @marked == 1;
+my $start = $marked[0][0];
+my ($next) = grep { $_->[0] > $start && $_->[1] <= 2 } @head;
+my $end = $next ? $next->[0] : scalar @lines;
+if ($op eq 'extract') { print @lines[$start .. $end-1]; exit }
+my @you = grep { $_->[0] > $start && $_->[0] < $end &&
+                 $_->[1] == 3 && $_->[2] eq 'You' } @head;
+die "expected exactly one ### You in THIS section\n" unless @you == 1;
+my $at = $you[0][0] + 1;
+my $empty = join '', @lines[$at .. $end-1];
+die "reply is not empty; refusing overwrite\n" if $empty =~ /\S/;
+binmode STDIN;
+binmode STDOUT;
+my $reply = do { local $/; <STDIN> // '' };
+die "empty reply\n" unless $reply =~ /\S/;
+$reply =~ s/\s+\z//;
+# Preserve a final newline even when the heading was at EOF.
+$lines[$at-1] .= "\n" unless $lines[$at-1] =~ /\n\z/;
+print @lines[0 .. $at-1], "\n", $reply, "\n\n";
+print @lines[$end .. $#lines];

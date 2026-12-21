@@ -7,12 +7,21 @@ mkdir -p tmp; echo '$table-of-contents$' > ../tmp/toc.md
 date -Iminutes
 -->
 
--   [API](#api)
-    -   [2026-12-21T12:01+01:00](#2026-12-21t12010100)
-        -   [ME](#me)
-        -   [You](#you)
-            -   [1. Batch API : activation, facturation et premier essai](#1-batch-api--activation-facturation-et-premier-essai)
-            -   [2. Capturer les logs Codex dans le contexte d'une tâche](#2-capturer-les-logs-codex-dans-le-contexte-dune-tâche)
+- [Notes](#notes)
+- [API](#api)
+  - [2026-12-21T13:04+01:00 THIS](#2026-12-21t13040100-this)
+    - [ME](#me)
+    - [You](#you)
+      - [Model choices and next experiments](#model-choices-and-next-experiments)
+      - [Codex logs: useful activity versus sensitive contents](#codex-logs-useful-activity-versus-sensitive-contents)
+      - [Language feedback](#language-feedback)
+      - [Dialog tooling](#dialog-tooling)
+  - [2026-12-21T12:01+01:00](#2026-12-21t12010100)
+    - [ME](#me-1)
+    - [You](#you-1)
+      - [1. Batch API : activation, facturation et premier essai](#1-batch-api--activation-facturation-et-premier-essai)
+      - [2. Capturer les logs Codex dans le contexte d'une tâche](#2-capturer-les-logs-codex-dans-le-contexte-dune-tâche)
+
 # Notes
 
 - This MD section are store newest first
@@ -54,6 +63,111 @@ date -Iminutes
 - How to best do that outband of intercation flow is to be seen
 
 ### You
+
+#### Model choices and next experiments
+
+Agreed: postpone Batch until the workflow is worth the setup. It is an option,
+not a prerequisite. For now, keep the CESEDA work moving.
+
+Luna is worth testing even before Terra: at Standard speed its published paid
+credit rates are 20 times lower than GPT-6.2 Sol (input and output; cached input
+10 times lower). The included-usage ratio is not guaranteed by those rates.
+See [model pricing](https://learn.chatgpt.com/docs/pricing).
+
+I suggest:
+
+- Pilot Luna on 20–50 varied articles already summarized by Sol. Reuse the
+  same prompt, source projection and validation; compare completeness,
+  exceptions, numbers and dates, not just fluency. Avoid a full agent run
+  with many subsequent checks for this first comparison.
+- If acceptable, use Luna for the next bounded resume task, with Standard
+  speed and a fixed reasoning level. Record both quota windows and tokens.
+  If not, try Terra or return to Sol; retain prior results unchanged.
+- Also try local inference using your existing llama.cpp installation.
+  Before choosing a model, benchmark a small quantized instruction model
+  on the same articles, CPU first, record time and output quality. A
+  7–8B model is a reasonable starting experiment with your available RAM,
+  not a guarantee of adequacy. No need for a batch queue or GPU purchase
+  yet. Long exceptions and annexes may need a stronger model.
+
+A summary is less constrained than executable code, but this legal corpus
+requires accuracy. It remains a learning aid, not a substitute for the law.
+We should not confuse plausible French with faithful summarization.
+
+#### Codex logs: useful activity versus sensitive contents
+
+Yes, preserving a human-readable activity trace is useful. There are several
+types of potentially sensitive information in a rollout:
+
+- Prompts and tool outputs can contain unpublished documents, personal
+  information, emails, hostnames, usernames and private filesystem paths.
+- Commands, environment dumps, error messages and output may expose tokens,
+  API keys, passwords, SSH connection details or configuration. Not every
+  log contains them; we must not assume automatic redaction.
+- Context, compaction and response records may include earlier tasks or
+  unrelated data, even when the current task is public.
+- Session/response IDs may link activities; no need to publish raw IDs.
+
+I propose two projections instead of simply throwing away all activity:
+
+1. Public JSONL for resource usage and event metadata, as planned.
+2. An optional Markdown activity report (time, model, event type, task
+   milestones, command names or sanitized commands, outcomes, errors),
+   generated locally. Exclude command arguments and tool outputs by default;
+   allow reviewed excerpts for richer traces.
+
+Keep originals locally, outside Git, protected by normal filesystem permissions.
+Inspect the actual schema before deciding what additional fields to retain.
+For a public repo, a whitelist and human review are safer than trying to
+blacklist every possible secret. We can initially produce both projections
+for one task and inspect them before committing. No need to send raw logs to
+the assistant.
+
+#### Language feedback
+
+I like the out-of-band idea. Keep the substantive conversation intact:
+on request, or occasionally when genuinely useful, append a small
+**Language note** with corrections, not a rewrite of the whole prompt.
+In French, prioritize actual errors and your intended meaning; in English,
+also explain idiomatic choices and grammar. Clearly distinguish typos from
+stylistic alternatives. Never silently modify the ME sections.
+
+For a general preference across conversations, ChatGPT's Custom Instructions
+are more appropriate than a public CESEDA project file. Suggested text:
+"Occasionally give brief language feedback after the substantive answer,
+in a separate section. Distinguish typos, grammar and style; be more
+didactic for English than French." We can adopt an explicit marker such
+as =lang when you want a fuller review. I haven't changed your account
+settings or saved a new global preference here.
+
+For this prompt, a small example: *next step* (not *next setp*),
+*plan limits* (not *plan limmits*), *resource usage* (not *ressource usage*).
+"Out of band" is understandable and appropriate in your technical register.
+
+#### Dialog tooling
+
+The [md-section](src/md-section) Perl utility selects the unique level-2
+heading ending in THIS, ignoring fenced code and standalone HTML comments.
+It can extract the marked section or fill its empty ### You section from
+stdin, emitting the updated journal on stdout. It leaves THIS in place;
+the operator removes the marker when marking another section. It refuses
+ambiguous selections and existing replies. This is intentionally a small tool
+for these journals, not a complete Markdown parser.
+
+From the repo root:
+
+```bash
+perl tools/src/md-section extract tools/dialog.md
+perl tools/src/md-section reply tools/dialog.md < reply.md > tmp/dialog.md
+```
+
+The latter prepares a new file, rather than overwriting the original. Inspect
+the diff before installing it and committing. The tool should let the web
+assistant read only the marked section and pass the updated file to GitHub
+without exposing the rest of the journal to the model.
+
+Next tasks: the lightweight model pilot and log projections, not Batch setup
+for now. No runs or expenses initiated by this reply.
 
 ## 2026-12-21T12:01+01:00
 
