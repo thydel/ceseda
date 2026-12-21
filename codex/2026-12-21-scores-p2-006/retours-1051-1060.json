@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "critere": "danger",
+    "motif": "Vérifier la nature des obligations de surveillance et la référence aux sanctions, dont le quantum n'est pas donné."
+  },
+  {
+    "id": "LEGIARTI000049774259",
+    "numero": "R741-3",
+    "critere": "danger",
+    "motif": "Vérifier si l'échéance de contestation du placement est explicitement chiffrée ; le texte renvoie à L741-10."
+  },
+  {
+    "id": "LEGIARTI000053221137",
+    "numero": "R742-1",
+    "critere": "danger",
+    "motif": "Confirmer la durée initiale de quatre-vingt-seize heures et le moment de saisine avant prolongation."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806280",
+    "numero": "R532-67",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la voie de cassation disponible contre les décisions de la CNDA et la juridiction compétente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes envisageant une contestation après une décision de la cour de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité d'un pourvoi en cassation selon les règles de justice administrative."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Ouvre une voie de correction des erreurs matérielles ayant pu influencer le jugement d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les jugements affectés d'une erreur matérielle potentiellement déterminante."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La partie dispose seulement d'un mois après notification pour demander cette rectification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806274",
+    "numero": "R532-69",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les modalités de saisine de la CNDA pour avis par un réfugié visé par certaines mesures de la convention de Genève."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les réfugiés faisant l'objet des mesures spécifiques visées aux articles 31 à 33 de cette convention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La saisine est soumise à un délai légal et exige des pièces et une motivation dont le contenu est précisé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215343",
+    "numero": "R541-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la continuité de l'attestation pendant l'examen de l'asile et du recours."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les demandeurs devant renouveler leur attestation de demande d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un recours manifestement tardif empêche le renouvellement et des justificatifs de procédure sont exigés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213342",
+    "numero": "R550-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les prestations et droits compris dans les conditions d'accueil des demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne transversalement les besoins matériels et sociaux des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Énumère les droits et prestations d'accueil applicables aux demandeurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'information que l'OFII doit fournir sur la région et le lieu d'accueil assignés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs faisant l'objet d'une orientation dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information du demandeur sur sa destination ou l'organisme relais."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806240",
+    "numero": "R551-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai pour rejoindre la région d'accueil assignée et prévoit le titre de transport."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs orientés vers une autre région après enregistrement de l'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Impose de rejoindre le lieu désigné dans le délai bref de cinq jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806236",
+    "numero": "R551-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la conséquence possible du défaut de présentation au lieu d'accueil dans le délai imparti."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs orientés ne rejoignant pas leur lieu d'accueil sous cinq jours."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de présentation peut entraîner la perte des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806234",
+    "numero": "R551-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'obligation de résidence régionale et les modalités d'autorisation de déplacement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs souhaitant se déplacer hors de leur région de domiciliation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un départ temporaire sans autorisation peut entraîner la perte des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806230",
+    "numero": "R551-7",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les hébergements pouvant constituer un domicile stable pour la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont le mode d'hébergement détermine la domiciliation."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les hôtels sont exclus des lieux d'hébergement visés pouvant constituer un domicile stable."
+      }
+    }
+  }
+]

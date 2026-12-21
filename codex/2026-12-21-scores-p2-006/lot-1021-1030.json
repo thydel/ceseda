@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805736",
+    "numero": "R621-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'issue de la consultation de l'État ayant maintenu le séjour du résident longue durée visé par une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée dont un autre État maintient ou suspend le retrait du droit au séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Impose la remise de l'étranger à cet État à la suite de la consultation prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805734",
+    "numero": "R621-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise l'exécution de l'éloignement après retrait du séjour étranger et la remise des personnes demeurant protégées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée dont le droit au séjour dans l'État d'origine du statut est retiré."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet l'exécution de l'éloignement et le maintien de la rétention, avec une garantie particulière pour les personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805728",
+    "numero": "R621-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la possibilité de retirer le statut français de résident longue durée en présence d'un éloignement étranger."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée reconnus par la France qui font l'objet d'une décision étrangère exécutoire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait du statut entraîne la perte du droit au séjour sauf protection internationale contre l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805724",
+    "numero": "R621-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la réadmission en France après maintien du statut de résident longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de ce statut français et leurs proches visés par un éloignement dans un autre État."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit leur réadmission sans formalités lorsque le statut est maintenu et que l'État auteur la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805722",
+    "numero": "R621-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit la réadmission des résidents longue durée bénéficiant encore d'une protection française et de leur famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes protégées par la France qui font l'objet d'un éloignement dans un autre État."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la réadmission en France après confirmation du maintien de la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976062",
+    "numero": "R623-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation de la remise et de l'interdiction de circulation pour les détenus."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers détenus à qui une décision de remise est opposée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit un accès au juge pour contester les décisions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052006831",
+    "numero": "R631-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'avis médical à prendre en compte avant une expulsion concernant un étranger protégé pour son état de santé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers faisant l'objet d'une procédure d'expulsion et présentant une situation médicale relevant de la protection légale."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En détention l'appréciation médicale peut reposer sur un seul médecin plutôt que sur le collège national."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049999151",
+    "numero": "R632-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la convocation de la personne visée devant la commission d'expulsion sous réserve de l'urgence absolue."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes faisant l'objet d'une procédure d'expulsion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "En urgence absolue la convocation devant la commission n'est pas exigée, écartant cette garantie préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988555",
+    "numero": "R632-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les informations et droits de la défense devant la commission d'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers convoqués pour l'examen de leur expulsion envisagée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'information sur les motifs, l'accès au dossier, l'assistance et les possibilités de défense et de recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053197937",
+    "numero": "R632-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit le délai et les modalités de notification de la convocation devant la commission d'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers devant comparaître devant la commission, notamment ceux détenus ou ayant déménagé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La convocation peut être envoyée à la dernière résidence connue si le changement n'a pas été déclaré."
+      }
+    }
+  }
+]

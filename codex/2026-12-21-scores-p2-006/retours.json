@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042806274",
+    "numero": "R532-69",
+    "critere": "danger",
+    "motif": "Vérifier si le délai et les modalités de saisine sont chiffrés dans le texte ; ils restent définis par renvoi."
+  },
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "critere": "danger",
+    "motif": "Préciser les différentes prestations pouvant être refusées et l'effet immédiat à la signature."
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre retrait total et limitation de l'allocation ainsi que les conditions de cessation de l'hébergement."
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "critere": "danger",
+    "motif": "Vérifier le caractère obligatoire du refus et les conditions du motif de tardiveté."
+  },
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "critere": "danger",
+    "motif": "Confirmer la sortie immédiate, le risque imminent et le renvoi atypique à R521-23."
+  },
+  {
+    "id": "LEGIARTI000042806152",
+    "numero": "R552-15",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de mise en demeure et la condition de rejet définitif formulée pour la saisine du juge."
+  },
+  {
+    "id": "LEGIARTI000042806144",
+    "numero": "D553-1",
+    "critere": "danger",
+    "motif": "Vérifier la dérogation au maintien de l'attestation exigée et les renvois déterminant la fin du versement."
+  },
+  {
+    "id": "LEGIARTI000042806094",
+    "numero": "D553-24",
+    "critere": "danger",
+    "motif": "Vérifier les trois événements mettant fin au versement et si le texte chiffre lui-même les délais auxquels il renvoie."
+  },
+  {
+    "id": "LEGIARTI000042806028",
+    "numero": "R562-2",
+    "critere": "danger",
+    "motif": "Confirmer que le délai court de la constatation des faits d'exclusion ou de fraude et que les cas restent définis par renvoi."
+  },
+  {
+    "id": "LEGIARTI000042805956",
+    "numero": "R581-19",
+    "critere": "importance",
+    "motif": "Vérifier le règlement ancien cité et le dessaisissement de l'office en cas de transfert."
+  },
+  {
+    "id": "LEGIARTI000049998809",
+    "numero": "R611-3",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ du délai de quinze jours et la distinction entre délai administratif et délai de recours."
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "critere": "importance",
+    "motif": "Vérifier les voies de recours distinctes pour assignation, détention et rétention et la possibilité de contestation incidente."
+  },
+  {
+    "id": "LEGIARTI000054212523",
+    "numero": "R614-3",
+    "critere": "danger",
+    "motif": "Rechercher la durée des recours et la portée du cas dérogatoire lié à l'asile ; le texte conserve les renvois sans les expliciter."
+  },
+  {
+    "id": "LEGIARTI000049990925",
+    "numero": "R632-9-1",
+    "critere": "importance",
+    "motif": "Identifier les mentions obligatoires de la convocation et la référence exacte du mécanisme de renvoi."
+  },
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "critere": "danger",
+    "motif": "Vérifier la nature des obligations de surveillance et la référence aux sanctions, dont le quantum n'est pas donné."
+  },
+  {
+    "id": "LEGIARTI000049774259",
+    "numero": "R741-3",
+    "critere": "danger",
+    "motif": "Vérifier si l'échéance de contestation du placement est explicitement chiffrée ; le texte renvoie à L741-10."
+  },
+  {
+    "id": "LEGIARTI000053221137",
+    "numero": "R742-1",
+    "critere": "danger",
+    "motif": "Confirmer la durée initiale de quatre-vingt-seize heures et le moment de saisine avant prolongation."
+  },
+  {
+    "id": "LEGIARTI000049774228",
+    "numero": "R743-10",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ du délai d'appel en cas d'absence et les modalités propres au ministère public."
+  },
+  {
+    "id": "LEGIARTI000042805190",
+    "numero": "R751-6",
+    "critere": "danger",
+    "motif": "Vérifier les articles rendus applicables ; R733-1 déjà lu dans ce lot établit les restrictions concrètes de circulation et de pointage."
+  },
+  {
+    "id": "LEGIARTI000042805166",
+    "numero": "R752-5",
+    "critere": "importance",
+    "motif": "Confirmer les acteurs chargés de l'évaluation et le renvoi atypique au transfert vers l'État responsable dans cette section relative à l'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042805158",
+    "numero": "R753-2",
+    "critere": "danger",
+    "motif": "Confirmer le renvoi à R733-1 et R733-2 déjà lus dans le lot et déterminant les restrictions de circulation et de pointage."
+  },
+  {
+    "id": "LEGIARTI000042805154",
+    "numero": "R753-4",
+    "critere": "importance",
+    "motif": "Confirmer la portée des avis sur la vulnérabilité et le renvoi atypique aux soins durant le transfert dans ce contexte d'expulsion."
+  },
+  {
+    "id": "LEGIARTI000049988218",
+    "numero": "R753-5",
+    "critere": "danger",
+    "motif": "Rechercher les délais et conditions de contestation ; le texte renvoie uniquement au titre II du livre IX."
+  },
+  {
+    "id": "LEGIARTI000042805146",
+    "numero": "R754-1",
+    "critere": "danger",
+    "motif": "Confirmer le champ exact de l'exclusion des règles d'asile en rétention pour les personnes relevant d'un transfert."
+  },
+  {
+    "id": "LEGIARTI000049988215",
+    "numero": "R754-8",
+    "critere": "danger",
+    "motif": "Rechercher les délais et modalités restrictives du recours en annulation ; le texte ne les explicite pas."
+  }
+]

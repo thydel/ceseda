@@ -242,3 +242,18 @@ distributions, réserves et adaptations territoriales. Du relevé initial
 à la validation assemblée, 8 min 13 s. Quotas finaux et crédits non
 observés. Le [bilan de série](md/scores-p2.md) fixe la reprise au rang
 901, R531-8. Arrêt à 900 articles sur 1 136, sans fusion.
+
+
+## Scores-p2-006 du 21 décembre 2026 — Codex
+
+Le [lot 006](tasks/scores-p2-006.md) couvre les rangs 901 à 1100 de la
+projection partagée, de R531-8 à R754-12. Les vingt checkpoints et les
+[600 valeurs](codex/2026-12-21-scores-p2-006/scores.json) sont validés ;
+25 retours au texte par critère pour 25 articles, trois null motivés
+en danger du fait de renvois non explicités. 52 959 caractères de
+résumé et 21 531 de texte et nota ciblés. Le
+[rapport](codex/2026-12-21-scores-p2-006/rapport.md) précise les
+distributions, réserves et contrôles. Du relevé initial à la validation
+assemblée, 7 min 01 s. Quotas finaux et crédits non observés. Le
+[bilan de série](md/scores-p2.md) fixe la reprise au rang 1101, R754-13.
+Arrêt à 1 100 articles sur 1 136, sans fusion.

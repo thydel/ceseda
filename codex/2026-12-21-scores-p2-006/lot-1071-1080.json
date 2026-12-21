@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805358",
+    "numero": "R743-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'information et l'audition des parties lors de l'examen au fond de l'appel en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes retenues dont l'appel est examiné au fond après admission à l'audience."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet aux parties et à l'avocat de demander à être entendus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805356",
+    "numero": "R743-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai d'examen de l'appel relatif à la rétention et la notification de l'ordonnance."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont l'ordonnance judiciaire fait l'objet d'un appel jugé au fond."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la décision sous quarante-huit heures de la saisine et sa notification rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805352",
+    "numero": "R743-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les voies de recours disponibles contre l'ordonnance d'appel en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les parties souhaitant contester l'ordonnance après l'examen en appel."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Exclut l'opposition contre l'ordonnance d'appel tout en permettant le pourvoi en cassation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774225",
+    "numero": "R743-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'information et la désignation d'un avocat à la demande du retenu lors de la procédure de prolongation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes dont l'administration demande la prolongation de la rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise la possibilité d'assistance par un avocat choisi ou désigné d'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805322",
+    "numero": "R744-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la possibilité de placer en local de rétention lorsqu'un placement immédiat en centre est impossible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont la rétention débute dans des circonstances empêchant l'entrée en centre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise un placement dans un local de rétention adapté en lieu et place du centre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010944",
+    "numero": "R744-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la limite au maintien en local après prolongation judiciaire et ses exceptions territoriales."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers retenus dans un local faute de centre dans le ressort juridictionnel pertinent."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet exceptionnellement le maintien en local jusqu'à l'issue de l'appel ou du recours contre l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805306",
+    "numero": "R744-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités d'accès de l'avocat à l'espace réservé aux entretiens avec les retenus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes retenues souhaitant rencontrer leur avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'accès au local d'entretien sur demande et avec le consentement de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053197934",
+    "numero": "R744-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les droits de communication dès l'arrivée en rétention et les garanties de leur notification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne toutes les personnes arrivant en rétention et souhaitant contacter leur entourage ou leur avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit les communications choisies et la remise d'une preuve de notification des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les conditions d'accès à l'interprétariat pendant la rétention et la trace des prestations à distance."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues ayant des difficultés à comprendre la langue française."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'étranger supporte le coût de l'interprétariat hors des procédures d'éloignement et d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805294",
+    "numero": "R744-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'accès gratuit à l'hébergement, à l'alimentation et aux soins pendant la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les besoins fondamentaux et médicaux des personnes retenues."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit notamment un examen médical à la demande de l'étranger et les soins nécessaires."
+      }
+    }
+  }
+]

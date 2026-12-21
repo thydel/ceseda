@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054212523",
+    "numero": "R614-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le régime de délais contentieux de l'OQTF et son exception liée à certaines demandes d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant des OQTF et les décisions associées."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux délais prévus par R911-1 et L921-1 sans indiquer leur durée ni expliciter le cas européen dérogatoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805776",
+    "numero": "R615-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les motifs permettant d'exécuter en France une décision d'éloignement prononcée par un autre État concerné."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers faisant déjà l'objet d'une décision exécutoire d'éloignement dans un autre État européen."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise l'exécution d'une mesure d'éloignement étrangère notamment pour menace grave ou méconnaissance des règles d'entrée et de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805772",
+    "numero": "R615-3",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Impose une consultation de l'État auteur avant l'exécution de sa décision d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les dossiers d'exécution en France d'une décision d'éloignement étrangère."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la vérification des motifs et du caractère exécutoire de la décision étrangère."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise le retrait éventuel d'un titre français préalable à l'exécution d'un éloignement étranger pour menace grave."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de titres français faisant l'objet d'une décision étrangère d'éloignement du type visé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le mécanisme peut aboutir au retrait du titre puis à la mise en œuvre de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805768",
+    "numero": "R615-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les consultations et mesures possibles lorsqu'un autre État a délivré un titre à l'étranger visé par une décision d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers munis d'un titre européen et visés par une mesure d'éloignement étrangère."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise l'assignation ou la rétention avant le retrait du titre malgré la garantie préalable à l'exécution de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976005",
+    "numero": "R615-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation de la décision d'éloignement étrangère exécutée en France pour les personnes détenues."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les détenus visés par une décision relevant de L615-1."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une voie de contestation adaptée à la détention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805752",
+    "numero": "R621-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les dispenses de déclaration d'entrée en France pour certains étrangers circulant dans l'espace Schengen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dispensés de visa court séjour ou titulaires d'un titre Schengen de la durée requise."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Dispense de la formalité de déclaration d'entrée les catégories définies sous réserve des exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805744",
+    "numero": "R621-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les situations de séjour irrégulier pouvant entraîner la remise d'un résident de longue durée-UE à l'État protecteur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les résidents longue durée d'autres États membres qui s'installent ou demandent une carte en France."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise leur remise à l'autre État après séjour prolongé non conforme ou refus, retrait ou non-renouvellement du titre français."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805742",
+    "numero": "R621-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les motifs de remise des proches d'un résident longue durée-UE reconnu dans un autre État."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les membres de famille de résidents longue durée ayant perdu ou méconnu leurs conditions de séjour en France."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise la remise familiale en cas de séjour prolongé non conforme ou de décision défavorable sur les titres visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805738",
+    "numero": "R621-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les mesures possibles dans l'attente de la réponse de l'État ayant accordé le statut de résident longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée visés par une décision d'éloignement pour menace grave à l'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet de placer en rétention ou d'assigner à résidence avant le résultat de la consultation de l'autre État."
+      }
+    }
+  }
+]

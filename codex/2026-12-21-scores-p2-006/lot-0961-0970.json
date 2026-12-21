@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054215352",
+    "numero": "R551-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les manquements liés à l'hébergement susceptibles de justifier un retrait des conditions matérielles d'accueil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes hébergées faisant l'objet d'un signalement de départ ou de manquement grave ou répété."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise le retrait partiel ou total des prestations après examen individuel et débat contradictoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806170",
+    "numero": "R552-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de l'acceptation et du défaut de présentation au lieu d'hébergement proposé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs bénéficiant d'une offre d'hébergement dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de présentation au gestionnaire sous cinq jours est réputée constituer un refus de l'offre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806164",
+    "numero": "R552-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les prestations d'accompagnement dues par le gestionnaire aux demandeurs hébergés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux démarches ordinaires de santé, d'asile et d'accès aux droits des personnes hébergées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise un accompagnement administratif et social pendant l'hébergement et la préparation à la sortie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la communication de la date de cessation d'hébergement et les circonstances de sortie immédiate."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes hébergées dont la prise en charge arrive à son terme ou fait l'objet d'une décision de cessation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La sortie sans délai est prévue en cas de risque imminent pour la sécurité ou les biens, sous le renvoi indiqué."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215361",
+    "numero": "R552-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit l'information à donner par le gestionnaire sur la date de sortie du lieu d'hébergement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les occupants d'un hébergement d'asile visés par une décision de sortie."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La communication peut porter sur une obligation de quitter immédiatement les lieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806156",
+    "numero": "R552-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les prolongations possibles de l'hébergement après fin de prise en charge et les démarches d'aide au retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes arrivant en fin de parcours d'hébergement qu'elles aient obtenu ou non une protection."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le maintien transitoire est plafonné et la demande d'aide au retour est soumise au délai de quinze jours prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806152",
+    "numero": "R552-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les situations de mise en demeure de quitter l'hébergement et la saisine du juge administratif."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes demeurant dans un lieu d'hébergement après l'expiration de leur prise en charge."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'obtenir une injonction judiciaire de quitter les lieux après mise en demeure infructueuse selon les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806144",
+    "numero": "D553-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les conditions d'ouverture de l'allocation d'asile et son maintien dans certains cas de fin du droit au séjour provisoire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs sollicitant l'allocation ou dont l'attestation n'est plus renouvelée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le bénéfice ordinaire de l'allocation suppose l'attestation d'asile et l'acceptation des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806142",
+    "numero": "D553-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le début du droit à l'allocation d'asile à la date d'acceptation des conditions matérielles d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont les droits financiers sont ouverts à la suite de l'offre de prise en charge."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Précise la date à partir de laquelle l'allocation est due."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227098",
+    "numero": "D553-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le plafond et le calcul des ressources conditionnant l'attribution de l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont les ressources individuelles ou familiales doivent être appréciées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des ressources atteignant le seuil du RSA sur la période de référence peuvent exclure l'allocation."
+      }
+    }
+  }
+]

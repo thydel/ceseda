@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805956",
+    "numero": "R581-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine l'État responsable de l'asile d'un bénéficiaire de protection temporaire transféré et le dessaisissement de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sous protection temporaire qui demandent également l'asile et changent d'État membre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le transfert hors de France dessaisit l'OFPRA d'une demande déjà enregistrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805950",
+    "numero": "R582-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les modalités de dépôt et les pièces de la demande de reconnaissance de l'apatridie."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers sollicitant spécifiquement le statut d'apatride."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose notamment un formulaire signé en français et les justificatifs disponibles pour constituer le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805942",
+    "numero": "R582-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Étend le régime de réunification familiale aux personnes reconnues apatrides."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les apatrides souhaitant faire venir des proches dans le cadre prévu."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre l'accès aux règles de réunification familiale applicables aux personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998809",
+    "numero": "R611-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai administratif associé à la fin du droit au maintien en matière d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers dont le droit de rester pendant la procédure d'asile a expiré."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Prévoit dans le cadre de l'éloignement un délai de quinze jours à compter de la connaissance de l'expiration par l'administration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988200",
+    "numero": "R613-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le mode de notification des OQTF sans délai et des décisions qui peuvent les accompagner."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers destinataires de mesures d'éloignement exécutables sans départ volontaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La notification administrative de ces décisions fait intervenir directement les modalités de contestation propres à ces mesures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805800",
+    "numero": "R613-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le droit d'obtenir les éléments essentiels de la décision d'éloignement dans une langue comprise."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers ayant bénéficié d'un délai de départ volontaire et rencontrant une difficulté linguistique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de demander une information traduite sur les principaux éléments des décisions notifiées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805798",
+    "numero": "R613-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'information due sur la possibilité de perdre un délai de départ volontaire déjà accordé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les destinataires d'OQTF assorties d'un délai de départ volontaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai peut être supprimé lorsqu'un motif de refus apparaît après sa notification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805794",
+    "numero": "R613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le point de départ de la durée d'interdiction de retour et l'information sur la preuve du départ."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers soumis à une interdiction de retour accompagnant l'éloignement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le temps écoulé avant le départ effectif ne fait pas courir la durée de l'interdiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les voies de contestation de la suppression du délai de départ volontaire selon la situation de l'étranger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dont le délai de départ initialement accordé est supprimé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre une voie de contestation devant le juge et permet d'ajouter la demande au recours contre l'OQTF."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975992",
+    "numero": "R614-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le recours contre la prolongation de l'interdiction de retour et sa jonction éventuelle au recours contre l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les destinataires d'une prolongation d'interdiction de retour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'accès au juge et le jugement conjoint des recours distincts dans les circonstances prévues."
+      }
+    }
+  }
+]

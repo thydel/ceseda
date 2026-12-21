@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805688",
+    "numero": "R632-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de l'absence devant la commission d'expulsion et les conditions du renvoi."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers convoqués devant la commission qui ne peuvent assister à la séance."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La commission peut rendre son avis en l'absence de l'intéressé régulièrement convoqué si aucun renvoi prévu n'est sollicité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805680",
+    "numero": "R632-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie l'autorité auprès de laquelle demander l'abrogation d'une expulsion selon l'origine et l'ancienneté de la décision."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sollicitant la fin des effets d'une mesure d'expulsion."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'abrogation à tout moment par l'autorité compétente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049990925",
+    "numero": "R632-9-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise la convocation, la représentation et le renvoi devant la commission pour certaines demandes d'abrogation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes demandant l'abrogation d'une expulsion relevant de L632-4, y compris depuis l'étranger."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une convocation anticipée et la représentation des intéressés résidant hors de France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805678",
+    "numero": "R632-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai à partir duquel le silence sur une demande d'abrogation d'expulsion constitue un rejet."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandes d'abrogation demeurant sans réponse de l'autorité administrative."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence au-delà de quatre mois vaut rejet de la demande d'abrogation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la date de départ reconnue comme preuve d'exécution de l'OQTF par franchissement de frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers exécutant leur obligation de quitter le territoire par un déplacement international."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet d'établir la date d'exécution de la mesure grâce au cachet du document de voyage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805580",
+    "numero": "R711-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les moyens alternatifs permettant de prouver l'exécution effective de l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers devant établir leur départ, notamment lorsque le cachet frontalier fait défaut."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Autorise toute preuve de présence dans le pays de destination, notamment auprès d'un consulat ou de l'OFII."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805574",
+    "numero": "R711-4",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les prestations susceptibles de composer l'aide au retour et à la réinsertion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers accompagnés dans un projet de retour volontaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des aides financières et éventuellement techniques pour le retour et la réinsertion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805572",
+    "numero": "R711-5",
+    "local": {
+      "importance": {
+        "valeur": 2,
+        "justification": "Identifie l'OFII comme interlocuteur de mise en œuvre de l'aide au retour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne l'orientation des étrangers recherchant un accompagnement pour leur retour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Désigne l'organisme chargé de mettre en œuvre le dispositif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976055",
+    "numero": "R721-3-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation du pays de renvoi d'un détenu sous interdiction judiciaire du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes détenues dont le pays de destination est fixé pour exécuter cette peine."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité de contester la fixation du pays de renvoi devant le juge."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805546",
+    "numero": "R721-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités de pointage imposables pendant le délai de départ volontaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les destinataires d'OQTF soumis à une obligation de présentation pendant ce délai."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Permet d'imposer jusqu'à trois présentations par semaine au service désigné."
+      }
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "critere": "danger",
+    "motif": "Préciser les différentes prestations pouvant être refusées et l'effet immédiat à la signature."
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre retrait total et limitation de l'allocation ainsi que les conditions de cessation de l'hébergement."
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "critere": "danger",
+    "motif": "Vérifier le caractère obligatoire du refus et les conditions du motif de tardiveté."
+  }
+]

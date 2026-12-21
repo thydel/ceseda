@@ -88,3 +88,19 @@ territoriales volumineuses ont nécessité des retours en danger.
 **État de la série : 900 / 1 136 articles, 2 700 / 3 408 critères.**
 Prochain article : R531-8 (LEGIARTI000042806548), rang 901. Aucun
 assemblage global.
+
+
+## Lot 006 du 21 décembre 2026
+
+[Lot 006](../tasks/scores-p2-006.md) complet : 200 articles, 600 critères,
+25 traces par critère sur 25 articles. [Scores](../codex/2026-12-21-scores-p2-006/scores.json),
+[retours](../codex/2026-12-21-scores-p2-006/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-006/rapport.md).
+Rangs 901 à 1100, R531-8 à R754-12, aucun recouvrement ni lacune
+avec les cinq lots précédents. Trois null motivés en danger
+(R614-3, R753-5, R754-8) du fait de renvois non explicités.
+Empreintes des sources et projection vérifiées, vingt checkpoints validés.
+
+**État de la série : 1 100 / 1 136 articles, 3 300 / 3 408 critères.**
+Prochain article : R754-13 (LEGIARTI000042805116), rang 1101. Aucun
+assemblage global.

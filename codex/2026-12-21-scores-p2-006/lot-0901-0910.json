@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806548",
+    "numero": "R531-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'adresse de réception des courriers d'asile et la formalité de mise à jour auprès de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les demandeurs d'asile destinataires de courriers postaux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un courrier envoyé à l'ancienne adresse peut être réputé notifié malgré son absence de réception effective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Permet de choisir une adresse de correspondance propre à l'OFPRA et organise sa mise à jour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs utilisant une adresse distincte pour leur dossier d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'omission de signaler un changement à l'office permet de tenir pour notifié le courrier à l'ancienne adresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806534",
+    "numero": "R531-10",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise l'information à donner sur les conséquences du refus d'examen médical dans la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs auxquels un examen médical est proposé dans ce cadre."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'office peut statuer même si l'intéressé refuse de se soumettre à l'examen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214844",
+    "numero": "R531-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise la convocation à l'entretien personnel et sa notification particulière en cas d'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile convoqués à l'entretien individuel."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Pour certains demandeurs assignés la convocation est réputée notifiée après seulement vingt-quatre heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806514",
+    "numero": "R531-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la possibilité d'obtenir la transcription de l'entretien avant que l'OFPRA statue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs et accompagnants habilités après l'entretien personnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information et la remise de la transcription à la demande de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806512",
+    "numero": "R531-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les garanties d'enregistrement et de commentaire de la transcription de l'entretien."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la conduite des entretiens personnels et les difficultés de leur enregistrement."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Un refus de confirmation de la transcription ne suspend pas la décision de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043463479",
+    "numero": "R531-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les modalités et dates de notification de la décision déterminantes pour la suite de la procédure."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les demandeurs destinataires de décisions de l'OFPRA dans les différents modes de notification."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La décision électronique est réputée notifiée après quinze jours même si le demandeur ne l'a pas consultée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806504",
+    "numero": "R531-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les renseignements sur l'aide juridictionnelle et l'accès à l'enregistrement en vue de contester une décision."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les demandeurs préparant un recours après une décision de l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'information et l'accès à l'enregistrement selon la situation procédurale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806502",
+    "numero": "R531-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la date de notification qui fait foi et la possibilité d'en apporter la preuve contraire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les contestations et formalités dépendant de la date de notification d'une décision d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La date enregistrée par l'office s'impose en l'absence de preuve contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221033",
+    "numero": "R531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais très courts d'examen des demandes d'asile relevant de la procédure accélérée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs placés en procédure accélérée dont certains sont assignés ou retenus."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un examen en quinze jours ou quatre-vingt-seize heures réduit fortement le temps de préparation du dossier."
+      }
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000045467881",
+    "numero": "R581-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la durée, le renouvellement et le droit au travail attachés à l'autorisation de séjour pour protection temporaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne habituellement les personnes admises sous le régime spécifique de protection temporaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la délivrance et le renouvellement de l'autorisation pendant la protection ainsi que l'accès au travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805994",
+    "numero": "R581-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'effet de l'exclusion de la protection temporaire sur l'autorisation provisoire de séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes relevant de la protection temporaire mais visées par un motif légal d'exclusion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exclusion entraîne le refus, le retrait ou le non-renouvellement de l'autorisation de séjour sous réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805990",
+    "numero": "D581-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le droit à l'allocation des bénéficiaires de protection temporaire et son terme."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les bénéficiaires de cette protection sollicitant ou percevant une aide financière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le versement cesse à la fin de la protection ou au transfert dans un autre État membre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions de réunion en France de proches protégés dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les familles séparées entre États membres sous protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La réunification dépend notamment des capacités d'accueil et du consentement familial, avec appréciation supplémentaire pour certains proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805982",
+    "numero": "R581-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la possibilité de regroupement en France des proches mineurs ou du conjoint demeurés hors de l'Union."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire séparés de leur famille hors UE."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La réunion familiale dépend du besoin de protection et des capacités d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805980",
+    "numero": "R581-10",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité décidant du transfert vers la France d'une personne sous protection temporaire dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandes interétatiques de transfert de bénéficiaires de protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'admission dépend notamment des capacités d'accueil appréciées par le ministre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805978",
+    "numero": "R581-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'obligation de réadmission par la France des personnes qu'elle protège temporairement et qui séjournent irrégulièrement ailleurs dans l'Union."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires circulant ou entrant sans autorisation dans un autre État membre."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Prévoit une reprise en charge en France après séjour ou tentative d'entrée irréguliers, sauf accord contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805972",
+    "numero": "R581-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie la procédure de demande de transfert pour rejoindre un proche protégé dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire cherchant à rejoindre leur famille dans l'Union."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de demander le transfert par l'intermédiaire du préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805970",
+    "numero": "R581-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les modalités de demande de transfert volontaire ou de réadmission dans l'État de protection temporaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sous protection temporaire souhaitant changer d'État d'accueil ou être réadmises par l'État protecteur."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Permet au préfet de solliciter une réadmission dans l'État membre ayant octroyé la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805968",
+    "numero": "R581-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'effet du transfert sur le séjour et les obligations de protection de la France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire transférés vers un autre État membre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le transfert entraîne le retrait de l'autorisation provisoire française et la fin de la prise en charge française."
+      }
+    }
+  }
+]

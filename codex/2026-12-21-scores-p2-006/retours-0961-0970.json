@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "critere": "danger",
+    "motif": "Confirmer la sortie immédiate, le risque imminent et le renvoi atypique à R521-23."
+  },
+  {
+    "id": "LEGIARTI000042806152",
+    "numero": "R552-15",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de mise en demeure et la condition de rejet définitif formulée pour la saisine du juge."
+  },
+  {
+    "id": "LEGIARTI000042806144",
+    "numero": "D553-1",
+    "critere": "danger",
+    "motif": "Vérifier la dérogation au maintien de l'attestation exigée et les renvois déterminant la fin du versement."
+  }
+]

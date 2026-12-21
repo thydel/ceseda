@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "LEGIARTI000042806548",
+    "numero": "R531-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'adresse de réception des courriers d'asile et la formalité de mise à jour auprès de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les demandeurs d'asile destinataires de courriers postaux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un courrier envoyé à l'ancienne adresse peut être réputé notifié malgré son absence de réception effective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Permet de choisir une adresse de correspondance propre à l'OFPRA et organise sa mise à jour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs utilisant une adresse distincte pour leur dossier d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'omission de signaler un changement à l'office permet de tenir pour notifié le courrier à l'ancienne adresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806534",
+    "numero": "R531-10",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise l'information à donner sur les conséquences du refus d'examen médical dans la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs auxquels un examen médical est proposé dans ce cadre."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'office peut statuer même si l'intéressé refuse de se soumettre à l'examen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214844",
+    "numero": "R531-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise la convocation à l'entretien personnel et sa notification particulière en cas d'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile convoqués à l'entretien individuel."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Pour certains demandeurs assignés la convocation est réputée notifiée après seulement vingt-quatre heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806514",
+    "numero": "R531-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la possibilité d'obtenir la transcription de l'entretien avant que l'OFPRA statue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs et accompagnants habilités après l'entretien personnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information et la remise de la transcription à la demande de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806512",
+    "numero": "R531-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les garanties d'enregistrement et de commentaire de la transcription de l'entretien."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la conduite des entretiens personnels et les difficultés de leur enregistrement."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Un refus de confirmation de la transcription ne suspend pas la décision de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043463479",
+    "numero": "R531-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les modalités et dates de notification de la décision déterminantes pour la suite de la procédure."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les demandeurs destinataires de décisions de l'OFPRA dans les différents modes de notification."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La décision électronique est réputée notifiée après quinze jours même si le demandeur ne l'a pas consultée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806504",
+    "numero": "R531-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les renseignements sur l'aide juridictionnelle et l'accès à l'enregistrement en vue de contester une décision."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les demandeurs préparant un recours après une décision de l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'information et l'accès à l'enregistrement selon la situation procédurale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806502",
+    "numero": "R531-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la date de notification qui fait foi et la possibilité d'en apporter la preuve contraire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les contestations et formalités dépendant de la date de notification d'une décision d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La date enregistrée par l'office s'impose en l'absence de preuve contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221033",
+    "numero": "R531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais très courts d'examen des demandes d'asile relevant de la procédure accélérée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs placés en procédure accélérée dont certains sont assignés ou retenus."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un examen en quinze jours ou quatre-vingt-seize heures réduit fortement le temps de préparation du dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214841",
+    "numero": "R531-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le moment et les conditions procédurales du passage à l'examen accéléré par l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandes susceptibles de relever de la procédure accélérée après leur introduction."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'office peut appliquer la procédure accélérée même après l'entretien et doit alors statuer sous quinze jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806472",
+    "numero": "R531-31",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la vérification de la réadmission effective avant une irrecevabilité fondée sur une protection dans un autre pays."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs déjà reconnus réfugiés dans un pays où leur réadmission doit être vérifiée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La saisine du préfet suspend le délai d'irrecevabilité pendant la vérification, avec examen au fond faute de réponse sous deux mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214855",
+    "numero": "R531-33",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le tribunal compétent et le délai pour contester le constat de retrait implicite de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont la demande est considérée comme implicitement retirée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un recours introduit après les dix jours peut priver le demandeur de la contestation de l'interruption de sa demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214870",
+    "numero": "R531-35",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la démarche de nouvel enregistrement nécessaire pour engager une demande ultérieure d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers présentant une nouvelle demande après une précédente procédure."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La demande ultérieure nécessite une nouvelle formalité d'enregistrement auprès du préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214866",
+    "numero": "R531-36",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai et le lieu d'introduction de la demande ultérieure devant l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile réengageant la procédure après enregistrement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La demande doit être introduite sous huit jours ou lors du rendez-vous fixé en pôle France asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le temps laissé à l'intéressé pour régulariser une demande ultérieure incomplète."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandes ultérieures nécessitant des pièces ou éléments complémentaires."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Quatre jours seulement sont accordés pour compléter le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806446",
+    "numero": "R532-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise que l'exercice du recours devant la CNDA est gratuit."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs souhaitant saisir la juridiction de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Écarte les frais de procédure devant cette juridiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806442",
+    "numero": "R532-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les cas dans lesquels la CNDA peut clore le recours par ordonnance motivée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les recours présentant une irrecevabilité ou des motifs insuffisants."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet de rejeter par ordonnance un recours dépourvu d'élément sérieux contestant la décision de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806434",
+    "numero": "R532-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les exigences de rédaction et de motivation du recours devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne couramment les personnes contestant une décision d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de rédiger et motiver le recours en français avec les mentions requises peut compromettre une saisine mal préparée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215126",
+    "numero": "R532-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de saisine de la CNDA selon la nature de la décision contestée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs qui exercent un recours contre les décisions d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai d'un mois ou du délai réduit de dix jours entraîne l'irrecevabilité lorsque les mentions requises ont été notifiées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806424",
+    "numero": "R532-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités de contestation de la langue de l'entretien d'asile devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants ayant rencontré une difficulté linguistique lors de l'entretien OFPRA."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La langue souhaitée doit être indiquée dans le délai de recours et peut être remplacée si son usage est impossible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806422",
+    "numero": "R532-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité de régulariser les irrecevabilités susceptibles d'être corrigées après le délai de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours affectés de vices encore régularisables."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours peut être rejeté si la régularisation demandée n'est pas effectuée dans le délai fixé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806410",
+    "numero": "R532-16",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie les destinataires des différents actes de procédure en cas de représentation par avocat."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours devant la CNDA avec constitution d'un avocat."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "La répartition des notifications entre avocat et requérant peut compliquer leur suivi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la fixation et la réouverture de la clôture de l'instruction écrite."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours dont le président fixe spécialement une échéance de clôture."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'ordonnance de clôture ne peut faire l'objet d'un recours et détermine le temps restant pour produire des éléments."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988018",
+    "numero": "R532-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la date supplétive de clôture de l'instruction avant audience à la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne ordinairement les recours pour lesquels aucune date spécifique de clôture n'a été fixée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les éléments écrits doivent être produits avant les trois ou cinq jours précédant l'audience selon la formation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806390",
+    "numero": "R532-24",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine quels documents peuvent encore être produits après la clôture de l'instruction."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants souhaitant présenter des pièces tardivement avant ou pendant l'audience."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Limite les pièces recevables après clôture aux originaux de documents déjà produits en copie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806386",
+    "numero": "R532-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit le débat contradictoire sur les informations extérieures et les moyens soulevés d'office par la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours dans lesquels la cour envisage de se fonder sur des éléments étrangers aux productions des parties."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une information préalable et un délai d'observations même après clôture écrite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043250462",
+    "numero": "R532-28-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les exigences de transmission électronique des pièces et la procédure de régularisation devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours et mémoires introduits au moyen de l'application de communication électronique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de régularisation des fichiers non conformes peut entraîner leur exclusion ou l'irrecevabilité prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988026",
+    "numero": "R532-32",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe les délais de convocation à l'audience et les aménagements de clôture en urgence."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requérants convoqués devant une formation de jugement de la CNDA."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En urgence la convocation peut ne précéder l'audience que de sept jours, réduisant le temps de préparation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806360",
+    "numero": "R532-34",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe les conditions et le moment de la demande de récusation d'un membre de la formation de jugement."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les requérants identifiant un motif particulier de récusation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une demande tardive ou insuffisamment motivée est irrecevable et aucune récusation n'est possible après l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806348",
+    "numero": "R532-39",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le pouvoir du président de décider d'un report de l'audience et l'effet de l'absence des parties."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours nécessitant une demande de renvoi en raison d'un empêchement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'audience peut se tenir malgré l'absence du requérant ou de son avocat, sans recours contre le refus de renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988030",
+    "numero": "R532-40",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la langue dans laquelle le requérant doit être entendu par la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne ordinairement les demandeurs auditionnés lors de leur recours d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Si la langue choisie ne peut être assurée, l'audience peut se dérouler dans une autre langue suffisamment connue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988034",
+    "numero": "R532-41",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la mise à disposition gratuite d'un interprète assermenté pour l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants nécessitant une interprétation devant la CNDA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure un interprétariat qualifié et gratuit dans la langue déterminée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Permet de répondre oralement aux éléments communiqués peu avant la clôture écrite."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours où des productions sont reçues tardivement avant audience."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de répondre malgré la clôture de l'instruction écrite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806328",
+    "numero": "R532-48",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les conditions de présence de l'interprète en audience audiovisuelle."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les audiences à distance nécessitant un interprète qualifié."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la présence d'un interprète dans l'une des salles pendant toute l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806322",
+    "numero": "R532-50",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les éléments de jugement et l'ordre d'examen des deux formes de protection par la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours portant sur l'octroi ou le refus d'une protection internationale."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'examen des preuves et observations puis des deux fondements de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806320",
+    "numero": "R532-51",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Encadre la production de nouveaux éléments lors d'un supplément d'instruction après audience."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les recours nécessitant exceptionnellement une instruction complémentaire après débats."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint les nouvelles productions à l'objet du supplément et ne garantit pas une nouvelle audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806314",
+    "numero": "R532-54",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise la notification de la décision juridictionnelle et l'information linguistique du requérant sur son sens."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes destinataires de décisions de la CNDA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la transmission recommandée et l'information intelligible du résultat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806308",
+    "numero": "R532-57",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la valeur probante de la date de notification du jugement de la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les démarches et recours dépendant de la date de notification du jugement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La date enregistrée fait foi tant que l'intéressé ne parvient pas à apporter la preuve contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806306",
+    "numero": "R532-58",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le mécanisme de correction des erreurs matérielles et son effet sur le délai de cassation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les jugements de la CNDA présentant une erreur ou omission matérielle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La seule demande de correction ne prolonge pas le délai pour former un pourvoi en cassation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806280",
+    "numero": "R532-67",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la voie de cassation disponible contre les décisions de la CNDA et la juridiction compétente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes envisageant une contestation après une décision de la cour de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité d'un pourvoi en cassation selon les règles de justice administrative."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Ouvre une voie de correction des erreurs matérielles ayant pu influencer le jugement d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les jugements affectés d'une erreur matérielle potentiellement déterminante."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La partie dispose seulement d'un mois après notification pour demander cette rectification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806274",
+    "numero": "R532-69",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les modalités de saisine de la CNDA pour avis par un réfugié visé par certaines mesures de la convention de Genève."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les réfugiés faisant l'objet des mesures spécifiques visées aux articles 31 à 33 de cette convention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La saisine est soumise à un délai légal et exige des pièces et une motivation dont le contenu est précisé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215343",
+    "numero": "R541-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la continuité de l'attestation pendant l'examen de l'asile et du recours."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les demandeurs devant renouveler leur attestation de demande d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un recours manifestement tardif empêche le renouvellement et des justificatifs de procédure sont exigés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213342",
+    "numero": "R550-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les prestations et droits compris dans les conditions d'accueil des demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne transversalement les besoins matériels et sociaux des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Énumère les droits et prestations d'accueil applicables aux demandeurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'information que l'OFII doit fournir sur la région et le lieu d'accueil assignés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs faisant l'objet d'une orientation dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information du demandeur sur sa destination ou l'organisme relais."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806240",
+    "numero": "R551-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai pour rejoindre la région d'accueil assignée et prévoit le titre de transport."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs orientés vers une autre région après enregistrement de l'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Impose de rejoindre le lieu désigné dans le délai bref de cinq jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806236",
+    "numero": "R551-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la conséquence possible du défaut de présentation au lieu d'accueil dans le délai imparti."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs orientés ne rejoignant pas leur lieu d'accueil sous cinq jours."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de présentation peut entraîner la perte des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806234",
+    "numero": "R551-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'obligation de résidence régionale et les modalités d'autorisation de déplacement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs souhaitant se déplacer hors de leur région de domiciliation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un départ temporaire sans autorisation peut entraîner la perte des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806230",
+    "numero": "R551-7",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les hébergements pouvant constituer un domicile stable pour la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont le mode d'hébergement détermine la domiciliation."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les hôtels sont exclus des lieux d'hébergement visés pouvant constituer un domicile stable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806224",
+    "numero": "R551-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Reconnaît la déclaration de domiciliation comme justificatif utilisable pour ouvrir un compte bancaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile domiciliés qui souhaitent accéder aux services bancaires."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de justifier son domicile sans disposer d'une adresse résidentielle propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806220",
+    "numero": "R551-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe l'obligation d'actualiser l'adresse de domiciliation stable auprès de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les demandeurs d'asile ayant un domicile stable et appelés à déménager."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le courrier adressé à la dernière adresse connue peut être réputé notifié malgré un déménagement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806218",
+    "numero": "R551-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Protège l'accès aux droits et services essentiels des demandeurs disposant d'une déclaration valide de domiciliation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes domiciliées confrontées à des demandes de justification d'adresse pour exercer leurs droits."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Interdit de refuser un service essentiel garanti par la loi pour absence d'adresse effective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806216",
+    "numero": "R551-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les obligations des organismes de domiciliation et les circonstances de cessation de leur prise en charge."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile orientés vers les organismes conventionnés."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La domiciliation peut prendre fin notamment après des violences, sous réserve d'une nouvelle orientation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227078",
+    "numero": "D551-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le point de départ des droits matériels et l'information due lors de l'offre de prise en charge."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne le parcours initial d'accueil des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une information intelligible sur les prestations, obligations et modalités de réduction ou cessation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le régime de refus des conditions matérielles d'accueil et les garanties d'examen individuel."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandes de prise en charge exposées à un motif de refus."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise des refus d'allocation et d'hébergement prenant effet dès la signature de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise la cessation des prestations d'accueil, les observations préalables et la restitution des sommes indues."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs faisant l'objet d'une procédure de retrait de leurs conditions matérielles d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de retirer totalement certaines prestations et d'exiger la restitution des montants indûment reçus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049996962",
+    "numero": "D551-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le motif de retrait du supplément d'allocation lié à l'absence d'hébergement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les allocataires ayant donné des informations mensongères sur leur lieu de vie."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La fausse déclaration de domicile ou d'hébergement entraîne le retrait du montant additionnel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les situations imposant un refus des conditions matérielles d'accueil selon les modalités applicables."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne notamment les personnes en réexamen ou ayant déposé tardivement leur demande initiale sans motif légitime."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le réexamen, la tardiveté injustifiée ou la fraude peuvent priver l'intéressé des prestations d'accueil prévues par le régime de refus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806196",
+    "numero": "R551-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit l'absence de l'hébergement considérée comme un départ du lieu d'accueil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs hébergés dans le dispositif qui s'absentent temporairement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Plus d'une semaine d'absence injustifiée est assimilée à un départ susceptible de justifier la cessation des prestations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215352",
+    "numero": "R551-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les manquements liés à l'hébergement susceptibles de justifier un retrait des conditions matérielles d'accueil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes hébergées faisant l'objet d'un signalement de départ ou de manquement grave ou répété."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise le retrait partiel ou total des prestations après examen individuel et débat contradictoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806170",
+    "numero": "R552-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de l'acceptation et du défaut de présentation au lieu d'hébergement proposé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs bénéficiant d'une offre d'hébergement dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de présentation au gestionnaire sous cinq jours est réputée constituer un refus de l'offre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806164",
+    "numero": "R552-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les prestations d'accompagnement dues par le gestionnaire aux demandeurs hébergés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux démarches ordinaires de santé, d'asile et d'accès aux droits des personnes hébergées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise un accompagnement administratif et social pendant l'hébergement et la préparation à la sortie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la communication de la date de cessation d'hébergement et les circonstances de sortie immédiate."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes hébergées dont la prise en charge arrive à son terme ou fait l'objet d'une décision de cessation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La sortie sans délai est prévue en cas de risque imminent pour la sécurité ou les biens, sous le renvoi indiqué."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215361",
+    "numero": "R552-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit l'information à donner par le gestionnaire sur la date de sortie du lieu d'hébergement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les occupants d'un hébergement d'asile visés par une décision de sortie."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La communication peut porter sur une obligation de quitter immédiatement les lieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806156",
+    "numero": "R552-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les prolongations possibles de l'hébergement après fin de prise en charge et les démarches d'aide au retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes arrivant en fin de parcours d'hébergement qu'elles aient obtenu ou non une protection."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le maintien transitoire est plafonné et la demande d'aide au retour est soumise au délai de quinze jours prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806152",
+    "numero": "R552-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les situations de mise en demeure de quitter l'hébergement et la saisine du juge administratif."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes demeurant dans un lieu d'hébergement après l'expiration de leur prise en charge."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'obtenir une injonction judiciaire de quitter les lieux après mise en demeure infructueuse selon les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806144",
+    "numero": "D553-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les conditions d'ouverture de l'allocation d'asile et son maintien dans certains cas de fin du droit au séjour provisoire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs sollicitant l'allocation ou dont l'attestation n'est plus renouvelée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le bénéfice ordinaire de l'allocation suppose l'attestation d'asile et l'acceptation des conditions matérielles d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806142",
+    "numero": "D553-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le début du droit à l'allocation d'asile à la date d'acceptation des conditions matérielles d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont les droits financiers sont ouverts à la suite de l'offre de prise en charge."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Précise la date à partir de laquelle l'allocation est due."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227098",
+    "numero": "D553-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le plafond et le calcul des ressources conditionnant l'attribution de l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs dont les ressources individuelles ou familiales doivent être appréciées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des ressources atteignant le seuil du RSA sur la période de référence peuvent exclure l'allocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806138",
+    "numero": "D553-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les prestations et anciens revenus exclus du calcul des ressources pour l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs bénéficiant de prestations familiales ou ayant perdu des revenus pris en compte."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet d'exclure certaines ressources du calcul selon les conditions énoncées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la règle d'unicité de l'allocation pour un foyer comprenant plusieurs demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les ménages dont plusieurs membres ont présenté une demande de protection."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Empêche le cumul de plusieurs allocations individuelles au sein du même foyer."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227117",
+    "numero": "D553-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les trois éléments constitutifs de l'allocation pour demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les personnes bénéficiant de l'allocation dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Précise les composantes financières destinées aux besoins courants et à l'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806126",
+    "numero": "D553-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les situations excluant le supplément financier destiné à l'hébergement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les allocataires logés gratuitement ou dont les besoins d'hébergement n'ont pas été exprimés."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le supplément logement est exclu dans ces situations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806114",
+    "numero": "D553-15",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit l'attribution de la part de l'enfant lors d'une séparation du couple."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les familles allocataires dont la vie commune cesse."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Rattache l'enfant à l'allocation de la personne qui en assume effectivement la charge permanente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806112",
+    "numero": "D553-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le calcul de l'allocation après l'arrivée d'un membre de famille dans le foyer."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les foyers allocataires dont la composition change après la demande."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un membre majeur non déclaré lors de son enregistrement ne bénéficie pas de la même prise en compte qu'un mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806110",
+    "numero": "D553-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conséquences du décès, de l'incarcération ou de certaines rétentions sur les droits à l'allocation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les foyers allocataires affectés par ces événements particuliers."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'incarcération ou le placement en rétention visé suspend les droits financiers correspondants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806094",
+    "numero": "D553-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les trois événements mettant fin au versement de l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la fin de prise en charge financière lors de l'évolution de la procédure d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration des délais légaux ou le retrait ou non-renouvellement de l'attestation dans les cas visés met fin au versement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806092",
+    "numero": "D553-25",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la condition de validité de l'attestation pour conserver les droits à l'allocation et l'exception administrative."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les allocataires confrontés à l'expiration de leur attestation de demande d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de document valide suspend le droit à l'allocation sauf imputabilité à l'administration et réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806088",
+    "numero": "D553-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Énumère les renseignements à déclarer à l'OFII et à actualiser pour l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne régulièrement les allocataires dont la situation personnelle ou familiale évolue."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de déclarer les éléments du foyer, les ressources et leurs modifications à l'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806086",
+    "numero": "D553-27",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit l'obligation de renseigner l'OFII sur les modalités d'hébergement hors dispositif d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs logés ou hébergés en dehors des structures dédiées à l'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Exige une déclaration rapide des conditions de logement et de leurs changements."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806068",
+    "numero": "R561-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la première démarche de réunification familiale des personnes protégées et l'autorité compétente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les proches des bénéficiaires de protection sollicitant leur venue en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'accès à la procédure de visa depuis le lieu de résidence des proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806060",
+    "numero": "R561-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences du refus d'examen médical ou du constat de mutilation dans le suivi d'une mineure protégée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les familles de mineures protégées dans le cadre spécifique de prévention des mutilations."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Prévoit le signalement au procureur en cas de refus d'examen ou de constat de mutilation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806046",
+    "numero": "R561-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les circonstances supplémentaires de retrait et de restitution du titre de voyage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes protégées dont les conditions de délivrance changent ou qui acquièrent la nationalité française."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titulaire perd son document de voyage lorsque le retrait est prononcé pour disparition des conditions requises."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806044",
+    "numero": "R561-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la réadmission sur le territoire au titulaire d'un titre de voyage valide."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes protégées revenant en France après un déplacement international."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la réadmission en France sur présentation du titre de voyage en cours de validité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806034",
+    "numero": "R561-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de déclaration d'adresse des personnes protégées auprès de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les réfugiés et bénéficiaires de protection subsidiaire conservant un lien administratif avec l'office."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'omission de déclarer un changement rend régulière la notification adressée à la dernière adresse connue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806028",
+    "numero": "R562-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le délai dans lequel la CNDA peut être saisie en révision pour des faits d'exclusion ou de fraude."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les protections susceptibles de révision en raison de faits justifiant une exclusion ou d'une fraude."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Ouvre dans les cas légaux un recours en révision susceptible de remettre en cause la protection obtenue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215118",
+    "numero": "R572-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la langue de l'entretien de détermination de l'État responsable de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs soumis à la procédure européenne de détermination de responsabilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'entretien dans la langue préférée déclarée lors de la présentation de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806002",
+    "numero": "R581-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le service compétent et les justificatifs du document provisoire pour protection temporaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les adultes relevant d'une décision européenne de protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La démarche exige notamment la preuve de l'appartenance au groupe protégé et les pièces personnelles énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806000",
+    "numero": "R581-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la notion d'enfant pour les bénéficiaires de protection temporaire selon leur filiation ou adoption."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les foyers protégés comprenant des enfants dont le lien familial doit être établi."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La prise en compte d'une adoption prononcée à l'étranger est soumise à la vérification prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045467881",
+    "numero": "R581-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la durée, le renouvellement et le droit au travail attachés à l'autorisation de séjour pour protection temporaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne habituellement les personnes admises sous le régime spécifique de protection temporaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la délivrance et le renouvellement de l'autorisation pendant la protection ainsi que l'accès au travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805994",
+    "numero": "R581-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'effet de l'exclusion de la protection temporaire sur l'autorisation provisoire de séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes relevant de la protection temporaire mais visées par un motif légal d'exclusion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exclusion entraîne le refus, le retrait ou le non-renouvellement de l'autorisation de séjour sous réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805990",
+    "numero": "D581-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le droit à l'allocation des bénéficiaires de protection temporaire et son terme."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les bénéficiaires de cette protection sollicitant ou percevant une aide financière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le versement cesse à la fin de la protection ou au transfert dans un autre État membre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions de réunion en France de proches protégés dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les familles séparées entre États membres sous protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La réunification dépend notamment des capacités d'accueil et du consentement familial, avec appréciation supplémentaire pour certains proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805982",
+    "numero": "R581-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la possibilité de regroupement en France des proches mineurs ou du conjoint demeurés hors de l'Union."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire séparés de leur famille hors UE."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La réunion familiale dépend du besoin de protection et des capacités d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805980",
+    "numero": "R581-10",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité décidant du transfert vers la France d'une personne sous protection temporaire dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandes interétatiques de transfert de bénéficiaires de protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'admission dépend notamment des capacités d'accueil appréciées par le ministre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805978",
+    "numero": "R581-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'obligation de réadmission par la France des personnes qu'elle protège temporairement et qui séjournent irrégulièrement ailleurs dans l'Union."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires circulant ou entrant sans autorisation dans un autre État membre."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Prévoit une reprise en charge en France après séjour ou tentative d'entrée irréguliers, sauf accord contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805972",
+    "numero": "R581-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie la procédure de demande de transfert pour rejoindre un proche protégé dans un autre État membre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire cherchant à rejoindre leur famille dans l'Union."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de demander le transfert par l'intermédiaire du préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805970",
+    "numero": "R581-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les modalités de demande de transfert volontaire ou de réadmission dans l'État de protection temporaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sous protection temporaire souhaitant changer d'État d'accueil ou être réadmises par l'État protecteur."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Permet au préfet de solliciter une réadmission dans l'État membre ayant octroyé la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805968",
+    "numero": "R581-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'effet du transfert sur le séjour et les obligations de protection de la France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les bénéficiaires de protection temporaire transférés vers un autre État membre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le transfert entraîne le retrait de l'autorisation provisoire française et la fin de la prise en charge française."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805956",
+    "numero": "R581-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine l'État responsable de l'asile d'un bénéficiaire de protection temporaire transféré et le dessaisissement de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sous protection temporaire qui demandent également l'asile et changent d'État membre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le transfert hors de France dessaisit l'OFPRA d'une demande déjà enregistrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805950",
+    "numero": "R582-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les modalités de dépôt et les pièces de la demande de reconnaissance de l'apatridie."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers sollicitant spécifiquement le statut d'apatride."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose notamment un formulaire signé en français et les justificatifs disponibles pour constituer le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805942",
+    "numero": "R582-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Étend le régime de réunification familiale aux personnes reconnues apatrides."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les apatrides souhaitant faire venir des proches dans le cadre prévu."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre l'accès aux règles de réunification familiale applicables aux personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998809",
+    "numero": "R611-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai administratif associé à la fin du droit au maintien en matière d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers dont le droit de rester pendant la procédure d'asile a expiré."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Prévoit dans le cadre de l'éloignement un délai de quinze jours à compter de la connaissance de l'expiration par l'administration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988200",
+    "numero": "R613-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le mode de notification des OQTF sans délai et des décisions qui peuvent les accompagner."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers destinataires de mesures d'éloignement exécutables sans départ volontaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La notification administrative de ces décisions fait intervenir directement les modalités de contestation propres à ces mesures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805800",
+    "numero": "R613-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le droit d'obtenir les éléments essentiels de la décision d'éloignement dans une langue comprise."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers ayant bénéficié d'un délai de départ volontaire et rencontrant une difficulté linguistique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de demander une information traduite sur les principaux éléments des décisions notifiées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805798",
+    "numero": "R613-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'information due sur la possibilité de perdre un délai de départ volontaire déjà accordé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les destinataires d'OQTF assorties d'un délai de départ volontaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai peut être supprimé lorsqu'un motif de refus apparaît après sa notification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805794",
+    "numero": "R613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le point de départ de la durée d'interdiction de retour et l'information sur la preuve du départ."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers soumis à une interdiction de retour accompagnant l'éloignement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le temps écoulé avant le départ effectif ne fait pas courir la durée de l'interdiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les voies de contestation de la suppression du délai de départ volontaire selon la situation de l'étranger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dont le délai de départ initialement accordé est supprimé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre une voie de contestation devant le juge et permet d'ajouter la demande au recours contre l'OQTF."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975992",
+    "numero": "R614-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le recours contre la prolongation de l'interdiction de retour et sa jonction éventuelle au recours contre l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les destinataires d'une prolongation d'interdiction de retour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'accès au juge et le jugement conjoint des recours distincts dans les circonstances prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054212523",
+    "numero": "R614-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le régime de délais contentieux de l'OQTF et son exception liée à certaines demandes d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant des OQTF et les décisions associées."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux délais prévus par R911-1 et L921-1 sans indiquer leur durée ni expliciter le cas européen dérogatoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805776",
+    "numero": "R615-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les motifs permettant d'exécuter en France une décision d'éloignement prononcée par un autre État concerné."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers faisant déjà l'objet d'une décision exécutoire d'éloignement dans un autre État européen."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise l'exécution d'une mesure d'éloignement étrangère notamment pour menace grave ou méconnaissance des règles d'entrée et de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805772",
+    "numero": "R615-3",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Impose une consultation de l'État auteur avant l'exécution de sa décision d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les dossiers d'exécution en France d'une décision d'éloignement étrangère."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la vérification des motifs et du caractère exécutoire de la décision étrangère."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise le retrait éventuel d'un titre français préalable à l'exécution d'un éloignement étranger pour menace grave."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de titres français faisant l'objet d'une décision étrangère d'éloignement du type visé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le mécanisme peut aboutir au retrait du titre puis à la mise en œuvre de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805768",
+    "numero": "R615-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les consultations et mesures possibles lorsqu'un autre État a délivré un titre à l'étranger visé par une décision d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers munis d'un titre européen et visés par une mesure d'éloignement étrangère."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise l'assignation ou la rétention avant le retrait du titre malgré la garantie préalable à l'exécution de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976005",
+    "numero": "R615-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation de la décision d'éloignement étrangère exécutée en France pour les personnes détenues."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les détenus visés par une décision relevant de L615-1."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une voie de contestation adaptée à la détention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805752",
+    "numero": "R621-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les dispenses de déclaration d'entrée en France pour certains étrangers circulant dans l'espace Schengen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dispensés de visa court séjour ou titulaires d'un titre Schengen de la durée requise."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Dispense de la formalité de déclaration d'entrée les catégories définies sous réserve des exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805744",
+    "numero": "R621-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les situations de séjour irrégulier pouvant entraîner la remise d'un résident de longue durée-UE à l'État protecteur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les résidents longue durée d'autres États membres qui s'installent ou demandent une carte en France."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise leur remise à l'autre État après séjour prolongé non conforme ou refus, retrait ou non-renouvellement du titre français."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805742",
+    "numero": "R621-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les motifs de remise des proches d'un résident longue durée-UE reconnu dans un autre État."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les membres de famille de résidents longue durée ayant perdu ou méconnu leurs conditions de séjour en France."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise la remise familiale en cas de séjour prolongé non conforme ou de décision défavorable sur les titres visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805738",
+    "numero": "R621-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les mesures possibles dans l'attente de la réponse de l'État ayant accordé le statut de résident longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée visés par une décision d'éloignement pour menace grave à l'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet de placer en rétention ou d'assigner à résidence avant le résultat de la consultation de l'autre État."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805736",
+    "numero": "R621-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'issue de la consultation de l'État ayant maintenu le séjour du résident longue durée visé par une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée dont un autre État maintient ou suspend le retrait du droit au séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Impose la remise de l'étranger à cet État à la suite de la consultation prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805734",
+    "numero": "R621-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise l'exécution de l'éloignement après retrait du séjour étranger et la remise des personnes demeurant protégées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée dont le droit au séjour dans l'État d'origine du statut est retiré."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet l'exécution de l'éloignement et le maintien de la rétention, avec une garantie particulière pour les personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805728",
+    "numero": "R621-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la possibilité de retirer le statut français de résident longue durée en présence d'un éloignement étranger."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les résidents longue durée reconnus par la France qui font l'objet d'une décision étrangère exécutoire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait du statut entraîne la perte du droit au séjour sauf protection internationale contre l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805724",
+    "numero": "R621-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la réadmission en France après maintien du statut de résident longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de ce statut français et leurs proches visés par un éloignement dans un autre État."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit leur réadmission sans formalités lorsque le statut est maintenu et que l'État auteur la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805722",
+    "numero": "R621-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit la réadmission des résidents longue durée bénéficiant encore d'une protection française et de leur famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes protégées par la France qui font l'objet d'un éloignement dans un autre État."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la réadmission en France après confirmation du maintien de la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976062",
+    "numero": "R623-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation de la remise et de l'interdiction de circulation pour les détenus."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers détenus à qui une décision de remise est opposée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit un accès au juge pour contester les décisions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052006831",
+    "numero": "R631-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit l'avis médical à prendre en compte avant une expulsion concernant un étranger protégé pour son état de santé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers faisant l'objet d'une procédure d'expulsion et présentant une situation médicale relevant de la protection légale."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En détention l'appréciation médicale peut reposer sur un seul médecin plutôt que sur le collège national."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049999151",
+    "numero": "R632-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la convocation de la personne visée devant la commission d'expulsion sous réserve de l'urgence absolue."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes faisant l'objet d'une procédure d'expulsion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "En urgence absolue la convocation devant la commission n'est pas exigée, écartant cette garantie préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988555",
+    "numero": "R632-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les informations et droits de la défense devant la commission d'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers convoqués pour l'examen de leur expulsion envisagée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'information sur les motifs, l'accès au dossier, l'assistance et les possibilités de défense et de recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053197937",
+    "numero": "R632-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit le délai et les modalités de notification de la convocation devant la commission d'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers devant comparaître devant la commission, notamment ceux détenus ou ayant déménagé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La convocation peut être envoyée à la dernière résidence connue si le changement n'a pas été déclaré."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805688",
+    "numero": "R632-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de l'absence devant la commission d'expulsion et les conditions du renvoi."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers convoqués devant la commission qui ne peuvent assister à la séance."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La commission peut rendre son avis en l'absence de l'intéressé régulièrement convoqué si aucun renvoi prévu n'est sollicité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805680",
+    "numero": "R632-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie l'autorité auprès de laquelle demander l'abrogation d'une expulsion selon l'origine et l'ancienneté de la décision."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes sollicitant la fin des effets d'une mesure d'expulsion."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'abrogation à tout moment par l'autorité compétente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049990925",
+    "numero": "R632-9-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise la convocation, la représentation et le renvoi devant la commission pour certaines demandes d'abrogation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes demandant l'abrogation d'une expulsion relevant de L632-4, y compris depuis l'étranger."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une convocation anticipée et la représentation des intéressés résidant hors de France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805678",
+    "numero": "R632-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai à partir duquel le silence sur une demande d'abrogation d'expulsion constitue un rejet."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandes d'abrogation demeurant sans réponse de l'autorité administrative."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence au-delà de quatre mois vaut rejet de la demande d'abrogation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la date de départ reconnue comme preuve d'exécution de l'OQTF par franchissement de frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers exécutant leur obligation de quitter le territoire par un déplacement international."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet d'établir la date d'exécution de la mesure grâce au cachet du document de voyage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805580",
+    "numero": "R711-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les moyens alternatifs permettant de prouver l'exécution effective de l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers devant établir leur départ, notamment lorsque le cachet frontalier fait défaut."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Autorise toute preuve de présence dans le pays de destination, notamment auprès d'un consulat ou de l'OFII."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805574",
+    "numero": "R711-4",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les prestations susceptibles de composer l'aide au retour et à la réinsertion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers accompagnés dans un projet de retour volontaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des aides financières et éventuellement techniques pour le retour et la réinsertion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805572",
+    "numero": "R711-5",
+    "local": {
+      "importance": {
+        "valeur": 2,
+        "justification": "Identifie l'OFII comme interlocuteur de mise en œuvre de l'aide au retour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne l'orientation des étrangers recherchant un accompagnement pour leur retour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Désigne l'organisme chargé de mettre en œuvre le dispositif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049976055",
+    "numero": "R721-3-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la procédure de contestation du pays de renvoi d'un détenu sous interdiction judiciaire du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes détenues dont le pays de destination est fixé pour exécuter cette peine."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité de contester la fixation du pays de renvoi devant le juge."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805546",
+    "numero": "R721-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités de pointage imposables pendant le délai de départ volontaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les destinataires d'OQTF soumis à une obligation de présentation pendant ce délai."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Permet d'imposer jusqu'à trois présentations par semaine au service désigné."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805544",
+    "numero": "R721-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la remise d'un récépissé justificatif d'identité lorsque le document de voyage doit être confié à l'administration."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sous mesure d'éloignement dont les documents d'identité sont retenus."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit un justificatif de remplacement après la remise obligatoire du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la condition de retrait du titre avant exécution d'office d'une décision étrangère d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de titres visés par une mesure d'éloignement prononcée dans un autre État concerné."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise une assignation ou rétention avant la notification du retrait indispensable à l'exécution de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052006837",
+    "numero": "R731-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'appréciation médicale de l'impossibilité de départ liée à un besoin de soins graves."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers visés par une mesure d'éloignement qui invoquent une impossibilité médicale de départ."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exception à un examen collégial permet un avis rendu par un seul médecin en assignation, rétention ou détention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988221",
+    "numero": "R732-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'information traduite de la personne assignée sur ses droits, obligations et sanctions."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers assignés à résidence en vue de leur éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la remise d'un formulaire d'information sur les démarches et obligations au plus tard au premier pointage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805498",
+    "numero": "R732-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la possibilité d'assortir l'assignation en cas de report de l'éloignement d'une autorisation de travail."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers assignés dont l'éloignement est reporté et qui souhaitent travailler."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité d'une autorisation de travail durant cette forme d'assignation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805492",
+    "numero": "R733-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les restrictions de circulation, obligations de présentation et plages de présence pouvant être imposées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes soumises aux modalités ordinaires d'une assignation à résidence."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de limiter les déplacements et d'imposer un pointage quotidien ainsi qu'une présence au domicile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049999175",
+    "numero": "R733-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les régimes d'assignation dans lesquels la fréquence quotidienne de pointage est renforcée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes assignées sur les fondements légaux limitativement visés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'imposer jusqu'à quatre présentations quotidiennes à la police ou à la gendarmerie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805488",
+    "numero": "R733-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit le justificatif remis à l'étranger assigné après remise obligatoire de ses documents d'identité ou voyage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes assignées qui doivent remettre leurs documents à l'administration."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit un récépissé tenant lieu de justificatif d'identité pendant la rétention des documents."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774263",
+    "numero": "R733-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la juridiction et le délai d'appel de l'autorisation judiciaire de visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers assignés visés par une autorisation de visite de leur domicile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours contre l'autorisation de pénétrer au domicile doit être exercé en vingt-quatre heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805462",
+    "numero": "R733-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les exigences de motivation et le mode de transmission de l'appel de l'ordonnance de visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes contestant les autorisations judiciaires de visite domiciliaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de motivation de la déclaration d'appel entraîne son irrecevabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805460",
+    "numero": "R733-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la présentation d'observations avant rejet pour irrecevabilité manifeste de l'appel relatif à la visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les appels tardifs ou présentant une insuffisance manifeste de motivation dans cette procédure."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours contre la visite du domicile peut être rejeté comme manifestement irrecevable malgré le recueil préalable des observations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805450",
+    "numero": "R733-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les vérifications et l'accord écrit exigés avant le placement sous surveillance électronique ou sa prolongation."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne la surveillance à distance des personnes assignées en lien avec des activités de caractère terroriste."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose notamment de recueillir l'accord écrit préalable de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les contraintes matérielles de la surveillance électronique mobile et l'information sur son fonctionnement."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les étrangers soumis à la surveillance électronique du régime spécifique lié au terrorisme."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le port d'un dispositif de localisation avec alarme et les obligations de fonctionnement imposent une surveillance continue, avec sanctions prévues par renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805444",
+    "numero": "R733-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les circonstances de fin de la surveillance électronique et le droit de demander un médecin agréé."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les personnes sous surveillance électronique mobile dans ce régime spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de mettre fin au dispositif, notamment pour raison médicale, et garantit la désignation d'un médecin sur demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053190638",
+    "numero": "R741-2-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les garanties d'accès à l'avocat avant le recours à la contrainte pour les relevés d'identification en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus confrontés à une prise d'empreintes ou de photographies sous contrainte."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet les opérations autorisées sans avocat après quarante-huit heures suivant son avis, ou s'il n'a pas été demandé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774259",
+    "numero": "R741-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la voie et la modalité de saisine du juge judiciaire pour contester le placement initial en rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes placées en rétention souhaitant faire contrôler la légalité de la décision."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La contestation doit intervenir avant l'échéance légale, dont le chiffrage reste défini par L741-10."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221137",
+    "numero": "R742-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la saisine judiciaire nécessaire pour prolonger la rétention et son moment limite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les maintiens en rétention envisagés au-delà de la période initiale ou d'une prolongation."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la prolongation judiciaire de la privation de liberté après une période initiale de quatre-vingt-seize heures selon le régime cité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la requête permettant à l'étranger de demander au juge de mettre fin à sa rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues souhaitant obtenir leur remise en liberté en cours de rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une saisine simple du juge par tout moyen auprès du greffe compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010929",
+    "numero": "R743-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent pour le contrôle judiciaire des placements et maintiens en rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues ou assignées relevant de ce contrôle judiciaire."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Certains maintiens prolongés relèvent exceptionnellement du tribunal judiciaire de Paris."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774244",
+    "numero": "R743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les conditions de recevabilité de la requête judiciaire et les pièces de la procédure de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requêtes des étrangers et de l'administration relatives à la rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une requête non motivée, non datée ou non signée est irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805400",
+    "numero": "R743-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la consultation du dossier judiciaire de rétention avant les débats par l'étranger et son avocat."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues préparant leur défense devant le juge judiciaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure l'accès aux pièces et le recours à un interprète si nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774234",
+    "numero": "R743-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les garanties d'audition et d'assistance linguistique lors du contrôle judiciaire de la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les audiences de contrôle judiciaire des placements et maintiens en rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet au juge de statuer sans entendre l'étranger s'il est absent malgré convocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774231",
+    "numero": "R743-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de décision du juge, les modalités de notification et l'information due sur l'appel."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les audiences de maintien ou contestation en rétention donnant lieu à ordonnance."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le ministère public peut solliciter un appel suspensif affectant l'exécution de l'ordonnance de libération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les conditions de cessation immédiate de la mise à disposition de la justice après une ordonnance de libération."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les retenus ayant obtenu une décision judiciaire de remise en liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la fin immédiate du maintien à disposition lorsque le procureur ne demande pas l'effet suspensif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774228",
+    "numero": "R743-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les modalités et le délai d'appel de l'ordonnance du juge judiciaire en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les retenus ou autorités souhaitant contester l'ordonnance de contrôle judiciaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai d'appel de vingt-quatre heures à compter du prononcé ou de la notification en cas d'absence expose à la perte d'un recours essentiel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les exigences de motivation et le mode de transmission de l'appel relatif à la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes souhaitant faire appel d'une ordonnance du juge de la rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de motivation entraîne l'irrecevabilité de l'appel portant sur la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010924",
+    "numero": "R743-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de demande d'effet suspensif par le ministère public et de réponse par l'étranger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus dont la décision de remise en liberté fait l'objet d'une demande d'appel suspensif."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne ne dispose que de deux heures pour présenter ses observations sur la demande susceptible de suspendre sa libération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805372",
+    "numero": "R743-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le débat contradictoire et la notification de la décision relative à l'effet suspensif de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne la demande du procureur de suspendre les effets de l'ordonnance de libération."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité pour l'étranger ou son avocat de présenter des observations avant décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805368",
+    "numero": "R743-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les conditions de rejet sans audience d'un appel manifestement irrecevable en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les appels relatifs à la rétention présentant une tardiveté ou un défaut de motivation."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise le rejet de l'appel sans audience après observations des parties lorsque l'irrecevabilité est manifeste."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805366",
+    "numero": "R743-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les observations à recueillir avant le rejet sans audience d'un appel relatif à la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les appels fondés sur des éléments jugés inopérants ou sans circonstance nouvelle depuis le placement ou son renouvellement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours relatif à la liberté peut être rejeté sans audience pour absence de circonstance nouvelle ou caractère inopérant des éléments."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805358",
+    "numero": "R743-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'information et l'audition des parties lors de l'examen au fond de l'appel en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes retenues dont l'appel est examiné au fond après admission à l'audience."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet aux parties et à l'avocat de demander à être entendus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805356",
+    "numero": "R743-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai d'examen de l'appel relatif à la rétention et la notification de l'ordonnance."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont l'ordonnance judiciaire fait l'objet d'un appel jugé au fond."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la décision sous quarante-huit heures de la saisine et sa notification rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805352",
+    "numero": "R743-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les voies de recours disponibles contre l'ordonnance d'appel en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les parties souhaitant contester l'ordonnance après l'examen en appel."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Exclut l'opposition contre l'ordonnance d'appel tout en permettant le pourvoi en cassation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774225",
+    "numero": "R743-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'information et la désignation d'un avocat à la demande du retenu lors de la procédure de prolongation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes dont l'administration demande la prolongation de la rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise la possibilité d'assistance par un avocat choisi ou désigné d'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805322",
+    "numero": "R744-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la possibilité de placer en local de rétention lorsqu'un placement immédiat en centre est impossible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont la rétention débute dans des circonstances empêchant l'entrée en centre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise un placement dans un local de rétention adapté en lieu et place du centre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010944",
+    "numero": "R744-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la limite au maintien en local après prolongation judiciaire et ses exceptions territoriales."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers retenus dans un local faute de centre dans le ressort juridictionnel pertinent."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet exceptionnellement le maintien en local jusqu'à l'issue de l'appel ou du recours contre l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805306",
+    "numero": "R744-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités d'accès de l'avocat à l'espace réservé aux entretiens avec les retenus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes retenues souhaitant rencontrer leur avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'accès au local d'entretien sur demande et avec le consentement de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053197934",
+    "numero": "R744-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les droits de communication dès l'arrivée en rétention et les garanties de leur notification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne toutes les personnes arrivant en rétention et souhaitant contacter leur entourage ou leur avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit les communications choisies et la remise d'une preuve de notification des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les conditions d'accès à l'interprétariat pendant la rétention et la trace des prestations à distance."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues ayant des difficultés à comprendre la langue française."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'étranger supporte le coût de l'interprétariat hors des procédures d'éloignement et d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805294",
+    "numero": "R744-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'accès gratuit à l'hébergement, à l'alimentation et aux soins pendant la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les besoins fondamentaux et médicaux des personnes retenues."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit notamment un examen médical à la demande de l'étranger et les soins nécessaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805284",
+    "numero": "R744-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'accès aux permanences d'aide à l'exercice des droits dans les centres de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes retenues ayant besoin d'information et d'assistance juridique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise un accès sans formalité aux prestations d'assistance proposées dans le centre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805282",
+    "numero": "R744-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'assistance à l'exercice des droits dans les locaux de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers placés en local de rétention plutôt qu'en centre."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'intervention de l'organisme conventionné à la demande du retenu ou de sa propre initiative."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805268",
+    "numero": "R744-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise la faculté d'entretien confidentiel des demandeurs d'asile retenus avec les représentants du HCR."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile en rétention susceptibles de rencontrer les représentants du Haut-Commissariat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité de rencontres confidentielles avec les personnes ayant demandé l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805258",
+    "numero": "R744-30",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'accès des associations humanitaires et les conditions des entretiens avec les étrangers retenus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus rencontrant les représentants associatifs lors de visites des lieux de rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Protège la confidentialité des entretiens et limite les motifs de refus à des exigences de fonctionnement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805238",
+    "numero": "R744-38",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les protections du consentement et de la vie privée des personnes filmées ou enregistrées en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes retenues ou leurs proches exposés à des prises de vues et publications journalistiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Exige le consentement écrit pour la diffusion identifiable et protège particulièrement l'identité des mineurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805200",
+    "numero": "R751-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la possibilité d'imposer un lieu d'hébergement à un demandeur d'asile assigné durant la procédure de transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs faisant l'objet d'une assignation liée à la détermination de l'État responsable."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'imposer la résidence dans le lieu d'hébergement visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805190",
+    "numero": "R751-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les règles réglementaires d'assignation applicables en cas de report du transfert d'un demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs restant assignés après report de leur transfert."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Rend notamment applicables les restrictions de circulation et de pointage de R733-1."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805184",
+    "numero": "R751-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'évaluer la vulnérabilité après placement en rétention avant transfert et d'adapter la prise en charge."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus en vue d'un transfert et présentant des besoins particuliers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'évaluation supplémentaire, les aménagements et le signalement d'une incompatibilité avec la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805166",
+    "numero": "R752-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les possibilités d'évaluation de la vulnérabilité et d'adaptation de la rétention après la fin du droit au maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus selon L752-2 dont l'état justifie une appréciation complémentaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'examen sur demande et la communication à l'autorité d'une éventuelle incompatibilité avec la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805158",
+    "numero": "R753-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les règles de notification et de pointage applicables aux demandeurs d'asile assignés sur L753-1."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs sous assignation en vue de l'exécution d'une expulsion ou d'une interdiction du territoire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Étend notamment les restrictions de circulation et le régime de pointage pouvant atteindre quatre présentations quotidiennes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805154",
+    "numero": "R753-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'une évaluation complémentaire de la vulnérabilité lors de la rétention relevant de L753-1."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile retenus en vue d'une expulsion ou d'une interdiction du territoire dont l'état justifie une appréciation supplémentaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'adaptation des conditions de rétention et le signalement de leur éventuelle incompatibilité avec la vulnérabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988218",
+    "numero": "R753-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le cadre contentieux de la demande de suspension d'une mesure d'éloignement pendant le recours d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs sollicitant la suspension de l'éloignement sur le fondement de L753-7."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le renvoi au titre II du livre IX ne précise ni les délais ni les restrictions procédurales applicables à cette demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805146",
+    "numero": "R754-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Délimite le champ de la procédure d'asile en rétention par exclusion des personnes retenues en vue de leur transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus en vue de leur transfert vers un autre État responsable."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Écarte pour ces personnes les dispositions du chapitre régissant la présentation et l'examen de l'asile en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805142",
+    "numero": "R754-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit une information immédiate et intelligible au retenu qui souhaite demander l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers exprimant une demande de protection pendant la rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'information sur la procédure, les droits et les moyens d'assistance disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805140",
+    "numero": "R754-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le destinataire et la forme de remise de la demande d'asile depuis un lieu de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers introduisant leur demande d'asile pendant leur rétention."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose la remise de la demande sous pli fermé à l'une des autorités dépositaires désignées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805136",
+    "numero": "R754-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les organismes et modalités d'assistance juridique et linguistique pour l'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus ayant besoin d'aide pour constituer et présenter leur demande d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'accès aux formes d'assistance juridique et d'interprétariat visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805130",
+    "numero": "R754-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la transmission immédiate au préfet de l'information sur le dépôt de la demande d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dont le dépôt de la demande nécessite une décision relative au maintien en rétention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le dépôt de l'asile entraîne une décision préfectorale sur le maintien selon le fondement légal visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988215",
+    "numero": "R754-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le régime contentieux de contestation du maintien en rétention après dépôt de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs maintenus en rétention sous la décision prévue par L754-3."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie au titre II du livre IX sans exposer les exigences et délais susceptibles de restreindre le recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les règles adaptées de conduite et de transcription de l'entretien d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs auditionnés par l'OFPRA depuis un lieu de rétention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'entretien peut ne pas être enregistré en cas de nécessité et le refus de confirmation de la transcription ne suspend pas la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805118",
+    "numero": "R754-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'obligation de libérer le demandeur retenu lorsque l'OFPRA renonce à la procédure accélérée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile retenus dont l'office décide de traiter la demande hors procédure accélérée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la levée immédiate de la rétention après l'information du préfet."
+      }
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806224",
+    "numero": "R551-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Reconnaît la déclaration de domiciliation comme justificatif utilisable pour ouvrir un compte bancaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile domiciliés qui souhaitent accéder aux services bancaires."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de justifier son domicile sans disposer d'une adresse résidentielle propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806220",
+    "numero": "R551-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe l'obligation d'actualiser l'adresse de domiciliation stable auprès de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les demandeurs d'asile ayant un domicile stable et appelés à déménager."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le courrier adressé à la dernière adresse connue peut être réputé notifié malgré un déménagement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806218",
+    "numero": "R551-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Protège l'accès aux droits et services essentiels des demandeurs disposant d'une déclaration valide de domiciliation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes domiciliées confrontées à des demandes de justification d'adresse pour exercer leurs droits."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Interdit de refuser un service essentiel garanti par la loi pour absence d'adresse effective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806216",
+    "numero": "R551-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les obligations des organismes de domiciliation et les circonstances de cessation de leur prise en charge."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs d'asile orientés vers les organismes conventionnés."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La domiciliation peut prendre fin notamment après des violences, sous réserve d'une nouvelle orientation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227078",
+    "numero": "D551-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le point de départ des droits matériels et l'information due lors de l'offre de prise en charge."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne le parcours initial d'accueil des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une information intelligible sur les prestations, obligations et modalités de réduction ou cessation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le régime de refus des conditions matérielles d'accueil et les garanties d'examen individuel."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandes de prise en charge exposées à un motif de refus."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise des refus d'allocation et d'hébergement prenant effet dès la signature de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise la cessation des prestations d'accueil, les observations préalables et la restitution des sommes indues."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs faisant l'objet d'une procédure de retrait de leurs conditions matérielles d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de retirer totalement certaines prestations et d'exiger la restitution des montants indûment reçus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049996962",
+    "numero": "D551-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le motif de retrait du supplément d'allocation lié à l'absence d'hébergement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les allocataires ayant donné des informations mensongères sur leur lieu de vie."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La fausse déclaration de domicile ou d'hébergement entraîne le retrait du montant additionnel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les situations imposant un refus des conditions matérielles d'accueil selon les modalités applicables."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne notamment les personnes en réexamen ou ayant déposé tardivement leur demande initiale sans motif légitime."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le réexamen, la tardiveté injustifiée ou la fraude peuvent priver l'intéressé des prestations d'accueil prévues par le régime de refus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806196",
+    "numero": "R551-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit l'absence de l'hébergement considérée comme un départ du lieu d'accueil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs hébergés dans le dispositif qui s'absentent temporairement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Plus d'une semaine d'absence injustifiée est assimilée à un départ susceptible de justifier la cessation des prestations."
+      }
+    }
+  }
+]

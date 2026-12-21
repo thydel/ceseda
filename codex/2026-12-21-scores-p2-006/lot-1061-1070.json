@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805400",
+    "numero": "R743-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la consultation du dossier judiciaire de rétention avant les débats par l'étranger et son avocat."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues préparant leur défense devant le juge judiciaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure l'accès aux pièces et le recours à un interprète si nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774234",
+    "numero": "R743-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les garanties d'audition et d'assistance linguistique lors du contrôle judiciaire de la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les audiences de contrôle judiciaire des placements et maintiens en rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet au juge de statuer sans entendre l'étranger s'il est absent malgré convocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774231",
+    "numero": "R743-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de décision du juge, les modalités de notification et l'information due sur l'appel."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les audiences de maintien ou contestation en rétention donnant lieu à ordonnance."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le ministère public peut solliciter un appel suspensif affectant l'exécution de l'ordonnance de libération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les conditions de cessation immédiate de la mise à disposition de la justice après une ordonnance de libération."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les retenus ayant obtenu une décision judiciaire de remise en liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la fin immédiate du maintien à disposition lorsque le procureur ne demande pas l'effet suspensif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774228",
+    "numero": "R743-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les modalités et le délai d'appel de l'ordonnance du juge judiciaire en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les retenus ou autorités souhaitant contester l'ordonnance de contrôle judiciaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai d'appel de vingt-quatre heures à compter du prononcé ou de la notification en cas d'absence expose à la perte d'un recours essentiel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les exigences de motivation et le mode de transmission de l'appel relatif à la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes souhaitant faire appel d'une ordonnance du juge de la rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de motivation entraîne l'irrecevabilité de l'appel portant sur la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010924",
+    "numero": "R743-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de demande d'effet suspensif par le ministère public et de réponse par l'étranger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus dont la décision de remise en liberté fait l'objet d'une demande d'appel suspensif."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne ne dispose que de deux heures pour présenter ses observations sur la demande susceptible de suspendre sa libération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805372",
+    "numero": "R743-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le débat contradictoire et la notification de la décision relative à l'effet suspensif de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne la demande du procureur de suspendre les effets de l'ordonnance de libération."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité pour l'étranger ou son avocat de présenter des observations avant décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805368",
+    "numero": "R743-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les conditions de rejet sans audience d'un appel manifestement irrecevable en matière de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les appels relatifs à la rétention présentant une tardiveté ou un défaut de motivation."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise le rejet de l'appel sans audience après observations des parties lorsque l'irrecevabilité est manifeste."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805366",
+    "numero": "R743-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les observations à recueillir avant le rejet sans audience d'un appel relatif à la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les appels fondés sur des éléments jugés inopérants ou sans circonstance nouvelle depuis le placement ou son renouvellement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours relatif à la liberté peut être rejeté sans audience pour absence de circonstance nouvelle ou caractère inopérant des éléments."
+      }
+    }
+  }
+]

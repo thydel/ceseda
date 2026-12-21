@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806086",
+    "numero": "D553-27",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit l'obligation de renseigner l'OFII sur les modalités d'hébergement hors dispositif d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs logés ou hébergés en dehors des structures dédiées à l'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Exige une déclaration rapide des conditions de logement et de leurs changements."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806068",
+    "numero": "R561-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la première démarche de réunification familiale des personnes protégées et l'autorité compétente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les proches des bénéficiaires de protection sollicitant leur venue en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'accès à la procédure de visa depuis le lieu de résidence des proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806060",
+    "numero": "R561-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences du refus d'examen médical ou du constat de mutilation dans le suivi d'une mineure protégée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les familles de mineures protégées dans le cadre spécifique de prévention des mutilations."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Prévoit le signalement au procureur en cas de refus d'examen ou de constat de mutilation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806046",
+    "numero": "R561-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les circonstances supplémentaires de retrait et de restitution du titre de voyage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes protégées dont les conditions de délivrance changent ou qui acquièrent la nationalité française."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titulaire perd son document de voyage lorsque le retrait est prononcé pour disparition des conditions requises."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806044",
+    "numero": "R561-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la réadmission sur le territoire au titulaire d'un titre de voyage valide."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes protégées revenant en France après un déplacement international."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la réadmission en France sur présentation du titre de voyage en cours de validité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806034",
+    "numero": "R561-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de déclaration d'adresse des personnes protégées auprès de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les réfugiés et bénéficiaires de protection subsidiaire conservant un lien administratif avec l'office."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'omission de déclarer un changement rend régulière la notification adressée à la dernière adresse connue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806028",
+    "numero": "R562-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le délai dans lequel la CNDA peut être saisie en révision pour des faits d'exclusion ou de fraude."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les protections susceptibles de révision en raison de faits justifiant une exclusion ou d'une fraude."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Ouvre dans les cas légaux un recours en révision susceptible de remettre en cause la protection obtenue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215118",
+    "numero": "R572-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la langue de l'entretien de détermination de l'État responsable de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs soumis à la procédure européenne de détermination de responsabilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'entretien dans la langue préférée déclarée lors de la présentation de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806002",
+    "numero": "R581-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le service compétent et les justificatifs du document provisoire pour protection temporaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les adultes relevant d'une décision européenne de protection temporaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La démarche exige notamment la preuve de l'appartenance au groupe protégé et les pièces personnelles énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806000",
+    "numero": "R581-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la notion d'enfant pour les bénéficiaires de protection temporaire selon leur filiation ou adoption."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les foyers protégés comprenant des enfants dont le lien familial doit être établi."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La prise en compte d'une adoption prononcée à l'étranger est soumise à la vérification prévue."
+      }
+    }
+  }
+]

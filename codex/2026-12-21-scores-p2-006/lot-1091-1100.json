@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805154",
+    "numero": "R753-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'une évaluation complémentaire de la vulnérabilité lors de la rétention relevant de L753-1."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile retenus en vue d'une expulsion ou d'une interdiction du territoire dont l'état justifie une appréciation supplémentaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'adaptation des conditions de rétention et le signalement de leur éventuelle incompatibilité avec la vulnérabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988218",
+    "numero": "R753-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le cadre contentieux de la demande de suspension d'une mesure d'éloignement pendant le recours d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs sollicitant la suspension de l'éloignement sur le fondement de L753-7."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le renvoi au titre II du livre IX ne précise ni les délais ni les restrictions procédurales applicables à cette demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805146",
+    "numero": "R754-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Délimite le champ de la procédure d'asile en rétention par exclusion des personnes retenues en vue de leur transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus en vue de leur transfert vers un autre État responsable."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Écarte pour ces personnes les dispositions du chapitre régissant la présentation et l'examen de l'asile en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805142",
+    "numero": "R754-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit une information immédiate et intelligible au retenu qui souhaite demander l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers exprimant une demande de protection pendant la rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'information sur la procédure, les droits et les moyens d'assistance disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805140",
+    "numero": "R754-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le destinataire et la forme de remise de la demande d'asile depuis un lieu de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers introduisant leur demande d'asile pendant leur rétention."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose la remise de la demande sous pli fermé à l'une des autorités dépositaires désignées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805136",
+    "numero": "R754-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les organismes et modalités d'assistance juridique et linguistique pour l'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus ayant besoin d'aide pour constituer et présenter leur demande d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit l'accès aux formes d'assistance juridique et d'interprétariat visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805130",
+    "numero": "R754-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la transmission immédiate au préfet de l'information sur le dépôt de la demande d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers dont le dépôt de la demande nécessite une décision relative au maintien en rétention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le dépôt de l'asile entraîne une décision préfectorale sur le maintien selon le fondement légal visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988215",
+    "numero": "R754-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le régime contentieux de contestation du maintien en rétention après dépôt de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs maintenus en rétention sous la décision prévue par L754-3."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie au titre II du livre IX sans exposer les exigences et délais susceptibles de restreindre le recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les règles adaptées de conduite et de transcription de l'entretien d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs auditionnés par l'OFPRA depuis un lieu de rétention."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'entretien peut ne pas être enregistré en cas de nécessité et le refus de confirmation de la transcription ne suspend pas la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805118",
+    "numero": "R754-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'obligation de libérer le demandeur retenu lorsque l'OFPRA renonce à la procédure accélérée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile retenus dont l'office décide de traiter la demande hors procédure accélérée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la levée immédiate de la rétention après l'information du préfet."
+      }
+    }
+  }
+]

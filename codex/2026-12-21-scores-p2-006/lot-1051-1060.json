@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805460",
+    "numero": "R733-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la présentation d'observations avant rejet pour irrecevabilité manifeste de l'appel relatif à la visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les appels tardifs ou présentant une insuffisance manifeste de motivation dans cette procédure."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours contre la visite du domicile peut être rejeté comme manifestement irrecevable malgré le recueil préalable des observations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805450",
+    "numero": "R733-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les vérifications et l'accord écrit exigés avant le placement sous surveillance électronique ou sa prolongation."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne la surveillance à distance des personnes assignées en lien avec des activités de caractère terroriste."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose notamment de recueillir l'accord écrit préalable de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les contraintes matérielles de la surveillance électronique mobile et l'information sur son fonctionnement."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les étrangers soumis à la surveillance électronique du régime spécifique lié au terrorisme."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le port d'un dispositif de localisation avec alarme et les obligations de fonctionnement imposent une surveillance continue, avec sanctions prévues par renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805444",
+    "numero": "R733-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les circonstances de fin de la surveillance électronique et le droit de demander un médecin agréé."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les personnes sous surveillance électronique mobile dans ce régime spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de mettre fin au dispositif, notamment pour raison médicale, et garantit la désignation d'un médecin sur demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053190638",
+    "numero": "R741-2-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les garanties d'accès à l'avocat avant le recours à la contrainte pour les relevés d'identification en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus confrontés à une prise d'empreintes ou de photographies sous contrainte."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet les opérations autorisées sans avocat après quarante-huit heures suivant son avis, ou s'il n'a pas été demandé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774259",
+    "numero": "R741-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la voie et la modalité de saisine du juge judiciaire pour contester le placement initial en rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes placées en rétention souhaitant faire contrôler la légalité de la décision."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La contestation doit intervenir avant l'échéance légale, dont le chiffrage reste défini par L741-10."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221137",
+    "numero": "R742-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la saisine judiciaire nécessaire pour prolonger la rétention et son moment limite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les maintiens en rétention envisagés au-delà de la période initiale ou d'une prolongation."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la prolongation judiciaire de la privation de liberté après une période initiale de quatre-vingt-seize heures selon le régime cité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie la requête permettant à l'étranger de demander au juge de mettre fin à sa rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues souhaitant obtenir leur remise en liberté en cours de rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit une saisine simple du juge par tout moyen auprès du greffe compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055010929",
+    "numero": "R743-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent pour le contrôle judiciaire des placements et maintiens en rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes retenues ou assignées relevant de ce contrôle judiciaire."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Certains maintiens prolongés relèvent exceptionnellement du tribunal judiciaire de Paris."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774244",
+    "numero": "R743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les conditions de recevabilité de la requête judiciaire et les pièces de la procédure de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requêtes des étrangers et de l'administration relatives à la rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une requête non motivée, non datée ou non signée est irrecevable."
+      }
+    }
+  }
+]

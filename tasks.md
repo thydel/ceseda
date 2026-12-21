@@ -36,7 +36,7 @@ Pilotes différés (non exécutés, non validés) :
 - [x] Trois critères, rangs filtrés 301 à 500 — [scores-p2-003](tasks/scores-p2-003.md)
 - [x] Trois critères, rangs filtrés 501 à 700 — [scores-p2-004](tasks/scores-p2-004.md)
 - [x] Trois critères, rangs filtrés 701 à 900 — [scores-p2-005](tasks/scores-p2-005.md)
-- [ ] Trois critères, rangs filtrés 901 à 1100 — [scores-p2-006](tasks/scores-p2-006.md)
+- [x] Trois critères, rangs filtrés 901 à 1100 — [scores-p2-006](tasks/scores-p2-006.md)
 - [ ] Trois critères, rangs filtrés 1101 à 1136 — [scores-p2-007](tasks/scores-p2-007.md)
 
 Une passe par article pour importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).

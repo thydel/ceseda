@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806348",
+    "numero": "R532-39",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le pouvoir du président de décider d'un report de l'audience et l'effet de l'absence des parties."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours nécessitant une demande de renvoi en raison d'un empêchement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'audience peut se tenir malgré l'absence du requérant ou de son avocat, sans recours contre le refus de renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988030",
+    "numero": "R532-40",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la langue dans laquelle le requérant doit être entendu par la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne ordinairement les demandeurs auditionnés lors de leur recours d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Si la langue choisie ne peut être assurée, l'audience peut se dérouler dans une autre langue suffisamment connue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988034",
+    "numero": "R532-41",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la mise à disposition gratuite d'un interprète assermenté pour l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants nécessitant une interprétation devant la CNDA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure un interprétariat qualifié et gratuit dans la langue déterminée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Permet de répondre oralement aux éléments communiqués peu avant la clôture écrite."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours où des productions sont reçues tardivement avant audience."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de répondre malgré la clôture de l'instruction écrite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806328",
+    "numero": "R532-48",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit les conditions de présence de l'interprète en audience audiovisuelle."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les audiences à distance nécessitant un interprète qualifié."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la présence d'un interprète dans l'une des salles pendant toute l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806322",
+    "numero": "R532-50",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les éléments de jugement et l'ordre d'examen des deux formes de protection par la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours portant sur l'octroi ou le refus d'une protection internationale."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'examen des preuves et observations puis des deux fondements de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806320",
+    "numero": "R532-51",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Encadre la production de nouveaux éléments lors d'un supplément d'instruction après audience."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les recours nécessitant exceptionnellement une instruction complémentaire après débats."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint les nouvelles productions à l'objet du supplément et ne garantit pas une nouvelle audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806314",
+    "numero": "R532-54",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise la notification de la décision juridictionnelle et l'information linguistique du requérant sur son sens."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes destinataires de décisions de la CNDA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure la transmission recommandée et l'information intelligible du résultat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806308",
+    "numero": "R532-57",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la valeur probante de la date de notification du jugement de la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les démarches et recours dépendant de la date de notification du jugement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La date enregistrée fait foi tant que l'intéressé ne parvient pas à apporter la preuve contraire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806306",
+    "numero": "R532-58",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le mécanisme de correction des erreurs matérielles et son effet sur le délai de cassation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les jugements de la CNDA présentant une erreur ou omission matérielle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La seule demande de correction ne prolonge pas le délai pour former un pourvoi en cassation."
+      }
+    }
+  }
+]

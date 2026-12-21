@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042805956",
+    "numero": "R581-19",
+    "critere": "importance",
+    "motif": "Vérifier le règlement ancien cité et le dessaisissement de l'office en cas de transfert."
+  },
+  {
+    "id": "LEGIARTI000049998809",
+    "numero": "R611-3",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ du délai de quinze jours et la distinction entre délai administratif et délai de recours."
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "critere": "importance",
+    "motif": "Vérifier les voies de recours distinctes pour assignation, détention et rétention et la possibilité de contestation incidente."
+  }
+]

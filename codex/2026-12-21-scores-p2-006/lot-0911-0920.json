@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054214841",
+    "numero": "R531-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le moment et les conditions procédurales du passage à l'examen accéléré par l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandes susceptibles de relever de la procédure accélérée après leur introduction."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'office peut appliquer la procédure accélérée même après l'entretien et doit alors statuer sous quinze jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806472",
+    "numero": "R531-31",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la vérification de la réadmission effective avant une irrecevabilité fondée sur une protection dans un autre pays."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs déjà reconnus réfugiés dans un pays où leur réadmission doit être vérifiée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La saisine du préfet suspend le délai d'irrecevabilité pendant la vérification, avec examen au fond faute de réponse sous deux mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214855",
+    "numero": "R531-33",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie le tribunal compétent et le délai pour contester le constat de retrait implicite de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes dont la demande est considérée comme implicitement retirée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un recours introduit après les dix jours peut priver le demandeur de la contestation de l'interruption de sa demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214870",
+    "numero": "R531-35",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la démarche de nouvel enregistrement nécessaire pour engager une demande ultérieure d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers présentant une nouvelle demande après une précédente procédure."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La demande ultérieure nécessite une nouvelle formalité d'enregistrement auprès du préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214866",
+    "numero": "R531-36",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai et le lieu d'introduction de la demande ultérieure devant l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile réengageant la procédure après enregistrement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La demande doit être introduite sous huit jours ou lors du rendez-vous fixé en pôle France asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le temps laissé à l'intéressé pour régulariser une demande ultérieure incomplète."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandes ultérieures nécessitant des pièces ou éléments complémentaires."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Quatre jours seulement sont accordés pour compléter le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806446",
+    "numero": "R532-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise que l'exercice du recours devant la CNDA est gratuit."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs souhaitant saisir la juridiction de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Écarte les frais de procédure devant cette juridiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806442",
+    "numero": "R532-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les cas dans lesquels la CNDA peut clore le recours par ordonnance motivée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les recours présentant une irrecevabilité ou des motifs insuffisants."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Permet de rejeter par ordonnance un recours dépourvu d'élément sérieux contestant la décision de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806434",
+    "numero": "R532-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les exigences de rédaction et de motivation du recours devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne couramment les personnes contestant une décision d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de rédiger et motiver le recours en français avec les mentions requises peut compromettre une saisine mal préparée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215126",
+    "numero": "R532-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de saisine de la CNDA selon la nature de la décision contestée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs qui exercent un recours contre les décisions d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai d'un mois ou du délai réduit de dix jours entraîne l'irrecevabilité lorsque les mentions requises ont été notifiées."
+      }
+    }
+  }
+]

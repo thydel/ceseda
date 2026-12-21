@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805544",
+    "numero": "R721-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la remise d'un récépissé justificatif d'identité lorsque le document de voyage doit être confié à l'administration."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sous mesure d'éloignement dont les documents d'identité sont retenus."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit un justificatif de remplacement après la remise obligatoire du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la condition de retrait du titre avant exécution d'office d'une décision étrangère d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les titulaires de titres visés par une mesure d'éloignement prononcée dans un autre État concerné."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise une assignation ou rétention avant la notification du retrait indispensable à l'exécution de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052006837",
+    "numero": "R731-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'appréciation médicale de l'impossibilité de départ liée à un besoin de soins graves."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers visés par une mesure d'éloignement qui invoquent une impossibilité médicale de départ."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exception à un examen collégial permet un avis rendu par un seul médecin en assignation, rétention ou détention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988221",
+    "numero": "R732-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'information traduite de la personne assignée sur ses droits, obligations et sanctions."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers assignés à résidence en vue de leur éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la remise d'un formulaire d'information sur les démarches et obligations au plus tard au premier pointage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805498",
+    "numero": "R732-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la possibilité d'assortir l'assignation en cas de report de l'éloignement d'une autorisation de travail."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers assignés dont l'éloignement est reporté et qui souhaitent travailler."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre la possibilité d'une autorisation de travail durant cette forme d'assignation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805492",
+    "numero": "R733-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les restrictions de circulation, obligations de présentation et plages de présence pouvant être imposées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les personnes soumises aux modalités ordinaires d'une assignation à résidence."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de limiter les déplacements et d'imposer un pointage quotidien ainsi qu'une présence au domicile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049999175",
+    "numero": "R733-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les régimes d'assignation dans lesquels la fréquence quotidienne de pointage est renforcée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes assignées sur les fondements légaux limitativement visés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'imposer jusqu'à quatre présentations quotidiennes à la police ou à la gendarmerie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805488",
+    "numero": "R733-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit le justificatif remis à l'étranger assigné après remise obligatoire de ses documents d'identité ou voyage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les personnes assignées qui doivent remettre leurs documents à l'administration."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit un récépissé tenant lieu de justificatif d'identité pendant la rétention des documents."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774263",
+    "numero": "R733-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la juridiction et le délai d'appel de l'autorisation judiciaire de visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers assignés visés par une autorisation de visite de leur domicile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours contre l'autorisation de pénétrer au domicile doit être exercé en vingt-quatre heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805462",
+    "numero": "R733-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les exigences de motivation et le mode de transmission de l'appel de l'ordonnance de visite domiciliaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes contestant les autorisations judiciaires de visite domiciliaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de motivation de la déclaration d'appel entraîne son irrecevabilité."
+      }
+    }
+  }
+]

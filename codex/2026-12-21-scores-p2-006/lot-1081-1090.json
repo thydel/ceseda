@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805284",
+    "numero": "R744-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit l'accès aux permanences d'aide à l'exercice des droits dans les centres de rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes retenues ayant besoin d'information et d'assistance juridique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise un accès sans formalité aux prestations d'assistance proposées dans le centre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805282",
+    "numero": "R744-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'assistance à l'exercice des droits dans les locaux de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers placés en local de rétention plutôt qu'en centre."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet l'intervention de l'organisme conventionné à la demande du retenu ou de sa propre initiative."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805268",
+    "numero": "R744-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise la faculté d'entretien confidentiel des demandeurs d'asile retenus avec les représentants du HCR."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile en rétention susceptibles de rencontrer les représentants du Haut-Commissariat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité de rencontres confidentielles avec les personnes ayant demandé l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805258",
+    "numero": "R744-30",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'accès des associations humanitaires et les conditions des entretiens avec les étrangers retenus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les retenus rencontrant les représentants associatifs lors de visites des lieux de rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Protège la confidentialité des entretiens et limite les motifs de refus à des exigences de fonctionnement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805238",
+    "numero": "R744-38",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les protections du consentement et de la vie privée des personnes filmées ou enregistrées en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes retenues ou leurs proches exposés à des prises de vues et publications journalistiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Exige le consentement écrit pour la diffusion identifiable et protège particulièrement l'identité des mineurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805200",
+    "numero": "R751-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la possibilité d'imposer un lieu d'hébergement à un demandeur d'asile assigné durant la procédure de transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs faisant l'objet d'une assignation liée à la détermination de l'État responsable."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet d'imposer la résidence dans le lieu d'hébergement visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805190",
+    "numero": "R751-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les règles réglementaires d'assignation applicables en cas de report du transfert d'un demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs restant assignés après report de leur transfert."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Rend notamment applicables les restrictions de circulation et de pointage de R733-1."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805184",
+    "numero": "R751-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité d'évaluer la vulnérabilité après placement en rétention avant transfert et d'adapter la prise en charge."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus en vue d'un transfert et présentant des besoins particuliers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'évaluation supplémentaire, les aménagements et le signalement d'une incompatibilité avec la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805166",
+    "numero": "R752-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les possibilités d'évaluation de la vulnérabilité et d'adaptation de la rétention après la fin du droit au maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus selon L752-2 dont l'état justifie une appréciation complémentaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit l'examen sur demande et la communication à l'autorité d'une éventuelle incompatibilité avec la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805158",
+    "numero": "R753-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les règles de notification et de pointage applicables aux demandeurs d'asile assignés sur L753-1."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs sous assignation en vue de l'exécution d'une expulsion ou d'une interdiction du territoire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Étend notamment les restrictions de circulation et le régime de pointage pouvant atteindre quatre présentations quotidiennes."
+      }
+    }
+  }
+]

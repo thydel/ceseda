@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806424",
+    "numero": "R532-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les modalités de contestation de la langue de l'entretien d'asile devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants ayant rencontré une difficulté linguistique lors de l'entretien OFPRA."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La langue souhaitée doit être indiquée dans le délai de recours et peut être remplacée si son usage est impossible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806422",
+    "numero": "R532-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité de régulariser les irrecevabilités susceptibles d'être corrigées après le délai de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours affectés de vices encore régularisables."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours peut être rejeté si la régularisation demandée n'est pas effectuée dans le délai fixé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806410",
+    "numero": "R532-16",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie les destinataires des différents actes de procédure en cas de représentation par avocat."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours devant la CNDA avec constitution d'un avocat."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "La répartition des notifications entre avocat et requérant peut compliquer leur suivi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la fixation et la réouverture de la clôture de l'instruction écrite."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours dont le président fixe spécialement une échéance de clôture."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'ordonnance de clôture ne peut faire l'objet d'un recours et détermine le temps restant pour produire des éléments."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988018",
+    "numero": "R532-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe la date supplétive de clôture de l'instruction avant audience à la CNDA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne ordinairement les recours pour lesquels aucune date spécifique de clôture n'a été fixée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les éléments écrits doivent être produits avant les trois ou cinq jours précédant l'audience selon la formation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806390",
+    "numero": "R532-24",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine quels documents peuvent encore être produits après la clôture de l'instruction."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants souhaitant présenter des pièces tardivement avant ou pendant l'audience."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Limite les pièces recevables après clôture aux originaux de documents déjà produits en copie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806386",
+    "numero": "R532-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit le débat contradictoire sur les informations extérieures et les moyens soulevés d'office par la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours dans lesquels la cour envisage de se fonder sur des éléments étrangers aux productions des parties."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une information préalable et un délai d'observations même après clôture écrite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043250462",
+    "numero": "R532-28-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les exigences de transmission électronique des pièces et la procédure de régularisation devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les recours et mémoires introduits au moyen de l'application de communication électronique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de régularisation des fichiers non conformes peut entraîner leur exclusion ou l'irrecevabilité prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049988026",
+    "numero": "R532-32",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe les délais de convocation à l'audience et les aménagements de clôture en urgence."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requérants convoqués devant une formation de jugement de la CNDA."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En urgence la convocation peut ne précéder l'audience que de sept jours, réduisant le temps de préparation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806360",
+    "numero": "R532-34",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe les conditions et le moment de la demande de récusation d'un membre de la formation de jugement."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Concerne les requérants identifiant un motif particulier de récusation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une demande tardive ou insuffisamment motivée est irrecevable et aucune récusation n'est possible après l'audience."
+      }
+    }
+  }
+]

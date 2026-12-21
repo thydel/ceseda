@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806138",
+    "numero": "D553-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les prestations et anciens revenus exclus du calcul des ressources pour l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs bénéficiant de prestations familiales ou ayant perdu des revenus pris en compte."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet d'exclure certaines ressources du calcul selon les conditions énoncées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la règle d'unicité de l'allocation pour un foyer comprenant plusieurs demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les ménages dont plusieurs membres ont présenté une demande de protection."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Empêche le cumul de plusieurs allocations individuelles au sein du même foyer."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227117",
+    "numero": "D553-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les trois éléments constitutifs de l'allocation pour demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne habituellement les personnes bénéficiant de l'allocation dans le dispositif d'accueil."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Précise les composantes financières destinées aux besoins courants et à l'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806126",
+    "numero": "D553-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les situations excluant le supplément financier destiné à l'hébergement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les allocataires logés gratuitement ou dont les besoins d'hébergement n'ont pas été exprimés."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le supplément logement est exclu dans ces situations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806114",
+    "numero": "D553-15",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Définit l'attribution de la part de l'enfant lors d'une séparation du couple."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les familles allocataires dont la vie commune cesse."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Rattache l'enfant à l'allocation de la personne qui en assume effectivement la charge permanente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806112",
+    "numero": "D553-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le calcul de l'allocation après l'arrivée d'un membre de famille dans le foyer."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les foyers allocataires dont la composition change après la demande."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un membre majeur non déclaré lors de son enregistrement ne bénéficie pas de la même prise en compte qu'un mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806110",
+    "numero": "D553-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conséquences du décès, de l'incarcération ou de certaines rétentions sur les droits à l'allocation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les foyers allocataires affectés par ces événements particuliers."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'incarcération ou le placement en rétention visé suspend les droits financiers correspondants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806094",
+    "numero": "D553-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les trois événements mettant fin au versement de l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la fin de prise en charge financière lors de l'évolution de la procédure d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration des délais légaux ou le retrait ou non-renouvellement de l'attestation dans les cas visés met fin au versement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806092",
+    "numero": "D553-25",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise la condition de validité de l'attestation pour conserver les droits à l'allocation et l'exception administrative."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les allocataires confrontés à l'expiration de leur attestation de demande d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de document valide suspend le droit à l'allocation sauf imputabilité à l'administration et réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806088",
+    "numero": "D553-26",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Énumère les renseignements à déclarer à l'OFII et à actualiser pour l'allocation d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne régulièrement les allocataires dont la situation personnelle ou familiale évolue."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de déclarer les éléments du foyer, les ressources et leurs modifications à l'office."
+      }
+    }
+  }
+]
