@@ -169,3 +169,17 @@ Make, à toutes les tâches autant que possible. La règle est inscrite dans
 [AGENTS.md](AGENTS.md) : vérifier avant de produire, reprendre seulement
 le travail manquant, préserver les résultats existants et signaler les
 incompatibilités plutôt que recalculer silencieusement.
+
+
+## Scores-p2-002 du 21 décembre 2026 — Codex
+
+Le [lot 002](tasks/scores-p2-002.md) couvre les rangs 101 à 300 de la
+projection partagée, de L412-5 à L521-5. Les vingt checkpoints et les
+[600 valeurs](codex/2026-12-21-scores-p2-002/scores.json) sont validés ;
+52 retours au texte par critère pour 34 articles, trois null motivés.
+74 599 caractères de résumé et 51 606 caractères supplémentaires de
+texte et nota. Le [rapport](codex/2026-12-21-scores-p2-002/rapport.md)
+indique les distributions, limites et contrôles. Du relevé initial à
+la validation assemblée, 7 min 56 s. Quotas et crédits non observés.
+Le [bilan de série](md/scores-p2.md) fixe la reprise au rang 301,
+L521-6. Arrêt à 300 articles sur 1 136, sans fusion.

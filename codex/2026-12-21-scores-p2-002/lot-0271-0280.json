@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les critères de travail en tension, les périodes exclues, la résidence et la date limite définissent cette voie de régularisation exceptionnelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les personnes travaillant dans les métiers en tension sans titre adapté constituent un public de régularisation important."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les conditions cumulatives, le bulletin n° 2 et le caractère discrétionnaire peuvent empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776268",
+    "numero": "L441-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La validité du titre dans les territoires énumérés permet d'anticiper un déplacement et de justifier le séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La mobilité entre les territoires couverts par les titres concerne des situations spécifiques de résidents."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît le droit au séjour dans l'ensemble des territoires énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les adaptations de Mayotte modifient les titres familiaux, la circulation des mineurs, les preuves et les voies de régularisation."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les adaptations concernent de nombreuses démarches ordinaires de séjour, de famille et de circulation à Mayotte."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La suppression de voies d'admission exceptionnelle et de garanties ainsi que le durcissement des titres familiaux peuvent empêcher le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776256",
+    "numero": "L441-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions à la limitation territoriale, le visa spécial et les dispenses déterminent les possibilités de déplacement depuis Mayotte."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches des résidents de Mayotte souhaitant rejoindre un autre territoire français concernent une situation de mobilité ordinaire dans ce champ."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La limitation territoriale et l'exigence de visa spécial peuvent empêcher le déplacement malgré les dispenses prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776248",
+    "numero": "L442-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les titres admissibles à Saint-Barthélemy et la validité réciproque des titres locaux permettent d'orienter les déplacements."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité entre Saint-Barthélemy et les territoires cités constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte reconnaît la validité territoriale des titres énumérés sans mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776240",
+    "numero": "L443-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La validité des titres à Saint-Martin et celle des titres locaux ailleurs permettent de vérifier les droits de séjour lors des déplacements."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de titulaires de titres vers ou depuis Saint-Martin constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre les droits territoriaux de séjour pour les titres cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776227",
+    "numero": "L444-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre cartes locales temporaires et cartes de résident détermine la possibilité de séjour à Wallis et Futuna ou ailleurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les déplacements entre Wallis et Futuna et d'autres territoires sous titre de séjour sont spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les titres temporaires et pluriannuels locaux ne valent que dans la collectivité, et les autres titres hors cartes de résident n'y donnent pas accès."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776215",
+    "numero": "L445-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La limitation des titres temporaires polynésiens et la validité des cartes de résident déterminent la possibilité de déplacement et de séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les déplacements de titulaires de titres entre Polynésie française et autres territoires sont une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les titres temporaires ou pluriannuels locaux ne permettent pas le séjour ailleurs et seuls les résidents d'ailleurs bénéficient de l'accès prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776203",
+    "numero": "L446-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre titres locaux temporaires et carte de résident de Nouvelle-Calédonie permet de vérifier les droits de séjour dans les autres territoires."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de résidents étrangers vers ou depuis la Nouvelle-Calédonie concerne des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les titres non locaux ne donnent pas droit d'accès en Nouvelle-Calédonie et les titres temporaires locaux sont territorialisés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776189",
+    "numero": "L511-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois fondements de reconnaissance du statut de réfugié orientent l'examen du besoin de protection internationale."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les conditions de reconnaissance du statut de réfugié concernent transversalement les démarches d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte définit les catégories de personnes auxquelles s'applique la protection du régime des réfugiés."
+      }
+    }
+  }
+]

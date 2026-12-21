@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000049055594",
+    "numero": "L412-10",
+    "critere": "danger",
+    "motif": "Vérifier la formulation des exclusions au retrait ou au refus de renouvellement."
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "critere": "importance",
+    "motif": "Consulter les dix-sept catégories exactes dispensées du contrat."
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de titres concernées."
+  },
+  {
+    "id": "LEGIARTI000049052366",
+    "numero": "L413-7",
+    "critere": "importance",
+    "motif": "Vérifier les premières cartes soumises à l'intégration et la note transitoire."
+  }
+]

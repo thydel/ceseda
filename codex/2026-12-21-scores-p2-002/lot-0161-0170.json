@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000043982327",
+    "numero": "L423-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La continuité de la vie commune, la nationalité du conjoint et la transcription du mariage déterminent la carte de conjoint de Français."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le séjour des conjoints de Français constitue une démarche familiale majeure."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de vie commune ou de transcription exigée peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982330",
+    "numero": "L423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entrée régulière, le mariage en France et six mois de vie commune permettent un titre sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première demande de séjour après mariage en France avec un Français est une situation ordinaire de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve de l'entrée régulière ou des six mois de vie commune peut bloquer cette voie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776643",
+    "numero": "L423-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rupture de vie commune ou du mariage affecte le titre et impose de rechercher les protections applicables."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La séparation et les renouvellements des titres de conjoint peuvent se présenter dans l'accompagnement familial."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rupture peut entraîner le retrait du titre ou faire obstacle à son renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776641",
+    "numero": "L423-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le décès du conjoint ne peut être opposé pour écarter le droit au séjour fondé sur la vie commune."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le décès d'un conjoint français pendant le parcours de séjour est une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition neutralise la rupture résultant du décès du conjoint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982336",
+    "numero": "L423-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions pour violences ou polygamie permettent de préserver le séjour malgré la rupture de vie commune."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations de séparation de conjoint dans un contexte de violence ou polygamie concernent un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte protège la victime contre l'opposabilité de la rupture et prévoit la délivrance sous les autres conditions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776637",
+    "numero": "L423-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois ans de mariage et de séjour, l'intégration et les exceptions au retrait permettent de défendre l'accès à la carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La stabilisation du séjour des conjoints de Français par une carte de résident est une démarche ordinaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rupture de vie commune dans les quatre ans du mariage peut provoquer un retrait malgré les protections prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982324",
+    "numero": "L423-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contribution effective à l'entretien et à l'éducation du mineur français permet au parent d'obtenir un titre sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le séjour des parents d'enfants français constitue une voie majeure de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve d'une contribution effective depuis la naissance ou deux ans peut empêcher la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776631",
+    "numero": "L423-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les preuves relatives à l'autre parent et l'examen de l'intérêt supérieur de l'enfant permettent de défendre la demande même si elles manquent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations de reconnaissance d'enfant par l'autre parent et de preuve de contribution sont spécifiques aux dossiers familiaux concernés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de preuve de contribution de l'autre parent peut compromettre la carte, sous réserve de l'examen subsidiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776629",
+    "numero": "L423-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La majorité de l'enfant français ne fait pas perdre le bénéfice du renouvellement du titre parental."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les parents d'enfants français atteignant la majorité constituent une situation spécifique de renouvellement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit d'opposer la majorité de l'enfant au renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982321",
+    "numero": "L423-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La détention des titres visés pendant trois ans, les conditions persistantes et l'intégration déterminent le passage à la carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande de carte de résident des parents d'enfants français est une démarche ordinaire de stabilisation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de durée ou d'intégration requise peut bloquer l'obtention de la carte de résident."
+      }
+    }
+  }
+]

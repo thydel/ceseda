@@ -1,0 +1,14 @@
+[
+  {
+    "id": "LEGIARTI000042776141",
+    "numero": "L520-2",
+    "critere": "danger",
+    "motif": "Vérifier si la portée des exclusions de procédure est exposée au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042776127",
+    "numero": "L521-5",
+    "critere": "danger",
+    "motif": "Vérifier si les conséquences du renvoi au titre VII sont détaillées dans le texte."
+  }
+]

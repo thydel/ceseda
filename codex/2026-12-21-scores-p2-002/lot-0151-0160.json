@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776687",
+    "numero": "L422-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La réussite au concours d'un établissement conventionné dispense de ressources et de visa préalable pour la carte étudiant."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La voie du concours d'entrée d'un établissement supérieur conventionné est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition dispense les étudiants concernés de deux conditions ordinaires de délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776681",
+    "numero": "L422-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La notification et le plafond de douze mois déterminent la mobilité de l'étudiant déjà admis ailleurs dans l'Union."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les programmes de mobilité depuis un autre État membre constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de notification ou de ressources et le dépassement du plafond de travail peuvent compromettre la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776679",
+    "numero": "L422-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le programme ou la convention internationale ouvre une carte étudiant mobilité renouvelable avec activité accessoire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les programmes de mobilité entre établissements supérieurs concernent des étudiants aux situations spécifiques."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation du travail à 60 % et l'exigence de programme conforme encadrent les droits du titulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776677",
+    "numero": "L422-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entrée régulière, les ressources et le programme de deux ans permettent d'obtenir directement une carte pluriannuelle de mobilité."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les étudiants inscrits dans un programme international d'au moins deux ans constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'entrée régulière ou de ressources peut bloquer la délivrance de cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776667",
+    "numero": "L422-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence de renouvellement impose de préparer un changement de statut dans la durée du titre de recherche d'emploi."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les diplômés ou chercheurs en recherche d'emploi ou création d'entreprise constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La carte ne peut être renouvelée et il faut trouver un autre fondement de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052670",
+    "numero": "L422-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le diplôme ou l'achèvement des recherches, l'assurance maladie et le projet ouvrent une année de transition professionnelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La transition des étudiants diplômés ou chercheurs vers l'emploi ou la création d'entreprise est une démarche ordinaire de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de diplôme admissible, d'assurance ou de projet correspondant peut empêcher cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562091",
+    "numero": "L422-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le lien de l'emploi à la formation, le seuil salarial et la dispense d'opposabilité ouvrent le passage vers une carte professionnelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La recherche d'un premier emploi après les études ou recherches correspond à une démarche usuelle de changement de statut."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un emploi non lié à la formation ou insuffisamment rémunéré peut compromettre le passage au titre professionnel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052666",
+    "numero": "L422-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La création et la viabilité de l'entreprise permettent de poursuivre le séjour sous un titre entrepreneur ou talent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition des diplômés ou chercheurs ayant un projet d'entreprise vers un titre professionnel est spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve de création et de viabilité peut faire obstacle à la poursuite du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052661",
+    "numero": "L422-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le titre talent famille est maintenu pour les proches du chercheur passé au titre de recherche d'emploi ou création."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les familles de chercheurs changeant vers ce statut constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition assure la continuité d'un titre familial pendant la validité restante du titre principal."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776653",
+    "numero": "L422-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de quatre ans après le diplôme permet d'identifier une possibilité de retour en France pour recherche d'emploi ou création."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retour après les études d'un diplômé répondant aux conditions vise une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le délai de quatre ans et les conditions du diplôme limitent le bénéfice de cette voie."
+      }
+    }
+  }
+]

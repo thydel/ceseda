@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "critere": "importance",
+    "motif": "Vérifier la définition exacte des entreprises innovantes et les bénéficiaires de la garantie chômage."
+  },
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "critere": "danger",
+    "motif": "Vérifier les conditions du titre et la limitation de la protection chômage."
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "critere": "importance",
+    "motif": "Vérifier les durées, conditions et motifs de refus ou de retrait condensés."
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "critere": "danger",
+    "motif": "Lire les motifs obligatoires ou facultatifs de refus et de retrait liés à l'employeur."
+  }
+]

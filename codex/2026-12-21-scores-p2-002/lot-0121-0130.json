@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776791",
+    "numero": "L421-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte travailleur temporaire suit la durée du contrat ou détachement sous autorisation de travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le CDD et le détachement sont des situations ordinaires de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'autorisation ou la fin du contrat peut compromettre la délivrance ou le renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776787",
+    "numero": "L421-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dispenses d'opposabilité de l'emploi pour métiers en tension ou diplômés facilitent le changement vers un titre professionnel."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches des salariés dans des métiers en tension et diplômés qui cherchent un emploi sont des configurations courantes."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le diplôme, le lien entre emploi et formation et le seuil salarial conditionnent le bénéfice de la dispense pour les diplômés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776783",
+    "numero": "L421-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La viabilité de l'activité indépendante et les moyens d'existence déterminent l'accès à la carte entrepreneur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les créations d'activité indépendante concernent un ensemble spécifique de demandes de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de viabilité économique ou de ressources suffisantes peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052360",
+    "numero": "L421-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte temporaire préalable et la persistance des conditions déterminent le changement vers une carte entrepreneur pluriannuelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le changement de statut vers une activité indépendante constitue une démarche professionnelle spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'année préalable et la nécessité de satisfaire aux conditions de la pluriannuelle peuvent bloquer sa délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562098",
+    "numero": "L421-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de délivrer directement une carte talent pluriannuelle évite de rechercher une carte temporaire préalable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La première admission sous une carte talent concerne les travailleurs qualifiés et chercheurs visés."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle permet l'accès direct aux cartes pluriannuelles énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois voies de carte talent salarié qualifié et la protection chômage des deux premières déterminent la demande et le renouvellement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les diplômés, recrutements innovants et mobilités intragroupe constituent des situations professionnelles spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le seuil salarial et les conditions propres à chaque voie peuvent bloquer le titre, la garantie chômage ne couvrant que les deux premiers cas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de la carte bleue, la mobilité, la garantie chômage et les motifs liés à l'employeur déterminent la délivrance et le maintien."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le cumul des qualifications, contrat et seuil salarial élevés caractérise une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une entreprise créée pour faciliter l'entrée entraîne le refus et les manquements de l'employeur peuvent provoquer le retrait du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562055",
+    "numero": "L421-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le calcul des cinq années et les absences tolérées permettent d'anticiper l'accès du titulaire de carte bleue au résident longue durée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition de carte bleue vers le séjour de longue durée avec mobilité antérieure est une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'excès d'absences ou le défaut d'intégration ou de ressources peut empêcher la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049043280",
+    "numero": "L421-13-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation d'exercice, la rémunération et la charte conditionnent la carte talent des professions médicales et pharmaceutiques."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La démarche vise les professions de santé soumises à des autorisations particulières."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'autorisation professionnelle, de salaire requis ou de signature de la charte peut bloquer le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052698",
+    "numero": "L421-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le diplôme et la convention d'accueil déterminent le titre chercheur, avec renouvellement garanti en cas de chômage involontaire selon les droits acquis."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les chercheurs et enseignants universitaires sous convention constituent un public spécifique susceptible de se présenter."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de diplôme ou de convention agréée peut empêcher la délivrance et l'activité autorisée reste liée à la convention."
+      }
+    }
+  }
+]

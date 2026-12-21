@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776717",
+    "numero": "L421-27",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de 90 jours et la notification distinguent la mobilité ICT sous titre étranger de la carte française."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité intragroupe de cadres ou experts déjà admis ailleurs dans l'Union est spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du séjour autorisé ou l'insuffisance de ressources peut compromettre le séjour et le travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776715",
+    "numero": "L421-28",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le conjoint adulte et les enfants entrés mineurs peuvent obtenir un titre aligné sur la validité restante du titre ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes des proches de salariés détachés ICT concernent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'âge, le délai de majorité et la validité du titre du parent conditionnent le titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776713",
+    "numero": "L421-29",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La carte mobile ICT famille sans visa préalable permet d'accompagner le salarié détaché mobile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité des proches d'un salarié ICT déjà admis dans l'Union est une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend le droit familial et dispense de la condition de visa préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776709",
+    "numero": "L421-30",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'ancienneté, de diplôme et de ressources et l'interdiction de salariat déterminent le titre stagiaire ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le stage intragroupe depuis un pays tiers correspond à une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titre non renouvelable et l'interdiction du travail salarié limitent fortement le séjour et l'activité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776707",
+    "numero": "L421-31",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de 90 jours, le plafond de la mission et l'interdiction explicite de salariat permettent de sécuriser la mobilité de stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de stagiaires ICT depuis un autre État membre vise un public étroit."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La limite de durée et l'interdiction expresse d'activité salariée peuvent compromettre la mission ou l'emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776705",
+    "numero": "L421-32",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'âge et de durée ouvrent un titre au conjoint et aux enfants du stagiaire ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La famille d'un stagiaire intragroupe constitue un public spécialisé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le titre familial dépend de la durée restante du titre principal et des conditions d'âge et de délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776703",
+    "numero": "L421-33",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La carte stagiaire mobile ICT famille sans condition de visa préalable permet d'accompagner une mobilité de stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité des familles de stagiaires ICT vise une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend le bénéfice du titre familial avec une dispense de visa préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776699",
+    "numero": "L421-34",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte saisonnier délivrée sous autorisation et la limite de six mois annuels déterminent le séjour et le travail."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les emplois saisonniers constituent un domaine professionnel spécifique susceptible de se présenter régulièrement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résidence habituelle hors de France et la limite de six mois restreignent fortement le maintien sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052674",
+    "numero": "L421-35",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les titres ouverts dès seize ans au jeune souhaitant travailler permettent de préparer son insertion et son séjour avant la majorité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les jeunes étrangers entreprenant une insertion professionnelle avant leur majorité constituent un public ordinaire d'accompagnement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le bénéfice des cartes de droit dépend des conditions des catégories énumérées, les autres titres pouvant seulement être sollicités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776689",
+    "numero": "L422-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions du titre étudiant, la dispense possible de visa préalable et le plafond d'activité accessoire structurent la démarche."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les études en France et l'activité accessoire concernent une importante catégorie de demandeurs de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de ressources ou les conditions du visa peuvent bloquer le titre et le travail est limité à 60 % de la durée annuelle."
+      }
+    }
+  }
+]

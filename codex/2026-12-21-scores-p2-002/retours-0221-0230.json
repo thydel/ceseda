@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LEGIARTI000049052657",
+    "numero": "L426-11",
+    "critere": "importance",
+    "motif": "Identifier les titres exacts délivrables et les ressources admissibles."
+  },
+  {
+    "id": "LEGIARTI000049052657",
+    "numero": "L426-11",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions, ressources et délai de demande."
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "critere": "danger",
+    "motif": "Vérifier les allocations exclues du calcul et les dispenses distinctes de ressources."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "importance",
+    "motif": "Lire la liste exhaustive des titres exclus."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "frequence",
+    "motif": "Identifier toutes les catégories concernées par les exclusions."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "danger",
+    "motif": "Vérifier les limites exactes de l'exclusion de L426-17."
+  }
+]

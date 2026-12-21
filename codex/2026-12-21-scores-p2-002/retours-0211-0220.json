@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042776500",
+    "numero": "L426-1",
+    "critere": "frequence",
+    "motif": "Vérifier si les conditions d'acquisition de nationalité sont décrites dans le texte au-delà du renvoi."
+  },
+  {
+    "id": "LEGIARTI000042776490",
+    "numero": "L426-4",
+    "critere": "importance",
+    "motif": "Identifier les cartes admissibles et les renvois applicables à la carte permanente."
+  },
+  {
+    "id": "LEGIARTI000042776490",
+    "numero": "L426-4",
+    "critere": "danger",
+    "motif": "Vérifier les dispositions applicables et le titre de substitution après retrait."
+  }
+]

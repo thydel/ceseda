@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000049059481",
+    "numero": "L432-12",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi au 1° de L432-3 et les protections et conditions de délivrance de l'autorisation provisoire."
+  },
+  {
+    "id": "LEGIARTI000049059476",
+    "numero": "L432-13",
+    "critere": "importance",
+    "motif": "Lire les références exactes des cartes soumises à consultation obligatoire."
+  },
+  {
+    "id": "LEGIARTI000049059476",
+    "numero": "L432-13",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de titres et de décisions relevant de la commission."
+  }
+]

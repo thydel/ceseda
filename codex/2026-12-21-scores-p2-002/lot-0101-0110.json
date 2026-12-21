@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776874",
+    "numero": "L412-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La menace à l'ordre public fait obstacle à la délivrance ou au renouvellement des titres visés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification de l'ordre public concerne de nombreuses demandes de titre ordinaires."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une menace à l'ordre public peut empêcher la délivrance ou le maintien d'un titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043972196",
+    "numero": "L412-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen individuel du conjoint non consentant est essentiel face au retrait du séjour pour polygamie."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La vie en France en état de polygamie constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La polygamie entraîne le refus ou le retrait de tout document de séjour de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049055590",
+    "numero": "L412-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions cumulatives du manquement au contrat et la présomption de gravité permettent de défendre la délivrance du titre."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La souscription du contrat concerne les démarches de délivrance de documents de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus de souscrire ou le manquement caractérisé empêche toute délivrance de document de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049055592",
+    "numero": "L412-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conséquences d'un manquement au contrat doivent être repérées pour préserver le renouvellement ou le titre existant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les manquements au contrat dans une procédure de retrait ou de renouvellement constituent un sous-ensemble des demandes."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut retirer tout document de séjour ou refuser son renouvellement pour manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049055594",
+    "numero": "L412-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'avis obligatoire de la commission, l'examen individuel et les exclusions légales permettent de contester un retrait ou refus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La procédure concerne les titulaires de cartes longues auxquels un manquement au contrat est reproché."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Malgré l'examen et les exclusions prévus, le retrait ou non-renouvellement d'une carte longue reste possible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052372",
+    "numero": "L413-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le parcours et les engagements de formation doivent être identifiés dès l'admission durable au séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le contrat d'intégration concerne une grande variété de premières admissions durables."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les formations et engagements prescrits imposent des obligations à respecter dans le parcours d'intégration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des dispenses, notamment scolarité antérieure et catégories précises de titres, permet d'écarter une obligation indue."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les dispenses concernent diverses démarches de séjour étudiant, familial et professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les dispenses du contrat d'intégration protègent les titulaires et personnes remplissant les conditions citées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052366",
+    "numero": "L413-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen civique, la condition linguistique, la dispense d'âge et l'avis du maire conditionnent la première carte de résident visée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande de carte de résident après un parcours de séjour est une démarche ordinaire de stabilisation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'intégration exigée peut empêcher la première délivrance malgré la dispense linguistique des plus de 65 ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776841",
+    "numero": "L414-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La validité du document fonde le séjour régulier, sous réserve des exceptions saisonnier et retraité."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La preuve du séjour par le titre concerne de nombreux titulaires de documents de séjour."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exclusion des deux catégories interdit de déduire un droit de séjour continu de leur seule validité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776837",
+    "numero": "L414-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liberté de sortie quel que soit le titre permet d'orienter les déplacements hors de France."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les déplacements à l'étranger concernent un ensemble étendu de résidents étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la liberté de quitter le territoire."
+      }
+    }
+  }
+]

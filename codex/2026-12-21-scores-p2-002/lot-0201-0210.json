@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776536",
+    "numero": "L424-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Quatre années de résidence régulière permettent aux apatrides et proches titulaires des cartes visées d'obtenir une carte de résident."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le passage au résident des apatrides ou de leurs proches après quatre ans constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de durée de résidence ou de séjour régulier actuel peut empêcher la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776530",
+    "numero": "L425-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La plainte ou le témoignage et la rupture des liens avec l'auteur permettent à la victime d'obtenir et renouveler un titre pendant la procédure."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement des victimes de traite ou proxénétisme engagées dans une procédure pénale constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de rupture des liens ou de plainte ou témoignage peut empêcher la délivrance ou le renouvellement du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'allocation ouverte au titulaire de la carte de victime permet de rechercher un soutien matériel pendant sa protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'allocation concerne les victimes titulaires d'un titre fondé sur la plainte ou le témoignage."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les conditions d'âge, de ressources et de durée peuvent limiter l'accès au soutien matériel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776526",
+    "numero": "L425-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La condamnation définitive de la personne mise en cause ouvre à la victime en séjour régulier une carte de résident."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La condamnation définitive à l'issue de la procédure liée à la traite ou au proxénétisme vise des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de condamnation définitive ou de séjour régulier empêche le bénéfice de cette voie vers la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776524",
+    "numero": "L425-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le parcours de sortie de prostitution ouvre une autorisation renouvelable permettant de travailler sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'engagement dans un parcours de sortie de prostitution après traite ou proxénétisme concerne un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien de l'autorisation dépend du respect des conditions du parcours, et la délivrance reste facultative."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776518",
+    "numero": "L425-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'ordonnance de protection ouvre un titre rapide et la plainte permet son renouvellement même après expiration de l'ordonnance."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les victimes de violences munies d'une ordonnance de protection constituent un public spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la délivrance et le renouvellement protecteurs dans les circonstances prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une ordonnance de protection pour menace de mariage forcé ouvre le titre prévu pour les victimes protégées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les menaces de mariage forcé donnant lieu à ordonnance de protection constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend la protection de séjour aux personnes menacées de mariage forcé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776514",
+    "numero": "L425-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La plainte et la condamnation définitive ouvrent une carte de résident sans pouvoir opposer la rupture de vie commune."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte de résident après condamnation définitive pour violences est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exigence de condamnation définitive et du titre antérieur conditionne l'accès à la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776510",
+    "numero": "L425-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les critères médicaux, l'accès effectif au traitement au pays d'origine et l'avis de l'OFII déterminent le titre pour soins."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de séjour pour soins graves constituent une démarche importante de l'accompagnement humanitaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un refus au regard des critères médicaux ou d'accès aux soins peut compromettre gravement le séjour et la continuité des soins."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776508",
+    "numero": "L425-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation renouvelable permettant de travailler protège le séjour des parents ou responsables du mineur nécessitant des soins."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement des parents de mineurs remplissant les critères de séjour pour soins constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve de résidence commune ou de contribution à l'entretien peut empêcher l'autorisation et affecter l'accompagnement du mineur."
+      }
+    }
+  }
+]

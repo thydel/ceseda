@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776416",
+    "numero": "L431-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur les autres motifs et le délai de dépôt durant l'asile sont essentiels pour préserver une autre voie de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La recherche d'un autre fondement de séjour durant la procédure d'asile concerne des situations courantes d'accompagnement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai peut fermer l'accès à une demande de séjour hors circonstances nouvelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776412",
+    "numero": "L431-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au maintien pendant l'instruction et l'absence de droit général au travail permettent de vérifier les droits provisoires."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les documents provisoires interviennent transversalement dans les demandes de séjour et d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'interdiction de travail sauf exception peut empêcher l'accès à l'emploi pendant l'instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776410",
+    "numero": "L431-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux autorisations provisoires citées confèrent un droit au travail malgré la règle générale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les autorisations provisoires pour parcours de sortie ou accompagnement de mineur malade concernent des publics spécifiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un droit au travail dérogatoire aux titulaires visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776408",
+    "numero": "L431-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document provisoire ne régularisant pas l'entrée impose de distinguer séjour actuel et régularité initiale, sauf protections citées."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les demandes accompagnées d'un document provisoire couvrent de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le document provisoire ne peut régulariser les conditions d'entrée hors reconnaissance d'une protection internationale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776402",
+    "numero": "L432-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La menace d'ordre public et l'exigence de motivation doivent être examinées lors du refus de titre."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle de l'ordre public traverse les demandes de cartes temporaires, pluriannuelles et de résident."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une menace d'ordre public peut entraîner le refus de délivrance d'une carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049043201",
+    "numero": "L432-1-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La non-exécution de l'OQTF et les faits pénaux énumérés constituent des motifs de refus à vérifier dans la défense du dossier."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les refus liés à une mesure d'éloignement antérieure ou à des faits pénaux concernent un ensemble spécifique de dossiers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Des faits visés par le code pénal ou l'inexécution de l'OQTF peuvent entraîner refus de délivrance ou renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562086",
+    "numero": "L432-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus de renouvellement, la protection chômage et les exceptions à la résidence habituelle déterminent la défense du titulaire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le renouvellement et la vérification des conditions de séjour concernent de nombreuses catégories de résidents."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La disparition d'une condition, l'obstacle aux contrôles ou l'absence de preuve de résidence peut faire perdre le titre au renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059490",
+    "numero": "L432-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les interdictions, le niveau de menace grave et les exceptions à la résidence habituelle déterminent les possibilités de refus de carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le renouvellement des cartes de résident et le contrôle de leurs conditions concernent un public ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La menace grave ou le défaut de preuve de résidence habituelle peut entraîner le non-renouvellement d'une carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059485",
+    "numero": "L432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de menace grave pour les cartes de résident et la motivation permettent de contrôler la légalité d'un retrait."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le retrait pour menace d'ordre public concerne une fraction spécifique des titulaires de cartes."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut retirer une carte de séjour pour menace d'ordre public, grave pour une carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562081",
+    "numero": "L432-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'audition préalable et la protection du chômage involontaire sont des garanties essentielles face au retrait pour perte d'une condition."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le suivi des conditions d'un titre, des convocations et de l'activité concerne plusieurs catégories ordinaires de résidents."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut d'une condition ou l'obstacle aux contrôles peut entraîner le retrait de la carte malgré les garanties prévues."
+      }
+    }
+  }
+]

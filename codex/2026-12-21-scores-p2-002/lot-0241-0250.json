@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049043206",
+    "numero": "L432-5-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les faits pénaux référencés peuvent fonder un retrait motivé et doivent être identifiés en défense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait pour les faits relevant de deux incriminations précises concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits exposant aux condamnations visées peuvent entraîner la perte de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776390",
+    "numero": "L432-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des références pénales permet de vérifier le fondement d'un éventuel retrait de carte."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les faits pénaux limitativement référencés suivis d'un retrait de titre concernent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le texte autorise le retrait du titre temporaire ou pluriannuel pour les faits visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049043253",
+    "numero": "L432-6-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions liées aux fonctions et à la qualité connue de la victime déterminent le fondement du retrait."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les faits commis contre les personnes exerçant les fonctions protégées constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits pénaux dans ces circonstances peuvent entraîner le retrait motivé d'un titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776388",
+    "numero": "L432-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements liés à l'emploi ou à l'activité indépendante non autorisée peuvent faire perdre un titre et doivent être anticipés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La vérification de l'autorisation professionnelle et des règles d'emploi concerne des situations spécifiques de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'emploi irrégulier ou l'activité indépendante sans autorisation peut entraîner le retrait de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776384",
+    "numero": "L432-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de 60 % de travail annuel doit être respecté pour préserver les cartes d'étudiant concernées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le cumul des études et d'une activité salariée est une situation ordinaire des étudiants étrangers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du plafond de travail peut entraîner le retrait du titre étudiant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776382",
+    "numero": "L432-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait obligatoire d'une carte de résident délivrée en violation de L432-3 doit être repéré pour défendre les intéressés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les cartes de résident délivrées malgré une interdiction légale constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte est obligatoire lorsqu'elle a été délivrée en violation de L432-3."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776380",
+    "numero": "L432-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le manquement de l'employeur aux règles d'emploi peut remettre en cause même une carte de résident."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les employeurs étrangers titulaires de carte de résident ayant enfreint la disposition du code du travail constituent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'emploi d'un étranger en violation de la disposition visée peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059481",
+    "numero": "L432-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les protections contre l'OQTF et l'autorisation provisoire lorsque l'expulsion est interdite permettent de défendre le séjour après retrait."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus de renouvellement ou retraits de carte de résident dans les cas visés constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition exclut l'OQTF dans les situations référencées et prévoit un titre provisoire aux personnes protégées contre l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059476",
+    "numero": "L432-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La consultation obligatoire de la commission pour les cartes et retraits énumérés fournit une garantie procédurale essentielle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les refus de titres familiaux ou humanitaires malgré des conditions remplies et les admissions exceptionnelles relèvent de démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La saisine préalable de la commission constitue une garantie contre les décisions défavorables envisagées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776370",
+    "numero": "L432-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La convocation quinze jours avant la réunion, l'assistance et l'interprète permettent de préparer la défense devant la commission."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les personnes convoquées devant la commission du titre de séjour constituent un public spécifique de contestation administrative."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les délais de convocation, l'assistance et l'aide juridictionnelle protègent l'exercice des droits devant la commission."
+      }
+    }
+  }
+]

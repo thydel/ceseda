@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776625",
+    "numero": "L423-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le séjour régulier, le visa de long séjour et la prise en charge permettent au parent d'un Français d'obtenir une carte de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de séjour d'un ascendant à charge de Français constitue une situation familiale spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de visa, de régularité ou de prise en charge peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776621",
+    "numero": "L423-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'âge ou la dépendance, la filiation et le visa déterminent le droit de l'enfant étranger de Français à une carte de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le séjour d'enfants étrangers adultes ou à charge de Français concerne des situations familiales spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve de filiation, de visa ou de séjour régulier peut bloquer cette délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776617",
+    "numero": "L423-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La naissance en France, les huit ans de résidence et cinq ans de scolarité permettent au jeune de demander le titre sans visa."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les jeunes nés en France remplissant les conditions de résidence et de scolarité forment un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les conditions cumulatives de résidence, de scolarité et la limite d'âge peuvent empêcher cette voie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776613",
+    "numero": "L423-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'admission régulière par regroupement familial avec un conjoint titulaire d'une carte ouvre la carte vie privée et familiale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le premier titre des conjoints admis au regroupement familial est une démarche familiale ordinaire."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le bénéfice du titre dépend de l'admission régulière et du titre du conjoint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776611",
+    "numero": "L423-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le jeune admis au regroupement familial peut obtenir son propre titre autour de la majorité ou pour travailler dès seize ans."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première carte des enfants venus par regroupement familial constitue une démarche ordinaire à l'approche de la majorité."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de titre parental ou le non-respect des conditions d'âge peut faire obstacle à cette délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776609",
+    "numero": "L423-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois années de séjour régulier et l'intégration permettent au conjoint et aux enfants de résident d'accéder à une carte de dix ans."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La stabilisation du séjour des familles admises par regroupement constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La durée de résidence ou les exigences d'intégration peuvent bloquer la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776607",
+    "numero": "L423-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de retrait pour rupture de vie commune et les exceptions relatives au décès ou aux enfants doivent être repérés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture de vie commune après admission au regroupement familial concerne une partie des dossiers familiaux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une rupture dans les trois ans peut entraîner retrait ou non-renouvellement et un refus si elle précède la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776605",
+    "numero": "L423-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les violences familiales ou conjugales permettent de préserver ou obtenir le titre malgré la cessation de vie commune."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les victimes de violences admises au regroupement familial constituent un public spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit le retrait pour rupture après violences et impose le renouvellement ou la première délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776603",
+    "numero": "L423-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La procédure de retrait pour arrivée familiale hors regroupement impose de vérifier les catégories protégées et l'avis de la commission."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La venue de proches hors regroupement suivie d'un risque de retrait constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le titulaire peut perdre son titre pour avoir fait venir conjoint ou enfants hors procédure, sauf catégories protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776597",
+    "numero": "L423-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La résidence habituelle avec un parent depuis treize ans au plus permet au jeune d'obtenir un titre sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage à la majorité de jeunes arrivés enfants avec leur famille est une situation ordinaire d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de preuve de résidence depuis l'âge requis ou de demande dans les cas prévus peut bloquer le titre."
+      }
+    }
+  }
+]

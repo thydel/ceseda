@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776472",
+    "numero": "L426-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retraité souhaitant fixer sa résidence principale en France peut obtenir une carte de résident s'il séjourne régulièrement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retour durable en France d'un titulaire de carte retraité constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La preuve du projet de résidence principale et du séjour régulier conditionne cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052657",
+    "numero": "L426-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trois mois, les ressources et les catégories de titres déterminent l'installation du résident longue durée d'un autre État membre."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les résidents longue durée d'autres États membres s'installant en France pour travail ou études constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai ou l'insuffisance de ressources peut empêcher le titre, certaines prestations transfrontalières étant exclues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776462",
+    "numero": "L426-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La résidence commune antérieure et la demande sous trois mois permettent au conjoint d'accéder au titre sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'installation en France des conjoints de résidents longue durée d'un autre État concerne des situations familiales spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titre est conditionné aux ressources et à l'assurance, et le travail est interdit pendant la première année."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776460",
+    "numero": "L426-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trois mois après la majorité et les conditions du jeune permettent de préserver son accès au séjour et au travail."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les enfants entrés mineurs de résidents longue durée mobiles constituent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de demande, les conditions matérielles et l'attente d'un an avant de travailler peuvent compromettre la démarche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq années régulières, le seuil de ressources, l'assurance et les dispenses déterminent l'accès au résident longue durée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La stabilisation du séjour de résidents réguliers de diverses catégories constitue une démarche transversale."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources ou de durée admissible peut bloquer la carte, sous réserve des dispenses handicap prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dix-sept exclusions permettent de déterminer si le titulaire peut invoquer la voie générale du résident longue durée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les exclusions concernent de nombreux titulaires de cartes d'études, travail ou protection internationale."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les titres énumérés écartent l'accès à la carte sur le fondement de L426-17."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776442",
+    "numero": "L426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de ressources, l'assurance maladie et l'interdiction de travail déterminent les conditions du titre visiteur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de séjour sans exercice d'activité professionnelle constituent un domaine spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources ou l'exercice d'une activité professionnelle est incompatible avec cette voie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776436",
+    "numero": "L426-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le visa, le contrat de mission et la prise en charge par un organisme agréé permettent de préparer le séjour du volontaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les missions de volontariat social ou humanitaire dans des organismes agréés sont spécialisées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut d'agrément, de visa ou de contrat antérieur peut faire obstacle à l'autorisation provisoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776432",
+    "numero": "L426-22",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'âge, la convention, les 25 heures maximales et les informations sur l'exploitation permettent de protéger le jeune au pair."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les séjours au pair répondant aux conditions d'âge et d'accueil constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'inadéquation de la convention ou des conditions personnelles peut bloquer le titre, limité à un renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776428",
+    "numero": "L426-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La convention visée, les ressources, la dispense possible de visa et l'interdiction de salariat déterminent le titre stagiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les stages en France sous convention et hors études ordinaires constituent une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de convention ou de ressources peut empêcher le titre et celui-ci n'autorise pas le travail salarié."
+      }
+    }
+  }
+]

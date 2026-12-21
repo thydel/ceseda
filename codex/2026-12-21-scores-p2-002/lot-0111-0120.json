@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776835",
+    "numero": "L414-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liberté de circulation intérieure du résident régulier permet de défendre ses déplacements sous réserve du titre IV."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les déplacements intérieurs concernent transversalement les résidents réguliers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit la circulation sous réserve des dispositions spécifiques du code."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776833",
+    "numero": "L414-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit cas de délivrance du document de circulation permettent de préparer le voyage des mineurs résidents concernés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de document de circulation des enfants de résidents, de Français ou de protégés concernent des familles diverses."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation aux catégories et conditions énumérées peut empêcher la délivrance du document au mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776831",
+    "numero": "L414-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de circulation accompagné d'un document de voyage valide permet de revenir en France sans visa."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le retour de voyage des mineurs étrangers résidant en France est une situation ordinaire de mobilité familiale."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la réadmission sans visa au titulaire des justificatifs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776823",
+    "numero": "L414-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de présenter des observations avant retrait du document permet de défendre la circulation du mineur."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait pour disparition d'une condition concerne une situation spécifique après délivrance du document."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le retrait du document peut compromettre la réadmission du mineur sans visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776819",
+    "numero": "L414-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le principe du droit de travailler attaché aux cartes citées permet de vérifier l'accès à l'emploi en métropole."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'exercice d'une activité professionnelle concerne une grande variété de titulaires de cartes."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article ouvre l'exercice d'une activité sous les réserves prévues par le code."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des titres exclus du droit au travail évite une erreur sur les droits professionnels du titulaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vérifications des droits au travail de stagiaires, visiteurs ou titulaires d'autres cartes citées sont des démarches ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exclusions empêchent de se prévaloir du droit au travail attaché au titre, notamment pendant la première année pour L426-12."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776815",
+    "numero": "L414-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation de travail préalable conditionne l'obtention des trois cartes professionnelles énumérées."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les demandes de cartes fondées sur le salariat ou le travail saisonnier constituent un ensemble étendu de démarches professionnelles."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence d'autorisation préalable peut bloquer la délivrance du titre professionnel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048961",
+    "numero": "L414-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'opposabilité de la situation de l'emploi et l'exception des métiers en tension déterminent la préparation du dossier de travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de titre nécessitant une autorisation de travail relèvent des démarches ordinaires de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La situation de l'emploi peut faire obstacle à l'autorisation sauf exception prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776797",
+    "numero": "L421-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit à la carte salarié et la prolongation en cas de perte involontaire d'emploi sont déterminants pour préserver le séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le CDI, le renouvellement du titre salarié et les interruptions d'emploi concernent des démarches professionnelles usuelles."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'autorisation préalable et les conditions du renouvellement ultérieur peuvent compromettre le maintien du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052363",
+    "numero": "L421-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le passage par une carte salarié d'un an et les conditions de la première pluriannuelle déterminent le changement de statut."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage d'un titre d'un autre motif vers le salariat constitue une démarche ordinaire de changement de statut."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien des conditions et l'année préalable peuvent différer ou empêcher l'accès à la carte pluriannuelle."
+      }
+    }
+  }
+]

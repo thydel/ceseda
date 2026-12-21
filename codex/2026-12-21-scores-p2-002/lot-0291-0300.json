@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de persécutions non étatiques lorsque la protection manque permet de qualifier le besoin de protection."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'identification des auteurs de persécutions ou atteintes graves concerne de nombreux récits de demande d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît les atteintes provenant de groupes non étatiques sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776155",
+    "numero": "L513-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'effectivité, la durabilité et l'accès réel à la protection permettent de contester une appréciation abstraite de la sécurité au pays."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'appréciation de la protection disponible est transversale aux demandes d'asile invoquant des persécutions ou atteintes."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle pose des exigences protectrices d'effectivité et d'accessibilité de la protection invoquée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776153",
+    "numero": "L513-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les faits ou activités postérieurs au départ peuvent fonder un besoin de protection et doivent être documentés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les craintes liées à des événements ou activités après le départ concernent un ensemble spécifique de récits d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet de reconnaître le besoin de protection né ou manifesté après le départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776151",
+    "numero": "L513-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'accessibilité, de sécurité et d'installation raisonnable permettent de contester le refus fondé sur la protection interne."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'appréciation de la possibilité de se réinstaller dans le pays d'origine peut se présenter dans des demandes d'asile diverses."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut refuser l'asile au motif d'une protection interne jugée accessible, sûre et raisonnable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776143",
+    "numero": "L520-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La réinstallation depuis un pays tiers permet d'identifier une voie particulière de protection des personnes vulnérables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La réinstallation organisée par les autorités depuis un pays hors Union constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit une possibilité d'installation protectrice des personnes vulnérables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776141",
+    "numero": "L520-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exceptions relatives à l'accès à la procédure d'asile pour le public du livre II permettent de repérer les dispositions applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'accès à l'asile de personnes relevant du régime européen constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte énumère plusieurs dispositions exclues sans en préciser tout le contenu ni leurs effets défavorables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776135",
+    "numero": "L521-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation personnelle, l'enregistrement et la détermination de l'État responsable sont essentiels à l'accès à la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'enregistrement est une étape transversale des demandes d'asile présentées en France."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La détermination d'un autre État responsable peut faire obstacle à l'instruction de la demande par la France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776131",
+    "numero": "L521-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'inclusion des mineurs accompagnants dans la demande parentale permet d'assurer leur prise en compte dans la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'asile présentées par des parents accompagnés de mineurs constituent une situation familiale ordinaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle fait valoir la demande parentale également pour les enfants mineurs accompagnants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence de domiciliation préalable et le délai d'enregistrement de trois jours ouvrés fournissent une garantie d'accès rapide."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le délai d'enregistrement concerne la démarche initiale de tout demandeur d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'extension à dix jours ouvrés en cas de nombreuses demandes simultanées peut retarder l'accès effectif à la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776127",
+    "numero": "L521-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi au titre VII permet d'identifier la procédure spécifique lorsque l'administration entend saisir un autre État."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'asile pour lesquelles un autre État est considéré compétent constituent une configuration spécifique."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte seul désigne un titre applicable sans préciser les mesures défavorables ni leurs garanties."
+      }
+    }
+  }
+]

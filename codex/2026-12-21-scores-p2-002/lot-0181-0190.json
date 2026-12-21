@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000045137531",
+    "numero": "L423-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en charge au plus tard à seize ans et les conditions d'insertion déterminent l'accès du jeune confié à l'ASE à un titre."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première demande de séjour des jeunes confiés à l'ASE approchant la majorité est une situation ordinaire de ce public."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de formation sérieuse ou une appréciation défavorable des liens et de l'insertion peut compromettre la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982318",
+    "numero": "L423-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'atteinte disproportionnée à la vie privée et familiale permet de défendre un droit au titre hors des autres catégories prévues."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les liens personnels et familiaux constituent une voie transversale pour de nombreuses situations de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une appréciation défavorable de l'intensité des liens ou de l'insertion peut empêcher la délivrance de cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776581",
+    "numero": "L424-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance de la qualité de réfugié ouvre directement une carte de résident de dix ans."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance d'un titre après reconnaissance du statut de réfugié constitue une démarche ordinaire de protection internationale."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un droit à la carte de résident au réfugié."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776578",
+    "numero": "L424-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au travail dès le dépôt de la demande de carte de résident protège l'emploi du réfugié pendant l'instruction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'attente de délivrance de la carte est une étape habituelle des démarches des réfugiés reconnus."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'exercice professionnel pendant cette attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776576",
+    "numero": "L424-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les catégories familiales, les conditions des unions postérieures et les dispenses de séjour régulier déterminent la carte de résident des proches du réfugié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le séjour des proches de réfugiés reconnus constitue une démarche familiale majeure dans le domaine de l'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'un an d'union ou de vie commune pour les unions postérieures et les conditions d'âge peuvent bloquer le titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776572",
+    "numero": "L424-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte du temps d'asile dans les cinq ans permet au réfugié et à ses proches d'orienter l'accès au résident longue durée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition des réfugiés et proches vers la carte de résident longue durée-UE est une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'intégration et les conditions du résident longue durée peuvent empêcher l'obtention de cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059507",
+    "numero": "L424-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait à la fin du statut, la recherche d'un autre droit au séjour et la réserve de cinq ans doivent être examinés ensemble."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La cessation définitive ou la renonciation au statut de réfugié concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin du statut peut entraîner le retrait de la carte et la perte du fondement du séjour malgré la réserve après cinq ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776568",
+    "numero": "L424-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rupture provoquée par des violences ne peut justifier le retrait du titre de résident du conjoint ou partenaire visé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les violences entraînant la rupture d'une union relevant du 2° de L424-3 concernent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle protège la carte de résident de la victime contre le retrait fondé sur cette rupture."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776566",
+    "numero": "L424-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de perte de statut ou de fraude permettent d'identifier le risque de retrait de la carte longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte de qualité de réfugié au titre de l'exclusion conventionnelle ou de la fraude est une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La carte de résident longue durée-UE peut être retirée en cas d'exclusion ou de fraude."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776562",
+    "numero": "L424-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection subsidiaire ouvre une carte pluriannuelle dès la première admission au séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance du titre aux bénéficiaires de protection subsidiaire est une démarche ordinaire après protection internationale."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit d'emblée le titre pluriannuel au bénéficiaire."
+      }
+    }
+  }
+]

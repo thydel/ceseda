@@ -1,0 +1,44 @@
+[
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "critere": "importance",
+    "motif": "Vérifier la durée d'application et la portée du pouvoir discrétionnaire."
+  },
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "critere": "danger",
+    "motif": "Lire les exclusions de périodes et l'interdiction liée au bulletin n° 2."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "importance",
+    "motif": "Consulter les nombreuses adaptations précises de titres, droits et procédures."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "danger",
+    "motif": "Lire les suppressions de garanties et les restrictions familiales et d'admission exceptionnelle non détaillées."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "frequence",
+    "motif": "Identifier l'ensemble des démarches courantes modifiées localement."
+  },
+  {
+    "id": "LEGIARTI000042776256",
+    "numero": "L441-8",
+    "critere": "importance",
+    "motif": "Identifier les titres et proches dispensés de la limitation ou du visa."
+  },
+  {
+    "id": "LEGIARTI000042776256",
+    "numero": "L441-8",
+    "critere": "danger",
+    "motif": "Vérifier les conditions du visa spécial et les critères de maintien irrégulier ou d'ordre public."
+  }
+]

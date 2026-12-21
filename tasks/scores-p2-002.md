@@ -73,3 +73,25 @@ Use the existing shared P2 projection and tools. Process only ranks
 Validate checkpoints, resume without repeating completed articles,
 and stop after 200 validated articles. No other task, merge or git write.
 ```
+
+
+## Bilan du 21 décembre 2026
+
+200 articles, 600 valeurs motivées et validées, vingt checkpoints.
+Rangs filtrés 101 à 300, L412-5 (LEGIARTI000042776874) à
+L521-5 (LEGIARTI000042776127). Prochain id LEGIARTI000049051252
+(L521-6, rang 301). Dossier commun `codex/2026-12-21-scores-p2/`,
+[provenance](../codex/2026-12-21-scores-p2/provenance.json),
+[projection](../codex/2026-12-21-scores-p2/projection.json) et
+[manifeste](../codex/2026-12-21-scores-p2/manifest.json).
+Dossier individuel `codex/2026-12-21-scores-p2-002/` :
+[scores](../codex/2026-12-21-scores-p2-002/scores.json),
+[retours](../codex/2026-12-21-scores-p2-002/retours.json),
+[rapport](../codex/2026-12-21-scores-p2-002/rapport.md).
+
+74 599 caractères de résumé, 51 606 de texte et nota en retour ciblé.
+52 retours par critère sur 34 articles, trois null motivés (un en
+fréquence, deux en danger). Durée jusqu'à la validation assemblée :
+7 min 56 s. Quotas 5 h et hebdomadaire avant/après, reset, configuration
+exacte du modèle et crédits à compléter si observables. Arrêt après
+validation du lot.

@@ -22,3 +22,21 @@ avec retours ciblés. Fréquence et danger n'ont pas fait l'objet de
 pilotes comparatifs préalables, selon la décision inscrite au journal.
 Les comparaisons historiques et le bilan des distributions globales
 seront effectués après couverture complète. Aucun assemblage global.
+
+
+## Lot 002 du 21 décembre 2026
+
+[Lot 002](../tasks/scores-p2-002.md) complet : 200 articles, 600 critères,
+52 traces par critère sur 34 articles. [Scores](../codex/2026-12-21-scores-p2-002/scores.json),
+[retours](../codex/2026-12-21-scores-p2-002/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-002/rapport.md).
+La projection et les empreintes des sources indiquées dans la provenance
+commune sont vérifiées. Rangs 101 à 300, L412-5 à L521-5, aucun
+recouvrement ni lacune avec le lot 001. Trois null motivés, dont L426-1
+pour la fréquence, L520-2 et L521-5 pour le danger. Le rapport indique
+les références atypiques, les limites et la concentration de l'importance
+sur les notes 4 et 5.
+
+**État de la série : 300 / 1 136 articles, 900 / 3 408 critères.**
+Prochain article : L521-6 (LEGIARTI000049051252), rang 301. Aucun
+assemblage global.

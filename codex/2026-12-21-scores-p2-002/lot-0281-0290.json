@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776185",
+    "numero": "L511-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte du sexe, du genre et de l'orientation sexuelle permet de qualifier les persécutions liées au groupe social."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de protection fondées sur le genre ou l'orientation sexuelle concernent un domaine important de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle reconnaît ces caractéristiques comme éléments pertinents de qualification des persécutions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776183",
+    "numero": "L511-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le lien entre motif conventionnel et persécution ou carence de protection conditionne l'argumentation de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'établissement du lien entre motif et persécutions traverse les demandes de reconnaissance du statut de réfugié."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de lien démontrable peut empêcher la reconnaissance du statut."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776181",
+    "numero": "L511-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte des caractéristiques attribuées par le persécuteur permet de défendre les craintes même sans appartenance réelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les persécutions fondées sur une opinion ou caractéristique attribuée peuvent se rencontrer dans divers récits d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle permet de tenir compte des caractéristiques perçues sans exiger qu'elles soient réellement possédées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776179",
+    "numero": "L511-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions conventionnelles et leur extension aux instigateurs ou complices doivent être vérifiées dans la défense de la protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes susceptibles de relever des exclusions conventionnelles constituent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'application d'une clause d'exclusion prive la personne de reconnaissance du statut de réfugié."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982333",
+    "numero": "L511-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de menace grave et de condamnation dans les cas prévus déterminent les motifs de refus ou de retrait du statut."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les menaces graves de sûreté ou les condamnations dans les catégories visées concernent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le statut peut être refusé ou retiré en raison des menaces graves et condamnations prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776175",
+    "numero": "L511-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation, la fraude et les exclusions et la durabilité exigée du changement de circonstances permettent de défendre le statut reconnu."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les procédures de cessation ou d'exclusion ultérieure du statut concernent des circonstances spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'OFPRA peut mettre fin au statut pour cessation, fraude ou exclusion initiale ou ultérieure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les risques réels d'atteintes graves définissent la protection subsidiaire lorsque les conditions du statut de réfugié manquent."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'examen de la protection subsidiaire traverse les demandes d'asile lorsque le statut de réfugié n'est pas reconnu."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une protection contre les risques graves limitativement décrits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776167",
+    "numero": "L512-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs d'exclusion et la notion d'implication personnelle doivent être identifiés pour défendre l'accès à la protection subsidiaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les soupçons de crimes graves, menaces à la sécurité ou fuite pour éviter une sanction constituent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs graves énumérés peuvent priver la personne du bénéfice de la protection subsidiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776165",
+    "numero": "L512-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durabilité du changement, les raisons impérieuses liées aux atteintes passées et les exclusions déterminent la fin de protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La fin de protection subsidiaire après changement durable ou fraude est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La protection peut cesser si les circonstances changent durablement ou pour fraude ou exclusion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776159",
+    "numero": "L513-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFPRA et de la CNDA permet d'orienter vers les autorités chargées de la reconnaissance de la protection."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande de protection et son contentieux constituent des démarches ordinaires de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte désigne les autorités compétentes sans restriction défavorable propre."
+      }
+    }
+  }
+]

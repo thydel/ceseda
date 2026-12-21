@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776338",
+    "numero": "L434-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dix-huit mois de séjour sous titre admissible et les conditions d'âge déterminent l'accès au regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande pour conjoint et enfants mineurs constitue la démarche ordinaire de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'ancienneté de séjour, de titre admissible ou de condition d'âge peut faire obstacle à la réunification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776336",
+    "numero": "L434-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La filiation établie envers un seul parent ou le décès ou la déchéance de l'autre parent ouvre le regroupement pour ses enfants."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le regroupement d'enfants issus d'une autre union avec les situations parentales prévues constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les conditions relatives à la filiation et à l'autre parent peuvent empêcher l'admission des enfants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776334",
+    "numero": "L434-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La décision étrangère d'autorité parentale et l'autorisation de l'autre parent permettent de préparer le regroupement de l'enfant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les regroupements d'enfants confiés à l'un des parents par une juridiction étrangère sont des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de décision ou d'autorisation de l'autre parent peut bloquer le regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776330",
+    "numero": "L434-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs d'exclusion d'un proche imposent de vérifier son éligibilité au regroupement familial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les membres de famille présentant une des caractéristiques d'exclusion constituent un sous-ensemble des demandes."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'ordre public, une maladie visée ou la résidence en France peuvent justifier l'exclusion du regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les ressources, le logement adapté et les principes de vie familiale déterminent la constitution du dossier de regroupement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les ressources et le logement sont des questions ordinaires de tout dossier de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des ressources ou un logement insuffisants peuvent faire obstacle à l'admission de la famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776324",
+    "numero": "L434-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le barème des ressources et les dispenses handicap ou âge et ancienneté permettent de défendre l'accès au regroupement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le calcul des ressources du ménage est une formalité ordinaire du regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exclusions de prestations et le seuil lié à la taille de la famille peuvent empêcher l'admission sauf dispense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776322",
+    "numero": "L434-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions pour polygamie, leurs exceptions relatives aux enfants et les retraits doivent être identifiés avant le regroupement."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le regroupement d'autres conjoints ou de leurs enfants en situation de polygamie est très particulier."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La venue des proches interdits peut entraîner le retrait du titre du demandeur et le refus ou retrait de l'autre conjoint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982311",
+    "numero": "L435-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs humanitaires ou exceptionnels et l'avis de la commission après plus de dix ans constituent une voie majeure de régularisation."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les demandes de régularisation sur motifs professionnels, familiaux ou humanitaires concernent de nombreux dossiers."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La délivrance reste facultative et l'appréciation défavorable des motifs peut faire obstacle à la régularisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043982307",
+    "numero": "L435-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois années d'activité sérieuse et les perspectives d'intégration ouvrent une voie de régularisation pour les personnes accueillies."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les personnes accueillies dans les organismes visés avec trois ans d'activité constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'activité ininterrompue ou de perspectives d'intégration peut empêcher l'admission exceptionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045137527",
+    "numero": "L435-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les six mois de formation qualifiante et le délai suivant la majorité permettent de préparer le titre des jeunes confiés tardivement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les jeunes confiés à l'ASE ou à un tiers entre seize et dix-huit ans poursuivant une formation constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La demande hors délai ou l'appréciation défavorable de la formation ou de l'insertion peut bloquer le titre."
+      }
+    }
+  }
+]

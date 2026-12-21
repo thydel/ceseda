@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776560",
+    "numero": "L424-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit d'exercer une profession dès le dépôt de la demande de carte protège le bénéficiaire de la protection subsidiaire pendant l'attente."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'instruction du premier titre et l'accès à l'emploi sont des démarches ordinaires des personnes protégées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre le droit au travail pendant l'instruction, sans prévoir de mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776558",
+    "numero": "L424-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les catégories familiales et les conditions des unions postérieures permettent de déterminer le droit à la carte pluriannuelle familiale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le séjour des proches de bénéficiaires de protection subsidiaire constitue une démarche familiale ordinaire de protection internationale."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'âge, la durée de l'union et la vie commune exigés dans certains cas peuvent faire obstacle au titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776554",
+    "numero": "L424-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre années de résidence régulière permettent aux bénéficiaires et proches titulaires des cartes visées d'obtenir une carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La stabilisation du séjour des protégés subsidiaires après plusieurs années constitue une démarche ordinaire de renouvellement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de quatre années régulières ou de séjour régulier actuel peut empêcher la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776552",
+    "numero": "L424-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte du temps de procédure d'asile dans les cinq ans permet de préparer l'accès à la carte longue durée-UE."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte longue durée-UE des bénéficiaires de protection subsidiaire et leurs proches constitue une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'intégration ou des conditions fixées pour le résident longue durée peut bloquer cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059503",
+    "numero": "L424-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin de protection et l'examen obligatoire d'un autre droit au séjour imposent de vérifier la garantie après cinq années et ses exceptions."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La perte définitive ou la renonciation à la protection subsidiaire est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait du titre peut suivre la fin de la protection, notamment dans les exceptions à la garantie après cinq ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776548",
+    "numero": "L424-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rupture provoquée par des violences ne peut entraîner le retrait de la carte familiale visée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les violences entraînant la rupture d'une union relevant du 2° de L424-11 concernent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte protège les victimes contre le retrait fondé sur la rupture de vie commune."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776546",
+    "numero": "L424-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La perte de protection ou l'obtention frauduleuse peuvent affecter même la carte longue durée-UE et doivent être repérées."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte de protection dans les cas de L512-3 ou la fraude chez un titulaire longue durée est très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte longue durée-UE est possible en cas de perte de protection visée ou de fraude."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776542",
+    "numero": "L424-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le statut d'apatride reconnu ouvre immédiatement un titre pluriannuel de quatre ans au maximum."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les démarches des personnes reconnues apatrides correspondent à une catégorie de protection spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la délivrance d'une carte pluriannuelle dès la première admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776540",
+    "numero": "L424-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les catégories familiales et les conditions des unions postérieures déterminent le droit au titre de proche d'apatride."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La délivrance de titres aux proches d'apatrides constitue une démarche familiale spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exigences d'âge, de durée d'union et de communauté de vie peuvent compromettre la délivrance aux proches concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776538",
+    "numero": "L424-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection contre le retrait de la carte familiale permet de quitter une vie commune marquée par des violences."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Les ruptures après violences dans les foyers relevant du 2° de L424-19 sont une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le retrait de la carte pour rupture consécutive à des violences est interdit."
+      }
+    }
+  }
+]

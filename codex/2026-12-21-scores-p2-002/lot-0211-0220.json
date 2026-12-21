@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049043851",
+    "numero": "L425-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La plainte pour hébergement indigne ouvre un titre renouvelable pendant la procédure pénale sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les victimes portant plainte pour hébergement indigne constituent un public humanitaire spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'accès et le renouvellement du titre restent conditionnés par la plainte et les conditions de la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776500",
+    "numero": "L426-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit à une carte de résident sur le fondement de l'acquisition de nationalité visée donne une voie de séjour à examiner."
+      },
+      "frequence": {
+        "valeur": null,
+        "justification": "Le renvoi à l'article 21-7 du code civil ne précise pas les situations personnelles nécessaires pour inférer une fréquence plausible."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un droit à la carte de résident aux personnes remplissant les conditions du renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776496",
+    "numero": "L426-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le service dans les unités combattantes et les preuves militaires visées permettent d'obtenir une carte de résident."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Les anciens combattants remplissant les conditions historiques ou militaires constituent un public très particulier."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La régularité du séjour et les justificatifs militaires exigés peuvent faire obstacle à cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776494",
+    "numero": "L426-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois ans de service et le certificat de bonne conduite déterminent le titre de résident du légionnaire ou ancien légionnaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le séjour des légionnaires et anciens légionnaires constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait du certificat pour désertion ou comportement incompatible peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776490",
+    "numero": "L426-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au résident permanent dès le deuxième renouvellement ou au-delà de soixante ans sous conditions permet de stabiliser le séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le renouvellement des cartes de résident et le passage au titre permanent sont des démarches ordinaires de résidents durables."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'ordre public et l'intégration peuvent faire obstacle à la carte permanente et les dispositions de retrait restent applicables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776484",
+    "numero": "L426-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rente française et l'incapacité de 20 % au moins permettent d'obtenir un titre familial sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les bénéficiaires de rentes professionnelles avec incapacité permanente suffisante constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le taux minimal et la provenance française de la rente conditionnent cette voie d'accès au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776482",
+    "numero": "L426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rente française d'accident du travail ou maladie professionnelle avec incapacité suffisante ouvre une carte de résident en séjour régulier."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte de résident d'un bénéficiaire d'une telle rente constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le taux d'incapacité minimal ou l'exigence de séjour régulier peuvent faire obstacle à cette carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776480",
+    "numero": "L426-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rente de décès versée aux ayants droit permet d'obtenir une carte de résident sous réserve de séjour régulier."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Les ayants droit étrangers percevant une rente de décès professionnel constituent un groupe très particulier."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de rente admissible ou de séjour régulier peut bloquer cette voie vers le résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776476",
+    "numero": "L426-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La pension contributive, la résidence hors de France et la limite d'un an par séjour déterminent les droits du retraité."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de retraités anciens résidents souhaitant effectuer des séjours en France constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La carte limite les séjours à un an et interdit toute activité professionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776474",
+    "numero": "L426-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La résidence régulière antérieure avec le retraité ouvre au conjoint un titre conférant les mêmes droits."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les conjoints de titulaires d'une carte retraité ayant vécu régulièrement avec eux constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exigence de résidence régulière antérieure commune conditionne le titre du conjoint."
+      }
+    }
+  }
+]

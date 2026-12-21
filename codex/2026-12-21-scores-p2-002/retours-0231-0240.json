@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000049043201",
+    "numero": "L432-1-1",
+    "critere": "importance",
+    "motif": "Identifier les références exactes et les conditions des faits pénaux visés."
+  },
+  {
+    "id": "LEGIARTI000049043201",
+    "numero": "L432-1-1",
+    "critere": "danger",
+    "motif": "Vérifier que les faits exposant à condamnation et les conditions liées à la victime sont bien les motifs retenus."
+  },
+  {
+    "id": "LEGIARTI000051562086",
+    "numero": "L432-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions exactes à la résidence habituelle et au défaut d'activité."
+  }
+]

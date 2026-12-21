@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776755",
+    "numero": "L421-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La notification, la dispense de visa préalable et les maxima de mobilité déterminent la poursuite des recherches en France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité temporaire des chercheurs déjà admis dans un autre État membre est une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de notification, de ressources ou le dépassement des durées compromet la mobilité autorisée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052499",
+    "numero": "L421-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois voies de carte talent porteur de projet permettent d'orienter création, innovation ou investissement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les créations qualifiées, projets innovants reconnus et investissements directs visent des profils spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de qualification ou de projet sérieux pour la création, ou des conditions des autres voies, peut bloquer le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052693",
+    "numero": "L421-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fonction de représentant légal intragroupe et le seuil salarial ouvrent un titre autorisant l'activité commerciale correspondante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les représentants légaux salariés ou mandataires d'un même groupe constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de statut intragroupe ou de rémunération suffisante empêche l'accès à ce titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052688",
+    "numero": "L421-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de rémunération et d'engagement professionnel déterminent la carte des artistes et auteurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les activités artistiques professionnelles répondant aux conditions du titre constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La rémunération insuffisante ou des contrats non conformes peuvent empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052683",
+    "numero": "L421-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La renommée ou la contribution durable significative ouvre un titre permettant toute activité professionnelle."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La justification d'une renommée ou d'une contribution exceptionnelle délimite un public très particulier."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exigence de démontrer la renommée ou la contribution significative peut faire obstacle à cette voie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562049",
+    "numero": "L421-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit familial, les délais de majorité et le renouvellement de plein droit après cinq ans sont essentiels à la stabilité du séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les familles de titulaires des diverses cartes talent constituent un public spécifique mais récurrent possible."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de rattachement, de condition d'âge ou de demande dans les délais peut compromettre l'accès au titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052678",
+    "numero": "L421-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande dans le mois suivant l'entrée permet à la famille déjà admise ailleurs dans l'Union d'obtenir le titre sans visa préalable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de familles déjà constituées de titulaires de carte bleue européenne est spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai d'un mois et la condition d'admission familiale antérieure peuvent bloquer le bénéfice de cette voie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776727",
+    "numero": "L421-24",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les proches du chercheur mobile peuvent séjourner dans les mêmes conditions et travailler en mobilité longue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les familles de chercheurs en mobilité européenne constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le droit au travail explicitement prévu dépend du caractère long de la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776725",
+    "numero": "L421-25",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'intégration et de séjour permettent d'orienter la famille du titulaire de carte bleue vers le résident longue durée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition des familles de ce titulaire vers le résident longue durée vise une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'intégration ou des conditions du résident longue durée peut empêcher l'obtention de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776719",
+    "numero": "L421-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'ancienneté, la durée maximale et l'absence de renouvellement déterminent le séjour du salarié détaché ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les détachements intragroupe de cadres ou experts résidant hors Union sont spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La carte non renouvelable et l'exigence de six mois hors Union avant un nouveau détachement limitent fortement le maintien."
+      }
+    }
+  }
+]

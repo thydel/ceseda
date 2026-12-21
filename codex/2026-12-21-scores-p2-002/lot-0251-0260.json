@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049059471",
+    "numero": "L433-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions persistantes, titres non renouvelables et exceptions à la résidence habituelle déterminent la préparation du renouvellement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le renouvellement des cartes temporaires et pluriannuelles concerne de nombreuses catégories de résidents."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La disparition des conditions, le défaut de résidence habituelle ou la non-renouvelabilité peuvent faire perdre le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049043678",
+    "numero": "L433-1-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La limite de trois renouvellements et l'exception pour les dispensés du contrat imposent d'anticiper le passage à un autre titre."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les renouvellements successifs du même titre temporaire concernent une grande diversité de situations de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La limite peut empêcher le maintien du séjour sous la même carte temporaire si aucune dispense ne s'applique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059467",
+    "numero": "L433-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renouvellement de plein droit du résident suppose la résidence habituelle et l'absence de menace grave d'ordre public."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le renouvellement des cartes de résident constitue une démarche ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de résidence habituelle ou une menace grave peut empêcher le renouvellement de plein droit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte expirée utilisable trois mois protège séjour, droits sociaux et travail pour les titres encore couverts après la limitation jurisprudentielle."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'attente du renouvellement des cartes longues est une situation transversale des résidents."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition préserve la preuve du séjour et les droits dans la période protectrice applicable aux titres visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049055791",
+    "numero": "L433-3-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le centre des intérêts privés et familiaux et les six mois annuels de présence définissent la résidence habituelle exigée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La preuve de résidence habituelle intervient dans de nombreux renouvellements de titres longs."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des critères cumulatifs de résidence sur la période examinée peut compromettre le renouvellement soumis à cette condition."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052354",
+    "numero": "L433-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq conditions de première carte pluriannuelle et les règles distinctes de renouvellement permettent de préparer le passage au titre long."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le passage de la première carte annuelle à une pluriannuelle concerne de nombreux motifs ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exigences de formation, examen, langue et conditions persistantes peuvent bloquer la première pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776354",
+    "numero": "L433-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des cartes exclues de la pluriannuelle générale évite d'orienter vers une voie indisponible."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les exclusions touchent plusieurs types de séjour professionnel, humanitaire et de visiteur."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titulaire d'une carte énumérée ne peut obtenir la pluriannuelle sur le fondement de L433-4."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La dispense de visa préalable pour changer de motif et les exceptions salarié et entrepreneur orientent vers le titre adapté."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les changements de motif de séjour concernent de nombreuses catégories d'étrangers résidents."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des conditions du nouveau titre ou des exigences supplémentaires de première pluriannuelle peut empêcher le changement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776346",
+    "numero": "L433-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les fondements de cartes de résident précisément accessibles permettent d'orienter les titulaires de visa valant titre ou de carte temporaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La recherche d'un titre de résident à partir d'une carte plus courte est une démarche ordinaire de stabilisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la possibilité de solliciter les cartes de résident visées sous réserve des exceptions générales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776340",
+    "numero": "L434-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de demander le regroupement pour l'ensemble des proches et l'exception dans l'intérêt des enfants déterminent la composition du dossier."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de regroupement de conjoint et d'enfants constituent des démarches familiales ordinaires."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La demande partielle peut faire obstacle au regroupement sauf autorisation dans l'intérêt des enfants."
+      }
+    }
+  }
+]
