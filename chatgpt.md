@@ -16,6 +16,7 @@
 - [Préparation du premier deck par priorité](#préparation-du-premier-deck-par-priorité)
 - [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
 - [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
+- [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -613,3 +614,12 @@ Du premier relevé au contrôle final, 9 min 15 s. Quota et crédits
 non observables. Le [bilan](md/resume.md) documente les contrôles,
 les anomalies de référence et l'absence de recoupement historique.
 Arrêt à 1 400 sur 2 498.
+
+## Resume-008 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-008/resume.json) de R313-18 à R445-4.
+Les 30 checkpoints couvrent 400 articles et 343 824 caractères en entrée.
+Du premier relevé au contrôle final, 9 min 26 s. Quota final et crédits
+non observables. Le [bilan](md/resume.md) documente les contrôles,
+les 30 comparaisons historiques et les références atypiques.
+Arrêt à 1 800 sur 2 498.

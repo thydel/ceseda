@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042806854",
+    "numero": "R434-12",
+    "local": {
+      "resume": "Dès réception du dossier complet de regroupement familial, l’OFII remet une attestation de dépôt déclenchant le délai de décision de six mois."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806852",
+    "numero": "R434-13",
+    "local": {
+      "resume": "Après vérification des pièces et remise de l’attestation de dépôt, l’OFII transmet une copie du dossier au maire du lieu de résidence présent ou envisagé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806850",
+    "numero": "R434-14",
+    "local": {
+      "resume": "L’OFII informe immédiatement le consulat ou l’autorité diplomatique du lieu où réside la famille du dépôt de la demande. Dès dépôt de la demande de visa long séjour, celle-ci vérifie sans délai les actes d’état civil étrangers qui lui sont soumis pour vérification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806846",
+    "numero": "R434-15",
+    "local": {
+      "resume": "Le maire dispose de deux mois à compter de réception du dossier pour vérifier ressources et logement. S’il est saisi par le préfet, il dispose d’un délai équivalent pour son avis sur les principes essentiels de vie familiale en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806844",
+    "numero": "R434-16",
+    "local": {
+      "resume": "Le maire examine les justificatifs de R434-11 pour vérifier les ressources selon R434-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806842",
+    "numero": "R434-17",
+    "local": {
+      "resume": "Le maire et l’OFII peuvent demander au service régional compétent une enquête sur l’emploi fournissant tout ou partie des ressources déclarées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806838",
+    "numero": "R434-18",
+    "local": {
+      "resume": "Le maire examine les justificatifs de R434-11 pour vérifier le logement selon R434-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806836",
+    "numero": "R434-19",
+    "local": {
+      "resume": "Les agents communaux spécialement habilités ou, sur demande du maire, ceux de l’OFII peuvent visiter le logement disponible pour vérifier confort et habitabilité. Le demandeur autorise la visite par écrit au dépôt. Si l’occupant refuse, les conditions de logement sont réputées non remplies."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806834",
+    "numero": "R434-20",
+    "local": {
+      "resume": "Les interventions de l’OFII à la demande du maire pour vérifier le logement peuvent être organisées par convention avec le directeur général de l’Office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806832",
+    "numero": "R434-21",
+    "local": {
+      "resume": "La visite de vérification du logement donne lieu à un compte rendu suivant un modèle fixé par arrêté."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806830",
+    "numero": "R434-22",
+    "local": {
+      "resume": "Si le logement n’est pas encore disponible, les conditions sont vérifiées sur les documents signés par le propriétaire ou vendeur et le demandeur indiquant date de disponibilité, surface et caractéristiques permettant d’apprécier confort et habitabilité selon R434-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806826",
+    "numero": "R434-23",
+    "local": {
+      "resume": "Après vérification des ressources et logement, le maire adresse dossier, résultats et avis motivé à l’OFII. Sans réponse sous deux mois après communication du dossier, son avis est réputé favorable."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806824",
+    "numero": "R434-24",
+    "local": {
+      "resume": "Si le préfet sollicite l’avis du maire sur le respect des principes fondamentaux reconnus par les lois de la République, le maire dispose de deux mois pour répondre. Son avis est réputé rendu passé ce délai."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806820",
+    "numero": "R434-25",
+    "local": {
+      "resume": "Après avis motivé du maire ou expiration du délai de R434-23, l’OFII vérifie éventuellement ressources et logement, complète l’instruction si nécessaire et procède à des vérifications sur place s’il n’a pas déjà été sollicité à cet effet. Il transmet ensuite au préfet pour décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806816",
+    "numero": "R434-26",
+    "local": {
+      "resume": "Le préfet décide de l’autorisation d’entrée pour regroupement familial dans les six mois suivant dépôt du dossier complet. Le silence vaut rejet."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806814",
+    "numero": "R434-27",
+    "local": {
+      "resume": "Si le demandeur avait un récépissé de renouvellement au dépôt, le préfet vérifie que le titre a été délivré avant de statuer."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806812",
+    "numero": "R434-28",
+    "local": {
+      "resume": "Le préfet notifie la décision de regroupement familial au demandeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806810",
+    "numero": "R434-29",
+    "local": {
+      "resume": "Après refus pour logement insuffisant en surface, confort ou habitabilité ou preuve insuffisante de disponibilité, une nouvelle demande dans les six mois de notification du refus dispense de certaines pièces figurant sur la liste réglementaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806808",
+    "numero": "R434-30",
+    "local": {
+      "resume": "Le préfet communique décision et date de notification à l’OFII, qui informe aussitôt le maire et l’autorité diplomatique ou consulaire du lieu de résidence de la famille."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806804",
+    "numero": "R434-31",
+    "local": {
+      "resume": "L’OFII réalise la visite médicale des proches concernés par le regroupement familial."
+    }
+  }
+]

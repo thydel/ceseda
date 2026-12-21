@@ -3,10 +3,10 @@
 ## Budget
 
 - Estimation ChatGPT : 30 points de quota cinq heures (provisoire).
-- Mesure Thierry : à renseigner.
-- Quota restant avant / après : à renseigner.
-- Heure de réinitialisation avant / après : à renseigner.
-- Modèle, durée et crédits débités : à renseigner.
+- Mesure Thierry : 34%
+- Quota restant avant / après : 47% / 13%
+- Heure de réinitialisation avant / après : Resets in 4h 1m / Resets in 3h 49m
+- Modèle, durée et crédits débités : GPT-6.2-Sol medium, 9 min 26 s
 
 Extrapolation des cinq lots validés : 45 points pour 515 917 caractères,
 soit 8,72 points par 100 000 caractères. Recalibrer avec les mesures
@@ -40,3 +40,16 @@ in the CESEDA project. Reuse shared tools. Stop after the 400 validated
 summaries or a documented actual blocker. Do not start another task
 or run git add, commit or push.
 ```
+
+## Exécution du 21 décembre 2026 — Codex
+
+GPT-6.2-Sol medium, de 1 h 42 min 49 s à 1 h 52 min 15 s jusqu'au contrôle
+final, soit 9 min 26 s. Recalibrage avec resume-007 mesurée à 22 points :
+98 points pour 1 284 825 caractères, soit environ 26,2 points pour ce lot.
+Quota final, réinitialisation finale et crédits débités non observables.
+
+[Outil partagé](../codex/2026-12-20-resume/lot.py) réutilisé sans modification.
+[30 checkpoints](../codex/2026-12-21-resume-008/) pour 343 824 caractères.
+[400 résumés validés](../codex/2026-12-21-resume-008/resume.json).
+Le [bilan](../md/resume.md) précise les contrôles et les limites.
+Aucun blocage. Arrêt à 1 800 sur 2 498 avant D445-5.

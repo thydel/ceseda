@@ -11,6 +11,7 @@
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 - [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
 - [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
+- [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -299,3 +300,42 @@ après correction de la formulation initiale et nouvelle validation.
 Les contrôles automatiques ne valent pas validation juridique indépendante.
 
 Arrêt à 1 400 sur 2 498 avant R313-18, `LEGIARTI000042807798`.
+
+## Resume-008 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-008/resume.json) de R313-18 à R445-4.
+Les 30 checkpoints couvrent les articles 1401 à 1800 (343 824 caractères
+de texte et notes). Versions vérifiées au démarrage par le script commun :
+corpus `394b6764479dbef9fe9db095e82d73ea4ed82aea`, YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+
+Jalons contrôlés pendant l'exécution à 89, 203, 304 et 400 articles.
+Le script valide le schéma, les couples id/numero, l'ordre, l'unicité,
+les textes non vides et sans balises (115 mots au maximum). Contrôle
+indépendant des 400 couples ordonnés et identifiants distincts par jq,
+et identité par cmp du résultat avec les checkpoints concaténés.
+Le contrôle de longueur a conduit à raccourcir R413-4 avant sauvegarde.
+Des précisions rédactionnelles ont ensuite été apportées et validées.
+
+Les 30 articles communs aux 158 résumés historiques, de R431-1 à R431-24
+puis R435-1 et R435-2, ont été reformulés et comparés. Les résumés
+conservent notamment les délais de R431-5, la solution physique de R431-2,
+la distinction des attestations de R431-15-1 et les conditions du droit
+au travail de R431-14 et R431-15-2. Les originaux sont conservés.
+
+Les notes d'entrée en vigueur commune du 1er mai 2021 sont consignées
+ici. Les autres dates et conditions d'application figurent dans les
+synthèses concernées. L'examen civique requiert 80 % de bonnes réponses
+selon D413-12-2. R422-2 fixe les moyens d'existence à 47 % du SMIC brut
+mensuel selon les conditions temporelles de sa note.
+
+R*343-14 cite son propre numéro. R431-6 et R431-15-1 renvoient au 4°
+de R431-5, qui ne figure plus dans le texte fourni. R366-4 mentionne
+la Polynésie française pour le voyage professionnel en Nouvelle-Calédonie
+et cite R431-18 pour certaines dispenses. R442-2 répète des références
+et cite R436-43. R445-3 cite R426-58 et R434-23 dans des adaptations
+dont les références appellent vérification. Les synthèses suivent le
+corpus et les longues adaptations nécessitent la lecture du texte intégral.
+Les contrôles automatiques ne valent pas validation juridique indépendante.
+
+Arrêt à 1 800 sur 2 498 avant D445-5, `LEGIARTI000046877476`.

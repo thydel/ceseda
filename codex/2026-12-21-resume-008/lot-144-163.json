@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042807368",
+    "numero": "R421-10",
+    "local": {
+      "resume": "Pour délivrer ou renouveler la carte de L421-5, le préfet vérifie la compatibilité de l’activité avec sécurité, salubrité et tranquillité publiques et éventuellement l’absence d’interdiction d’activité commerciale."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "local": {
+      "resume": "Pour les cartes talent énumérées, l’autorité diplomatique ou consulaire décide si le demandeur réside hors de France. Le préfet de résidence remet la carte sur passeport revêtu du visa long séjour « passeport talent » et délivre dans l’attente une autorisation provisoire de séjour et de travail de six mois maximum. Si l’étranger séjourne déjà légalement en France, le préfet décide."
+    }
+  },
+  {
+    "id": "LEGIARTI000055027067",
+    "numero": "R421-12",
+    "local": {
+      "resume": "Les cartes talent salarié qualifié, professions médicales et pharmacie, chercheur et chercheur mobilité suivent la durée du contrat ou convention d’accueil dans la limite de quatre ans. La carte bleue européenne suit le contrat d’au moins deux ans plafonné à quatre ans. Pour un contrat plus court, elle dure au moins le contrat augmenté de trois mois, dans la limite de deux ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747384",
+    "numero": "R421-13",
+    "local": {
+      "resume": "La carte « talent-porteur de projet » ou « talent » des articles cités dure selon motifs du séjour et projet, quatre ans maximum."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747378",
+    "numero": "R421-14",
+    "local": {
+      "resume": "Le titulaire d’une carte talent des 1° et 2° de L421-16 ou L421-19 cessant définitivement son activité commerciale, industrielle ou artisanale doit en informer sa préfecture de résidence."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747371",
+    "numero": "R421-15",
+    "local": {
+      "resume": "Les cartes talent salarié qualifié des 1° et 2° de L421-9, carte bleue européenne, professions médicales et pharmacie, chercheur et chercheur mobilité ne peuvent être retirées pour perte involontaire d’emploi."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "local": {
+      "resume": "Le demandeur des cartes talent énumérées pour une profession réglementée doit prouver qu’il remplit les conditions légales et réglementaires de son exercice."
+    }
+  },
+  {
+    "id": "LEGIARTI000051738360",
+    "numero": "R421-16 A",
+    "local": {
+      "resume": "Pour L421-9, la rémunération annuelle brute doit atteindre au moins le salaire brut annuel moyen de référence fixé par arrêté du ministre de l’immigration."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747366",
+    "numero": "D421-16",
+    "local": {
+      "resume": "Le ministère chargé de l’économie reconnaît le caractère innovant d’une entreprise selon le 2° de L421-9."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747302",
+    "numero": "D421-17",
+    "local": {
+      "resume": "Une entreprise est innovante selon L421-9 si dans les cinq dernières années ou actuellement elle bénéficie d’un soutien public listé à l’innovation, a un capital détenu totalement ou partiellement par une entité investissant principalement dans l’innovation ou bénéficie d’un accompagnement spécialisé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807336",
+    "numero": "D421-18",
+    "local": {
+      "resume": "Le ministre de l’économie délivre une attestation reconnaissant le caractère innovant si l’entreprise satisfait à un critère de D421-17."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807334",
+    "numero": "D421-19",
+    "local": {
+      "resume": "Les ministères de l’intérieur et de l’économie évaluent conjointement chaque année la mise en œuvre des critères de D421-17."
+    }
+  },
+  {
+    "id": "LEGIARTI000051747320",
+    "numero": "D421-20",
+    "local": {
+      "resume": "La liste de diplômes du 1° de L421-9 comprend les diplômes de niveau I labellisés par la Conférence des grandes écoles."
+    }
+  },
+  {
+    "id": "LEGIARTI000051738426",
+    "numero": "R421-21 A",
+    "local": {
+      "resume": "La carte talent carte bleue européenne de L421-11 exige un salaire brut annuel au moins égal à 1,5 fois le salaire brut moyen annuel de référence fixé par arrêté. Le titulaire du titre talent salarié qualifié du 1° de L421-9 dont les qualifications élevées pertinentes ont déjà été vérifiées est dispensé de les justifier de nouveau."
+    }
+  },
+  {
+    "id": "LEGIARTI000051738428",
+    "numero": "R421-21 B",
+    "local": {
+      "resume": "La carte bleue européenne indique, selon le cas, l’État ayant accordé la protection internationale et sa date, ou la possession de compétences élevées pour une profession non listée à l’annexe I de la directive 2021/1883. Les deux mentions se cumulent si les deux situations sont réunies."
+    }
+  },
+  {
+    "id": "LEGIARTI000053959598",
+    "numero": "R421-21 C",
+    "local": {
+      "resume": "Un arrêté fixe les professions pour lesquelles trois ans au moins de compétences pertinentes acquises durant les sept ans précédant la demande permettent d’obtenir la carte bleue européenne dans les conditions de L421-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000055027079",
+    "numero": "R421-21",
+    "local": {
+      "resume": "Après au moins douze mois de séjour avec carte bleue européenne dans un autre État membre ou six mois à partir de la deuxième mobilité, le préfet communique l’admission française à l’État ayant délivré la carte précédente."
+    }
+  },
+  {
+    "id": "LEGIARTI000055027328",
+    "numero": "R421-22",
+    "local": {
+      "resume": "La carte bleue européenne française fondée sur au moins douze mois de séjour sous carte bleue dans un autre État membre ou six mois à partir de la deuxième mobilité est délivrée sous six mois après dépôt."
+    }
+  },
+  {
+    "id": "LEGIARTI000055027026",
+    "numero": "R421-23",
+    "local": {
+      "resume": "La décision sur la carte bleue européenne est notifiée sous 90 jours après demande complète, le silence valant rejet. Pour le titulaire d’une carte valide d’un autre État membre, notification à l’intéressé et au premier État sous trente jours, prolongeables de trente jours supplémentaires pour complexité exceptionnelle avec information de l’étranger. Le silence vaut rejet à expiration du délai applicable."
+    }
+  },
+  {
+    "id": "LEGIARTI000055025230",
+    "numero": "R421-24 A",
+    "local": {
+      "resume": "Le préfet avertit le titulaire de carte bleue européenne d’un retrait ou non-renouvellement envisagé et lui accorde un délai pour rechercher un emploi. En cas de manquement légal de l’employeur, six mois depuis notification de la décision, prolongés jusqu’au terme des droits acquis à l’allocation d’assurance visée. Le séjour temporaire et le travail sont attestés par un document de prolongation, une autorisation provisoire ou une carte bleue européenne."
+    }
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "LEGIARTI000042807542",
+    "numero": "R*363-1",
+    "local": {
+      "resume": "R*321-1, R*343-14, R*343-22 et R*352-1 sont applicables à Saint-Martin."
+    }
+  },
+  {
+    "id": "LEGIARTI000053197972",
+    "numero": "R363-2",
+    "local": {
+      "resume": "Le tableau par titre indique les règles d’entrée, refus, zone d’attente et asile à la frontière applicables à Saint-Martin sous réserve des adaptations locales. Vérifier les versions dérogeant au décret du 16 décembre 2020 et l’application de plein droit de R312-6. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000046000362",
+    "numero": "R363-3",
+    "local": {
+      "resume": "À Saint-Martin, le conseil territorial et le représentant de l’État remplacent les références correspondantes, et R311-1 associe les ministres des affaires étrangères et des outre-mer. R312-8 ne renvoie plus à D312-7-2 et les règles visées sur la compétence étrangère en matière d’asile à la frontière sont adaptées."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998695",
+    "numero": "D363-4",
+    "local": {
+      "resume": "D312-3 à D312-5-3 et D312-8-1 sont applicables à Saint-Martin dans leur rédaction issue du décret 2022-963 du 29 juin 2022. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998249",
+    "numero": "D363-5",
+    "local": {
+      "resume": "À Saint-Martin, D312-8-1 renvoie à D312-3 seul. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807532",
+    "numero": "R*364-1",
+    "local": {
+      "resume": "R*321-1, R*343-14, R*343-22 et R*352-1 sont applicables à Wallis et Futuna."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807530",
+    "numero": "R*364-2",
+    "local": {
+      "resume": "À Wallis et Futuna, le ministre chargé de l’immigration reste compétent pour R343-19 et R343-20, et l’administrateur supérieur pour les visites supplémentaires de R343-21."
+    }
+  },
+  {
+    "id": "LEGIARTI000053197966",
+    "numero": "R364-3",
+    "local": {
+      "resume": "Le tableau par titre précise les articles réglementaires applicables à Wallis et Futuna en matière d’entrée, refus, zone d’attente et asile à la frontière sous réserve des adaptations locales. Consulter les versions dérogeant au décret du 16 décembre 2020, notamment celles de R332-1 et R341-1. Entrée en vigueur le 1er septembre 2024."
+    }
+  }
+]
