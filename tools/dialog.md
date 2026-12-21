@@ -1,13 +1,59 @@
 <!-- markdown-toc-generate-toc -->
 <!-- https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1036359 -->
 <!--
-mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
-< dialog.md pandoc -f gfm -t gfm --toc --toc-depth=6 --template tmp/toc.md --columns=196 | grep -v Table.of.Contents
+mkdir -p tmp; echo '$table-of-contents$' > ../tmp/toc.md
+< dialog.md pandoc -f gfm -t gfm --toc --toc-depth=6 --template ../tmp/toc.md --columns=196 | grep -v Table.of.Contents
 
 date -Iminutes
 -->
 
+-   [API](#api)
+    -   [2026-12-21T12:01+01:00](#2026-12-21t12010100)
+        -   [ME](#me)
+        -   [You](#you)
+            -   [1. Batch API : activation, facturation et premier essai](#1-batch-api--activation-facturation-et-premier-essai)
+            -   [2. Capturer les logs Codex dans le contexte d'une tâche](#2-capturer-les-logs-codex-dans-le-contexte-dune-tâche)
+# Notes
+
+- This MD section are store newest first
+- Use tool to extract the section ending with "THIS"
+- Use tool to insert relpy
+- add needed tools in tools/src
+- use python only when needed, prefer jq for json extract or trasnsform and jq, perl, bash, etc for oneliner style tools
+- use jq for simple action generator (< data.json jq generate-bash | bash)
+
 # API
+
+## 2026-12-21T13:04+01:00 THIS
+
+### ME
+
+1) next setp for workaround to plan limmits
+
+- API batch option imply up to 24h wait in queue, I'm not organized to do that yet
+- seems we didn't even tried GPT-6 Luna which sould be 10 times cheaper
+- and doing a short summary of a never really big chunk of text
+  shouldn't be such a problem (and anyway we're talking about a output
+  that is neither like code or reference stuff)
+- I would go up to try a local model (I can wait if I don't have to manage batch)
+
+2) about codex log
+
+- clarify what could be the *dangerous* data info in them, because
+  extracting some kind of markdown summary of codex activity could
+  also help to better understand the tool (so keeping more than just
+  ressource usage is an option)
+
+3) about typo and language in general
+
+- very generic directive to maybe store where it is appropriate to put
+  it for you (and explain that)
+- from time to time I would like you review my text input for typo and
+  correction (orthographic, grammar, style) in french and english
+  (french native, so be more didatic for english)
+- How to best do that outband of intercation flow is to be seen
+
+### You
 
 ## 2026-12-21T12:01+01:00
 
