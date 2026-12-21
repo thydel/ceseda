@@ -6,7 +6,7 @@
 - Mesure Thierry : à renseigner.
 - Quota restant avant / après : 69% / 47%
 - Heure de réinitialisation avant / après : ... / Resets in 4h 9m
-- Modèle, durée et crédits débités : GPT=6.2-Sol medium, 9 min 15 s
+- Modèle, durée et crédits débités : GPT-6.2-Sol medium, 9 min 15 s
 
 Extrapolation des cinq lots validés : 45 points pour 515 917 caractères,
 soit 8,72 points par 100 000 caractères. Recalibrer avec les mesures
