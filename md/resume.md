@@ -13,6 +13,7 @@
 - [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
 - [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
+- [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -385,3 +386,48 @@ d'adaptations et tableaux nécessitent de consulter le texte intégral.
 Les contrôles automatiques ne valent pas validation juridique indépendante.
 
 Arrêt à 2 200 sur 2 498 avant R655-3, `LEGIARTI000042805604`.
+
+
+## Resume-010 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-010/resume.json) de R655-3 à
+Annexe 9. Périmètre 2201 à 2495, 259 779 caractères de texte et notes.
+Versions vérifiées par le script commun : corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea`, YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+
+Jalons contrôlés à 100, 195, 285 et 295 articles. Les 22 checkpoints
+(dont dix individuels pour les annexes) et leur assemblage sont validés.
+Le contrôle indépendant jq confirme les 295 couples id/numero dans
+l'ordre source et les 295 identifiants distincts ; cmp confirme
+l'identité avec les checkpoints concaténés. Résumés en texte brut,
+non vides, sans balises, de moins de 120 mots (maximum 117). Aucun null.
+Aucun identifiant commun aux 158 résumés historiques.
+
+Les notes communes d'entrée en vigueur du 1er mai 2021 sont consignées
+ici ; les dates et réserves particulières sont reprises dans les
+synthèses correspondantes. R921-2-1 distingue le délai ordinaire de
+48 heures et les délais de cinq et sept jours pour les cas spécifiques
+d'asile et de transfert. L'annexe 8 distingue le barème de référence
+de celui de Guyane et Saint-Martin ; l'annexe 8-1 précise les aides
+matérielles cumulables à Mayotte.
+
+Les annexes 1 à 7 présentent des listes d'accords, de données personnelles
+et de mentions de documents ; les synthèses en précisent la structure
+et le rôle. Les annexes 8 et 8-1 résument les barèmes et leurs conditions
+sans reproduire toutes les cases. L'annexe 9 renvoie aux arrêtés sur
+les titres de séjour demandés par téléservice.
+
+Les références atypiques sont conservées : R*765-1 et R*766-1 citent
+Wallis-et-Futuna dans les adaptations de R*732-3. R764-3, R765-3 et
+R766-3 adaptent une mention de 48 heures dans R742-1 alors que le texte
+de celui-ci comporte 96 heures. R762-3 et R763-3, comme les autres
+adaptations territoriales de ce groupe, citent d'anciens renvois au
+code de justice administrative dans R753-5 et R754-8. R752-5 et R753-4
+prévoient aussi un avis médical relatif au transfert vers l'État
+responsable. L'annexe 1 répète la lettre a) pour la Nouvelle-Zélande.
+Ces éléments ne sont pas corrigés par supposition. Les longues
+adaptations et les annexes nécessitent de consulter le texte intégral.
+Les contrôles automatiques ne valent pas validation juridique indépendante.
+
+Arrêt à 2 495 sur 2 498 avant Annexe 10, `LEGIARTI000049820920`.

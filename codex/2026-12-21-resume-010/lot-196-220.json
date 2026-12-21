@@ -1,0 +1,177 @@
+[
+  {
+    "id": "LEGIARTI000042805010",
+    "numero": "R811-3",
+    "local": {
+      "resume": "Le préfet de département est l’autorité compétente pour le droit de communication de L. 811-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805008",
+    "numero": "R811-4",
+    "local": {
+      "resume": "Les informations et documents auprès des autorités et personnes privées énumérées à L. 811-4, 1° à 8°, peuvent être demandés par tout moyen permettant d’identifier le représentant administratif demandeur, notamment électroniquement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805006",
+    "numero": "R811-5",
+    "local": {
+      "resume": "Les autorités et organismes de L. 811-4 transmettent les renseignements correspondant à leur domaine : authentification d’état civil, emploi, sécurité sociale et foyer, inscription et assiduité scolaires, adresse et contrats d’énergie ou communications sur cinq ans, authentification d’attestations de santé et fréquentation, comptes bancaires et relevés sur deux ans, et informations sur les sociétés employant ou dirigées par le demandeur. Consulter la liste des données par organisme."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805000",
+    "numero": "R812-1",
+    "local": {
+      "resume": "Le ministre de l’intérieur fixe par arrêté la liste des péages concernés par L. 812-3, 2°."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804990",
+    "numero": "R814-1",
+    "local": {
+      "resume": "Pour prévenir les troubles à l’ordre public, enquêter ou rechercher des personnes, les hébergeurs touristiques énumérés doivent remplir ou faire remplir et signer une fiche individuelle de police par l’étranger dès son arrivée, selon modèle fixé par arrêté. Les propriétaires louant des locaux nus sont dispensés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804988",
+    "numero": "R814-2",
+    "local": {
+      "resume": "La fiche de police contient notamment identité, naissance, nationalité, domicile habituel, téléphone mobile, courriel, dates d’arrivée et départ prévu. Les enfants de moins de quinze ans peuvent figurer sur celle de l’adulte accompagnant."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804986",
+    "numero": "R814-3",
+    "local": {
+      "resume": "Les fiches de police sont conservées six mois et remises sur demande à la police ou la gendarmerie, éventuellement électroniquement."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215389",
+    "numero": "R814-4",
+    "local": {
+      "resume": "Le préfet, à Paris le préfet de police, peut retenir le passeport ou document de voyage d’un étranger en situation irrégulière selon L. 814-1. Le préfet et la police aux frontières peuvent aussi le retenir en cas de refus d’entrée à la frontière extérieure ou de non-autorisation selon les règlements 2024/1356 et 2024/1348, avec récépissé d’identité indiquant date et modalités de restitution. Le document est restitué sans délai à l’étranger concerné qui renonce à entrer. En vigueur le 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804978",
+    "numero": "R820-1",
+    "local": {
+      "resume": "Les articles R. 822-2 à R. 822-5 relatifs aux sanctions s’appliquent aux étrangers relevant du livre II selon R. 270-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804970",
+    "numero": "R*821-1",
+    "local": {
+      "resume": "Le ministre chargé de l’immigration prononce les amendes pour débarquement d’un étranger sans documents requis ou manquement du transporteur à ses obligations de réacheminement et de prise en charge selon L. 821-6 et L. 821-10."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804968",
+    "numero": "R821-2",
+    "local": {
+      "resume": "La police nationale, à défaut les douanes ou la gendarmerie situées à l’entrée du territoire, effectue les contrôles de L. 821-7, deuxième alinéa."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804966",
+    "numero": "R821-3",
+    "local": {
+      "resume": "Les amendes administratives de L. 821-6 et L. 821-10 font l’objet de décisions motivées et peuvent être contestées par recours de pleine juridiction."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804962",
+    "numero": "R821-4",
+    "local": {
+      "resume": "Le procès-verbal du manquement du transporteur précise son nom, les références du vol ou voyage, l’identité du passager et, en cas de débarquement sans documents, le motif du refus d’entrée. Il contient les observations éventuelles du transporteur."
+    }
+  },
+  {
+    "id": "LEGIARTI000053197931",
+    "numero": "R821-5",
+    "local": {
+      "resume": "Le procès-verbal est signé par les chefs de service de police aux frontières, des douanes ou commandant de gendarmerie compétents, ou par les agents désignés remplissant les conditions de grade énumérées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804958",
+    "numero": "R821-6",
+    "local": {
+      "resume": "Le procès-verbal du manquement est transmis au ministre compétent et copie remise au représentant du transporteur contre accusé de réception."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804956",
+    "numero": "R821-7",
+    "local": {
+      "resume": "Le ministre notifie le projet de sanction au transporteur par recommandé avec AR. L’entreprise dispose d’un mois pour consulter le dossier, obtenir copie à ses frais et présenter des observations. À l’issue du délai, la décision écrite et motivée est prise au vu des observations et notifiée par recommandé avec AR."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804952",
+    "numero": "R821-8",
+    "local": {
+      "resume": "Le procès-verbal indique la somme consignée selon L. 821-9 ou son absence. La somme est remise immédiatement à un comptable des finances publiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804950",
+    "numero": "R821-9",
+    "local": {
+      "resume": "La somme consignée est imputée sur l’amende administrative prononcée selon L. 821-6."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804948",
+    "numero": "R821-10",
+    "local": {
+      "resume": "Si le ministre décide de ne pas prononcer d’amende, il ordonne immédiatement la restitution de la somme consignée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804946",
+    "numero": "R821-11",
+    "local": {
+      "resume": "Si l’amende est inférieure à la consignation, le comptable des finances publiques restitue la différence au transporteur au vu du titre exécutoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804944",
+    "numero": "R821-12",
+    "local": {
+      "resume": "Le comptable restitue tout ou partie de la consignation sous un mois après réception du titre exécutoire ou de l’ordre de restitution."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804940",
+    "numero": "R821-13",
+    "local": {
+      "resume": "L’amende est recouvrée selon les règles de créances de l’État des articles 112 à 124 du décret du 7 novembre 2012."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804934",
+    "numero": "R822-1",
+    "local": {
+      "resume": "L’étranger soumis à l’obligation de garantir son rapatriement qui ne peut plus produire le titre de transport ou l’attestation bancaire de R. 313-5 encourt une contravention de cinquième classe."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804910",
+    "numero": "R831-1",
+    "local": {
+      "resume": "Le livre VIII s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042804908",
+    "numero": "R831-2",
+    "local": {
+      "resume": "Dans les six collectivités concernées, R. 812-1 est écarté et son renvoi supprimé de R. 810-1. Les contrôles de L. 821-7, deuxième alinéa, relèvent de la gendarmerie locale ou à défaut des douanes de l’État."
+    }
+  }
+]

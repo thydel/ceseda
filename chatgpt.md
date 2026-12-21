@@ -18,6 +18,7 @@
 - [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
 - [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
+- [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -634,3 +635,13 @@ Du premier relevé au contrôle final, 8 min 25 s. Quota final et crédits
 non observables. Le [bilan](md/resume.md) documente les contrôles,
 les dix comparaisons historiques et les références atypiques.
 Arrêt à 2 200 sur 2 498.
+
+
+## Resume-010 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-010/resume.json) de R655-3 à Annexe 9.
+Les 22 checkpoints couvrent 295 articles et 259 779 caractères en entrée.
+Du premier relevé au contrôle final, 6 min 40 s. Quota final et crédits
+non observables. Le [bilan](md/resume.md) documente les contrôles,
+les références atypiques et les limites des dix annexes.
+Arrêt à 2 495 sur 2 498.

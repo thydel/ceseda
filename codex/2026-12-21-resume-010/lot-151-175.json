@@ -1,0 +1,177 @@
+[
+  {
+    "id": "LEGIARTI000042805140",
+    "numero": "R754-3",
+    "local": {
+      "resume": "L’étranger en rétention remet sa demande d’asile sous pli fermé au chef de centre, son adjoint ou le responsable des dossiers administratifs, ou au responsable du local ou son adjoint."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805138",
+    "numero": "R754-4",
+    "local": {
+      "resume": "La demande d’asile en rétention est rédigée en français sur formulaire OFPRA signé, accompagné de deux photos d’identité récentes et éventuellement du document de voyage."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805136",
+    "numero": "R754-5",
+    "local": {
+      "resume": "Le demandeur d’asile en rétention peut bénéficier de l’assistance juridique des organismes conventionnés de R. 744-20 et R. 744-21 et de l’assistance linguistique selon R. 744-17."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805134",
+    "numero": "R754-6",
+    "local": {
+      "resume": "L’autorité dépositaire inscrit au registre de rétention la date et l’heure de remise de la demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805130",
+    "numero": "R754-7",
+    "local": {
+      "resume": "Dès la remise de la demande d’asile, l’autorité dépositaire avertit sans délai le préfet ayant ordonné le placement pour qu’il statue sur le maintien selon L. 754-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049988215",
+    "numero": "R754-8",
+    "local": {
+      "resume": "Les recours en annulation contre le maintien en rétention selon L. 754-3, premier alinéa, suivent les règles de présentation, instruction et jugement du titre II du livre IX. En vigueur le 15 juillet 2024 selon le IV de l’article 86 de la loi du 26 janvier 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805126",
+    "numero": "R754-9",
+    "local": {
+      "resume": "Si le préfet maintient la rétention, l’autorité dépositaire transmet immédiatement à l’OFPRA le dossier sous pli fermé pour examen selon R. 531-23, R. 531-26 et R. 531-27, par recommandé avec AR ou autre moyen confidentiel attestant réception. Elle informe simultanément l’office de l’envoi, de l’identité et du besoin éventuel d’interprète."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805124",
+    "numero": "R754-10",
+    "local": {
+      "resume": "Si le demandeur ayant déposé en local de rétention est transféré en centre avant décision OFPRA, le préfet responsable de l’éloignement en informe aussitôt l’office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "resume": "L’entretien du demandeur retenu suit R. 531-11 à R. 531-16 et R. 531-28. Si nécessaire il peut ne pas être enregistré ; la transcription donne alors lieu à commentaires. Le refus de confirmation et ses motifs sont consignés sans empêcher l’OFPRA de statuer."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805118",
+    "numero": "R754-12",
+    "local": {
+      "resume": "Si l’OFPRA décide de ne pas statuer en procédure accélérée selon L. 754-7, il informe le dépositaire et le préfet ayant décidé le maintien. Le préfet met fin immédiatement à la rétention et informe le dépositaire et l’office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805116",
+    "numero": "R754-13",
+    "local": {
+      "resume": "Si le demandeur reste retenu et que l’OFPRA statue en procédure accélérée, il respecte le délai de R. 531-23, deuxième alinéa. Le rejet est transmis sans délai sous pli fermé par recommandé avec AR ou autre moyen confidentiel avec accusé de réception, puis remis par le responsable à l’étranger. Le sens de la décision est simultanément transmis au dépositaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805114",
+    "numero": "R754-14",
+    "local": {
+      "resume": "L’octroi d’une protection au titre de l’asile est transmis au lieu de rétention électroniquement de façon sécurisée et notifié administrativement à l’étranger par le dépositaire. La rétention cesse immédiatement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805112",
+    "numero": "R754-15",
+    "local": {
+      "resume": "L’irrecevabilité selon L. 754-1 est transmise et notifiée administrativement à l’étranger par l’autorité dépositaire du lieu de rétention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805110",
+    "numero": "R754-16",
+    "local": {
+      "resume": "Les pièces fournies par le demandeur lui sont restituées avec la décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805108",
+    "numero": "R754-17",
+    "local": {
+      "resume": "Le dépositaire des demandes d’asile informe le préfet ayant décidé le maintien du sens de la décision OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805104",
+    "numero": "R754-18",
+    "local": {
+      "resume": "Le délégué du HCR et ses représentants accèdent aux lieux de rétention selon R. 744-22 à R. 744-26."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805102",
+    "numero": "R754-19",
+    "local": {
+      "resume": "Tout intervenant peut signaler au responsable du lieu de rétention une vulnérabilité constatée ou rapportée par le demandeur. Le responsable fixe les adaptations nécessaires ; les informations de vulnérabilité sont transmises oralement ou par écrit à l’OFPRA avec l’accord du demandeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805100",
+    "numero": "R754-20",
+    "local": {
+      "resume": "L’avocat ou le représentant associatif habilité désigné par le demandeur d’asile peut entrer en rétention pour assister à l’entretien selon L. 531-15."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805096",
+    "numero": "R760-1",
+    "local": {
+      "resume": "Le ministre de l’intérieur décide de l’assignation quand la personne se trouve en métropole et le lieu d’assignation dans un des territoires ultramarins énumérés, ou inversement, ainsi qu’entre Guadeloupe, Guyane, Martinique, La Réunion ou Mayotte et Saint-Barthélemy, Saint-Martin ou Saint-Pierre-et-Miquelon dans les deux sens."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805090",
+    "numero": "R761-1",
+    "local": {
+      "resume": "Le livre VII s’applique de plein droit en Guadeloupe, Guyane, Martinique et à La Réunion sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000055010949",
+    "numero": "R761-2",
+    "local": {
+      "resume": "En Guadeloupe et Guyane, le représentant de l’État remplace le préfet et l’OQTF est réputée exécutée au cachet de sortie vers un pays hors UE et des quatre États cités. Les règles de transfert R. 751-1 à R. 751-9 et les références précisées à L. 921-2, aux avis médicaux de transfert et aux recours en rétention sont écartées. Consulter les adaptations énumérées."
+    }
+  },
+  {
+    "id": "LEGIARTI000049978207",
+    "numero": "R761-2-1",
+    "local": {
+      "resume": "En Martinique et à La Réunion, le représentant de l’État remplace le préfet et le cachet de sortie vers un pays hors UE et des quatre États cités vaut exécution de l’OQTF. Les règles R. 751-1 à R. 751-9 et les derniers alinéas de R. 752-5 et R. 753-4 sont écartés, de même que R. 754-1. Les recours de R. 753-5 et R. 754-8 sont adaptés selon le code de justice administrative. En vigueur le 15 juillet 2024 selon le IV de l’article 86 de la loi du 26 janvier 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805086",
+    "numero": "R*761-3",
+    "local": {
+      "resume": "Dans les territoires visés par cette section, le représentant de l’État décide de l’assignation dans les cas de R.* 732-3, 1°, sauf si l’étranger est en métropole, à Saint-Barthélemy, Saint-Martin ou Saint-Pierre-et-Miquelon, auquel cas le ministre est compétent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805082",
+    "numero": "R761-4",
+    "local": {
+      "resume": "À Mayotte, le livre VII s’applique de plein droit sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000055010963",
+    "numero": "R761-5",
+    "local": {
+      "resume": "À Mayotte, le représentant de l’État et la chambre d’appel de Mamoudzou remplacent les références correspondantes, l’aide au retour et les procédures de transfert visées sont écartées. La saisine pour prolongation intervient avant 120 heures et le maintien en local est limité à 48 heures, 24 avec mineurs. Des normes temporaires d’accueil en local s’appliquent quatre ans après publication du décret du 11 décembre 2023, avec chambres familiales isolées et accès aux droits. Les associations conventionnées remplacent certaines interventions OFII ; plusieurs règles contentieuses sont écartées. Consulter les seize adaptations."
+    }
+  }
+]

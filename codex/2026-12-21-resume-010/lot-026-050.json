@@ -1,0 +1,177 @@
+[
+  {
+    "id": "LEGIARTI000042805516",
+    "numero": "R732-1",
+    "local": {
+      "resume": "Le préfet du département du lieu d’assignation, à Paris le préfet de police, décide de l’assignation selon L. 731-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805512",
+    "numero": "R732-2",
+    "local": {
+      "resume": "Le préfet du département du lieu d’assignation, à Paris le préfet de police, décide de l’assignation selon L. 731-3, 1° à 6°, ou L. 731-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805510",
+    "numero": "R*732-3",
+    "local": {
+      "resume": "Le ministre de l’intérieur décide de l’assignation selon L. 731-3, 6° ou L. 731-4 s’il a prononcé l’expulsion, sauf certaines décisions antérieures au décret du 13 janvier 1997 relevant du préfet. Il est également compétent si l’étranger est à Wallis-et-Futuna, en Polynésie française ou en Nouvelle-Calédonie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805508",
+    "numero": "R*732-4",
+    "local": {
+      "resume": "Le ministre de l’intérieur décide de l’assignation selon L. 731-3, 7° ou 8°, ou L. 731-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000049988221",
+    "numero": "R732-5",
+    "local": {
+      "resume": "La personne assignée selon L. 731-1 reçoit à la notification ou au plus tard au premier pointage un formulaire sur ses droits et obligations : coordonnées OFII, droit de contacter son consulat, droit de signaler des éléments nouveaux, obligations et sanctions. Le modèle est fixé par arrêté et traduit dans les langues les plus courantes ; la notification est administrative. En vigueur le 15 juillet 2024 selon le IV de l’article 86 de la loi du 26 janvier 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805498",
+    "numero": "R732-6",
+    "local": {
+      "resume": "L’assignation selon L. 731-3 peut être accompagnée d’une autorisation de travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805492",
+    "numero": "R733-1",
+    "local": {
+      "resume": "L’autorité ayant décidé l’assignation fixe le périmètre de résidence et de circulation avec documents d’identité et de situation administrative, le service de présentation et la fréquence maximale d’une fois par jour, en précisant les dimanches, jours fériés ou chômés. Elle peut imposer une plage de présence au domicile."
+    }
+  },
+  {
+    "id": "LEGIARTI000049999175",
+    "numero": "R733-2",
+    "local": {
+      "resume": "Dans les cas d’assignation de L. 731-1 ou L. 731-3, 6° à 8°, ou de L. 731-4 et L. 731-5, la fréquence de présentation à la police ou gendarmerie peut atteindre quatre fois par jour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805488",
+    "numero": "R733-3",
+    "local": {
+      "resume": "La remise obligatoire du passeport ou d’un document d’identité ou de voyage selon L. 733-4 donne lieu à un récépissé valant justification d’identité et mentionnant éventuellement le délai de départ."
+    }
+  },
+  {
+    "id": "LEGIARTI000049774275",
+    "numero": "R733-4",
+    "local": {
+      "resume": "Le préfet, à Paris le préfet de police, peut faire conduire l’étranger au consulat selon L. 733-6 et saisir le magistrat du siège du tribunal judiciaire pour requérir police ou gendarmerie selon L. 733-7. En vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049774271",
+    "numero": "R733-5",
+    "local": {
+      "resume": "Le préfet, à Paris le préfet de police, saisit le magistrat du siège du tribunal judiciaire pour requérir police ou gendarmerie selon L. 733-8. En vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049774266",
+    "numero": "R733-6",
+    "local": {
+      "resume": "Pour L. 733-7 et L. 733-8, le magistrat compétent est celui du tribunal judiciaire du ressort du lieu d’assignation. En vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805470",
+    "numero": "R733-7",
+    "local": {
+      "resume": "La requête en vue de la visite du domicile doit être motivée, datée, signée et accompagnée des justificatifs utiles, sous peine d’irrecevabilité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805468",
+    "numero": "R733-8",
+    "local": {
+      "resume": "La requête est transmise par tout moyen au greffe du tribunal qui l’enregistre et horodate la réception de la requête et des pièces."
+    }
+  },
+  {
+    "id": "LEGIARTI000049774263",
+    "numero": "R733-9",
+    "local": {
+      "resume": "L’étranger ou l’administration peut faire appel de l’ordonnance autorisant la visite du domicile devant le premier président de la cour d’appel sous 24 heures après notification. En vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805462",
+    "numero": "R733-10",
+    "local": {
+      "resume": "La déclaration d’appel doit être motivée sous peine d’irrecevabilité et transmise par tout moyen au greffe de la cour d’appel, qui l’horodate. Le greffier avise immédiatement celui du tribunal judiciaire qui transmet le dossier sans délai."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805460",
+    "numero": "R733-11",
+    "local": {
+      "resume": "Avant de rejeter l’appel comme manifestement irrecevable, le premier président ou son délégué recueille les observations des parties. Les appels tardifs ou non motivés sont notamment concernés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805458",
+    "numero": "R733-12",
+    "local": {
+      "resume": "Si un rejet manifeste n’est pas envisagé, le greffe informe parties et ministère public de l’audience au fond. L’administration, l’étranger et son avocat peuvent demander à être entendus ; le ministère public peut donner son avis."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805456",
+    "numero": "R733-13",
+    "local": {
+      "resume": "L’ordonnance est communiquée au ministère public et notifiée au plus vite par tout moyen à l’étranger, à son conseil éventuel et à l’administration, qui en accusent réception."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805452",
+    "numero": "R733-14",
+    "local": {
+      "resume": "L’autorité compétente pour décider par arrêté le placement sous surveillance électronique mobile de L. 733-14 est celle compétente pour l’assignation selon R. 732-2 à R.* 732-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805450",
+    "numero": "R733-15",
+    "local": {
+      "resume": "Avant le placement, l’administration pénitentiaire vérifie sur demande la disponibilité et la faisabilité du dispositif de surveillance à distance. L’autorité vérifie l’information de l’intéressé et recueille son accord écrit préalable au placement ou à sa prolongation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805448",
+    "numero": "R733-16",
+    "local": {
+      "resume": "L’autorité peut adapter les pointages lors du placement sous surveillance électronique mobile et doit en informer l’intéressé avant son consentement. L’accord écrit du propriétaire ou locataire des lieux d’hébergement est recueilli. La décision motivée rappelle les lieux de résidence et sanctions des manquements, puis est notifiée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "local": {
+      "resume": "Le dispositif de localisation homologué par le ministre de la justice doit déclencher une alarme au retrait et permettre une communication éventuellement enregistrée avec le centre. Les agents pénitentiaires interviennent accompagnés de police ou gendarmerie, testent le dispositif et forment l’intéressé. Les forces de l’ordre rappellent l’obligation de respecter les consignes, notamment de recharger régulièrement la batterie, et les sanctions encourues."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805444",
+    "numero": "R733-18",
+    "local": {
+      "resume": "L’autorité peut mettre fin à tout moment à la surveillance électronique, notamment pour manquement, dysfonctionnement ou inconvénient de santé attesté par un médecin agréé qu’elle désigne de droit sur demande de l’étranger."
+    }
+  },
+  {
+    "id": "LEGIARTI000042805442",
+    "numero": "R733-19",
+    "local": {
+      "resume": "Les agents pénitentiaires chargés de la surveillance préviennent sans délai la police et la gendarmerie compétentes en cas d’alerte pour sortie de zone ou détérioration du dispositif."
+    }
+  }
+]
