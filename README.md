@@ -11,13 +11,14 @@ C'est une initiative personnelle, et non une publication officielle de la Cimade
 
 ## Ce qui est déjà produit
 
-| Données | État au 20 décembre 2026 | Résultats |
+| Données | État au 21 décembre 2026 | Résultats |
 | --- | --- | --- |
 | Corpus LEGI | 2 498 articles et annexes, dans l'ordre du code | [JSON](out/ceseda-text.json) |
 | Type | 2 498 classifications déterministes | [JSON](out/type.json) · [bilan](md/type.md) |
 | Territorialité | 2 498 qualifications initiales | [JSON](out/territorialite.json) · [bilan](md/territorialite.md) |
 | Priorité de traitement | 2 498 articles, dont 1 287 prioritaires | [JSON](out/priorite.json) · [bilan](md/priorite.md) |
-| Résumés | En cours, 500 sur 2 498 à cette date | [bilan](md/resume.md) · [tâches](tasks.md) |
+| Résumés | 2 498 résumés validés structurellement | [JSON](out/resume.json) · [bilan](md/resume.md) |
+| Corpus enrichi | Fusion des quatre enrichissements, corpus préservé | [JSON](out/ceseda-text+local.json) · [provenance](codex/2026-12-21-merge-001/provenance.md) |
 
 Les premiers essais d'importance, de fréquence présumée, de danger et de
 résumé sur 158 articles sont conservés à titre historique dans
@@ -33,7 +34,10 @@ résumé sur 158 articles sont conservés à titre historique dans
    lecture assistée par LLM. Conserver les prompts, résultats, justifications,
    points de reprise et contrôles.
 4. Consolider les enrichissements sur l'identifiant de version LEGIARTI.
-   Terminer les résumés, puis évaluer en priorité les 1 287 articles classés 2.
+   Les résumés sont terminés ; préparer l'évaluation de 1 136 articles de
+   priorité 2, hors dispositions exclusivement ultramarines. Le pilote
+   [importance](tasks/eval-importance-001.md) motive le recours aux résumés
+   pour la suite ; les autres critères n'ont pas fait l'objet du même test.
 5. Sélectionner les premières fiches en combinant importance, fréquence
    présumée, danger et champ territorial. La règle finale reste à définir.
 
@@ -57,11 +61,29 @@ jq 'group_by(.local.priorite.valeur) | map({priorite: .[0].local.priorite.valeur
   et celles à venir.
 - [Spécification des enrichissements](src/ceseda-prompt.yaml) : projections,
   schémas de sortie, critères et prompts rejouables.
-- [Plan du premier deck](tasks/deck-p2.md) et [suivi des tâches](tasks.md) :
-  prochaine étape, périmètres et état de validation.
-- [Journal technique](chatgpt.md) : décisions, historique et résultats.
+- [Suivi des tâches](tasks.md) et [plan initial du premier deck](tasks/deck-p2.md) :
+  état des traitements. La réorientation récente est consignée dans le
+  journal courant ; les fiches et directives restent à adapter.
 - [Instructions pour les agents](AGENTS.md) et [artefacts Codex](codex/) :
   déroulement des traitements supervisés et reprise par lots.
+
+## Journal de travail
+
+Les fichiers `chatgpt.md` constituent le journal de bord du projet, alimenté
+au fil du travail avec ChatGPT et Codex. Ils retracent les décisions,
+les expérimentations, les difficultés, les commandes et les résultats,
+avec des liens vers les scripts et rapports correspondants. Ce journal
+historique ne se substitue ni au README ni aux instructions de reproduction.
+
+- [chatgpt.md](chatgpt.md) : journal courant ; commencer ici pour connaître
+  les dernières décisions et la prochaine étape.
+- [2026-12-19-chatgpt.md](2026-12-19-chatgpt.md) : constitution du corpus,
+  extraction et comparaison avec le PDF.
+- [2026-12-21-chatgpt.md](2026-12-21-chatgpt.md) : réorganisation, premiers
+  enrichissements, résumés, fusion et pilote importance.
+
+Quand un journal devient volumineux, il est archivé sous un nom daté et
+un nouveau `chatgpt.md` est ouvert, avec des liens vers les précédents.
 
 Les résumés et classements sont des aides pédagogiques expérimentales,
 pas des interprétations juridiquement validées. La fréquence est une
