@@ -1,0 +1,115 @@
+# CESEDA — Journal de travail
+
+## Journaux précédents
+
+- [2026-12-19-chatgpt.md](2026-12-19-chatgpt.md) : construction du corpus,
+  extraction et validation initiale.
+- [2026-12-21-chatgpt.md](2026-12-21-chatgpt.md) : réorganisation, premiers
+  enrichissements, résumés, consolidation et pilote importance.
+
+## 21 décembre 2026 — Réorientation vers le premier deck
+
+### État acquis
+
+- [Corpus fusionné](out/ceseda-text+local.json) : 2 498 articles, tous
+  enrichis en type, territorialité, priorité et résumé.
+- [Consolidation](tasks/merge-001.md) et [provenance](codex/2026-12-21-merge-001/provenance.md)
+  validées structurellement ; corpus initial et résultats historiques
+  préservés.
+- [Pilote importance](tasks/eval-importance-001.md) : deux agents isolés,
+  même configuration, 100 articles par passage. Le
+  [rapport](codex/2026-12-21-eval-importance-001/rapport.md) établit 73
+  accords exacts, 26 écarts d'un point, un null et aucun écart supérieur
+  à un point. Le résumé représente 23,42 % du volume textuel d'entrée ;
+  les scores tendent légèrement à baisser (écart moyen signé −0,162).
+  La validation concerne l'évaluation de l'importance, pas la validité
+  juridique des résumés ni les deux autres critères.
+
+### Décision
+
+Thierry relève 32 % de quota hebdomadaire restant. Pour obtenir un premier
+deck sans prolonger la phase expérimentale, il propose de renoncer aux
+pilotes [fréquence](tasks/eval-frequence-001.md) et
+[danger](tasks/eval-danger-001.md), et d'utiliser directement les résumés
+pour les trois critères. Ces deux pilotes sont à différer, non à déclarer
+exécutés ou validés. L'extrapolation du résultat importance est une
+hypothèse pragmatique, à réexaminer selon les retours du premier deck.
+Le texte intégral reste la référence documentaire.
+
+Le [plan P2 précédent](tasks/deck-p2.md) prévoyait d'évaluer tous les P2
+avant filtrage territorial et de terminer chaque critère séparément.
+La nouvelle stratégie vise le périmètre utile à la première livraison
+et mutualise les lectures. Elle n'altère ni les critères ni leurs échelles.
+
+### Nouveau périmètre
+
+À partir de out/ceseda-text+local.json, conserver les articles de
+priorité 2 dont la territorialité n'est pas outre_mer. Ne pas exclure
+les articles mixtes, ni les neuf a_verifier avant examen.
+
+| Territorialité | Effectif retenu |
+| --- | ---: |
+| general | 1 102 |
+| metropole | 7 |
+| mixte | 18 |
+| a_verifier | 9 |
+| Total | 1 136 |
+
+Les 151 P2 exclusivement ultramarins sont différés, comme les P1 et P0.
+Cela évite 453 évaluations de critères sur le périmètre initial P2.
+L'ordre du corpus et les couples id/numero sont préservés.
+
+Projection proposée pour les entrées du LLM (sans les scores préexistants,
+ni le HTML, ni le texte intégral) :
+
+```sh
+jq '[.[] | select(.local.priorite.valeur == 2 and .local.territorialite != "outre_mer") | {id,numero,chemin,local:{resume:.local.resume}}]' out/ceseda-text+local.json
+```
+
+La projection et le manifeste devront être reproductibles, versionnés
+par leurs empreintes ; le corpus fusionné reste intact.
+
+### Production proposée
+
+1. Adapter le plan, les directives et le YAML avec une variante explicite
+   d'entrée résumé. Conserver les consignes historiques et les échelles
+   des trois critères. Clarifier la séparation entre résultats partiels
+   et sorties canoniques du corpus complet.
+2. Préparer une première tâche de production de 100 articles, dans l'ordre
+   de la nouvelle projection. Évaluer importance, frequence et danger
+   en une seule passe par article pour mutualiser la lecture et les
+   interactions avec les outils. Ne pas déduire une note des autres
+   notes ni de la priorité ; garder une valeur et une justification
+   distinctes pour chaque critère.
+3. Prévoir un retour ciblé au texte et au nota si le résumé est insuffisant,
+   notamment en présence d'un renvoi, d'une exception ou d'une condition
+   décisive. Tracer l'entrée utilisée et la raison du retour pour chaque
+   critère concerné. La fréquence reste une estimation qualitative,
+   non une statistique mesurée. Ne pas inventer d'information manquante.
+4. Valider les 100 couples, les trois champs, leurs valeurs autorisées,
+   les justifications et les checkpoints. Mesurer la durée et les quotas
+   avant/après ; ajuster les tailles des lots suivants. Ce premier lot
+   est destiné à la production, pas à être jeté après calibration.
+5. Achever les 1 136 articles (3 408 notes au total), avec reprise par id,
+   puis assembler et fusionner les seuls résultats validés dans un nouvel
+   instantané explicitement partiel. Les autres articles restent non
+   évalués, jamais assimilés à zéro. Les résultats du pilote importance
+   restent des références ; ne pas les réutiliser automatiquement.
+6. Examiner distributions, neuf territorialités incertaines et sélection
+   des candidats à une centaine de fiches. Valider la sélection et les
+   garanties du texte source avant de fabriquer le premier deck.
+
+La production en passe unique est une proposition de ChatGPT pour réduire
+les coûts de lecture et d'orchestration ; le gain réel est à mesurer.
+L'interaction possible entre les trois jugements est une limite de cette
+méthode. Le premier lot permettra de vérifier sa pertinence pratique.
+
+### Prochaine étape
+
+Ce journal consigne la décision de périmètre et le plan proposé. Les
+directives [AGENTS.md](AGENTS.md), le [registre](tasks.md), le plan P2,
+les fiches de tâches et le [YAML](src/ceseda-prompt.yaml) ne sont pas
+encore adaptés. Ne lancer aucune tâche de production selon cette nouvelle
+stratégie avant mise en cohérence de ces fichiers. Préserver les pilotes
+et les journaux antérieurs, ainsi que les quatre fichiers historiques
+partiels.
