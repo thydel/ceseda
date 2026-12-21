@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774461",
+    "numero": "L824-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien sans motif légitime après échec d'une rétention ou assignation régulière impose de repérer le risque de poursuites."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La persistance du séjour irrégulier après fin d'une mesure sans éloignement effectif concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le maintien visé expose à un an de prison, une amende et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050980",
+    "numero": "L824-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de rejoindre et de ne pas quitter la résidence assignée doit être comprise pour prévenir une sanction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le respect des prescriptions de résidence concerne les personnes assignées dans plusieurs situations d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des prescriptions de résidence peut entraîner trois ans de prison et 15 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050976",
+    "numero": "L824-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les catégories d'assignation visées et les obligations de présentation doivent être vérifiées face au risque pénal."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le défaut de présentation des personnes sous les assignations spécifiques énumérées est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement aux présentations est puni d'un an de prison et 3 750 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050972",
+    "numero": "L824-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le régime pénal des prescriptions de surveillance électronique doit être compris par la personne concernée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le manquement à la surveillance électronique mobile dans ce cadre constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des prescriptions de surveillance électronique est puni d'un an de prison et d'une amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050968",
+    "numero": "L824-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du contact direct ou indirect interdit doit être identifiée pour éviter un manquement au régime de surveillance."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La violation d'une interdiction nominative de contact liée au terrorisme constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La violation de l'interdiction de contact peut entraîner un an de prison et une amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774440",
+    "numero": "L824-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions de soustraction ou tentative à la rétention et de l'aide volontaire imposent de repérer les actes poursuivis."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction à une rétention ou son aide constitue une configuration spécialisée de défense pénale."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction et ses aggravations peuvent conduire jusqu'à sept ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043911515",
+    "numero": "L824-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements sanctionnés et la réserve constitutionnelle sur les tests sanitaires permettent de vérifier et défendre la qualification pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La non-coopération lors d'une exécution d'éloignement concerne une situation spécifique de défense pénale."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou le refus intentionnel des modalités visées expose à trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774434",
+    "numero": "L824-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La soustraction à une remise, un transfert ou l'exécution d'une décision étrangère expose à des sanctions à anticiper."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction aux mesures d'éloignement transfrontalières énumérées constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou sa tentative expose à trois ans de prison et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774430",
+    "numero": "L824-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La persistance d'une interdiction ou expulsion impose de vérifier la possibilité d'un retour autorisé avant tout déplacement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les retours malgré des mesures d'interdiction ou expulsion constituent des situations spécifiques de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour non autorisé peut entraîner trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774428",
+    "numero": "L824-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retour après remise, interdiction de circulation ou transfert doit être vérifié pour prévenir le risque pénal."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le retour non autorisé après une mesure transfrontalière constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour non autorisé expose à trois ans de prison et trois ans d'interdiction du territoire."
+      }
+    }
+  }
+]

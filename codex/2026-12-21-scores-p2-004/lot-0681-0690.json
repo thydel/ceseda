@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042808018",
+    "numero": "R234-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq voies d'acquisition anticipée et les dispenses de durée permettent de défendre le séjour permanent après cessation ou mobilité professionnelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La retraite, l'incapacité ou le travail transfrontalier avant acquisition ordinaire du droit constituent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre des voies dérogatoires favorables d'acquisition anticipée du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808016",
+    "numero": "R234-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'assimilation du chômage involontaire, des interruptions subies et des arrêts maladie à l'emploi permet de défendre le calcul des périodes d'activité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions involontaires de travail concernent des situations ordinaires de demandeurs de séjour permanent."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile les périodes visées à des périodes d'emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808014",
+    "numero": "R234-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'acquisition anticipée du séjour permanent par la famille après acquisition par le travailleur ou son décès protège la continuité familiale."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le séjour permanent familial anticipé après acquisition ou décès du travailleur constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend les voies protectrices de séjour permanent aux proches concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807998",
+    "numero": "R240-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exclusions réglementaires du régime d'asile pour les personnes du livre II obligent à vérifier les règles applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de protection internationale de personnes relevant du régime européen constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte désigne les dispositions exclues sans en préciser tous les contenus ni les effets défavorables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807988",
+    "numero": "R251-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La mention obligatoire du délai de départ dans la notification permet de vérifier et défendre la situation du destinataire de l'OQTF."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La notification d'une OQTF du régime européen concerne une démarche ordinaire d'éloignement de ce public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'information sur le délai de départ accordé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807984",
+    "numero": "R251-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi à R614-1 permet d'identifier les règles de présentation et de jugement du recours en régime européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre l'OQTF européenne constituent un domaine spécifique de contentieux."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à la procédure réglementaire sans préciser ses délais ni restrictions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807980",
+    "numero": "R252-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'au moins un mois sauf urgence permet de vérifier les conditions de mise à exécution de l'expulsion du public européen."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expulsion d'étrangers relevant du régime européen constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'urgence peut permettre la réduction du délai protecteur de départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807952",
+    "numero": "R270-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du défaut de demande dans les délais permet d'anticiper l'obligation documentaire du proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes tardives de carte des proches de citoyens européens constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'omission de demande dans le délai expose à une amende de cinquième classe."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807950",
+    "numero": "R270-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'amende pour omission de demande de carte permanente impose de surveiller le délai applicable au proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les omissions de demande de carte permanente par les proches concernés constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de demande dans les délais est sanctionné d'une amende de cinquième classe."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807890",
+    "numero": "R311-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La présentation des visas et pièces exigés pour un court séjour permet de préparer l'entrée en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires de court séjour concernent de nombreuses catégories de voyageurs."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de documents ou de visa requis peut faire obstacle à l'admission sur le territoire."
+      }
+    }
+  }
+]

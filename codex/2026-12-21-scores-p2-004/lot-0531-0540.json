@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775098",
+    "numero": "L733-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation, le plafond de six mois renouvelable et la fin à disparition des conditions permettent de contrôler une interdiction de contact."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'interdiction de relations avec des personnes liées au terrorisme pour un assigné relevant des cas prévus est très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'interdiction renouvelable des contacts directs et indirects peut affecter gravement les relations personnelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775094",
+    "numero": "L733-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La déclaration d'adresse et les convocations restent possibles après la fin de l'assignation en cas d'interdiction pénale du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le suivi de personnes interdites du territoire après leur assignation constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de répondre aux convocations et de se présenter au consulat prolonge certaines contraintes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775090",
+    "numero": "L733-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements sanctionnés aux prescriptions d'assignation ou de surveillance doivent être repérés pour prévenir une sanction."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le manquement aux obligations d'assignation concerne un sous-ensemble des personnes soumises à des mesures de contrainte."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux articles L824-4 à L824-7 sans préciser la nature et l'importance des sanctions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775086",
+    "numero": "L740-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La finalité d'exécution de l'éloignement permet de situer le fondement général de la rétention administrative."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La rétention pour exécution d'un éloignement est une procédure importante de défense des étrangers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut placer la personne en rétention pour exécuter son éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086436",
+    "numero": "L741-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de soustraction, les garanties de représentation et l'insuffisance des autres mesures déterminent la légalité du placement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le placement initial en rétention pour exécuter l'éloignement concerne un domaine important de défense du séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut priver de liberté pendant 96 heures en cas de risque et d'insuffisance des alternatives."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086433",
+    "numero": "L741-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre interdiction du territoire principale et complémentaire permet de vérifier le caractère automatique ou conditionnel de la rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention à la suite d'une peine d'interdiction du territoire constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La peine principale assortie de l'exécution provisoire entraîne automatiquement 96 heures de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775074",
+    "numero": "L741-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de diligence administrative et de durée strictement nécessaire permet de contester une rétention prolongée sans justification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle de la durée et des diligences concerne transversalement les personnes en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition limite la privation de liberté au temps strictement nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775072",
+    "numero": "L741-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte du handicap et de la vulnérabilité permet de défendre des conditions de placement et d'accompagnement adaptées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les besoins particuliers de personnes retenues concernent plusieurs situations ordinaires de défense de leurs droits."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose de tenir compte des vulnérabilités et handicaps pendant la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050395",
+    "numero": "L741-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction du placement des mineurs et la date d'application particulière à Mayotte permettent de vérifier la légalité d'une mesure visant un enfant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La présence de mineurs concernés par une procédure d'éloignement constitue une situation spécifique de protection."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'application différée à Mayotte retarde le bénéfice de l'interdiction explicite de rétention des mineurs dans cette collectivité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086299",
+    "numero": "L741-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation du placement, sa notification et les conditions strictes de prélèvements contraints permettent de contrôler la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les placements après contrôle ou garde à vue et les vérifications d'identité constituent des situations importantes de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rétention prend effet à notification et le refus caractérisé peut entraîner des prélèvements d'identité forcés sous garanties."
+      }
+    }
+  }
+]

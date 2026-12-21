@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des dispositions d'assignation applicables au public du livre II permet de déterminer son régime de contrainte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation des étrangers relevant du régime européen constitue un ensemble spécifique de procédures."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux articles applicables sans préciser l'ensemble des restrictions et garanties qu'ils contiennent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit motifs d'assignation, le seuil de trois ans pour l'OQTF et la perspective raisonnable déterminent la légalité de la mesure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation en exécution d'une OQTF ou d'autres décisions d'éloignement est une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les motifs énumérés permettent de restreindre le lieu de résidence et de renouveler la contrainte après inexécution ou retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775180",
+    "numero": "L731-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La perte des garanties de représentation et les critères de fuite doivent être vérifiés avant un placement en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transformation d'une assignation en rétention concerne une situation spécifique d'exécution."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La perte de garanties effectives peut entraîner la privation de liberté par rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775176",
+    "numero": "L731-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité démontrée de partir permet de rechercher un maintien provisoire sous assignation en attendant une perspective raisonnable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le report d'éloignement faute de destination accessible concerne une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien provisoire reste conditionné à une assignation qui restreint la liberté de déplacement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775174",
+    "numero": "L731-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque médical exceptionnellement grave et l'accès effectif au traitement permettent de rechercher un report de l'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le report d'une expulsion pour raison médicale répond à des conditions spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Malgré l'impossibilité médicale de renvoi, l'administration peut imposer une assignation restrictive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775172",
+    "numero": "L731-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'assignation probatoire peut éviter l'exécution immédiate de l'expulsion et impose de respecter les obligations prévues."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assignation probatoire après expulsion selon L631-2 constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La cessation de l'assignation probatoire pour manquement ou fait nouveau peut faire reprendre l'exécution de l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050949",
+    "numero": "L732-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le choix par l'administration du lieu de résidence et la mise des frais à la charge de l'intéressé doivent être anticipés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assignation après expulsion ou interdiction du territoire concerne des personnes soumises à des mesures spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer un lieu de résidence sur tout le territoire de la République aux frais de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050944",
+    "numero": "L732-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 45 jours renouvelable deux fois permet de surveiller la durée légale de l'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les durées et renouvellements d'assignation aux fins d'éloignement concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les renouvellements peuvent prolonger la restriction de résidence jusqu'à 135 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond annuel renouvelable et l'obligation d'adapter la contrainte à chaque renouvellement permettent de défendre les liens personnels."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les assignations en cas de report prolongé de l'éloignement concernent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'assignation peut durer jusqu'à trois ans malgré l'exigence d'adaptation des conditions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions du plafond annuel, la motivation au-delà de cinq ans et la réserve constitutionnelle sont essentielles pour contester une assignation prolongée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les assignations sans plafond annuel des catégories indiquées constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La restriction de résidence peut se prolonger au-delà de cinq ans dans les cas prévus."
+      }
+    }
+  }
+]

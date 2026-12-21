@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774654",
+    "numero": "L812-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de présentation des documents et la compétence des agents habilités permettent de vérifier la régularité du contrôle."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La présentation des titres de séjour ou circulation concerne de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de documents susceptibles d'être présentés expose à une difficulté lors d'un contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774652",
+    "numero": "L812-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les éléments objectifs extérieurs et le plafond de six heures sans contrôle d'identité permettent de contester les contrôles irréguliers."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les contrôles du droit au séjour lors ou en dehors des contrôles d'identité concernent de nombreuses situations de circulation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le contrôle des documents même hors vérification d'identité expose l'étranger à une procédure de vérification du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accord du conducteur ou les instructions du procureur et la limite de quatre heures permettent de contrôler la visite du véhicule."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les visites de véhicules dans des zones frontalières constituent une situation spécifique de contrôle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'immobilisation du véhicule jusqu'à quatre heures et la visite peuvent restreindre fortement le déplacement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774640",
+    "numero": "L813-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité de justifier le droit de séjour après contrôle détermine le fondement de la retenue pour vérification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vérifications du droit de circulation ou séjour constituent un domaine important de défense lors de contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'officier peut retenir en local policier l'étranger qui ne peut justifier son droit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774638",
+    "numero": "L813-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La vérification d'identité peut conduire à une retenue de séjour et impose d'anticiper cette transition procédurale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification du séjour à la suite d'un contrôle d'identité constitue une situation ordinaire de contrôle."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'étranger peut être privé de liberté pour vérifier son séjour après la vérification d'identité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774636",
+    "numero": "L813-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 24 heures depuis le début du contrôle et la déduction de la retenue d'identité permettent de surveiller la durée légale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le calcul de la durée concerne toutes les personnes placées en retenue pour vérification."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La retenue peut durer jusqu'à 24 heures en incluant les décisions administratives nécessaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774634",
+    "numero": "L813-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information immédiate du procureur et son pouvoir d'interrompre la retenue permettent d'identifier une garantie de liberté."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle du parquet concerne ordinairement les personnes retenues pour vérification du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition prévoit un contrôle immédiat par le procureur capable de mettre fin à la mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000047053147",
+    "numero": "L813-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les droits à l'interprète, au conseil, au médecin et à prévenir les proches doivent être expliqués dès la notification de la retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'information sur ses droits concerne toute personne retenue pour vérification du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'information compréhensible et l'accès aux interlocuteurs et soins."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774628",
+    "numero": "L813-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entretien confidentiel, le délai d'attente de l'avocat et la consultation des pièces permettent d'exercer les droits en retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assistance aux auditions et l'examen du procès-verbal concernent des démarches ordinaires de défense en retenue."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'audition peut commencer sans avocat après une heure d'attente ou pour les seules questions d'identité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774622",
+    "numero": "L813-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation des justificatifs par tout moyen permet de défendre la régularité du séjour pendant les vérifications."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La production de preuves de séjour pendant une retenue constitue une situation ordinaire de vérification."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la possibilité de produire ses justificatifs par tout moyen."
+      }
+    }
+  }
+]

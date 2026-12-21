@@ -1,0 +1,320 @@
+[
+  {
+    "id": "LEGIARTI000042775230",
+    "numero": "L722-2",
+    "critere": "danger",
+    "motif": "Vérifier si le texte expose les effets de la procédure L733-8 au-delà de son renvoi et des deux dispenses."
+  },
+  {
+    "id": "LEGIARTI000042775212",
+    "numero": "L722-7",
+    "critere": "danger",
+    "motif": "Vérifier les délais et la réserve explicite concernant les mesures de contrainte."
+  },
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "critere": "danger",
+    "motif": "Vérifier si les restrictions applicables aux étrangers du livre II sont détaillées au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "importance",
+    "motif": "Identifier les huit fondements et les conditions de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "danger",
+    "motif": "Vérifier les conditions exactes de perspective raisonnable et de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "critere": "danger",
+    "motif": "Vérifier les plafonds, restrictions de renouvellement et réserve constitutionnelle."
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions au plafond, la motivation après cinq ans et la réserve constitutionnelle."
+  },
+  {
+    "id": "LEGIARTI000048446937",
+    "numero": "L733-7",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de l'obstruction, les finalités de la visite et la recherche documentaire."
+  },
+  {
+    "id": "LEGIARTI000048446933",
+    "numero": "L733-8",
+    "critere": "danger",
+    "motif": "Vérifier le contrôle judiciaire, les finalités de la visite et les mesures de contrainte possibles."
+  },
+  {
+    "id": "LEGIARTI000042775090",
+    "numero": "L733-17",
+    "critere": "danger",
+    "motif": "Vérifier si les sanctions sont détaillées ou uniquement désignées par renvoi."
+  },
+  {
+    "id": "LEGIARTI000052086299",
+    "numero": "L741-6",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives de recours à la contrainte et les garanties de procès-verbal."
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "importance",
+    "motif": "Vérifier le mécanisme de nouveau placement et les plafonds cumulés."
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "danger",
+    "motif": "Lire les conditions de réitération, délais, maxima et contrôle judiciaire."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "importance",
+    "motif": "Lire la liste des infractions et les critères cumulatifs de prolongation exceptionnelle."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "danger",
+    "motif": "Vérifier le seuil pénal, la menace particulière et la durée maximale applicable."
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "critere": "danger",
+    "motif": "Confirmer le plafond total exceptionnel et les cas auxquels renvoie la prolongation."
+  },
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de l'effet suspensif et ses cas automatiques."
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions à la fin immédiate et la possibilité de réitération de l'assignation."
+  },
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "critere": "danger",
+    "motif": "Lire les conditions de conduite et de visite, la nullité et la rétention éventuelle."
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives et les cas de cessation ou poursuite de la rétention."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "importance",
+    "motif": "Identifier les douze critères exacts de risque de fuite."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives d'hébergement et coopération et la réserve concernant les documents."
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions applicables figurent dans le texte au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042774839",
+    "numero": "L752-4",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions générales de rétention sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042774802",
+    "numero": "L753-1",
+    "critere": "danger",
+    "motif": "Vérifier le lien temporel avec la demande d'asile et les conditions de poursuite de la contrainte."
+  },
+  {
+    "id": "LEGIARTI000042774794",
+    "numero": "L753-4",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions générales de rétention sont détaillés dans le texte."
+  },
+  {
+    "id": "LEGIARTI000042774768",
+    "numero": "L754-1",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai, l'exception des faits postérieurs et le cas d'éloignement imminent."
+  },
+  {
+    "id": "LEGIARTI000042774652",
+    "numero": "L812-2",
+    "critere": "danger",
+    "motif": "Vérifier la distinction des contrôles avec ou sans contrôle d'identité et les limites temporelles et géographiques."
+  },
+  {
+    "id": "LEGIARTI000042774628",
+    "numero": "L813-6",
+    "critere": "danger",
+    "motif": "Lire les exceptions exactes à l'attente de l'avocat et les modalités d'accès aux pièces."
+  },
+  {
+    "id": "LEGIARTI000042774586",
+    "numero": "L821-1",
+    "critere": "danger",
+    "motif": "Lire les conditions Schengen visées, les dérogations et la condition de constatation."
+  },
+  {
+    "id": "LEGIARTI000042774582",
+    "numero": "L821-2",
+    "critere": "danger",
+    "motif": "Vérifier le champ du contrôle frontalier et les conditions du refus de prélèvements sanctionné."
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "critere": "danger",
+    "motif": "Lire les cinq circonstances aggravantes et les conditions du passage à quinze ans."
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "critere": "importance",
+    "motif": "Identifier les proches exemptés et l'étendue précise de la protection humanitaire."
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "critere": "danger",
+    "motif": "Vérifier le champ limité à la circulation et au séjour, les réserves et les exceptions familiales."
+  },
+  {
+    "id": "LEGIARTI000042774465",
+    "numero": "L824-1",
+    "critere": "danger",
+    "motif": "Vérifier le libellé de la peine d'emprisonnement dépourvu d'unité et l'interdiction complémentaire."
+  },
+  {
+    "id": "LEGIARTI000043911515",
+    "numero": "L824-9",
+    "critere": "danger",
+    "motif": "Lire la réserve constitutionnelle sur les tests de dépistage et l'intention de soustraction."
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi aux délais réglementaires et la note transitoire concernant les demandes d'asile."
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "danger",
+    "motif": "Lire les délais de jugement lors d'une contrainte en cours d'instance et le terme de demande d'aide juridictionnelle."
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "critere": "danger",
+    "motif": "Vérifier que le délai de recours est désormais fixé par décret et non chiffré dans l'article."
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "critere": "danger",
+    "motif": "Vérifier si les règles bilatérales sont exposées dans l'article au-delà du renvoi à l'annexe."
+  },
+  {
+    "id": "LEGIARTI000043407476",
+    "numero": "R*122-3",
+    "critere": "importance",
+    "motif": "Identifier les compétences précises et les autorités administratives des trois aéroports."
+  },
+  {
+    "id": "LEGIARTI000042808066",
+    "numero": "R233-1",
+    "critere": "danger",
+    "motif": "Lire les références de couverture maladie, le plafond de ressources et les critères de charge sociale."
+  },
+  {
+    "id": "LEGIARTI000042808048",
+    "numero": "R233-9",
+    "critere": "importance",
+    "motif": "Lire les exceptions de divorce, garde, violences et droit de visite."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "importance",
+    "motif": "Vérifier les délais, pièces, assurances et absences préservant la validité."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "danger",
+    "motif": "Lire les conditions de preuve, les vérifications non systématiques et les obligations de renouvellement."
+  },
+  {
+    "id": "LEGIARTI000042808018",
+    "numero": "R234-4",
+    "critere": "importance",
+    "motif": "Identifier les cinq voies, l'assimilation des périodes d'activité et les dispenses liées au conjoint."
+  },
+  {
+    "id": "LEGIARTI000042807998",
+    "numero": "R240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les contenus des exceptions sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042807984",
+    "numero": "R251-3",
+    "critere": "danger",
+    "motif": "Vérifier si le texte précise les délais et règles contentieuses au-delà du renvoi."
+  },
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "critere": "importance",
+    "motif": "Vérifier la répartition des autorités et le renvoi aux conditions d'application du décret."
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "critere": "danger",
+    "motif": "Lire le point de départ du délai et vérifier la nota d'application."
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "critere": "danger",
+    "motif": "Identifier les règles contentieuses et les dispositions expressément exclues."
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "critere": "danger",
+    "motif": "Vérifier le délai, l'irrecevabilité et le renvoi aux conditions d'application."
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes du rejet implicite et la nota d'application."
+  }
+]

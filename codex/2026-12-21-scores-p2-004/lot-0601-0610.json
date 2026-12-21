@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774766",
+    "numero": "L754-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La détermination d'un autre État responsable pendant la rétention impose de repérer la procédure de transfert applicable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile en rétention pouvant relever d'un autre État concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut procéder à un transfert d'office vers l'État responsable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446941",
+    "numero": "L754-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le but exclusivement dilatoire, les critères objectifs, la motivation et la cessation immédiate à défaut de décision déterminent la défense du retenu."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le maintien en rétention après une demande d'asile jugée dilatoire constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une décision motivée peut maintenir la privation de liberté durant l'examen puis jusqu'au départ après rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056412",
+    "numero": "L754-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contestation du caractère dilatoire et la délivrance de l'attestation après annulation permettent de défendre la libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre le maintien en rétention après demande d'asile constituent un contentieux spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours est examiné après décision de l'OFPRA et une assignation reste possible après annulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774760",
+    "numero": "L754-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente de l'OFPRA ou du juge et les exceptions référencées permettent de prévenir une exécution prématurée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'éloignement pendant l'examen d'une demande d'asile en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les exceptions expressément prévues à l'attente de la décision peuvent exposer à un éloignement anticipé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen accéléré de l'asile en rétention impose de préparer rapidement le dossier de protection."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'asile présentées par les personnes retenues constituent une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La procédure accélérée peut réduire sensiblement le temps disponible pour préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774756",
+    "numero": "L754-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité d'accélérer ou l'octroi d'une protection impose la fin de la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La libération liée à l'examen de l'asile en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la cessation de la rétention dans les circonstances protectrices prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774706",
+    "numero": "L764-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La portée nationale des interdictions du territoire et des expulsions prononcées à Wallis et Futuna doit être comprise avant un déplacement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions décidées dans cette collectivité concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La mesure prononcée localement peut interdire le séjour dans toute la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774698",
+    "numero": "L765-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La portée nationale des expulsions et interdictions prononcées en Polynésie française détermine les possibilités de séjour ailleurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions décidées en Polynésie française constituent un contexte spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une mesure locale peut avoir pour effet l'exclusion de l'ensemble du territoire de la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774690",
+    "numero": "L766-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'effet national des interdictions et expulsions prononcées en Nouvelle-Calédonie permet d'anticiper leurs conséquences ailleurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions prononcées dans cette collectivité concernent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La mesure prononcée localement vaut sur tout le territoire de la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774662",
+    "numero": "L811-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès aux informations avant retrait et leur rectification permettent de défendre le titre contre des données erronées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vérifications administratives de données concernent de nombreuses démarches de délivrance et retrait de titre."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La conservation des données pendant les périodes prévues et leur utilisation avant retrait peuvent affecter la personne malgré les garanties."
+      }
+    }
+  }
+]

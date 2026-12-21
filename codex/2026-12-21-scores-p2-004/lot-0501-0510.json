@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775230",
+    "numero": "L722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suppression de deux conditions préalables de la procédure référencée doit être repérée lorsque l'expulsion ou une interdiction est en cause."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recours à cette procédure dérogatoire pour expulsion ou interdiction du territoire concerne des situations spécialisées."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte écarte deux garanties préalables sans décrire la procédure de L733-8 ni l'étendue de ses effets."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775226",
+    "numero": "L722-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois dates permettant d'engager l'exécution forcée imposent de vérifier la notification et le délai volontaire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'engagement de l'exécution d'une OQTF est une question transversale des dossiers d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exécution forcée peut commencer dès notification d'une OQTF sans délai ou de l'interruption du délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775224",
+    "numero": "L722-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le début d'exécution dès notification et l'exécution d'office des interdictions en vigueur déterminent l'urgence de la défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'exécution de mesures autres que l'OQTF et des interdictions de retour concerne des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut engager immédiatement l'exécution forcée des mesures mentionnées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775222",
+    "numero": "L722-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'exécuter d'office une interdiction administrative du territoire contre un mineur permet de défendre celui-ci."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'exécution envisagée d'une interdiction administrative contre un mineur correspond à une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'exécution forcée de cette mesure contre les mineurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775212",
+    "numero": "L722-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente des délais de recours et des jugements sur l'OQTF ou le pays de renvoi permet de préserver la défense avant exécution."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les délais de contestation et leur effet sur l'exécution concernent transversalement les OQTF."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La garantie contre l'éloignement effectif laisse subsister la possibilité d'assigner ou de placer en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775210",
+    "numero": "L722-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité d'exécuter une interdiction de retour si l'OQTF ne permet pas l'éloignement constitue un moyen de défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les difficultés d'exécution d'une interdiction accompagnant une OQTF concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit l'exécution forcée de l'interdiction dans le cas prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775206",
+    "numero": "L722-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation d'observations et l'accès à un conseil avant exécution d'une décision étrangère protègent la défense de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'éloignement en exécution d'une décision prise par un autre État constitue une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose de permettre les observations et les communications avant éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775202",
+    "numero": "L722-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les observations et les communications avant remise effective permettent d'exercer les droits avant le départ contraint."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La remise aux autorités d'un autre État constitue une situation spécifique de défense de l'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit les observations et l'accès à des interlocuteurs choisis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775198",
+    "numero": "L722-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La libération conditionnelle des condamnés visés par une mesure d'éloignement permet d'orienter vers le juge de l'application des peines."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le traitement de l'éloignement dans une procédure de libération conditionnelle concerne un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit une possibilité de libération conditionnelle dans les cas référencés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050403",
+    "numero": "L730-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité de départ immédiat et l'absence de délai volontaire disponible déterminent la possibilité d'assignation y compris avec mineur."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation après OQTF sans délai ou après expiration du délai constitue une situation ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut restreindre le lieu de résidence de l'étranger même lorsqu'il est accompagné d'un mineur."
+      }
+    }
+  }
+]

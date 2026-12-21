@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042808018",
+    "numero": "R234-4",
+    "critere": "importance",
+    "motif": "Identifier les cinq voies, l'assimilation des périodes d'activité et les dispenses liées au conjoint."
+  },
+  {
+    "id": "LEGIARTI000042807998",
+    "numero": "R240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les contenus des exceptions sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042807984",
+    "numero": "R251-3",
+    "critere": "danger",
+    "motif": "Vérifier si le texte précise les délais et règles contentieuses au-delà du renvoi."
+  }
+]

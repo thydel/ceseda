@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La libération d'office à tout moment et la compétence distincte pour le maintien du demandeur d'asile déterminent la voie de défense."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle judiciaire ou administratif de la rétention concerne des situations ordinaires de défense de la liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de libération à tout moment et précise le juge compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 48 heures selon la saisine ou l'expiration du délai de contestation permet de contrôler la rapidité du jugement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les requêtes et prolongations en rétention concernent les procédures judiciaires ordinaires du placement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de jugement laisse possible une période supplémentaire de privation de liberté dans les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446971",
+    "numero": "L743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office des irrégularités antérieures impose de soulever les moyens dès la première audience pertinente."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les irrégularités de procédure concernent des situations ordinaires de contestation d'une rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une irrégularité non invoquée à temps peut devenir irrecevable et ne plus permettre de faire lever la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446968",
+    "numero": "L743-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'atteinte substantielle non rétablie aux droits conditionne la levée de rétention pour irrégularité de forme."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de formalités et de garanties concernent des situations ordinaires du contentieux de rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une violation substantielle peut ne pas entraîner la libération si les conditions exigées ne sont pas démontrées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446965",
+    "numero": "L743-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les garanties de représentation, la remise du passeport et la motivation spéciale permettent de demander une alternative à la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'assignation en lieu et place de la rétention constituent une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de garanties ou de remise des documents peut empêcher l'alternative à la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774975",
+    "numero": "L743-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation quotidienne doit être anticipée pour préserver l'assignation substituée à la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'obligation de présentation des personnes assignées judiciairement concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La présentation quotidienne limite les déplacements et crée une obligation dont il faut prévenir le manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du manquement et la saisine du procureur imposent de respecter les obligations de l'assignation judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les manquements à l'assignation alternative à la rétention concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le manquement expose à une sanction et à une saisine du parquet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446959",
+    "numero": "L743-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de faits ou éléments juridiques nouveaux permet de préparer une demande de libération entre deux audiences."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de libération hors audience de prolongation constituent une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le magistrat peut rejeter la demande sans convocation en l'absence d'élément nouveau ou suffisant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527423",
+    "numero": "L743-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures après notification au procureur permet de surveiller l'exécution effective d'une décision de libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification après décision de fin de rétention ou d'assignation concerne une phase spécifique de la procédure."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne peut rester privée de liberté pendant dix heures malgré une décision favorable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446950",
+    "numero": "L743-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel sans formalité particulière et le jugement sous 48 heures permettent d'exercer rapidement le recours judiciaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'appel des ordonnances relatives à la rétention constitue une démarche ordinaire de défense judiciaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une voie d'appel et impose un jugement rapide."
+      }
+    }
+  }
+]

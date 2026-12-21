@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "importance",
+    "motif": "Vérifier le mécanisme de nouveau placement et les plafonds cumulés."
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "danger",
+    "motif": "Lire les conditions de réitération, délais, maxima et contrôle judiciaire."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "importance",
+    "motif": "Lire la liste des infractions et les critères cumulatifs de prolongation exceptionnelle."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "danger",
+    "motif": "Vérifier le seuil pénal, la menace particulière et la durée maximale applicable."
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "critere": "danger",
+    "motif": "Confirmer le plafond total exceptionnel et les cas auxquels renvoie la prolongation."
+  }
+]

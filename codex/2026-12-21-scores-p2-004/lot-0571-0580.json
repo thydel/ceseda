@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774881",
+    "numero": "L751-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable de fuite est la condition à vérifier avant de transformer l'assignation en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transformation d'une assignation liée au transfert en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un risque de fuite caractérisé peut entraîner la privation de liberté de la personne assignée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774879",
+    "numero": "L751-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois renouvellements possibles et les sanctions des manquements imposent de surveiller la durée et les obligations de l'assignation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le renouvellement de l'assignation durant la procédure de responsabilité d'un autre État concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les renouvellements prolongent les restrictions de résidence et les manquements peuvent être sanctionnés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les obligations de coopération, les conditions de visite domiciliaire et la nullité des opérations étrangères à leurs finalités permettent de défendre l'intéressé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les défauts de coopération durant une procédure de transfert constituent un groupe spécifique de situations."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'obstruction peut entraîner une visite domiciliaire conduisant à la notification d'une rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774873",
+    "numero": "L751-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve de l'impossibilité de partir permet de rechercher un maintien sous assignation en cas de report du transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le report d'un transfert impossible constitue une situation spécifique de procédure Dublin."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien temporaire peut être subordonné à une assignation à résidence."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774871",
+    "numero": "L751-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références de durée et d'obligations permettent d'identifier le régime applicable à l'assignation en cas de report."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le maintien sous assignation après report de transfert concerne une catégorie spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les manquements aux prescriptions de cette assignation peuvent entraîner des sanctions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable de fuite, la proportionnalité et le refus de prise en charge déterminent la légalité et la durée de la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention pendant la détermination ou l'exécution du transfert concerne un groupe spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le placement initial de 96 heures puis le maintien nécessaire au transfert permettent une privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les douze critères de risque de fuite, leurs conditions et la réserve de circonstance particulière permettent de contester la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appréciation des garanties et de la coopération de demandeurs sous procédure de transfert concerne un domaine spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable présumé selon les critères peut fonder la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi au régime général de rétention permet d'identifier les garanties et procédures applicables au transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le régime de rétention des personnes visées par un transfert concerne une catégorie spécifique."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte énumère des articles et chapitres applicables sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774855",
+    "numero": "L751-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente du délai de recours et du jugement avant transfert effectif permet de faire respecter la protection judiciaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les délais de contestation du transfert concernent des démarches ordinaires de défense de ce public."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les mesures d'assignation ou de rétention demeurent possibles avant le transfert effectif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774847",
+    "numero": "L752-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux fins anticipées du maintien visées déterminent les possibilités d'assignation pendant le suivi de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation de demandeurs dont le maintien a pris fin dans les cas prévus est une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer une assignation après OQTF malgré la poursuite de l'examen de l'asile."
+      }
+    }
+  }
+]

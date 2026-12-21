@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'effet suspensif de l'appel du parquet et l'exception automatique déterminent la libération effective après ordonnance favorable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel contre une décision de libération avec demande d'effet suspensif concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel suspensif ou automatiquement suspensif dans les cas de terrorisme peut prolonger la privation de liberté jusqu'au fond."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446944",
+    "numero": "L743-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation d'un conseil, l'aide juridictionnelle et l'information sur chaque recours permettent de défendre les droits du retenu."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assistance et l'information judiciaire concernent ordinairement les personnes dont la rétention est examinée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'accès à une assistance et l'information sur les recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774947",
+    "numero": "L743-25",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès à l'avocat, au médecin, à un tiers et à l'alimentation permet de défendre les besoins essentiels pendant le maintien judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces droits concernent les personnes temporairement maintenues à disposition de la justice."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la communication, l'accès aux soins et l'alimentation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774939",
+    "numero": "L744-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès aux renseignements sur les lieux et heures de rétention permet de retracer la situation et les délais de la personne."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recherches du lieu de rétention et des horaires de procédure concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la tenue et la communication des informations de placement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774931",
+    "numero": "L744-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information dans une langue comprise sur le conseil, l'interprète et le médecin permet de réclamer l'exercice des droits en rétention."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'information initiale sur les droits concerne tous les placements en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit une information rapide et compréhensible sur les droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774929",
+    "numero": "L744-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La confidentialité et l'accès de l'avocat au local d'entretien permettent de défendre effectivement la personne retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les entretiens entre personnes retenues et avocats constituent une situation ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la confidentialité de l'entretien et l'accès au local sauf force majeure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774925",
+    "numero": "L744-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification initiale des droits d'asile et des conditions de recevabilité permet de préserver la possibilité de demander protection."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'information sur l'asile en rétention concerne les personnes retenues susceptibles de rechercher une protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit l'information et prévoit une assistance juridique et linguistique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774915",
+    "numero": "L744-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La déclaration de recours pénal au responsable du lieu et sa transmission immédiate permettent de préserver les recours en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les recours pénaux ou pourvois formés pendant la rétention concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition aménage l'exercice et la transmission immédiate des recours pénaux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774913",
+    "numero": "L744-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'audition possible de l'avocat après départ avant audience d'appel permet de maintenir une défense malgré l'exécution provisoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'éloignement avant appel d'une interdiction du territoire prononcée comme peine principale vise une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit l'audition du conseil sur demande dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de fin, poursuite et réitération d'assignation pendant la procédure de transfert permettent de contester la mesure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation durant la détermination ou l'exécution du transfert constitue une situation importante de défense de l'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'assignation peut restreindre le séjour pendant la détermination puis l'exécution raisonnablement envisageable du transfert."
+      }
+    }
+  }
+]

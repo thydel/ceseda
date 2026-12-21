@@ -1,0 +1,14 @@
+[
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de l'effet suspensif et ses cas automatiques."
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions à la fin immédiate et la possibilité de réitération de l'assignation."
+  }
+]

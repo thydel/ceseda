@@ -214,3 +214,17 @@ indique les distributions, limites et contrôles. Du relevé initial à
 la validation assemblée, 8 min 10 s. Quotas finaux et crédits non
 observés. Le [bilan de série](md/scores-p2.md) fixe la reprise au rang
 501, L722-2. Arrêt à 500 articles sur 1 136, sans fusion.
+
+
+## Scores-p2-004 du 21 décembre 2026 — Codex
+
+Le [lot 004](tasks/scores-p2-004.md) couvre les rangs 501 à 700 de la
+projection partagée, de L722-2 à R312-10. Les vingt checkpoints et les
+[600 valeurs](codex/2026-12-21-scores-p2-004/scores.json) sont validés ;
+53 retours au texte par critère pour 46 articles, neuf null motivés
+en danger. 55 617 caractères de résumé et 53 648 de texte et nota.
+Le [rapport](codex/2026-12-21-scores-p2-004/rapport.md) indique les
+distributions, les réserves et la durée de peine incomplète de L824-1.
+Du relevé initial à la validation assemblée, 8 min 21 s. Quotas finaux
+et crédits non observés. Le [bilan de série](md/scores-p2.md) fixe la
+reprise au rang 701, R313-8. Arrêt à 700 articles sur 1 136, sans fusion.

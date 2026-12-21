@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi aux délais réglementaires et la note transitoire concernant les demandes d'asile."
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "danger",
+    "motif": "Lire les délais de jugement lors d'une contrainte en cours d'instance et le terme de demande d'aide juridictionnelle."
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "critere": "danger",
+    "motif": "Vérifier que le délai de recours est désormais fixé par décret et non chiffré dans l'article."
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "critere": "danger",
+    "motif": "Vérifier si les règles bilatérales sont exposées dans l'article au-delà du renvoi à l'annexe."
+  }
+]

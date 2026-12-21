@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de nouveau placement, le délai de 48 heures et les plafonds de cumul permettent de contester une rétention répétée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention répétée pour une même mesure d'éloignement est une situation spécifique de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Plusieurs placements peuvent cumuler jusqu'à 360 ou 540 jours de privation de liberté selon les cas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086430",
+    "numero": "L741-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 96 heures suivant notification permet de préparer la contestation judiciaire du placement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La contestation du placement est une démarche ordinaire de défense des personnes retenues."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai de 96 heures peut faire perdre la contestation initiale de la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086427",
+    "numero": "L742-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La saisine judiciaire au terme des 96 heures permet de vérifier le contrôle requis avant un maintien prolongé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première prolongation concerne ordinairement les personnes dont la rétention se poursuit au-delà du placement initial."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le juge peut prolonger la privation de liberté après les 96 heures initiales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086424",
+    "numero": "L742-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le décompte des 26 jours depuis l'expiration du placement initial permet de vérifier la durée légale du maintien."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La durée de la première prolongation concerne les procédures ordinaires de rétention prolongée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La première prolongation judiciaire permet 26 jours supplémentaires de privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086319",
+    "numero": "L742-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs des prolongations ultérieures et le plafond de 90 jours sont déterminants pour défendre la libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les prolongations au-delà de trente jours concernent une phase spécifique de la rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Deux prolongations peuvent porter la durée totale de rétention à 90 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste pénale exacte, le seuil de menace et la perspective raisonnable permettent de contrôler la prolongation exceptionnelle au-delà de 90 jours."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention prolongée pour terrorisme ou certaines infractions graves avec menace particulière constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les prolongations dans les conditions prévues peuvent porter la privation de liberté à 180 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux cas référencés et le maximum total de 210 jours permettent de vérifier une prolongation exceptionnelle supplémentaire."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le dépassement du plafond de L742-6 dans les cas exceptionnels constitue une circonstance très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une nouvelle période de trente jours peut prolonger la rétention jusqu'à 210 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446905",
+    "numero": "L742-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de solliciter une mise en liberté hors audience et la distinction de juge pour l'asile permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de libération pendant la rétention concernent des situations ordinaires de défense de la liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une voie de demande de libération et précise la juridiction compétente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775024",
+    "numero": "L742-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La libération immédiate et l'autorisation provisoire de séjour après annulation permettent d'exiger l'exécution de la décision judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'annulation de l'éloignement pendant la rétention constitue une situation spécifique de recours."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose la fin immédiate de la rétention et la délivrance d'une autorisation provisoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446902",
+    "numero": "L742-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de départ persistante et la possibilité d'assignation après libération imposent de vérifier la situation juridique restante."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La fin de rétention sans disparition de la mesure d'éloignement concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La sortie de rétention peut être suivie d'une assignation et le défaut de rappel n'invalide pas une procédure ultérieure."
+      }
+    }
+  }
+]

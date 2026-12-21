@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042808052",
+    "numero": "R233-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les garanties de maintien après maladie, chômage involontaire ou formation permettent au travailleur européen de défendre son séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions ou pertes d'emploi des citoyens européens constituent des situations ordinaires d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La limite de six mois après perte d'emploi précoce et les conditions d'inscription peuvent compromettre la conservation du droit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808050",
+    "numero": "R233-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien après décès, départ ou rupture du mariage permet au proche citoyen européen de rechercher un droit individuel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture ou disparition du lien familial avec le citoyen rejoint concerne une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de remplir individuellement les conditions avant le séjour permanent peut faire obstacle au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808048",
+    "numero": "R233-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre voies de maintien après divorce et la condition de résidence après décès permettent de défendre le séjour du proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture de vie familiale ou le décès du citoyen rejoint concerne des situations spécifiques de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de conditions du maintien familial ou de droit individuel avant séjour permanent peut compromettre le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808046",
+    "numero": "R233-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien jusqu'à la fin des études secondaires protège les enfants et le proche gardien en cas de départ ou décès du citoyen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La scolarité d'enfants après départ ou décès de leur parent européen constitue une situation familiale spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit temporairement le droit au séjour des enfants et du gardien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les justificatifs, les délais de demande et renouvellement et les absences tolérées déterminent la délivrance et la conservation de la carte familiale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première délivrance et le renouvellement des cartes de proches non européens constituent des démarches ordinaires de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des pièces ou des conditions matérielles et le dépassement des délais peuvent compromettre la délivrance ou conservation de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808032",
+    "numero": "R233-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'extension des modalités de délivrance aux proches relevant des liens privés et familiaux permet d'orienter leur demande."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les autres liens familiaux ou privés durables avec un citoyen européen concernent un ensemble spécifique de dossiers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend les modalités de délivrance de titre aux autres proches visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808028",
+    "numero": "R233-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance du droit au séjour indépendante de la carte ou de l'attestation permet de défendre les droits avant leur délivrance."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'attente de documents de séjour concerne de nombreuses catégories relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit de subordonner le droit au séjour à la détention de ces documents."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808024",
+    "numero": "R234-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte permanente facultative et renouvelable de plein droit permet de justifier le séjour permanent du citoyen européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande de carte permanente par les citoyens européens installés durablement constitue une démarche ordinaire."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le public soumis au régime transitoire doit cependant demander un titre pour exercer une activité professionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808022",
+    "numero": "R234-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le dépôt dans les deux mois précédant la fin des cinq ans, la délivrance sous six mois et le renouvellement permettent de préparer le titre permanent familial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de séjour permanent des proches non européens constituent une démarche spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de respecter le calendrier de demande et de renouvellement peut créer des difficultés documentaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808020",
+    "numero": "R234-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve par tout moyen et les absences tolérées permettent de défendre la continuité du séjour permanent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La preuve de durée de séjour et les absences concernent ordinairement les demandeurs de séjour permanent."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exécution d'un éloignement interrompt la continuité et les absences non couvertes peuvent compromettre le calcul."
+      }
+    }
+  }
+]

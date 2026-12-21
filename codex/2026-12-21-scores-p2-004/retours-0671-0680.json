@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042808048",
+    "numero": "R233-9",
+    "critere": "importance",
+    "motif": "Lire les exceptions de divorce, garde, violences et droit de visite."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "importance",
+    "motif": "Vérifier les délais, pièces, assurances et absences préservant la validité."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "danger",
+    "motif": "Lire les conditions de preuve, les vérifications non systématiques et les obligations de renouvellement."
+  }
+]

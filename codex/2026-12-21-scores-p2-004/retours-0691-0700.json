@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "critere": "importance",
+    "motif": "Vérifier la répartition des autorités et le renvoi aux conditions d'application du décret."
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "critere": "danger",
+    "motif": "Lire le point de départ du délai et vérifier la nota d'application."
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "critere": "danger",
+    "motif": "Identifier les règles contentieuses et les dispositions expressément exclues."
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "critere": "danger",
+    "motif": "Vérifier le délai, l'irrecevabilité et le renvoi aux conditions d'application."
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes du rejet implicite et la nota d'application."
+  }
+]

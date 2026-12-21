@@ -10,6 +10,9 @@ L'opérateur décide du lancement selon les quotas disponibles.
 Relever quotas 5 h et hebdomadaire avant/après, reset, modèle, durée et
 crédits éventuels. Ne pas engager de crédits supplémentaires.
 
+- 5-hour limit 78% left / 51% left
+- Weekly limit 21% left / 17% left
+
 ## Périmètre
 
 Prérequis : [scores-p2-003](scores-p2-003.md) validée.
@@ -73,3 +76,30 @@ Use the existing shared P2 projection and tools. Process only ranks
 Validate checkpoints, resume without repeating completed articles,
 and stop after 200 validated articles. No other task, merge or git write.
 ```
+
+
+## Bilan du 21 décembre 2026
+
+**TL;DR** — 200 articles, 600 valeurs validées, vingt checkpoints.
+53 retours par critère sur 46 articles, neuf null en danger. Durée
+8 min 21 s ; consommation non mesurée. Série à 700 / 1 136,
+prochaine reprise au rang 701.
+
+Rangs filtrés 501 à 700, L722-2 (LEGIARTI000042775230) à
+R312-10 (LEGIARTI000042807860). Prochain id LEGIARTI000042807826
+(R313-8, rang 701). Dossier commun `codex/2026-12-21-scores-p2/`,
+[provenance](../codex/2026-12-21-scores-p2/provenance.json),
+[projection](../codex/2026-12-21-scores-p2/projection.json) et
+[manifeste](../codex/2026-12-21-scores-p2/manifest.json).
+Dossier individuel `codex/2026-12-21-scores-p2-004/` :
+[scores](../codex/2026-12-21-scores-p2-004/scores.json),
+[retours](../codex/2026-12-21-scores-p2-004/retours.json),
+[rapport](../codex/2026-12-21-scores-p2-004/rapport.md).
+
+55 617 caractères de résumé, 53 648 de texte et nota en retour ciblé.
+Les null correspondent à des renvois dont les effets ne sont pas
+suffisamment décrits. L824-1 présente une durée d'emprisonnement
+incomplète dans la source. Relevés initiaux de Thierry : quota cinq
+heures 78 %, hebdomadaire 21 % ; relevés finaux, reset, configuration
+exacte et crédits à compléter si observables. Arrêt après validation
+du lot.

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774614",
+    "numero": "L813-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de proportionnalité et les motifs limitatifs des entraves permettent de dénoncer une contrainte injustifiée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les modalités de contrainte concernent les personnes retenues lors des vérifications de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les menottes ou entraves restent possibles en cas de danger ou de risque de fuite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086302",
+    "numero": "L813-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les mentions obligatoires, la copie du procès-verbal et le droit de refuser de signer permettent de contrôler la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La remise et la vérification des procès-verbaux de retenue concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la traçabilité des opérations et la remise des pièces à l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774606",
+    "numero": "L813-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'imputation de la durée de retenue sur la garde à vue permet d'éviter une prolongation indue de privation de liberté."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le passage d'une retenue de séjour à une garde à vue constitue une phase procédurale spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle limite le cumul des durées privatives de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774602",
+    "numero": "L813-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nullité des prescriptions méconnues et sa réserve permettent d'identifier un moyen de contestation de la retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification de régularité des opérations de retenue constitue une démarche ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition institue une sanction procédurale des irrégularités sous la réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé d'identité et les modalités de restitution permettent de défendre les droits après retenue du passeport."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La conservation policière des documents lors de contrôles du séjour concerne des situations importantes de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La retenue du passeport ou document de voyage prive la personne de son document originel malgré le récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774586",
+    "numero": "L821-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'entrée pénalement sanctionnées, les dérogations et la condition de constatation des faits déterminent la défense pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les poursuites pour entrée irrégulière constatée aux conditions légales concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'entrée dans les cas visés expose à une peine d'emprisonnement et à une interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774582",
+    "numero": "L821-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'entrée et le refus d'empreintes et de photographies déterminent le risque pénal lors du franchissement frontalier."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le refus de prélèvements après contrôle à une frontière externe dans les conditions définies est une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus dans les cas prévus expose à un an d'emprisonnement et à trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774578",
+    "numero": "L821-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La non-présentation de documents ou les renseignements inexacts lors d'un refus d'entrée peuvent entraîner une sanction pénale majeure."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les manquements documentaires lors d'un refus d'entrée concernent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne encourt trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774576",
+    "numero": "L821-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions de soustraction ou d'aide à la soustraction à la zone d'attente imposent de repérer les actes poursuivis et leurs aggravations."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les tentatives de soustraction à la zone d'attente constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou son aide expose à des peines pouvant atteindre sept ans de prison et une interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774574",
+    "numero": "L821-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus des modalités de transport ou la soustraction au refus d'entrée exposent à une lourde sanction qu'il faut anticiper."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction au refus frontalier ou le refus de transport constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement expose à trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  }
+]

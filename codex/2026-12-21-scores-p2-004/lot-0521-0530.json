@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049056438",
+    "numero": "L732-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours distinct même après confirmation de l'éloignement permet de préserver la contestation de l'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours contre l'assignation aux fins d'éloignement constituent une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la contestation de l'assignation même lorsqu'elle est notifiée ultérieurement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775142",
+    "numero": "L732-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'autorisation de travail accompagnant les assignations visées permet de défendre les droits professionnels de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le travail pendant une assignation médicale ou probatoire concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit une autorisation de travail aux personnes relevant des deux régimes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775136",
+    "numero": "L733-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les présentations périodiques et la convocation consulaire sont des obligations à identifier pour éviter un manquement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les obligations de présentation concernent ordinairement les personnes assignées à résidence."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les passages obligatoires auprès des services et du consulat contraignent les déplacements et peuvent compromettre la situation en cas de manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775134",
+    "numero": "L733-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les plafonds de trois et dix heures et la prise en compte de la vie familiale permettent de vérifier les contraintes imposées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les obligations de présence domiciliaire peuvent concerner diverses situations d'assignation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer jusqu'à dix heures consécutives de présence au domicile dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775122",
+    "numero": "L733-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence injustifiée à un rendez-vous consulaire peut déclencher une conduite forcée et doit être anticipée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La conduite au consulat après défaut de présentation concerne une situation spécifique d'assignation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La police ou la gendarmerie peut conduire de force l'intéressé au consulat après absence injustifiée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446937",
+    "numero": "L733-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle de l'absence injustifiée et l'autorisation judiciaire permettent de contester une visite du domicile en vue du consulat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La visite domiciliaire après obstruction à la présentation consulaire constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une visite policière du domicile peut mener à une conduite forcée et à une notification de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446933",
+    "numero": "L733-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle judiciaire de l'exécutabilité et de l'obstruction volontaire détermine la possibilité d'une visite en vue de l'éloignement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La visite domiciliaire après obstruction dans une procédure d'éloignement concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La visite peut permettre l'éloignement effectif immédiat ou la notification d'une rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446926",
+    "numero": "L733-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La validité de 144 heures de l'ordonnance et sa notification traduite avec voies de recours permettent de contrôler la visite."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'exécution d'une ordonnance de visite de domicile constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'ordonnance exécutoire sur minute permet une visite du domicile pendant six jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel non suspensif jugé sous 48 heures impose de réagir rapidement à l'autorisation de visite."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les recours contre les visites domiciliaires autorisées constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence d'effet suspensif et le rejet possible sans convocation peuvent laisser la visite être exécutée avant contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775100",
+    "numero": "L733-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le consentement, le plafond de deux ans et la possibilité de modification des obligations encadrent la surveillance électronique mobile."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La surveillance électronique de personnes assignées pour des mesures liées au terrorisme constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le port permanent d'un dispositif de localisation peut porter fortement atteinte à la vie privée malgré le consentement et les limites prévues."
+      }
+    }
+  }
+]

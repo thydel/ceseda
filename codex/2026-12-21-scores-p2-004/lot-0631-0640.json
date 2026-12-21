@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774544",
+    "numero": "L822-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus d'empreintes et de photographies en situation irrégulière expose à des sanctions qu'il faut anticiper lors des contrôles."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le refus des prélèvements d'identité en situation irrégulière concerne une catégorie spécifique de contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus est sanctionné par un an de prison, une amende et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774521",
+    "numero": "L823-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La répression de l'aide même indirecte et la réserve des exemptions humanitaires sont essentielles pour sécuriser l'accompagnement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'aide à la circulation ou au séjour de personnes en situation irrégulière peut concerner diverses situations d'accompagnement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide non exemptée ou sa tentative expose à cinq ans de prison et 30 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774519",
+    "numero": "L823-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La répression de l'aide dans les autres États visés et la réserve des exemptions permettent de vérifier les risques de l'accompagnement international."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'aide à un séjour ou déplacement irrégulier dans un autre État concerné constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide ou sa tentative hors exemption expose à cinq ans de prison et une lourde amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les circonstances aggravantes, notamment la mise en danger et l'hébergement indigne, permettent de repérer des faits gravement sanctionnés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les infractions d'aide avec circonstances aggravantes concernent des configurations spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les peines d'emprisonnement ou de réclusion peuvent atteindre quinze ans en présence de deux aggravations dont la bande organisée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774507",
+    "numero": "L823-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les peines complémentaires de dix ans ou définitives déterminent le risque sur le droit au séjour de l'étranger condamné pour aide irrégulière."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les interdictions du territoire après condamnation pour aide irrégulière constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'étranger condamné peut subir dix ans d'interdiction ou une interdiction définitive dans les cas aggravés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exemptions familiales et humanitaires sans contrepartie permettent de sécuriser la solidarité et l'accompagnement juridique ou social."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'aide gratuite de proches ou bénévoles constitue une situation importante dans les permanences généralistes."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les exemptions familiales excluent certaines situations de polygamie et ne couvrent que l'aide à la circulation ou au séjour visée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052092142",
+    "numero": "L823-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le but exclusif d'obtenir un titre, une protection ou la nationalité doit être identifié pour prévenir une qualification pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les allégations de mariage ou reconnaissance d'enfant frauduleux concernent un ensemble spécifique de dossiers familiaux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le mariage ou la reconnaissance aux seules fins visées expose à cinq ans de prison et 75 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774477",
+    "numero": "L823-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les interdictions du territoire complémentaires déterminent les conséquences d'une condamnation pénale liée au mariage ou à la reconnaissance."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les interdictions après condamnation pour mariage ou reconnaissance frauduleux constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La condamnation peut entraîner une interdiction du territoire de dix ans ou définitive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774465",
+    "numero": "L824-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les obligations documentaires et d'information pour exécuter l'éloignement doivent être identifiées face au risque de poursuites."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le défaut de coopération documentaire dans une procédure d'éloignement concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement expose à l'emprisonnement dont la durée n'est pas entièrement exprimée et à dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774463",
+    "numero": "L824-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus des prélèvements d'identité en présence d'une mesure d'éloignement expose à la sanction pénale référencée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le refus d'empreintes ou de photographies de personnes visées par un éloignement constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus expose aux sanctions de prison et d'interdiction du territoire prévues à L822-1."
+      }
+    }
+  }
+]

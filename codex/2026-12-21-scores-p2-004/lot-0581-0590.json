@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774845",
+    "numero": "L752-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nécessité de l'examen des fondements de l'asile ou des exigences de sécurité permet de vérifier la légalité du placement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention de demandeurs dont le maintien a pris fin dans les cas de L752-1 constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le risque de soustraction ou les exigences de sécurité peuvent entraîner la privation de liberté pendant le traitement de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774841",
+    "numero": "L752-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les renvois aux règles d'assignation et aux sanctions permettent d'identifier les obligations de la personne concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les assignations après fin du maintien dans le régime visé concernent une catégorie spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le manquement aux prescriptions de l'assignation est sanctionné selon les dispositions citées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774839",
+    "numero": "L752-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références au régime général de rétention permettent d'identifier les règles de placement et de maintien applicables."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention des demandeurs relevant de L752-2 concerne un groupe spécifique de personnes."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à de nombreuses dispositions sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774833",
+    "numero": "L752-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de suspension jusqu'à la fin du recours d'asile permet de défendre le maintien après sa cessation anticipée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours en suspension après certaines fins du maintien constituent une démarche importante de défense de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de suspension de l'éloignement jusqu'au terme prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056435",
+    "numero": "L752-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le juge déjà saisi du recours OQTF peut connaître de la suspension avant jugement, ce qui facilite la défense conjointe."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de suspension pendant une instance OQTF constitue une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la demande de suspension devant le juge déjà saisi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nouvelle possibilité de demander suspension d'une OQTF définitive et le départ du délai à notification de la contrainte sont déterminants."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La suspension après OQTF définitive suivie d'une assignation ou rétention constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le nouveau délai applicable dès notification de la contrainte impose de saisir rapidement le juge pour bénéficier de la suspension."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'éloignement pendant le délai de suspension et jusqu'à la décision du juge protège l'effectivité du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de suspension d'une OQTF définitive concernent un ensemble spécifique de procédures."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'absence d'exécution effective pendant les délais protecteurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774812",
+    "numero": "L752-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve d'éléments sérieux liés à la demande d'asile permet d'obtenir la suspension du départ pendant le recours CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de suspension sur éléments sérieux relève d'un contentieux spécifique après fin du maintien."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'éléments sérieux peut empêcher la suspension et laisser l'éloignement exécutable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774810",
+    "numero": "L752-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin de l'assignation ou rétention après suspension et l'exception de menace grave doivent être vérifiées immédiatement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les effets d'une suspension accordée sur les mesures de contrainte concernent une phase spécifique de recours."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rétention peut continuer malgré la suspension en présence de l'exception de menace grave."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774802",
+    "numero": "L753-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'assignation ou rétention durant l'asile et la poursuite après décision négative déterminent la défense contre la contrainte."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'asile de personnes expulsées ou interdites du territoire constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La demande d'asile peut conduire à une rétention qui se poursuit après rejet ou irrecevabilité jusqu'au départ."
+      }
+    }
+  }
+]

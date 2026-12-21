@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande d'aide juridictionnelle et la modification des délais de jugement en cas d'assignation ou rétention structurent la défense contentieuse."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La procédure collégiale spéciale concerne de nombreuses contestations administratives en matière de séjour et d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide juridictionnelle doit être demandée au plus tard au dépôt du recours et la contrainte peut accélérer fortement le jugement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050149",
+    "numero": "L921-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours sous sept jours et le jugement sous quinze jours imposent de préparer immédiatement la contestation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le recours à juge unique selon cette procédure concerne des situations importantes de défense de l'étranger."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'expiration du délai de sept jours peut entraîner la perte du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai réglementaire de saisine et les 96 heures de jugement après son expiration déterminent l'urgence du recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La procédure urgente à juge unique concerne des situations importantes de défense sous contrainte."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai de saisine fixé par décret peut être décisif pour préserver le recours et le jugement intervient rapidement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050183",
+    "numero": "L921-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rétention survenue en cours d'instance déclenche le délai de jugement de 144 heures et impose d'accélérer la préparation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention intervenant pendant une instance déjà engagée constitue une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le passage à un délai de jugement de 144 heures peut réduire le temps disponible pour organiser la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050197",
+    "numero": "L922-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'audience publique, l'accès aux pièces, l'interprète et le conseil d'office permettent d'exercer les droits devant le juge unique."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les audiences à juge unique en matière d'éloignement et de contrainte concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'affaire peut être jugée en l'absence de la personne régulièrement convoquée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les accords bilatéraux référencés peuvent déterminer le régime d'entrée et de séjour selon la nationalité et doivent être identifiés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'application d'accords particuliers de séjour selon la nationalité concerne diverses démarches de résidents étrangers."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à la liste des accords sans détailler leurs conditions favorables ou restrictives."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808554",
+    "numero": "R121-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le pilotage du premier accueil et la coordination de l'hébergement par l'OFII permettent d'orienter le demandeur vers les structures compétentes."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le premier accueil et l'orientation des demandeurs d'asile concernent des démarches transversales de ce public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition organise le premier accueil et l'accompagnement sans restriction défavorable propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808470",
+    "numero": "R121-35",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les certifications d'état civil, signalements aux autorités et indications de pays interdits permettent de mobiliser les compétences de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches documentaires et d'accès aux droits des personnes protégées sont des situations ordinaires d'accompagnement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'indication des pays interdits de voyage peut restreindre les déplacements des bénéficiaires de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808456",
+    "numero": "R*122-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence du préfet ou du préfet de police à Paris permet d'adresser la démarche au service compétent."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'identification de l'autorité de séjour concerne de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle désigne l'autorité administrative compétente sans mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808454",
+    "numero": "D122-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "La compétence des postes consulaires et missions diplomatiques permet d'orienter une demande de visa."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de visa concernent de nombreuses démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition désigne les autorités de délivrance des visas."
+      }
+    }
+  }
+]

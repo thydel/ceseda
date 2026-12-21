@@ -55,3 +55,20 @@ Empreintes des sources et projection vérifiées, vingt checkpoints validés.
 **État de la série : 500 / 1 136 articles, 1 500 / 3 408 critères.**
 Prochain article : L722-2 (LEGIARTI000042775230), rang 501. Aucun
 assemblage global.
+
+
+## Lot 004 du 21 décembre 2026
+
+[Lot 004](../tasks/scores-p2-004.md) complet : 200 articles, 600 critères,
+53 traces par critère sur 46 articles. [Scores](../codex/2026-12-21-scores-p2-004/scores.json),
+[retours](../codex/2026-12-21-scores-p2-004/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-004/rapport.md).
+Rangs 501 à 700, L722-2 à R312-10, aucun recouvrement ni lacune avec
+les trois lots précédents. Neuf null motivés en danger par des
+renvois non explicités. L824-1 présente une peine d'emprisonnement
+sans unité de durée. Empreintes des sources et projection vérifiées,
+vingt checkpoints validés.
+
+**État de la série : 700 / 1 136 articles, 2 100 / 3 408 critères.**
+Prochain article : R313-8 (LEGIARTI000042807826), rang 701. Aucun
+assemblage global.

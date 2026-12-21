@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042774800",
+    "numero": "L753-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les raisons impérieuses, l'examen individuel, la vulnérabilité et l'insuffisance des alternatives sont déterminants pour défendre la liberté."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention pour raisons impérieuses visant un demandeur expulsé ou interdit du territoire concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une appréciation individuelle des raisons impérieuses peut conduire à une rétention malgré la demande d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774796",
+    "numero": "L753-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les renvois aux obligations et aux sanctions permettent de vérifier le régime d'assignation après expulsion ou interdiction."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les assignations de demandeurs concernés par une expulsion ou interdiction constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les manquements à l'assignation sont sanctionnés selon les dispositions citées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774794",
+    "numero": "L753-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références au régime général de rétention permettent d'orienter vers les règles de contrôle applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention des demandeurs d'asile sous mesures d'expulsion ou interdiction constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte désigne les dispositions applicables sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774790",
+    "numero": "L753-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de traitement accéléré référencé et ses réserves imposent une préparation rapide de la demande d'asile sous contrainte."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'examen accéléré du dossier de personnes expulsées ou interdites et placées sous contrainte est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le traitement selon les modalités et délais spécifiques peut réduire le temps disponible pour préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774788",
+    "numero": "L753-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'octroi d'une protection impose la fin de la rétention même si d'autres mesures de surveillance restent possibles."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La reconnaissance d'une protection pendant la rétention dans cette procédure constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la fin de la rétention dès obtention de la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056416",
+    "numero": "L753-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suspension de l'éloignement et le point de départ des délais à notification de la décision de l'OFPRA permettent d'organiser le recours urgent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de suspension après rejet de l'asile de personnes expulsées ou interdites constituent un contentieux spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La saisine dans le délai courant à notification conditionne la possibilité d'obtenir une suspension."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056420",
+    "numero": "L753-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence d'éloignement effectif pendant le délai et jusqu'au jugement protège l'exercice de la demande de suspension."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les protections temporaires pendant ces demandes de suspension concernent une situation spécifique d'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit l'exécution effective pendant les périodes de protection prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774778",
+    "numero": "L753-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les éléments sérieux liés à la demande d'asile déterminent la possibilité de suspendre l'éloignement pendant le recours CNDA."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La suspension judiciaire dans la procédure spéciale après rejet de l'asile est une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'éléments sérieux peut laisser la mesure d'éloignement exécutable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774776",
+    "numero": "L753-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La persistance des mesures de contrainte malgré une suspension judiciaire impose de prévoir une défense distincte contre celles-ci."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mesures de surveillance après suspension dans le cadre spécial constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une rétention peut continuer même lorsque le juge suspend l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774768",
+    "numero": "L754-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de cinq jours, les faits postérieurs et le cas distinct du pays d'origine sûr doivent être repérés dès l'arrivée en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile présentée en rétention constitue une situation spécifique susceptible de se présenter régulièrement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai ou l'irrecevabilité spéciale peut empêcher l'examen de la demande de protection."
+      }
+    }
+  }
+]

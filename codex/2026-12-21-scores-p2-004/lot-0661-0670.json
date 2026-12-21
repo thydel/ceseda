@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000043407476",
+    "numero": "R*122-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence particulière du préfet de police dans les trois aéroports permet d'identifier l'autorité responsable des décisions de contrainte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les procédures de zone d'attente et d'éloignement dans les aéroports désignés constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition attribue des compétences administratives sans créer de restriction individuelle propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049991055",
+    "numero": "R142-59",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Les finalités de France-Visas permettent d'identifier le système utilisé pour l'instruction et le contrôle des demandes."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt et l'instruction des visas concernent de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les échanges de données et leur utilisation contre la fraude peuvent affecter l'instruction d'une demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808096",
+    "numero": "R221-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La pièce d'identité ou le passeport valide permet de faire valoir l'admission du citoyen de l'Union en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La présentation d'un document à l'entrée concerne ordinairement les citoyens de l'Union se déplaçant en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'admission sur présentation d'un document valide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La dispense liée à la carte familiale et le visa gratuit accéléré sur preuve du lien familial facilitent l'admission des proches."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'entrée de proches de citoyens de l'Union constituent des démarches ordinaires de mobilité familiale."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut des documents ou preuves de lien familial exigés peut faire obstacle à l'admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808080",
+    "numero": "R231-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'attestation immédiate d'enregistrement et l'interdiction d'en faire une condition d'autres droits permettent de défendre les démarches du citoyen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'enregistrement municipal concerne les citoyens de l'Union s'installant habituellement en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la délivrance de l'attestation et exclut son opposabilité comme condition préalable d'autres droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808066",
+    "numero": "R233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond du RSA, l'examen individuel des ressources et les garanties liées à l'assurance permettent de défendre le droit de séjour européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les ressources et l'assurance maladie constituent des questions ordinaires de séjour des citoyens européens."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources ou de la couverture exigée peut compromettre le séjour malgré le plafond et l'examen individuel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808062",
+    "numero": "R233-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La recherche continue d'emploi et les chances réelles d'embauche permettent de contester un éloignement du citoyen européen pour irrégularité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les citoyens européens cherchant un emploi constituent un public ordinaire d'accompagnement professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle protège de l'éloignement pour séjour irrégulier lorsque les conditions sont remplies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808060",
+    "numero": "R233-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte et l'autorisation de travail requises pendant les mesures transitoires d'adhésion permettent de vérifier le droit au salariat."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le travail d'un citoyen de l'Union encore soumis à des mesures transitoires d'adhésion est une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de titre et d'autorisation peut empêcher l'accès au salariat dans ce régime transitoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808058",
+    "numero": "R233-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de dispense d'autorisation des proches et les mentions de leur carte permettent de défendre leur accès à l'emploi."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'accès au travail de proches d'un citoyen soumis à des mesures transitoires constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de carte et d'autorisation de travail peut bloquer le salariat hors dispense prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808056",
+    "numero": "R233-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les douze mois d'admission continue au marché du travail ouvrent un nouveau titre permettant le salariat sans autorisation."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La sortie d'un régime transitoire par douze mois de travail continu constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet de poursuivre le salariat sans autorisation et étend cette faculté à la famille."
+      }
+    }
+  }
+]

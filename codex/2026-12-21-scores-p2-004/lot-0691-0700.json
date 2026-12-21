@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807888",
+    "numero": "R311-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve des conditions d'admission du pays de destination permet de préparer un transit régulier par la France."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le transit par la France vers un autre pays concerne une situation spécifique de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de preuve des conditions du pays de destination peut empêcher le transit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre commission pour long séjour et sous-directeur pour court séjour permet d'exercer le recours préalable obligatoire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de refus de visas constituent un domaine important d'accompagnement des démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de saisine préalable de l'autorité compétente rend le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trente jours à compter de la notification permet de préserver le recours administratif obligatoire contre le refus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les délais de contestation des refus de visas concernent ordinairement les personnes dont la demande est refusée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai de trente jours peut entraîner la perte du recours préalable et de l'accès au juge."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La saisine du tribunal après rejet administratif et la procédure spécifique des visas de court séjour permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le recours juridictionnel après rejet administratif d'une demande de visa constitue une démarche ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de recours et les exceptions procédurales peuvent compromettre la contestation si les conditions applicables sont méconnues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours préalable devant le sous-directeur sous trente jours permet de préserver la contestation d'un refus ETIAS."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le refus d'autorisation de voyage selon cette procédure constitue une situation spécialisée de mobilité."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence de recours préalable dans le délai rend le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052008237",
+    "numero": "R312-7-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de saisir le tribunal après rejet du recours ETIAS permet d'identifier le régime contentieux applicable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le contentieux après rejet du recours contre l'autorisation de voyage constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de recours et l'exclusion de certaines règles de procédure imposent de vérifier la recevabilité de la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046000346",
+    "numero": "R312-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation en français, les personnes habilitées et l'effet conservatoire du recours administratif permettent de préparer un recours recevable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La rédaction et le dépôt des recours administratifs concernent ordinairement les contestations de visas."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un recours insuffisamment motivé ou mal dirigé peut compromettre le bénéfice du recours préalable qui conserve seul le délai contentieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite au bout de deux mois et l'information dans l'accusé de réception permettent de surveiller l'ouverture du contentieux."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le silence sur les recours administratifs de visas et autorisations de voyage concerne des démarches ordinaires de contestation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le rejet implicite maintient les motifs défavorables et impose de surveiller les délais de contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807862",
+    "numero": "R312-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de travail non autorisé, fraude, détournement de finalité ou ordre public déterminent la possibilité d'abrogation du visa de court séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'abrogation d'un visa de court séjour pour ces motifs concerne une situation spécifique de contrôle de l'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'abrogation du visa peut priver l'étranger du fondement de son court séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807860",
+    "numero": "R312-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de fraude, détournement de finalité et trouble à l'ordre public déterminent la possibilité d'abroger le visa de long séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'abrogation d'un visa de plus de trois mois pour les motifs visés constitue une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'abrogation du visa de long séjour peut compromettre immédiatement la régularité du séjour."
+      }
+    }
+  }
+]

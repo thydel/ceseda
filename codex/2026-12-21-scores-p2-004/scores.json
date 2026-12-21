@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "LEGIARTI000042775230",
+    "numero": "L722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suppression de deux conditions préalables de la procédure référencée doit être repérée lorsque l'expulsion ou une interdiction est en cause."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recours à cette procédure dérogatoire pour expulsion ou interdiction du territoire concerne des situations spécialisées."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte écarte deux garanties préalables sans décrire la procédure de L733-8 ni l'étendue de ses effets."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775226",
+    "numero": "L722-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois dates permettant d'engager l'exécution forcée imposent de vérifier la notification et le délai volontaire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'engagement de l'exécution d'une OQTF est une question transversale des dossiers d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exécution forcée peut commencer dès notification d'une OQTF sans délai ou de l'interruption du délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775224",
+    "numero": "L722-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le début d'exécution dès notification et l'exécution d'office des interdictions en vigueur déterminent l'urgence de la défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'exécution de mesures autres que l'OQTF et des interdictions de retour concerne des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut engager immédiatement l'exécution forcée des mesures mentionnées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775222",
+    "numero": "L722-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'exécuter d'office une interdiction administrative du territoire contre un mineur permet de défendre celui-ci."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'exécution envisagée d'une interdiction administrative contre un mineur correspond à une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'exécution forcée de cette mesure contre les mineurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775212",
+    "numero": "L722-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente des délais de recours et des jugements sur l'OQTF ou le pays de renvoi permet de préserver la défense avant exécution."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les délais de contestation et leur effet sur l'exécution concernent transversalement les OQTF."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La garantie contre l'éloignement effectif laisse subsister la possibilité d'assigner ou de placer en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775210",
+    "numero": "L722-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité d'exécuter une interdiction de retour si l'OQTF ne permet pas l'éloignement constitue un moyen de défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les difficultés d'exécution d'une interdiction accompagnant une OQTF concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit l'exécution forcée de l'interdiction dans le cas prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775206",
+    "numero": "L722-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation d'observations et l'accès à un conseil avant exécution d'une décision étrangère protègent la défense de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'éloignement en exécution d'une décision prise par un autre État constitue une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose de permettre les observations et les communications avant éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775202",
+    "numero": "L722-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les observations et les communications avant remise effective permettent d'exercer les droits avant le départ contraint."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La remise aux autorités d'un autre État constitue une situation spécifique de défense de l'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit les observations et l'accès à des interlocuteurs choisis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775198",
+    "numero": "L722-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La libération conditionnelle des condamnés visés par une mesure d'éloignement permet d'orienter vers le juge de l'application des peines."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le traitement de l'éloignement dans une procédure de libération conditionnelle concerne un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit une possibilité de libération conditionnelle dans les cas référencés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050403",
+    "numero": "L730-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité de départ immédiat et l'absence de délai volontaire disponible déterminent la possibilité d'assignation y compris avec mineur."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation après OQTF sans délai ou après expiration du délai constitue une situation ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut restreindre le lieu de résidence de l'étranger même lorsqu'il est accompagné d'un mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des dispositions d'assignation applicables au public du livre II permet de déterminer son régime de contrainte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation des étrangers relevant du régime européen constitue un ensemble spécifique de procédures."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux articles applicables sans préciser l'ensemble des restrictions et garanties qu'ils contiennent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit motifs d'assignation, le seuil de trois ans pour l'OQTF et la perspective raisonnable déterminent la légalité de la mesure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation en exécution d'une OQTF ou d'autres décisions d'éloignement est une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les motifs énumérés permettent de restreindre le lieu de résidence et de renouveler la contrainte après inexécution ou retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775180",
+    "numero": "L731-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La perte des garanties de représentation et les critères de fuite doivent être vérifiés avant un placement en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transformation d'une assignation en rétention concerne une situation spécifique d'exécution."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La perte de garanties effectives peut entraîner la privation de liberté par rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775176",
+    "numero": "L731-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité démontrée de partir permet de rechercher un maintien provisoire sous assignation en attendant une perspective raisonnable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le report d'éloignement faute de destination accessible concerne une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien provisoire reste conditionné à une assignation qui restreint la liberté de déplacement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775174",
+    "numero": "L731-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque médical exceptionnellement grave et l'accès effectif au traitement permettent de rechercher un report de l'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le report d'une expulsion pour raison médicale répond à des conditions spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Malgré l'impossibilité médicale de renvoi, l'administration peut imposer une assignation restrictive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775172",
+    "numero": "L731-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'assignation probatoire peut éviter l'exécution immédiate de l'expulsion et impose de respecter les obligations prévues."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assignation probatoire après expulsion selon L631-2 constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La cessation de l'assignation probatoire pour manquement ou fait nouveau peut faire reprendre l'exécution de l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050949",
+    "numero": "L732-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le choix par l'administration du lieu de résidence et la mise des frais à la charge de l'intéressé doivent être anticipés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assignation après expulsion ou interdiction du territoire concerne des personnes soumises à des mesures spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer un lieu de résidence sur tout le territoire de la République aux frais de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050944",
+    "numero": "L732-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 45 jours renouvelable deux fois permet de surveiller la durée légale de l'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les durées et renouvellements d'assignation aux fins d'éloignement concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les renouvellements peuvent prolonger la restriction de résidence jusqu'à 135 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond annuel renouvelable et l'obligation d'adapter la contrainte à chaque renouvellement permettent de défendre les liens personnels."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les assignations en cas de report prolongé de l'éloignement concernent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'assignation peut durer jusqu'à trois ans malgré l'exigence d'adaptation des conditions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions du plafond annuel, la motivation au-delà de cinq ans et la réserve constitutionnelle sont essentielles pour contester une assignation prolongée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les assignations sans plafond annuel des catégories indiquées constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La restriction de résidence peut se prolonger au-delà de cinq ans dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056438",
+    "numero": "L732-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours distinct même après confirmation de l'éloignement permet de préserver la contestation de l'assignation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours contre l'assignation aux fins d'éloignement constituent une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la contestation de l'assignation même lorsqu'elle est notifiée ultérieurement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775142",
+    "numero": "L732-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'autorisation de travail accompagnant les assignations visées permet de défendre les droits professionnels de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le travail pendant une assignation médicale ou probatoire concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit une autorisation de travail aux personnes relevant des deux régimes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775136",
+    "numero": "L733-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les présentations périodiques et la convocation consulaire sont des obligations à identifier pour éviter un manquement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les obligations de présentation concernent ordinairement les personnes assignées à résidence."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les passages obligatoires auprès des services et du consulat contraignent les déplacements et peuvent compromettre la situation en cas de manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775134",
+    "numero": "L733-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les plafonds de trois et dix heures et la prise en compte de la vie familiale permettent de vérifier les contraintes imposées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les obligations de présence domiciliaire peuvent concerner diverses situations d'assignation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer jusqu'à dix heures consécutives de présence au domicile dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775122",
+    "numero": "L733-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence injustifiée à un rendez-vous consulaire peut déclencher une conduite forcée et doit être anticipée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La conduite au consulat après défaut de présentation concerne une situation spécifique d'assignation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La police ou la gendarmerie peut conduire de force l'intéressé au consulat après absence injustifiée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446937",
+    "numero": "L733-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle de l'absence injustifiée et l'autorisation judiciaire permettent de contester une visite du domicile en vue du consulat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La visite domiciliaire après obstruction à la présentation consulaire constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une visite policière du domicile peut mener à une conduite forcée et à une notification de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446933",
+    "numero": "L733-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle judiciaire de l'exécutabilité et de l'obstruction volontaire détermine la possibilité d'une visite en vue de l'éloignement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La visite domiciliaire après obstruction dans une procédure d'éloignement concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La visite peut permettre l'éloignement effectif immédiat ou la notification d'une rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446926",
+    "numero": "L733-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La validité de 144 heures de l'ordonnance et sa notification traduite avec voies de recours permettent de contrôler la visite."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'exécution d'une ordonnance de visite de domicile constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'ordonnance exécutoire sur minute permet une visite du domicile pendant six jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel non suspensif jugé sous 48 heures impose de réagir rapidement à l'autorisation de visite."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les recours contre les visites domiciliaires autorisées constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence d'effet suspensif et le rejet possible sans convocation peuvent laisser la visite être exécutée avant contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775100",
+    "numero": "L733-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le consentement, le plafond de deux ans et la possibilité de modification des obligations encadrent la surveillance électronique mobile."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La surveillance électronique de personnes assignées pour des mesures liées au terrorisme constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le port permanent d'un dispositif de localisation peut porter fortement atteinte à la vie privée malgré le consentement et les limites prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775098",
+    "numero": "L733-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation, le plafond de six mois renouvelable et la fin à disparition des conditions permettent de contrôler une interdiction de contact."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'interdiction de relations avec des personnes liées au terrorisme pour un assigné relevant des cas prévus est très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'interdiction renouvelable des contacts directs et indirects peut affecter gravement les relations personnelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775094",
+    "numero": "L733-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La déclaration d'adresse et les convocations restent possibles après la fin de l'assignation en cas d'interdiction pénale du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le suivi de personnes interdites du territoire après leur assignation constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de répondre aux convocations et de se présenter au consulat prolonge certaines contraintes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775090",
+    "numero": "L733-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements sanctionnés aux prescriptions d'assignation ou de surveillance doivent être repérés pour prévenir une sanction."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le manquement aux obligations d'assignation concerne un sous-ensemble des personnes soumises à des mesures de contrainte."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie aux articles L824-4 à L824-7 sans préciser la nature et l'importance des sanctions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775086",
+    "numero": "L740-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La finalité d'exécution de l'éloignement permet de situer le fondement général de la rétention administrative."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La rétention pour exécution d'un éloignement est une procédure importante de défense des étrangers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut placer la personne en rétention pour exécuter son éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086436",
+    "numero": "L741-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de soustraction, les garanties de représentation et l'insuffisance des autres mesures déterminent la légalité du placement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le placement initial en rétention pour exécuter l'éloignement concerne un domaine important de défense du séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut priver de liberté pendant 96 heures en cas de risque et d'insuffisance des alternatives."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086433",
+    "numero": "L741-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre interdiction du territoire principale et complémentaire permet de vérifier le caractère automatique ou conditionnel de la rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention à la suite d'une peine d'interdiction du territoire constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La peine principale assortie de l'exécution provisoire entraîne automatiquement 96 heures de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775074",
+    "numero": "L741-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de diligence administrative et de durée strictement nécessaire permet de contester une rétention prolongée sans justification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle de la durée et des diligences concerne transversalement les personnes en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition limite la privation de liberté au temps strictement nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775072",
+    "numero": "L741-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte du handicap et de la vulnérabilité permet de défendre des conditions de placement et d'accompagnement adaptées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les besoins particuliers de personnes retenues concernent plusieurs situations ordinaires de défense de leurs droits."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose de tenir compte des vulnérabilités et handicaps pendant la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050395",
+    "numero": "L741-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction du placement des mineurs et la date d'application particulière à Mayotte permettent de vérifier la légalité d'une mesure visant un enfant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La présence de mineurs concernés par une procédure d'éloignement constitue une situation spécifique de protection."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'application différée à Mayotte retarde le bénéfice de l'interdiction explicite de rétention des mineurs dans cette collectivité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086299",
+    "numero": "L741-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation du placement, sa notification et les conditions strictes de prélèvements contraints permettent de contrôler la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les placements après contrôle ou garde à vue et les vérifications d'identité constituent des situations importantes de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rétention prend effet à notification et le refus caractérisé peut entraîner des prélèvements d'identité forcés sous garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de nouveau placement, le délai de 48 heures et les plafonds de cumul permettent de contester une rétention répétée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention répétée pour une même mesure d'éloignement est une situation spécifique de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Plusieurs placements peuvent cumuler jusqu'à 360 ou 540 jours de privation de liberté selon les cas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086430",
+    "numero": "L741-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 96 heures suivant notification permet de préparer la contestation judiciaire du placement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La contestation du placement est une démarche ordinaire de défense des personnes retenues."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai de 96 heures peut faire perdre la contestation initiale de la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086427",
+    "numero": "L742-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La saisine judiciaire au terme des 96 heures permet de vérifier le contrôle requis avant un maintien prolongé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première prolongation concerne ordinairement les personnes dont la rétention se poursuit au-delà du placement initial."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le juge peut prolonger la privation de liberté après les 96 heures initiales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086424",
+    "numero": "L742-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le décompte des 26 jours depuis l'expiration du placement initial permet de vérifier la durée légale du maintien."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La durée de la première prolongation concerne les procédures ordinaires de rétention prolongée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La première prolongation judiciaire permet 26 jours supplémentaires de privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086319",
+    "numero": "L742-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs des prolongations ultérieures et le plafond de 90 jours sont déterminants pour défendre la libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les prolongations au-delà de trente jours concernent une phase spécifique de la rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Deux prolongations peuvent porter la durée totale de rétention à 90 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste pénale exacte, le seuil de menace et la perspective raisonnable permettent de contrôler la prolongation exceptionnelle au-delà de 90 jours."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention prolongée pour terrorisme ou certaines infractions graves avec menace particulière constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les prolongations dans les conditions prévues peuvent porter la privation de liberté à 180 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux cas référencés et le maximum total de 210 jours permettent de vérifier une prolongation exceptionnelle supplémentaire."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le dépassement du plafond de L742-6 dans les cas exceptionnels constitue une circonstance très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une nouvelle période de trente jours peut prolonger la rétention jusqu'à 210 jours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446905",
+    "numero": "L742-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de solliciter une mise en liberté hors audience et la distinction de juge pour l'asile permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de libération pendant la rétention concernent des situations ordinaires de défense de la liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une voie de demande de libération et précise la juridiction compétente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775024",
+    "numero": "L742-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La libération immédiate et l'autorisation provisoire de séjour après annulation permettent d'exiger l'exécution de la décision judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'annulation de l'éloignement pendant la rétention constitue une situation spécifique de recours."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose la fin immédiate de la rétention et la délivrance d'une autorisation provisoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446902",
+    "numero": "L742-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de départ persistante et la possibilité d'assignation après libération imposent de vérifier la situation juridique restante."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La fin de rétention sans disparition de la mesure d'éloignement concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La sortie de rétention peut être suivie d'une assignation et le défaut de rappel n'invalide pas une procédure ultérieure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La libération d'office à tout moment et la compétence distincte pour le maintien du demandeur d'asile déterminent la voie de défense."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle judiciaire ou administratif de la rétention concerne des situations ordinaires de défense de la liberté."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de libération à tout moment et précise le juge compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 48 heures selon la saisine ou l'expiration du délai de contestation permet de contrôler la rapidité du jugement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les requêtes et prolongations en rétention concernent les procédures judiciaires ordinaires du placement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de jugement laisse possible une période supplémentaire de privation de liberté dans les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446971",
+    "numero": "L743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office des irrégularités antérieures impose de soulever les moyens dès la première audience pertinente."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les irrégularités de procédure concernent des situations ordinaires de contestation d'une rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une irrégularité non invoquée à temps peut devenir irrecevable et ne plus permettre de faire lever la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446968",
+    "numero": "L743-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'atteinte substantielle non rétablie aux droits conditionne la levée de rétention pour irrégularité de forme."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de formalités et de garanties concernent des situations ordinaires du contentieux de rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une violation substantielle peut ne pas entraîner la libération si les conditions exigées ne sont pas démontrées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446965",
+    "numero": "L743-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les garanties de représentation, la remise du passeport et la motivation spéciale permettent de demander une alternative à la rétention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'assignation en lieu et place de la rétention constituent une démarche importante de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de garanties ou de remise des documents peut empêcher l'alternative à la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774975",
+    "numero": "L743-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation quotidienne doit être anticipée pour préserver l'assignation substituée à la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'obligation de présentation des personnes assignées judiciairement concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La présentation quotidienne limite les déplacements et crée une obligation dont il faut prévenir le manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du manquement et la saisine du procureur imposent de respecter les obligations de l'assignation judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les manquements à l'assignation alternative à la rétention concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le manquement expose à une sanction et à une saisine du parquet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446959",
+    "numero": "L743-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de faits ou éléments juridiques nouveaux permet de préparer une demande de libération entre deux audiences."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de libération hors audience de prolongation constituent une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le magistrat peut rejeter la demande sans convocation en l'absence d'élément nouveau ou suffisant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054527423",
+    "numero": "L743-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures après notification au procureur permet de surveiller l'exécution effective d'une décision de libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification après décision de fin de rétention ou d'assignation concerne une phase spécifique de la procédure."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne peut rester privée de liberté pendant dix heures malgré une décision favorable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446950",
+    "numero": "L743-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel sans formalité particulière et le jugement sous 48 heures permettent d'exercer rapidement le recours judiciaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'appel des ordonnances relatives à la rétention constitue une démarche ordinaire de défense judiciaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une voie d'appel et impose un jugement rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'effet suspensif de l'appel du parquet et l'exception automatique déterminent la libération effective après ordonnance favorable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel contre une décision de libération avec demande d'effet suspensif concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel suspensif ou automatiquement suspensif dans les cas de terrorisme peut prolonger la privation de liberté jusqu'au fond."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446944",
+    "numero": "L743-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation d'un conseil, l'aide juridictionnelle et l'information sur chaque recours permettent de défendre les droits du retenu."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assistance et l'information judiciaire concernent ordinairement les personnes dont la rétention est examinée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'accès à une assistance et l'information sur les recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774947",
+    "numero": "L743-25",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès à l'avocat, au médecin, à un tiers et à l'alimentation permet de défendre les besoins essentiels pendant le maintien judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces droits concernent les personnes temporairement maintenues à disposition de la justice."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la communication, l'accès aux soins et l'alimentation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774939",
+    "numero": "L744-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès aux renseignements sur les lieux et heures de rétention permet de retracer la situation et les délais de la personne."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recherches du lieu de rétention et des horaires de procédure concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la tenue et la communication des informations de placement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774931",
+    "numero": "L744-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information dans une langue comprise sur le conseil, l'interprète et le médecin permet de réclamer l'exercice des droits en rétention."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'information initiale sur les droits concerne tous les placements en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit une information rapide et compréhensible sur les droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774929",
+    "numero": "L744-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La confidentialité et l'accès de l'avocat au local d'entretien permettent de défendre effectivement la personne retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les entretiens entre personnes retenues et avocats constituent une situation ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la confidentialité de l'entretien et l'accès au local sauf force majeure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774925",
+    "numero": "L744-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification initiale des droits d'asile et des conditions de recevabilité permet de préserver la possibilité de demander protection."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'information sur l'asile en rétention concerne les personnes retenues susceptibles de rechercher une protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit l'information et prévoit une assistance juridique et linguistique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774915",
+    "numero": "L744-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La déclaration de recours pénal au responsable du lieu et sa transmission immédiate permettent de préserver les recours en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les recours pénaux ou pourvois formés pendant la rétention concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition aménage l'exercice et la transmission immédiate des recours pénaux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774913",
+    "numero": "L744-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'audition possible de l'avocat après départ avant audience d'appel permet de maintenir une défense malgré l'exécution provisoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'éloignement avant appel d'une interdiction du territoire prononcée comme peine principale vise une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit l'audition du conseil sur demande dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de fin, poursuite et réitération d'assignation pendant la procédure de transfert permettent de contester la mesure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assignation durant la détermination ou l'exécution du transfert constitue une situation importante de défense de l'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'assignation peut restreindre le séjour pendant la détermination puis l'exécution raisonnablement envisageable du transfert."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774881",
+    "numero": "L751-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable de fuite est la condition à vérifier avant de transformer l'assignation en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transformation d'une assignation liée au transfert en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un risque de fuite caractérisé peut entraîner la privation de liberté de la personne assignée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774879",
+    "numero": "L751-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois renouvellements possibles et les sanctions des manquements imposent de surveiller la durée et les obligations de l'assignation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le renouvellement de l'assignation durant la procédure de responsabilité d'un autre État concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les renouvellements prolongent les restrictions de résidence et les manquements peuvent être sanctionnés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les obligations de coopération, les conditions de visite domiciliaire et la nullité des opérations étrangères à leurs finalités permettent de défendre l'intéressé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les défauts de coopération durant une procédure de transfert constituent un groupe spécifique de situations."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'obstruction peut entraîner une visite domiciliaire conduisant à la notification d'une rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774873",
+    "numero": "L751-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve de l'impossibilité de partir permet de rechercher un maintien sous assignation en cas de report du transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le report d'un transfert impossible constitue une situation spécifique de procédure Dublin."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien temporaire peut être subordonné à une assignation à résidence."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774871",
+    "numero": "L751-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références de durée et d'obligations permettent d'identifier le régime applicable à l'assignation en cas de report."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le maintien sous assignation après report de transfert concerne une catégorie spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les manquements aux prescriptions de cette assignation peuvent entraîner des sanctions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable de fuite, la proportionnalité et le refus de prise en charge déterminent la légalité et la durée de la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention pendant la détermination ou l'exécution du transfert concerne un groupe spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le placement initial de 96 heures puis le maintien nécessaire au transfert permettent une privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les douze critères de risque de fuite, leurs conditions et la réserve de circonstance particulière permettent de contester la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appréciation des garanties et de la coopération de demandeurs sous procédure de transfert concerne un domaine spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le risque non négligeable présumé selon les critères peut fonder la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi au régime général de rétention permet d'identifier les garanties et procédures applicables au transfert."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le régime de rétention des personnes visées par un transfert concerne une catégorie spécifique."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte énumère des articles et chapitres applicables sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774855",
+    "numero": "L751-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente du délai de recours et du jugement avant transfert effectif permet de faire respecter la protection judiciaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les délais de contestation du transfert concernent des démarches ordinaires de défense de ce public."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les mesures d'assignation ou de rétention demeurent possibles avant le transfert effectif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774847",
+    "numero": "L752-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux fins anticipées du maintien visées déterminent les possibilités d'assignation pendant le suivi de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation de demandeurs dont le maintien a pris fin dans les cas prévus est une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer une assignation après OQTF malgré la poursuite de l'examen de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774845",
+    "numero": "L752-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nécessité de l'examen des fondements de l'asile ou des exigences de sécurité permet de vérifier la légalité du placement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention de demandeurs dont le maintien a pris fin dans les cas de L752-1 constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le risque de soustraction ou les exigences de sécurité peuvent entraîner la privation de liberté pendant le traitement de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774841",
+    "numero": "L752-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les renvois aux règles d'assignation et aux sanctions permettent d'identifier les obligations de la personne concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les assignations après fin du maintien dans le régime visé concernent une catégorie spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le manquement aux prescriptions de l'assignation est sanctionné selon les dispositions citées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774839",
+    "numero": "L752-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références au régime général de rétention permettent d'identifier les règles de placement et de maintien applicables."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention des demandeurs relevant de L752-2 concerne un groupe spécifique de personnes."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à de nombreuses dispositions sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774833",
+    "numero": "L752-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de suspension jusqu'à la fin du recours d'asile permet de défendre le maintien après sa cessation anticipée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours en suspension après certaines fins du maintien constituent une démarche importante de défense de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de suspension de l'éloignement jusqu'au terme prévu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056435",
+    "numero": "L752-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le juge déjà saisi du recours OQTF peut connaître de la suspension avant jugement, ce qui facilite la défense conjointe."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de suspension pendant une instance OQTF constitue une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la demande de suspension devant le juge déjà saisi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nouvelle possibilité de demander suspension d'une OQTF définitive et le départ du délai à notification de la contrainte sont déterminants."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La suspension après OQTF définitive suivie d'une assignation ou rétention constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le nouveau délai applicable dès notification de la contrainte impose de saisir rapidement le juge pour bénéficier de la suspension."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'éloignement pendant le délai de suspension et jusqu'à la décision du juge protège l'effectivité du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de suspension d'une OQTF définitive concernent un ensemble spécifique de procédures."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'absence d'exécution effective pendant les délais protecteurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774812",
+    "numero": "L752-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve d'éléments sérieux liés à la demande d'asile permet d'obtenir la suspension du départ pendant le recours CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de suspension sur éléments sérieux relève d'un contentieux spécifique après fin du maintien."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'éléments sérieux peut empêcher la suspension et laisser l'éloignement exécutable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774810",
+    "numero": "L752-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin de l'assignation ou rétention après suspension et l'exception de menace grave doivent être vérifiées immédiatement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les effets d'une suspension accordée sur les mesures de contrainte concernent une phase spécifique de recours."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rétention peut continuer malgré la suspension en présence de l'exception de menace grave."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774802",
+    "numero": "L753-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'assignation ou rétention durant l'asile et la poursuite après décision négative déterminent la défense contre la contrainte."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'asile de personnes expulsées ou interdites du territoire constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La demande d'asile peut conduire à une rétention qui se poursuit après rejet ou irrecevabilité jusqu'au départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774800",
+    "numero": "L753-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les raisons impérieuses, l'examen individuel, la vulnérabilité et l'insuffisance des alternatives sont déterminants pour défendre la liberté."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention pour raisons impérieuses visant un demandeur expulsé ou interdit du territoire concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une appréciation individuelle des raisons impérieuses peut conduire à une rétention malgré la demande d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774796",
+    "numero": "L753-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les renvois aux obligations et aux sanctions permettent de vérifier le régime d'assignation après expulsion ou interdiction."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les assignations de demandeurs concernés par une expulsion ou interdiction constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les manquements à l'assignation sont sanctionnés selon les dispositions citées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774794",
+    "numero": "L753-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références au régime général de rétention permettent d'orienter vers les règles de contrôle applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La rétention des demandeurs d'asile sous mesures d'expulsion ou interdiction constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte désigne les dispositions applicables sans préciser l'ensemble des restrictions et garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774790",
+    "numero": "L753-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de traitement accéléré référencé et ses réserves imposent une préparation rapide de la demande d'asile sous contrainte."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'examen accéléré du dossier de personnes expulsées ou interdites et placées sous contrainte est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le traitement selon les modalités et délais spécifiques peut réduire le temps disponible pour préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774788",
+    "numero": "L753-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'octroi d'une protection impose la fin de la rétention même si d'autres mesures de surveillance restent possibles."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La reconnaissance d'une protection pendant la rétention dans cette procédure constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la fin de la rétention dès obtention de la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056416",
+    "numero": "L753-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suspension de l'éloignement et le point de départ des délais à notification de la décision de l'OFPRA permettent d'organiser le recours urgent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de suspension après rejet de l'asile de personnes expulsées ou interdites constituent un contentieux spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La saisine dans le délai courant à notification conditionne la possibilité d'obtenir une suspension."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056420",
+    "numero": "L753-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence d'éloignement effectif pendant le délai et jusqu'au jugement protège l'exercice de la demande de suspension."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les protections temporaires pendant ces demandes de suspension concernent une situation spécifique d'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit l'exécution effective pendant les périodes de protection prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774778",
+    "numero": "L753-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les éléments sérieux liés à la demande d'asile déterminent la possibilité de suspendre l'éloignement pendant le recours CNDA."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La suspension judiciaire dans la procédure spéciale après rejet de l'asile est une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'éléments sérieux peut laisser la mesure d'éloignement exécutable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774776",
+    "numero": "L753-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La persistance des mesures de contrainte malgré une suspension judiciaire impose de prévoir une défense distincte contre celles-ci."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mesures de surveillance après suspension dans le cadre spécial constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une rétention peut continuer même lorsque le juge suspend l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774768",
+    "numero": "L754-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de cinq jours, les faits postérieurs et le cas distinct du pays d'origine sûr doivent être repérés dès l'arrivée en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile présentée en rétention constitue une situation spécifique susceptible de se présenter régulièrement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai ou l'irrecevabilité spéciale peut empêcher l'examen de la demande de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774766",
+    "numero": "L754-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La détermination d'un autre État responsable pendant la rétention impose de repérer la procédure de transfert applicable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile en rétention pouvant relever d'un autre État concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut procéder à un transfert d'office vers l'État responsable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446941",
+    "numero": "L754-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le but exclusivement dilatoire, les critères objectifs, la motivation et la cessation immédiate à défaut de décision déterminent la défense du retenu."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le maintien en rétention après une demande d'asile jugée dilatoire constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une décision motivée peut maintenir la privation de liberté durant l'examen puis jusqu'au départ après rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056412",
+    "numero": "L754-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contestation du caractère dilatoire et la délivrance de l'attestation après annulation permettent de défendre la libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre le maintien en rétention après demande d'asile constituent un contentieux spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours est examiné après décision de l'OFPRA et une assignation reste possible après annulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774760",
+    "numero": "L754-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attente de l'OFPRA ou du juge et les exceptions référencées permettent de prévenir une exécution prématurée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'éloignement pendant l'examen d'une demande d'asile en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les exceptions expressément prévues à l'attente de la décision peuvent exposer à un éloignement anticipé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen accéléré de l'asile en rétention impose de préparer rapidement le dossier de protection."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'asile présentées par les personnes retenues constituent une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La procédure accélérée peut réduire sensiblement le temps disponible pour préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774756",
+    "numero": "L754-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité d'accélérer ou l'octroi d'une protection impose la fin de la rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La libération liée à l'examen de l'asile en rétention concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la cessation de la rétention dans les circonstances protectrices prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774706",
+    "numero": "L764-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La portée nationale des interdictions du territoire et des expulsions prononcées à Wallis et Futuna doit être comprise avant un déplacement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions décidées dans cette collectivité concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La mesure prononcée localement peut interdire le séjour dans toute la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774698",
+    "numero": "L765-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La portée nationale des expulsions et interdictions prononcées en Polynésie française détermine les possibilités de séjour ailleurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions décidées en Polynésie française constituent un contexte spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une mesure locale peut avoir pour effet l'exclusion de l'ensemble du territoire de la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774690",
+    "numero": "L766-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'effet national des interdictions et expulsions prononcées en Nouvelle-Calédonie permet d'anticiper leurs conséquences ailleurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les expulsions ou interdictions prononcées dans cette collectivité concernent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La mesure prononcée localement vaut sur tout le territoire de la République."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774662",
+    "numero": "L811-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès aux informations avant retrait et leur rectification permettent de défendre le titre contre des données erronées."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vérifications administratives de données concernent de nombreuses démarches de délivrance et retrait de titre."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La conservation des données pendant les périodes prévues et leur utilisation avant retrait peuvent affecter la personne malgré les garanties."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774654",
+    "numero": "L812-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de présentation des documents et la compétence des agents habilités permettent de vérifier la régularité du contrôle."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La présentation des titres de séjour ou circulation concerne de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de documents susceptibles d'être présentés expose à une difficulté lors d'un contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774652",
+    "numero": "L812-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les éléments objectifs extérieurs et le plafond de six heures sans contrôle d'identité permettent de contester les contrôles irréguliers."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les contrôles du droit au séjour lors ou en dehors des contrôles d'identité concernent de nombreuses situations de circulation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le contrôle des documents même hors vérification d'identité expose l'étranger à une procédure de vérification du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accord du conducteur ou les instructions du procureur et la limite de quatre heures permettent de contrôler la visite du véhicule."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les visites de véhicules dans des zones frontalières constituent une situation spécifique de contrôle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'immobilisation du véhicule jusqu'à quatre heures et la visite peuvent restreindre fortement le déplacement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774640",
+    "numero": "L813-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité de justifier le droit de séjour après contrôle détermine le fondement de la retenue pour vérification."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vérifications du droit de circulation ou séjour constituent un domaine important de défense lors de contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'officier peut retenir en local policier l'étranger qui ne peut justifier son droit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774638",
+    "numero": "L813-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La vérification d'identité peut conduire à une retenue de séjour et impose d'anticiper cette transition procédurale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification du séjour à la suite d'un contrôle d'identité constitue une situation ordinaire de contrôle."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'étranger peut être privé de liberté pour vérifier son séjour après la vérification d'identité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774636",
+    "numero": "L813-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 24 heures depuis le début du contrôle et la déduction de la retenue d'identité permettent de surveiller la durée légale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le calcul de la durée concerne toutes les personnes placées en retenue pour vérification."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La retenue peut durer jusqu'à 24 heures en incluant les décisions administratives nécessaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774634",
+    "numero": "L813-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information immédiate du procureur et son pouvoir d'interrompre la retenue permettent d'identifier une garantie de liberté."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le contrôle du parquet concerne ordinairement les personnes retenues pour vérification du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition prévoit un contrôle immédiat par le procureur capable de mettre fin à la mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000047053147",
+    "numero": "L813-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les droits à l'interprète, au conseil, au médecin et à prévenir les proches doivent être expliqués dès la notification de la retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'information sur ses droits concerne toute personne retenue pour vérification du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'information compréhensible et l'accès aux interlocuteurs et soins."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774628",
+    "numero": "L813-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entretien confidentiel, le délai d'attente de l'avocat et la consultation des pièces permettent d'exercer les droits en retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'assistance aux auditions et l'examen du procès-verbal concernent des démarches ordinaires de défense en retenue."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'audition peut commencer sans avocat après une heure d'attente ou pour les seules questions d'identité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774622",
+    "numero": "L813-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation des justificatifs par tout moyen permet de défendre la régularité du séjour pendant les vérifications."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La production de preuves de séjour pendant une retenue constitue une situation ordinaire de vérification."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la possibilité de produire ses justificatifs par tout moyen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774614",
+    "numero": "L813-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de proportionnalité et les motifs limitatifs des entraves permettent de dénoncer une contrainte injustifiée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les modalités de contrainte concernent les personnes retenues lors des vérifications de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les menottes ou entraves restent possibles en cas de danger ou de risque de fuite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086302",
+    "numero": "L813-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les mentions obligatoires, la copie du procès-verbal et le droit de refuser de signer permettent de contrôler la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La remise et la vérification des procès-verbaux de retenue concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la traçabilité des opérations et la remise des pièces à l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774606",
+    "numero": "L813-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'imputation de la durée de retenue sur la garde à vue permet d'éviter une prolongation indue de privation de liberté."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le passage d'une retenue de séjour à une garde à vue constitue une phase procédurale spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle limite le cumul des durées privatives de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774602",
+    "numero": "L813-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nullité des prescriptions méconnues et sa réserve permettent d'identifier un moyen de contestation de la retenue."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification de régularité des opérations de retenue constitue une démarche ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition institue une sanction procédurale des irrégularités sous la réserve légale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé d'identité et les modalités de restitution permettent de défendre les droits après retenue du passeport."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La conservation policière des documents lors de contrôles du séjour concerne des situations importantes de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La retenue du passeport ou document de voyage prive la personne de son document originel malgré le récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774586",
+    "numero": "L821-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'entrée pénalement sanctionnées, les dérogations et la condition de constatation des faits déterminent la défense pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les poursuites pour entrée irrégulière constatée aux conditions légales concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'entrée dans les cas visés expose à une peine d'emprisonnement et à une interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774582",
+    "numero": "L821-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'entrée et le refus d'empreintes et de photographies déterminent le risque pénal lors du franchissement frontalier."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le refus de prélèvements après contrôle à une frontière externe dans les conditions définies est une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus dans les cas prévus expose à un an d'emprisonnement et à trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774578",
+    "numero": "L821-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La non-présentation de documents ou les renseignements inexacts lors d'un refus d'entrée peuvent entraîner une sanction pénale majeure."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les manquements documentaires lors d'un refus d'entrée concernent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne encourt trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774576",
+    "numero": "L821-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions de soustraction ou d'aide à la soustraction à la zone d'attente imposent de repérer les actes poursuivis et leurs aggravations."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les tentatives de soustraction à la zone d'attente constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou son aide expose à des peines pouvant atteindre sept ans de prison et une interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774574",
+    "numero": "L821-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus des modalités de transport ou la soustraction au refus d'entrée exposent à une lourde sanction qu'il faut anticiper."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction au refus frontalier ou le refus de transport constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement expose à trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774544",
+    "numero": "L822-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus d'empreintes et de photographies en situation irrégulière expose à des sanctions qu'il faut anticiper lors des contrôles."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le refus des prélèvements d'identité en situation irrégulière concerne une catégorie spécifique de contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus est sanctionné par un an de prison, une amende et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774521",
+    "numero": "L823-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La répression de l'aide même indirecte et la réserve des exemptions humanitaires sont essentielles pour sécuriser l'accompagnement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'aide à la circulation ou au séjour de personnes en situation irrégulière peut concerner diverses situations d'accompagnement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide non exemptée ou sa tentative expose à cinq ans de prison et 30 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774519",
+    "numero": "L823-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La répression de l'aide dans les autres États visés et la réserve des exemptions permettent de vérifier les risques de l'accompagnement international."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'aide à un séjour ou déplacement irrégulier dans un autre État concerné constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide ou sa tentative hors exemption expose à cinq ans de prison et une lourde amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les circonstances aggravantes, notamment la mise en danger et l'hébergement indigne, permettent de repérer des faits gravement sanctionnés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les infractions d'aide avec circonstances aggravantes concernent des configurations spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les peines d'emprisonnement ou de réclusion peuvent atteindre quinze ans en présence de deux aggravations dont la bande organisée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774507",
+    "numero": "L823-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les peines complémentaires de dix ans ou définitives déterminent le risque sur le droit au séjour de l'étranger condamné pour aide irrégulière."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les interdictions du territoire après condamnation pour aide irrégulière constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'étranger condamné peut subir dix ans d'interdiction ou une interdiction définitive dans les cas aggravés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exemptions familiales et humanitaires sans contrepartie permettent de sécuriser la solidarité et l'accompagnement juridique ou social."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'aide gratuite de proches ou bénévoles constitue une situation importante dans les permanences généralistes."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les exemptions familiales excluent certaines situations de polygamie et ne couvrent que l'aide à la circulation ou au séjour visée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052092142",
+    "numero": "L823-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le but exclusif d'obtenir un titre, une protection ou la nationalité doit être identifié pour prévenir une qualification pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les allégations de mariage ou reconnaissance d'enfant frauduleux concernent un ensemble spécifique de dossiers familiaux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le mariage ou la reconnaissance aux seules fins visées expose à cinq ans de prison et 75 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774477",
+    "numero": "L823-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les interdictions du territoire complémentaires déterminent les conséquences d'une condamnation pénale liée au mariage ou à la reconnaissance."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les interdictions après condamnation pour mariage ou reconnaissance frauduleux constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La condamnation peut entraîner une interdiction du territoire de dix ans ou définitive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774465",
+    "numero": "L824-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les obligations documentaires et d'information pour exécuter l'éloignement doivent être identifiées face au risque de poursuites."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le défaut de coopération documentaire dans une procédure d'éloignement concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement expose à l'emprisonnement dont la durée n'est pas entièrement exprimée et à dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774463",
+    "numero": "L824-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus des prélèvements d'identité en présence d'une mesure d'éloignement expose à la sanction pénale référencée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le refus d'empreintes ou de photographies de personnes visées par un éloignement constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus expose aux sanctions de prison et d'interdiction du territoire prévues à L822-1."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774461",
+    "numero": "L824-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien sans motif légitime après échec d'une rétention ou assignation régulière impose de repérer le risque de poursuites."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La persistance du séjour irrégulier après fin d'une mesure sans éloignement effectif concerne une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le maintien visé expose à un an de prison, une amende et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050980",
+    "numero": "L824-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de rejoindre et de ne pas quitter la résidence assignée doit être comprise pour prévenir une sanction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le respect des prescriptions de résidence concerne les personnes assignées dans plusieurs situations d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des prescriptions de résidence peut entraîner trois ans de prison et 15 000 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050976",
+    "numero": "L824-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les catégories d'assignation visées et les obligations de présentation doivent être vérifiées face au risque pénal."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le défaut de présentation des personnes sous les assignations spécifiques énumérées est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement aux présentations est puni d'un an de prison et 3 750 euros d'amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050972",
+    "numero": "L824-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le régime pénal des prescriptions de surveillance électronique doit être compris par la personne concernée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le manquement à la surveillance électronique mobile dans ce cadre constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des prescriptions de surveillance électronique est puni d'un an de prison et d'une amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050968",
+    "numero": "L824-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du contact direct ou indirect interdit doit être identifiée pour éviter un manquement au régime de surveillance."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La violation d'une interdiction nominative de contact liée au terrorisme constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La violation de l'interdiction de contact peut entraîner un an de prison et une amende."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774440",
+    "numero": "L824-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions de soustraction ou tentative à la rétention et de l'aide volontaire imposent de repérer les actes poursuivis."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction à une rétention ou son aide constitue une configuration spécialisée de défense pénale."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction et ses aggravations peuvent conduire jusqu'à sept ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043911515",
+    "numero": "L824-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements sanctionnés et la réserve constitutionnelle sur les tests sanitaires permettent de vérifier et défendre la qualification pénale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La non-coopération lors d'une exécution d'éloignement concerne une situation spécifique de défense pénale."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou le refus intentionnel des modalités visées expose à trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774434",
+    "numero": "L824-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La soustraction à une remise, un transfert ou l'exécution d'une décision étrangère expose à des sanctions à anticiper."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La soustraction aux mesures d'éloignement transfrontalières énumérées constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La soustraction ou sa tentative expose à trois ans de prison et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774430",
+    "numero": "L824-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La persistance d'une interdiction ou expulsion impose de vérifier la possibilité d'un retour autorisé avant tout déplacement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les retours malgré des mesures d'interdiction ou expulsion constituent des situations spécifiques de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour non autorisé peut entraîner trois ans de prison et dix ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774428",
+    "numero": "L824-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retour après remise, interdiction de circulation ou transfert doit être vérifié pour prévenir le risque pénal."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le retour non autorisé après une mesure transfrontalière constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour non autorisé expose à trois ans de prison et trois ans d'interdiction du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande d'aide juridictionnelle et la modification des délais de jugement en cas d'assignation ou rétention structurent la défense contentieuse."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La procédure collégiale spéciale concerne de nombreuses contestations administratives en matière de séjour et d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'aide juridictionnelle doit être demandée au plus tard au dépôt du recours et la contrainte peut accélérer fortement le jugement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050149",
+    "numero": "L921-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours sous sept jours et le jugement sous quinze jours imposent de préparer immédiatement la contestation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le recours à juge unique selon cette procédure concerne des situations importantes de défense de l'étranger."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'expiration du délai de sept jours peut entraîner la perte du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai réglementaire de saisine et les 96 heures de jugement après son expiration déterminent l'urgence du recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La procédure urgente à juge unique concerne des situations importantes de défense sous contrainte."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai de saisine fixé par décret peut être décisif pour préserver le recours et le jugement intervient rapidement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050183",
+    "numero": "L921-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rétention survenue en cours d'instance déclenche le délai de jugement de 144 heures et impose d'accélérer la préparation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention intervenant pendant une instance déjà engagée constitue une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le passage à un délai de jugement de 144 heures peut réduire le temps disponible pour organiser la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050197",
+    "numero": "L922-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'audience publique, l'accès aux pièces, l'interprète et le conseil d'office permettent d'exercer les droits devant le juge unique."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les audiences à juge unique en matière d'éloignement et de contrainte concernent des démarches ordinaires de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'affaire peut être jugée en l'absence de la personne régulièrement convoquée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les accords bilatéraux référencés peuvent déterminer le régime d'entrée et de séjour selon la nationalité et doivent être identifiés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'application d'accords particuliers de séjour selon la nationalité concerne diverses démarches de résidents étrangers."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à la liste des accords sans détailler leurs conditions favorables ou restrictives."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808554",
+    "numero": "R121-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le pilotage du premier accueil et la coordination de l'hébergement par l'OFII permettent d'orienter le demandeur vers les structures compétentes."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le premier accueil et l'orientation des demandeurs d'asile concernent des démarches transversales de ce public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition organise le premier accueil et l'accompagnement sans restriction défavorable propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808470",
+    "numero": "R121-35",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les certifications d'état civil, signalements aux autorités et indications de pays interdits permettent de mobiliser les compétences de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches documentaires et d'accès aux droits des personnes protégées sont des situations ordinaires d'accompagnement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'indication des pays interdits de voyage peut restreindre les déplacements des bénéficiaires de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808456",
+    "numero": "R*122-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence du préfet ou du préfet de police à Paris permet d'adresser la démarche au service compétent."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'identification de l'autorité de séjour concerne de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle désigne l'autorité administrative compétente sans mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808454",
+    "numero": "D122-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "La compétence des postes consulaires et missions diplomatiques permet d'orienter une demande de visa."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de visa concernent de nombreuses démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition désigne les autorités de délivrance des visas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043407476",
+    "numero": "R*122-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence particulière du préfet de police dans les trois aéroports permet d'identifier l'autorité responsable des décisions de contrainte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les procédures de zone d'attente et d'éloignement dans les aéroports désignés constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition attribue des compétences administratives sans créer de restriction individuelle propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049991055",
+    "numero": "R142-59",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Les finalités de France-Visas permettent d'identifier le système utilisé pour l'instruction et le contrôle des demandes."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt et l'instruction des visas concernent de nombreuses catégories d'étrangers."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les échanges de données et leur utilisation contre la fraude peuvent affecter l'instruction d'une demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808096",
+    "numero": "R221-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La pièce d'identité ou le passeport valide permet de faire valoir l'admission du citoyen de l'Union en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La présentation d'un document à l'entrée concerne ordinairement les citoyens de l'Union se déplaçant en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'admission sur présentation d'un document valide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La dispense liée à la carte familiale et le visa gratuit accéléré sur preuve du lien familial facilitent l'admission des proches."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'entrée de proches de citoyens de l'Union constituent des démarches ordinaires de mobilité familiale."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut des documents ou preuves de lien familial exigés peut faire obstacle à l'admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808080",
+    "numero": "R231-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'attestation immédiate d'enregistrement et l'interdiction d'en faire une condition d'autres droits permettent de défendre les démarches du citoyen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'enregistrement municipal concerne les citoyens de l'Union s'installant habituellement en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la délivrance de l'attestation et exclut son opposabilité comme condition préalable d'autres droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808066",
+    "numero": "R233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond du RSA, l'examen individuel des ressources et les garanties liées à l'assurance permettent de défendre le droit de séjour européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les ressources et l'assurance maladie constituent des questions ordinaires de séjour des citoyens européens."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources ou de la couverture exigée peut compromettre le séjour malgré le plafond et l'examen individuel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808062",
+    "numero": "R233-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La recherche continue d'emploi et les chances réelles d'embauche permettent de contester un éloignement du citoyen européen pour irrégularité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les citoyens européens cherchant un emploi constituent un public ordinaire d'accompagnement professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle protège de l'éloignement pour séjour irrégulier lorsque les conditions sont remplies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808060",
+    "numero": "R233-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte et l'autorisation de travail requises pendant les mesures transitoires d'adhésion permettent de vérifier le droit au salariat."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le travail d'un citoyen de l'Union encore soumis à des mesures transitoires d'adhésion est une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de titre et d'autorisation peut empêcher l'accès au salariat dans ce régime transitoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808058",
+    "numero": "R233-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de dispense d'autorisation des proches et les mentions de leur carte permettent de défendre leur accès à l'emploi."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'accès au travail de proches d'un citoyen soumis à des mesures transitoires constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de carte et d'autorisation de travail peut bloquer le salariat hors dispense prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808056",
+    "numero": "R233-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les douze mois d'admission continue au marché du travail ouvrent un nouveau titre permettant le salariat sans autorisation."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La sortie d'un régime transitoire par douze mois de travail continu constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet de poursuivre le salariat sans autorisation et étend cette faculté à la famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808052",
+    "numero": "R233-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les garanties de maintien après maladie, chômage involontaire ou formation permettent au travailleur européen de défendre son séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions ou pertes d'emploi des citoyens européens constituent des situations ordinaires d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La limite de six mois après perte d'emploi précoce et les conditions d'inscription peuvent compromettre la conservation du droit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808050",
+    "numero": "R233-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien après décès, départ ou rupture du mariage permet au proche citoyen européen de rechercher un droit individuel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture ou disparition du lien familial avec le citoyen rejoint concerne une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de remplir individuellement les conditions avant le séjour permanent peut faire obstacle au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808048",
+    "numero": "R233-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre voies de maintien après divorce et la condition de résidence après décès permettent de défendre le séjour du proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture de vie familiale ou le décès du citoyen rejoint concerne des situations spécifiques de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de conditions du maintien familial ou de droit individuel avant séjour permanent peut compromettre le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808046",
+    "numero": "R233-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien jusqu'à la fin des études secondaires protège les enfants et le proche gardien en cas de départ ou décès du citoyen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La scolarité d'enfants après départ ou décès de leur parent européen constitue une situation familiale spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit temporairement le droit au séjour des enfants et du gardien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les justificatifs, les délais de demande et renouvellement et les absences tolérées déterminent la délivrance et la conservation de la carte familiale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La première délivrance et le renouvellement des cartes de proches non européens constituent des démarches ordinaires de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des pièces ou des conditions matérielles et le dépassement des délais peuvent compromettre la délivrance ou conservation de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808032",
+    "numero": "R233-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'extension des modalités de délivrance aux proches relevant des liens privés et familiaux permet d'orienter leur demande."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les autres liens familiaux ou privés durables avec un citoyen européen concernent un ensemble spécifique de dossiers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend les modalités de délivrance de titre aux autres proches visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808028",
+    "numero": "R233-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance du droit au séjour indépendante de la carte ou de l'attestation permet de défendre les droits avant leur délivrance."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'attente de documents de séjour concerne de nombreuses catégories relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit de subordonner le droit au séjour à la détention de ces documents."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808024",
+    "numero": "R234-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La carte permanente facultative et renouvelable de plein droit permet de justifier le séjour permanent du citoyen européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande de carte permanente par les citoyens européens installés durablement constitue une démarche ordinaire."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le public soumis au régime transitoire doit cependant demander un titre pour exercer une activité professionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808022",
+    "numero": "R234-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le dépôt dans les deux mois précédant la fin des cinq ans, la délivrance sous six mois et le renouvellement permettent de préparer le titre permanent familial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de séjour permanent des proches non européens constituent une démarche spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de respecter le calendrier de demande et de renouvellement peut créer des difficultés documentaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808020",
+    "numero": "R234-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve par tout moyen et les absences tolérées permettent de défendre la continuité du séjour permanent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La preuve de durée de séjour et les absences concernent ordinairement les demandeurs de séjour permanent."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exécution d'un éloignement interrompt la continuité et les absences non couvertes peuvent compromettre le calcul."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808018",
+    "numero": "R234-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq voies d'acquisition anticipée et les dispenses de durée permettent de défendre le séjour permanent après cessation ou mobilité professionnelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La retraite, l'incapacité ou le travail transfrontalier avant acquisition ordinaire du droit constituent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre des voies dérogatoires favorables d'acquisition anticipée du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808016",
+    "numero": "R234-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'assimilation du chômage involontaire, des interruptions subies et des arrêts maladie à l'emploi permet de défendre le calcul des périodes d'activité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions involontaires de travail concernent des situations ordinaires de demandeurs de séjour permanent."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile les périodes visées à des périodes d'emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808014",
+    "numero": "R234-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'acquisition anticipée du séjour permanent par la famille après acquisition par le travailleur ou son décès protège la continuité familiale."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le séjour permanent familial anticipé après acquisition ou décès du travailleur constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend les voies protectrices de séjour permanent aux proches concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807998",
+    "numero": "R240-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exclusions réglementaires du régime d'asile pour les personnes du livre II obligent à vérifier les règles applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de protection internationale de personnes relevant du régime européen constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte désigne les dispositions exclues sans en préciser tous les contenus ni les effets défavorables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807988",
+    "numero": "R251-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La mention obligatoire du délai de départ dans la notification permet de vérifier et défendre la situation du destinataire de l'OQTF."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La notification d'une OQTF du régime européen concerne une démarche ordinaire d'éloignement de ce public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'information sur le délai de départ accordé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807984",
+    "numero": "R251-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi à R614-1 permet d'identifier les règles de présentation et de jugement du recours en régime européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre l'OQTF européenne constituent un domaine spécifique de contentieux."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte renvoie à la procédure réglementaire sans préciser ses délais ni restrictions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807980",
+    "numero": "R252-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'au moins un mois sauf urgence permet de vérifier les conditions de mise à exécution de l'expulsion du public européen."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expulsion d'étrangers relevant du régime européen constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'urgence peut permettre la réduction du délai protecteur de départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807952",
+    "numero": "R270-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La sanction du défaut de demande dans les délais permet d'anticiper l'obligation documentaire du proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes tardives de carte des proches de citoyens européens constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'omission de demande dans le délai expose à une amende de cinquième classe."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807950",
+    "numero": "R270-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'amende pour omission de demande de carte permanente impose de surveiller le délai applicable au proche non européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les omissions de demande de carte permanente par les proches concernés constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de demande dans les délais est sanctionné d'une amende de cinquième classe."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807890",
+    "numero": "R311-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La présentation des visas et pièces exigés pour un court séjour permet de préparer l'entrée en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires de court séjour concernent de nombreuses catégories de voyageurs."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de documents ou de visa requis peut faire obstacle à l'admission sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807888",
+    "numero": "R311-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve des conditions d'admission du pays de destination permet de préparer un transit régulier par la France."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le transit par la France vers un autre pays concerne une situation spécifique de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de preuve des conditions du pays de destination peut empêcher le transit."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre commission pour long séjour et sous-directeur pour court séjour permet d'exercer le recours préalable obligatoire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de refus de visas constituent un domaine important d'accompagnement des démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de saisine préalable de l'autorité compétente rend le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trente jours à compter de la notification permet de préserver le recours administratif obligatoire contre le refus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les délais de contestation des refus de visas concernent ordinairement les personnes dont la demande est refusée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du délai de trente jours peut entraîner la perte du recours préalable et de l'accès au juge."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La saisine du tribunal après rejet administratif et la procédure spécifique des visas de court séjour permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le recours juridictionnel après rejet administratif d'une demande de visa constitue une démarche ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de recours et les exceptions procédurales peuvent compromettre la contestation si les conditions applicables sont méconnues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours préalable devant le sous-directeur sous trente jours permet de préserver la contestation d'un refus ETIAS."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le refus d'autorisation de voyage selon cette procédure constitue une situation spécialisée de mobilité."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence de recours préalable dans le délai rend le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052008237",
+    "numero": "R312-7-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de saisir le tribunal après rejet du recours ETIAS permet d'identifier le régime contentieux applicable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le contentieux après rejet du recours contre l'autorisation de voyage constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de recours et l'exclusion de certaines règles de procédure imposent de vérifier la recevabilité de la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046000346",
+    "numero": "R312-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation en français, les personnes habilitées et l'effet conservatoire du recours administratif permettent de préparer un recours recevable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La rédaction et le dépôt des recours administratifs concernent ordinairement les contestations de visas."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un recours insuffisamment motivé ou mal dirigé peut compromettre le bénéfice du recours préalable qui conserve seul le délai contentieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite au bout de deux mois et l'information dans l'accusé de réception permettent de surveiller l'ouverture du contentieux."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le silence sur les recours administratifs de visas et autorisations de voyage concerne des démarches ordinaires de contestation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le rejet implicite maintient les motifs défavorables et impose de surveiller les délais de contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807862",
+    "numero": "R312-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de travail non autorisé, fraude, détournement de finalité ou ordre public déterminent la possibilité d'abrogation du visa de court séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'abrogation d'un visa de court séjour pour ces motifs concerne une situation spécifique de contrôle de l'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'abrogation du visa peut priver l'étranger du fondement de son court séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807860",
+    "numero": "R312-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de fraude, détournement de finalité et trouble à l'ordre public déterminent la possibilité d'abroger le visa de long séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'abrogation d'un visa de plus de trois mois pour les motifs visés constitue une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'abrogation du visa de long séjour peut compromettre immédiatement la régularité du séjour."
+      }
+    }
+  }
+]

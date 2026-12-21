@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "critere": "danger",
+    "motif": "Lire les conditions de conduite et de visite, la nullité et la rétention éventuelle."
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives et les cas de cessation ou poursuite de la rétention."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "importance",
+    "motif": "Identifier les douze critères exacts de risque de fuite."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives d'hébergement et coopération et la réserve concernant les documents."
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions applicables figurent dans le texte au-delà des renvois."
+  }
+]

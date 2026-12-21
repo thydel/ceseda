@@ -1,0 +1,32 @@
+[
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "critere": "danger",
+    "motif": "Vérifier si les restrictions applicables aux étrangers du livre II sont détaillées au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "importance",
+    "motif": "Identifier les huit fondements et les conditions de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "danger",
+    "motif": "Vérifier les conditions exactes de perspective raisonnable et de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "critere": "danger",
+    "motif": "Vérifier les plafonds, restrictions de renouvellement et réserve constitutionnelle."
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions au plafond, la motivation après cinq ans et la réserve constitutionnelle."
+  }
+]
