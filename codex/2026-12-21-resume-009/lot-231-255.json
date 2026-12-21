@@ -1,0 +1,177 @@
+[
+  {
+    "id": "LEGIARTI000042806098",
+    "numero": "D553-22",
+    "local": {
+      "resume": "Chaque transmission de données de l’OFII à l’Agence de services et de paiement donne lieu à une confirmation en retour de leur bonne intégration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806096",
+    "numero": "D553-23",
+    "local": {
+      "resume": "Après réception des fonds et de l’ordre de l’OFII, l’Agence de services et de paiement vire les sommes sur les comptes des bénéficiaires ou alimente les cartes délivrées par l’office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806094",
+    "numero": "D553-24",
+    "local": {
+      "resume": "Le versement de l’allocation cesse aux termes prévus par L. 551-13, ou lorsque le droit au maintien prend fin selon les b ou d du 1° de L. 542-2 dans les conditions de L. 551-14, ou à la date du retrait ou non-renouvellement de l’attestation selon R. 573-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806092",
+    "numero": "D553-25",
+    "local": {
+      "resume": "Sous réserve de L. 551-14, l’absence d’attestation d’asile valide suspend le droit à l’allocation sauf si elle est imputable à l’administration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806088",
+    "numero": "D553-26",
+    "local": {
+      "resume": "Le demandeur doit déclarer à l’OFII son domicile, son hébergement, sa situation familiale, ses activités, ressources et biens, ainsi que ceux de son foyer et tout changement, éventuellement via la structure qui l’accompagne."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806086",
+    "numero": "D553-27",
+    "local": {
+      "resume": "Le demandeur qui n’est pas hébergé dans un lieu de L. 552-1 informe l’OFII de son lieu et de ses modalités d’hébergement ou de logement au plus vite après enregistrement de sa demande ou changement de situation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806082",
+    "numero": "D553-28",
+    "local": {
+      "resume": "L’OFII constate et recouvre les allocations indûment payées. Un arrêté fixe le montant maximal des retenues sur les paiements futurs selon L. 553-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806078",
+    "numero": "D554-1",
+    "local": {
+      "resume": "La direction régionale chargée des entreprises, de la concurrence, de la consommation, du travail et de l’emploi signale chaque mois à l’OFII les allocataires ayant un contrat de travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806074",
+    "numero": "R560-1",
+    "local": {
+      "resume": "Les dispositions réglementaires relatives au contenu et à la fin de la protection s’appliquent aux étrangers relevant du livre II selon R. 240-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806068",
+    "numero": "R561-1",
+    "local": {
+      "resume": "La réunification familiale du réfugié ou bénéficiaire de la protection subsidiaire débute par la demande de visa de ses proches auprès de l’autorité diplomatique ou consulaire de leur lieu de résidence."
+    }
+  },
+  {
+    "id": "LEGIARTI000049998479",
+    "numero": "R561-2",
+    "local": {
+      "resume": "Au vu des preuves d’identité et des liens familiaux, l’autorité diplomatique ou consulaire enregistre la demande de visa de réunification et délivre immédiatement une attestation de dépôt. Si elle estime nécessaires les vérifications de L. 811-2, elle les engage au dépôt et en informe le demandeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806064",
+    "numero": "R561-3",
+    "local": {
+      "resume": "Dès enregistrement de la demande de visa de réunification, le ministre chargé de l’asile demande à l’OFPRA de certifier la situation familiale et l’état civil du protégé. L’office transmet la certification au plus vite au ministre qui en informe le consulat ou l’ambassade."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806060",
+    "numero": "R561-4",
+    "local": {
+      "resume": "Pour la protection d’une mineure selon L. 561-8, l’OFPRA informe ses parents ou tuteurs que tout refus d’examen médical ou constat de mutilation sera communiqué au procureur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806056",
+    "numero": "R561-5",
+    "local": {
+      "resume": "Les titres de voyage délivrés selon L. 561-9 à L. 561-11 comportent les mentions figurant au B du II de l’annexe 3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806054",
+    "numero": "R561-6",
+    "local": {
+      "resume": "Le préfet du département de résidence habituelle, à Paris le préfet de police, délivre les titres de voyage de R. 561-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806052",
+    "numero": "R561-7",
+    "local": {
+      "resume": "La délivrance d’un nouveau titre de voyage nécessite la restitution du précédent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806050",
+    "numero": "R561-8",
+    "local": {
+      "resume": "Pour demander un titre de voyage, l’étranger présente son titre de séjour, deux photos récentes ressemblantes de face tête nue de 3,5 × 4,5 cm et un justificatif de domicile ou une déclaration de domiciliation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806048",
+    "numero": "R561-9",
+    "local": {
+      "resume": "Pour demander un titre de voyage pour un mineur, il faut prouver la filiation et la qualité de représentant légal, fournir deux photos récentes ressemblantes de face tête nue de 3,5 × 4,5 cm, un justificatif de domicile ou domiciliation, et éventuellement la preuve de protection OFPRA du mineur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806046",
+    "numero": "R561-10",
+    "local": {
+      "resume": "Outre les cas légaux, le titre de voyage peut être retiré et doit être restitué si son titulaire ne remplit plus les conditions de délivrance ou devient français."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806044",
+    "numero": "R561-11",
+    "local": {
+      "resume": "Le titulaire d’un titre de voyage est réadmis en France sur présentation de ce titre valide."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806040",
+    "numero": "D561-12",
+    "local": {
+      "resume": "Le réfugié ou bénéficiaire de la protection subsidiaire peut demander à l’OFII ou au gestionnaire de son hébergement une attestation provisoire de composition familiale, sur présentation de sa décision de protection. Elle est extraite du traitement de R. 142-51 à R. 142-58 selon la composition familiale retenue dans la procédure d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806038",
+    "numero": "D561-13",
+    "local": {
+      "resume": "La personne réinstallée peut aussi demander l’attestation provisoire de composition familiale à l’opérateur qui l’accompagne, lequel l’établit et la soumet à validation de l’OFII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806036",
+    "numero": "D561-14",
+    "local": {
+      "resume": "L’attestation provisoire de composition familiale est valable de sa délivrance jusqu’à celle des actes d’état civil correspondants par l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806034",
+    "numero": "R561-15",
+    "local": {
+      "resume": "Le réfugié ou bénéficiaire de la protection subsidiaire communique son adresse à l’OFPRA et chaque changement dans les trois mois. Sans déclaration, toute notification à la dernière adresse connue est réputée régulière."
+    }
+  },
+  {
+    "id": "LEGIARTI000054211592",
+    "numero": "R562-1 A",
+    "local": {
+      "resume": "Avant de mettre fin à la protection internationale, l’OFPRA peut mener l’entretien par audiovisuel selon R. 531-16 si le comportement de l’intéressé risque de constituer une menace grave pour l’ordre public, la sécurité publique ou la sûreté de l’État, ou dans les cas des 1° à 4° de cet article. Applicable aux procédures de retrait de protection internationale engagées dès le 12 juin 2026."
+    }
+  }
+]

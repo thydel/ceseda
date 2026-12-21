@@ -12,6 +12,7 @@
 - [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
 - [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
 - [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
+- [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -339,3 +340,48 @@ corpus et les longues adaptations nécessitent la lecture du texte intégral.
 Les contrôles automatiques ne valent pas validation juridique indépendante.
 
 Arrêt à 1 800 sur 2 498 avant D445-5, `LEGIARTI000046877476`.
+
+
+## Resume-009 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-009/resume.json) de D445-5 à R655-2.
+Périmètre 1801 à 2200, 281 782 caractères de texte et notes.
+Versions du corpus et du YAML contrôlées par le script commun :
+`394b6764479dbef9fe9db095e82d73ea4ed82aea` et
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+Jalons contrôlés à 105, 205, 305 et 400 articles.
+Les notes communes du 1er mai 2021 sont consignées ici ; les notes
+particulières sont reprises dans les résumés.
+R446-2 comporte une référence atypique à R422-3 à R422-5 dans la
+colonne de version de R422-2 et R552-11 cite R521-23.
+
+
+Les 19 checkpoints et leur assemblage sont validés par le script partagé.
+Les couples id/numero et leur ordre correspondent exactement à la
+projection, avec 400 identifiants distincts. Le contrôle jq indépendant
+confirme la couverture et cmp confirme l'identité de la concaténation.
+Chaque résumé est non vide, sans balises et inférieur à 120 mots
+(93 mots au maximum). Aucun null.
+
+Les dix recoupements historiques (R613-1 à R613-7 et R614-1 à R614-3)
+ont été comparés. Les règles de compétence, notification, départ
+volontaire, interdiction de retour et recours restent cohérentes.
+Les conditions temporelles de 2024 et 2026 sont conservées et les
+originaux historiques demeurent disponibles.
+
+R521-8, R532-10 et R541-1 illustrent les règles d'attestation, les
+délais de recours (un mois ou dix jours selon le cas) et le maintien
+pendant la procédure. Les nouvelles conditions matérielles d'accueil
+et la distinction entre allocation journalière, forfait financier et
+supplément logement sont résumées selon les textes fournis.
+
+Autres références atypiques relevées : D591-9 cite l'annexe 7 alors que
+D553-10 désigne l'annexe 8 ; R591-8 renvoie à l'arrêté de R591-7 alors
+que R591-6 prévoit cet arrêté. R591-3, R591-6 et R591-10 citent R581-1
+pour les adaptations suivies. R654-3 contient le renvoi tronqué L. 572-.
+R581-19 conserve le renvoi au règlement 343/2003. Les références
+d'origine ne sont pas corrigées par supposition. Les longues listes
+d'adaptations et tableaux nécessitent de consulter le texte intégral.
+Les contrôles automatiques ne valent pas validation juridique indépendante.
+
+Arrêt à 2 200 sur 2 498 avant R655-3, `LEGIARTI000042805604`.

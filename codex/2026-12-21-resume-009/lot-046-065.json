@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "resume": "Si le demandeur d’asile est placé en rétention selon L. 523-1 avant l’enregistrement de sa demande, l’autorité ayant ordonné le placement est compétente pour l’enregistrer."
+    }
+  },
+  {
+    "id": "LEGIARTI000053220931",
+    "numero": "R523-12",
+    "local": {
+      "resume": "Les règles de rétention du livre VII s’appliquent aux demandeurs placés selon L. 523-1 avec les exclusions énumérées. Pour prolonger le placement initial, l’autorité saisit le magistrat du siège du tribunal judiciaire avant 48 heures après notification. R. 754-13 est adapté aux décisions de rejet, irrecevabilité ou clôture."
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "resume": "Après rejet, irrecevabilité ou clôture de la demande d’asile, si une mesure d’éloignement est prise, les titres III et IV du livre VII s’appliquent. Le préfet ayant placé le demandeur en rétention reste compétent pour exécuter l’éloignement jusqu’au terme de la procédure quel que soit le lieu de rétention."
+    }
+  },
+  {
+    "id": "LEGIARTI000053220921",
+    "numero": "R523-14",
+    "local": {
+      "resume": "Lorsque l’examen de l’asile relève d’un autre État selon le règlement 604/2013, les règles du chapitre Ier du titre V du livre VII s’appliquent au demandeur faisant l’objet d’une requête de prise ou reprise en charge."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806596",
+    "numero": "R530-1",
+    "local": {
+      "resume": "Les règles d’examen des demandes d’asile s’appliquent aux étrangers relevant du livre II, sauf D. 531-1, R. 531-8 et R. 531-9 pour les citoyens de l’UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806583",
+    "numero": "D531-1",
+    "local": {
+      "resume": "L’OFPRA transmet sans délai à l’OFII la date d’introduction, la procédure suivie, la date de clôture ou d’irrecevabilité, ainsi que la date, le sens et la notification de la décision définitive de l’OFPRA ou de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000053221049",
+    "numero": "R531-2",
+    "local": {
+      "resume": "Le demandeur dispose de 21 jours après remise de l’attestation pour introduire sa demande complète auprès de l’OFPRA. En pôle France asile, l’introduction intervient le jour de l’enregistrement ou à la date de convocation. En rétention selon L. 523-1, le délai est de cinq jours après notification du placement, calculé selon la date et l’heure de remise du dossier complet à l’autorité dépositaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215338",
+    "numero": "R531-3",
+    "local": {
+      "resume": "La demande d’asile est introduite en français auprès de l’OFPRA selon les modalités fixées par arrêté ministériel. Applicable aux demandes enregistrées dès le 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806564",
+    "numero": "R531-4",
+    "local": {
+      "resume": "L’OFPRA informe le demandeur que son dossier est incomplet. Il dispose de huit jours pour le compléter."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806562",
+    "numero": "R531-5",
+    "local": {
+      "resume": "L’OFPRA accuse réception de la demande complète introduite dans les délais et informe le préfet compétent et le directeur général de l’OFII de son introduction."
+    }
+  },
+  {
+    "id": "LEGIARTI000054214852",
+    "numero": "R531-6",
+    "local": {
+      "resume": "L’OFPRA statue sur la demande d’asile dans les délais fixés par l’article 35 du règlement 2024/1348. Applicable aux demandes introduites dès le 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806552",
+    "numero": "R531-7",
+    "local": {
+      "resume": "Si l’OFPRA ne peut statuer sous six mois, il en informe le demandeur au moins quinze jours avant l’échéance. Sur demande, il précise les motifs du retard et le délai prévisible de décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806548",
+    "numero": "R531-8",
+    "local": {
+      "resume": "Le courrier postal est envoyé à l’adresse de domiciliation du demandeur d’asile. En cas de domicile stable, il doit signaler immédiatement tout changement à l’OFII, sinon le courrier à la dernière adresse connue est réputé notifié."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "resume": "Le demandeur peut communiquer à l’OFPRA une adresse distincte lors de l’introduction pour recevoir le courrier relatif à sa demande. Il doit signaler tout changement sans délai à l’office, sinon le courrier à la dernière adresse connue est réputé notifié."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806534",
+    "numero": "R531-10",
+    "local": {
+      "resume": "L’OFPRA doit s’assurer que le demandeur comprend que refuser l’examen médical prévu à L. 531-11 n’empêche pas l’office de statuer."
+    }
+  },
+  {
+    "id": "LEGIARTI000054214844",
+    "numero": "R531-11",
+    "local": {
+      "resume": "L’OFPRA convoque le demandeur à un entretien personnel selon le règlement 2024/1348 et les modalités de L. 531-12 et R. 531-17. Si le demandeur est assigné selon L. 523-1, la convocation est réputée notifiée 24 heures après sa mise à disposition. Applicable aux demandes introduites dès le 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806518",
+    "numero": "R531-12",
+    "local": {
+      "resume": "Lorsque l’entretien nécessite un interprète, sa rémunération est prise en charge par l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806516",
+    "numero": "R531-13",
+    "local": {
+      "resume": "Le directeur général de l’OFPRA habilite les associations déclarées depuis au moins cinq ans, sur demande accompagnée des statuts, pour trois ans renouvelables. Les représentants signalés par l’association sont agréés trois ans sauf refus sous deux mois. Le refus d’habilitation et les retraits décidés par le directeur sont motivés. L’agrément cesse aussi à la demande de l’association ou si son habilitation cesse."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806514",
+    "numero": "R531-14",
+    "local": {
+      "resume": "Après l’entretien, le demandeur et son accompagnant habilité sont informés du droit d’obtenir la transcription. La demande est consignée au dossier et la copie est remise sur place si possible ou envoyée avant décision, au destinataire désigné par le demandeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806512",
+    "numero": "R531-15",
+    "local": {
+      "resume": "L’entretien est enregistré et le demandeur est informé des modalités de confidentialité puis du droit d’accès à l’enregistrement. En cas d’impossibilité technique, la transcription donne lieu à des commentaires. Si le demandeur refuse de la confirmer, ses motifs sont consignés, sans empêcher l’OFPRA de statuer."
+    }
+  }
+]

@@ -1,0 +1,177 @@
+[
+  {
+    "id": "LEGIARTI000042806222",
+    "numero": "R551-11",
+    "local": {
+      "resume": "Les courriers postaux du demandeur d’asile sont adressés à son adresse de domiciliation selon L. 551-7."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806220",
+    "numero": "R551-12",
+    "local": {
+      "resume": "Le demandeur ayant un domicile stable doit immédiatement informer l’OFII d’un changement d’adresse, faute de quoi le courrier à la dernière adresse connue est réputé notifié."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806218",
+    "numero": "R551-13",
+    "local": {
+      "resume": "Le demandeur d’asile muni d’une déclaration de domiciliation valide ne peut se voir refuser un droit ou un service essentiel garanti par la loi, notamment bancaire ou postal, faute d’adresse effective."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806216",
+    "numero": "R551-14",
+    "local": {
+      "resume": "Les organismes conventionnés domicilient les demandeurs orientés par l’OFII et ne refusent que selon leur convention. La domiciliation cesse en cas d’orientation vers un hébergement hors hôtel ou de déclaration d’un domicile stable. Elle peut cesser après violence envers le personnel ou un tiers, avec orientation vers un autre organisme. Les informations utiles sont communiquées aux organismes de sécurité sociale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806214",
+    "numero": "R551-15",
+    "local": {
+      "resume": "Les organismes conventionnés adressent chaque année au préfet et à l’OFII un bilan des demandeurs suivis, reçus et sortis, de leurs moyens matériels et humains et de l’application du cahier des charges."
+    }
+  },
+  {
+    "id": "LEGIARTI000054227078",
+    "numero": "D551-16",
+    "local": {
+      "resume": "L’offre de prise en charge précise les prestations matérielles et les possibilités de refus, limitation ou cessation. L’OFII détermine les droits à compter de la présentation de la demande à l’autorité compétente. Au plus tard dans le délai d’enregistrement, le demandeur est informé dans une langue comprise ou présumée comprise des conditions, droits, obligations et modalités de réduction ou cessation. Applicable aux demandes d’asile présentées dès le 12 juin 2026 ou présentées avant mais enregistrées dès cette date."
+    }
+  },
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "local": {
+      "resume": "Le refus total ou partiel des conditions matérielles d’accueil par l’OFII est écrit, motivé, tient compte de la situation et de la vulnérabilité et prend effet à sa signature. Dans les cas de L. 551-15, 1° à 4°, l’OFII peut refuser l’allocation journalière, limiter l’allocation financière selon l’annexe 8 ou refuser un hébergement ou son supplément si dûment justifié individuellement. Au 2°, il peut refuser l’allocation financière."
+    }
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "local": {
+      "resume": "La cessation des conditions matérielles d’accueil est décidée par écrit et motivée après examen individuel et quinze jours d’observations écrites, avec effet à la signature. L’OFII peut retirer l’allocation journalière dans les six cas de L. 551-16, limiter l’allocation financière ou mettre fin à l’hébergement ou son supplément dans les cas précisés, et retirer totalement l’allocation financière au 2°. Les sommes indues doivent être restituées en cas de ressources dissimulées, mensonges familiaux ou demandes sous plusieurs identités."
+    }
+  },
+  {
+    "id": "LEGIARTI000049996962",
+    "numero": "D551-19",
+    "local": {
+      "resume": "L’OFII retire le supplément pour personne non hébergée selon D. 551-18 si l’intéressé a menti sur son domicile ou son hébergement."
+    }
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "local": {
+      "resume": "L’OFII refuse les conditions matérielles d’accueil selon D. 551-17 en cas de réexamen, de demande tardive sans motif légitime selon L. 531-27, 3°, ou de fraude."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806196",
+    "numero": "R551-21",
+    "local": {
+      "resume": "Une absence injustifiée de plus d’une semaine vaut départ du lieu d’hébergement selon L. 551-16, 2°. Le gestionnaire en informe immédiatement l’OFII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806194",
+    "numero": "D551-22",
+    "local": {
+      "resume": "Pour la cessation des conditions matérielles d’accueil selon L. 551-16, 4°, les ressources financières sont celles définies au deuxième alinéa de D. 553-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215352",
+    "numero": "R551-23",
+    "local": {
+      "resume": "Un départ du lieu d’hébergement, un autre manquement grave ou répété au règlement ou un comportement violent ou menaçant peut entraîner le retrait partiel ou total des conditions matérielles d’accueil par l’OFII. Le gestionnaire signale ces faits ; la décision est motivée, individualisée et prise après procédure contradictoire. Rédaction en vigueur le 12 juin 2026, applicable aux personnes hébergées à cette date dans les lieux de L. 552-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806186",
+    "numero": "R552-1",
+    "local": {
+      "resume": "Les centres d’accueil pour demandeurs d’asile relèvent des règles de cette section et du code de l’action sociale et des familles."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215355",
+    "numero": "R552-2",
+    "local": {
+      "resume": "Le ministre fixe par arrêté le cahier des charges, le contrat de séjour et le règlement type des hébergements hors hôtels. Le règlement définit notamment les absences autorisées dans les limites légales et rappelle R. 551-23 ; le contrat rappelle l’obligation de le respecter. Rédaction en vigueur le 12 juin 2026, applicable aux personnes hébergées à cette date dans les lieux de L. 552-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806182",
+    "numero": "R552-3",
+    "local": {
+      "resume": "Les lieux d’hébergement de L. 552-1 reçoivent le courrier des personnes domiciliées et le mettent à leur disposition."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806180",
+    "numero": "R552-4",
+    "local": {
+      "resume": "Les personnes hébergées dont les ressources mensuelles atteignent ou dépassent le RSA participent aux frais d’hébergement et d’entretien selon les règles fixées par arrêté, compte tenu des ressources et dépenses restant à leur charge. Le paiement se fait au gestionnaire contre récépissé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806178",
+    "numero": "R552-5",
+    "local": {
+      "resume": "La participation financière perçue par la structure est déduite dans le calcul de sa dotation globale de financement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806176",
+    "numero": "R552-6",
+    "local": {
+      "resume": "Le gestionnaire signale au plus vite à l’OFII et au préfet les absences injustifiées prolongées, violences et manquements graves au règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806174",
+    "numero": "R552-7",
+    "local": {
+      "resume": "Les dossiers des personnes hébergées sont conservés deux années civiles après leur sortie et peuvent faire l’objet d’un contrôle sur place du préfet ou, à Paris, du préfet de police."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806170",
+    "numero": "R552-8",
+    "local": {
+      "resume": "Si le demandeur accepte l’hébergement proposé, l’OFII lui indique le lieu à rejoindre dans sa région ou une autre selon le schéma national. Sans présentation au gestionnaire dans les cinq jours suivant la décision, il est réputé avoir refusé l’offre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806168",
+    "numero": "R552-9",
+    "local": {
+      "resume": "Le préfet, à Paris le préfet de police, dispose de 48 heures après la décision d’admission pour s’y opposer selon L. 552-10. Il accède aux données OFII des entrées et sorties d’hébergement de son département."
+    }
+  },
+  {
+    "id": "LEGIARTI000042806164",
+    "numero": "R552-10",
+    "local": {
+      "resume": "Le gestionnaire assure ou supervise l’accompagnement des demandeurs hébergés : domiciliation, information sur les droits et obligations avec contrat, démarches OFPRA et CNDA, santé, droits sociaux, scolarisation des mineurs, activités et préparation de la sortie avec l’OFII. Les cahiers des charges fixés par arrêté précisent ces prestations."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "local": {
+      "resume": "Lorsque l’hébergement cesse pour les motifs énumérés, l’OFII informe immédiatement le gestionnaire de la date de sortie. Le texte prévoit une sortie immédiate si le maintien présente un risque imminent pour la sécurité ou les biens, en citant R. 521-23. Rédaction en vigueur le 12 juin 2026, applicable aux personnes hébergées à cette date dans les lieux de L. 552-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215361",
+    "numero": "R552-12",
+    "local": {
+      "resume": "Le gestionnaire communique à la personne hébergée la date de sortie indiquée par l’OFII ou l’obligation de quitter immédiatement les lieux dans le cas du deuxième alinéa de R. 552-11. Rédaction en vigueur le 12 juin 2026, applicable aux personnes hébergées à cette date dans les lieux de L. 552-1."
+    }
+  }
+]
