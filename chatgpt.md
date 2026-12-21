@@ -19,6 +19,7 @@
 - [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
 - [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
+- [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -645,3 +646,14 @@ Du premier relevé au contrôle final, 6 min 40 s. Quota final et crédits
 non observables. Le [bilan](md/resume.md) documente les contrôles,
 les références atypiques et les limites des dix annexes.
 Arrêt à 2 495 sur 2 498.
+
+
+## Resume-011 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-011/resume.json) pour l'Annexe 10.
+Lecture intégrale de 252 132 caractères de texte et note par sept
+portions ; 69 rubriques examinées, un résumé de 116 mots validé.
+Du premier relevé au contrôle final, 1 min. Quota final et crédits
+non observables. Le [bilan](md/resume.md) documente la méthode de lecture,
+les contrôles et les limites de la synthèse documentaire.
+Arrêt à 2 496 sur 2 498.

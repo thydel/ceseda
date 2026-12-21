@@ -14,6 +14,7 @@
 - [Resume-008 du 21 décembre 2026 — Codex](#resume-008-du-21-décembre-2026--codex)
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
 - [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
+- [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -431,3 +432,57 @@ adaptations et les annexes nécessitent de consulter le texte intégral.
 Les contrôles automatiques ne valent pas validation juridique indépendante.
 
 Arrêt à 2 495 sur 2 498 avant Annexe 10, `LEGIARTI000049820920`.
+
+
+## Resume-011 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-011/resume.json) : Annexe 10,
+article 2496, identifiant `LEGIARTI000049820920`. Versions vérifiées
+par le script commun : corpus `394b6764479dbef9fe9db095e82d73ea4ed82aea`,
+YAML `0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`. Volume de 252 132
+caractères de texte et note (252 005 caractères de texte).
+
+Lecture intégrale par sept portions avec
+[outil local de lecture](../codex/2026-12-21-resume-011/lire-annexe.py).
+Les lignes non vides (1 690 sur 3 100) sont présentées dans l'ordre
+source. Les répétitions exactes après retrait des espaces périphériques
+sont remplacées par un renvoi au numéro de première occurrence, ce
+qui permet d'examiner les 911 lignes distinctes et toutes leurs
+occurrences sans répéter les longues pièces communes.
+
+| Lignes examinées | Rubriques | Contenu |
+| --- | --- | --- |
+| 1–320 | 1–4 | En-tête, salarié, travailleur temporaire, entrepreneur, talent |
+| 321–796 | 5–15 | Talent, carte bleue, recherche, investissement, famille |
+| 797–1226 | 16–28 | ICT, saisonnier, études, recherche d'emploi |
+| 1227–1705 | 29–37 | Motifs familiaux, regroupement, ASE, liens privés |
+| 1706–2203 | 38–52 | Protection, humanitaire, santé, autres cartes de résident |
+| 2204–2717 | 53–64 | Rentes, retraité, résident UE, autres motifs, DCEM, renouvellement |
+| 2718–3100 | 65–69 | Regroupement familial, admission exceptionnelle, titres locaux |
+
+Le tableau associe catégorie, libellé, références CESEDA et pièces
+justificatives. La synthèse rend compte de cette organisation et de
+la distinction entre pièces communes et spécifiques, des étapes de
+demande et des adaptations territoriales. Elle conserve l'exigence
+de rédaction ou traduction en français et la nota de renvoi aux
+articles 4 à 6 de l'arrêté du 4 mai 2022 (NOR INTV2212654A).
+
+Quelques références et formulations témoignent de versions antérieures
+du dispositif : les rubriques 5, 7, 10 et 11 renvoient notamment à
+L421-10, L421-13, L421-17 et L421-18, avec la terminologie « passeport
+talent ». La rubrique 6 mentionne dix-huit mois dans un autre État
+membre pour la carte bleue européenne. La rubrique 29 mentionne une
+certification A2 pour la carte de résident. Les rubriques sont
+résumées comme liste documentaire, sans réinterpréter ni actualiser
+les conditions juridiques au-delà du texte fourni. Consulter la
+rubrique exacte, ses références, ses dispenses et les textes
+applicables. La synthèse ne permet pas de reconstituer la liste
+exhaustive des justificatifs.
+
+Un checkpoint et un résultat de 116 mots, validés par le script
+partagé. Le contrôle jq indépendant confirme le couple id/numero et
+la couverture exacte ; cmp confirme l'identité au checkpoint. Aucun
+null et aucun identifiant commun aux 158 résumés historiques.
+Les contrôles structurels ne valent pas validation juridique indépendante.
+
+Arrêt à 2 496 sur 2 498 avant Annexe 11, `LEGIARTI000049991119`.

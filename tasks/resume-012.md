@@ -4,9 +4,9 @@
 
 - Estimation ChatGPT : 1 points de quota cinq heures (provisoire).
 - Mesure Thierry : à renseigner.
-- Quota restant avant / après : à renseigner.
-- Heure de réinitialisation avant / après : à renseigner.
-- Modèle, durée et crédits débités : à renseigner.
+- Quota restant avant / après : 75% / 
+- Heure de réinitialisation avant / après : Resets in 4h 31m /
+- Modèle, durée et crédits débités : GPT-6.2-Sol medium, 
 
 Extrapolation des cinq lots validés : 45 points pour 515 917 caractères,
 soit 8,72 points par 100 000 caractères. Recalibrer avec les mesures

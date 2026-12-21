@@ -17,7 +17,7 @@ peuvent être ajustées avant leur lancement.
 - [x] Résumé, articles 1401 à 1800 — [resume-008](tasks/resume-008.md)
 - [x] Résumé, articles 1801 à 2200 — [resume-009](tasks/resume-009.md)
 - [x] Résumé, articles 2201 à 2495 — [resume-010](tasks/resume-010.md)
-- [ ] Résumé, articles 2496 à 2496 — [resume-011](tasks/resume-011.md)
+- [x] Résumé, articles 2496 à 2496 — [resume-011](tasks/resume-011.md)
 - [ ] Résumé, articles 2497 à 2498 — [resume-012](tasks/resume-012.md)
 
 ## Assemblage et premier deck
