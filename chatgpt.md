@@ -9,6 +9,11 @@
 
 ## 21 décembre 2026 — Réorientation vers le premier deck
 
+**TL;DR :** Le corpus est complet. Pour économiser le quota, traiter les
+1 136 P2 hors outre_mer sur leurs résumés, trois critères en une seule passe.
+Le pilote importance est encourageant ; fréquence et danger restent non
+validés expérimentalement. Commencer par 100 articles et calibrer la suite.
+
 ### État acquis
 
 - [Corpus fusionné](out/ceseda-text+local.json) : 2 498 articles, tous
@@ -183,3 +188,15 @@ indique les distributions, limites et contrôles. Du relevé initial à
 la validation assemblée, 7 min 56 s. Quotas et crédits non observés.
 Le [bilan de série](md/scores-p2.md) fixe la reprise au rang 301,
 L521-6. Arrêt à 300 articles sur 1 136, sans fusion.
+
+## Documentation à deux niveaux — 21 décembre 2026
+
+Thierry souhaite pouvoir superviser le flux sans lire immédiatement tous
+les détails des rapports et journaux. Nouvelle règle dans AGENTS.md : un
+**TL;DR** avant chaque rapport ou section substantielle (environ 30 secondes
+pour cinq minutes de détail), suivi de la documentation complète. Les
+résultats, anomalies, décisions et actions suivantes doivent apparaître en
+premier ; les détails utiles restent disponibles, sans résumé redondant
+pour les sections déjà courtes. Application aux deux premiers rapports
+scores-p2 et à la section de réorientation du présent journal. Les archives
+ne sont pas réécrites rétroactivement.

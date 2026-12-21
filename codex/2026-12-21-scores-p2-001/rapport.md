@@ -2,6 +2,11 @@
 
 21 décembre 2026 — Codex.
 
+**TL;DR :** 100/1 136 articles traités, 300 notes validées en 4 min 44 s.
+15 articles nécessitent un retour au texte (19 traces) ; un null en danger.
+77 % des notes d'importance valent 5 : faible pouvoir discriminant.
+Aucun blocage ; consommation exacte inconnue. Reprise au rang 101, L412-5.
+
 ## Périmètre et méthode
 
 [La fiche de tâche](../../tasks/scores-p2-001.md) prescrit les rangs 1 à 100

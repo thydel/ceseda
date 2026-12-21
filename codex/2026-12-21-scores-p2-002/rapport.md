@@ -2,6 +2,11 @@
 
 21 décembre 2026 — Codex.
 
+**TL;DR :** 200 articles et 600 notes validés en 7 min 56 s ; cumul
+300/1 136. Retours au texte pour 34 articles (52 traces), trois null.
+Importance maximale pour 88 % du lot : la sélection devra en tenir compte.
+Aucun blocage ; consommation exacte inconnue. Reprise au rang 301, L521-6.
+
 ## Périmètre et méthode
 
 [La fiche de tâche](../../tasks/scores-p2-002.md) prescrit les rangs 101 à
@@ -70,6 +75,11 @@ consécutifs) est noté 5, 5, 5. Les fréquences sont des appréciations
 qualitatives liées aux situations régies par l'article.
 
 ## Retours au texte et réserves
+
+**TL;DR :** Les retours précisent des conditions, des garanties et des
+exceptions. Trois renvois restent insuffisants pour noter de façon fiable.
+Les formulations atypiques ont été conservées sans correction supposée ;
+les vérifications juridiques restent à faire avant diffusion.
 
 | Critère | Traces |
 | --- | ---: |
