@@ -9,6 +9,7 @@
 - [Resume-003 du 20 décembre 2026 — Codex](#resume-003-du-20-décembre-2026--codex)
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
+- [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -218,3 +219,50 @@ Les tableaux et adaptations du Pacifique exigent de consulter le texte
 intégral pour chaque exception. Aucune validation juridique indépendante.
 
 Arrêt à 500 sur 2 498. Suivant hors lot, L511-1, LEGIARTI000042776189.
+
+## Resume-006 du 21 décembre 2026 — Codex
+
+Corpus et YAML conformes aux empreintes du pilote selon le script commun.
+Les 100 premiers résumés sur 500 sont validés. Reprise à L532-12,
+`LEGIARTI000042775944`. La date commune du 1er mai 2021 est consignée
+ici. L532-1 distingue les demandes introduites à compter du 12 juin 2026.
+L542-1 renvoie à L532-1 sans que ce dernier chiffre le délai de recours.
+
+Jalon de 200 sur 500, reprise à L582-1, `LEGIARTI000042775660`.
+L554-1 reprend l’annulation partielle du Conseil d’État du 24 février
+2022 concernant l’accès au travail après décision de transfert.
+
+Jalon de 300 sur 500, reprise à L652-3, `LEGIARTI000051908802`.
+Les renvois à L542-7 et L614-11 sont conservés sans reconstitution
+des articles absents de la tranche. L612-6 distingue les plafonds de cinq
+et dix ans. L613-9 fait courir le réexamen depuis la décision.
+
+Jalon de 400 sur 500, reprise à L743-9, `LEGIARTI000048446974`.
+L732-4 et L732-5 reprennent la réserve constitutionnelle sur les
+renouvellements. Les plafonds cumulés de L741-7 pour plusieurs placements
+sont distingués des prolongations de L742-4, L742-6 et L742-7.
+
+[Résultat validé](../codex/2026-12-21-resume-006/resume.json) de L511-1 à
+L765-3. Les 28 checkpoints couvrent les 500 articles dans l’ordre du corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea`, avec le YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`. Le script commun a contrôlé
+le schéma, les couples, l’unicité et les textes non vides sans balises
+(100 mots au maximum). Contrôle indépendant par jq des couples ordonnés
+et des 500 identifiants distincts. Identité vérifiée par cmp entre le
+résultat et les checkpoints concaténés par jq.
+
+Sur les 158 synthèses historiques, 42 concernent cette tranche, de L541-1
+à L542-6 et de L611-1 à L614-19. Toutes reformulées et comparées, sans
+écraser les originaux. L542-1 conserve la distinction entre signature et
+notification de l’ordonnance. L542-2 précise la destination de l’extradition.
+L611-1 distingue le défaut de preuve d’entrée régulière. L614-16 et L614-17
+identifient les mesures de surveillance qui cessent dans chaque cas.
+
+Les tableaux appellent une lecture des adaptations. L652-1 et L653-1
+indiquent L614-1 à L614-4 de plein droit sous réserve du chapitre, tandis
+que L652-3 et L653-3 les écartent. L763-1 répète une plage et laisse
+incomplètes les bornes finales après L752-1 et L753-1. Aucune borne
+supposée. Les délais de L765-2 varient selon les îles. Les contrôles
+automatiques ne valent pas validation juridique indépendante.
+
+Arrêt à 1 000 sur 2 498 avant L766-1, `LEGIARTI000054527426`.

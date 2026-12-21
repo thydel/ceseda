@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "LEGIARTI000042776189",
+    "numero": "L511-1",
+    "local": {
+      "resume": "Relèvent du régime des réfugiés de la convention de Genève les personnes persécutées pour leur action en faveur de la liberté, celles sous mandat du HCR selon les articles 6 et 7 de son statut et celles répondant aux définitions de l’article premier de la convention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776187",
+    "numero": "L511-2",
+    "local": {
+      "resume": "Les actes et motifs de persécution au sens de la convention de Genève s’apprécient selon les articles 9 (paragraphes 1 et 2) et 10 (paragraphe 1) de la directive 2011/95/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776185",
+    "numero": "L511-3",
+    "local": {
+      "resume": "Le sexe, l’identité de genre et l’orientation sexuelle sont pris en compte pour caractériser un groupe social ou reconnaître l’appartenance à ce groupe comme motif de persécution."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776183",
+    "numero": "L511-4",
+    "local": {
+      "resume": "La reconnaissance comme réfugié exige un lien entre un motif invoqué et les persécutions ou l’absence de protection contre elles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776181",
+    "numero": "L511-5",
+    "local": {
+      "resume": "Pour apprécier la crainte de persécution, les caractéristiques attribuées par le persécuteur comptent autant que celles réellement possédées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776179",
+    "numero": "L511-6",
+    "local": {
+      "resume": "Les exclusions de l’article premier, sections D à F, de la convention de Genève empêchent l’octroi du statut de réfugié. La section F vise aussi les instigateurs, complices et autres personnes personnellement impliquées."
+    }
+  },
+  {
+    "id": "LEGIARTI000043982333",
+    "numero": "L511-7",
+    "local": {
+      "resume": "Le statut est refusé ou retiré si des raisons sérieuses indiquent que la présence en France menace gravement la sûreté de l’État. Il en va de même en cas de menace grave pour la société française avec condamnation en dernier ressort en France, dans l’Union européenne ou dans un État tiers désigné par décret pour crime, délit terroriste, apologie publique du terrorisme ou délit puni de dix ans de prison."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776175",
+    "numero": "L511-8",
+    "local": {
+      "resume": "D’office ou sur demande administrative, l’OFPRA met fin au statut dans les cas de cessation de la convention de Genève. Pour les points 5 et 6 de la section C, le changement doit être assez important et durable pour dissiper le fondement des craintes. L’Office met aussi fin au statut à tout moment pour fraude ou exclusion initiale ou ultérieure relevant des sections D à F."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776173",
+    "numero": "L511-9",
+    "local": {
+      "resume": "Si la CNDA ou le Conseil d’État a reconnu la qualité de réfugié, l’OFPRA ou le ministre chargé de l’asile peut saisir cette juridiction pour mettre fin au statut dans les cas des 1° et 2° de L511-8, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "resume": "À défaut de remplir les conditions du statut de réfugié, la personne obtient la protection subsidiaire si des motifs sérieux et avérés établissent un risque réel dans son pays de peine de mort, exécution, torture ou traitements ou peines inhumains ou dégradants. Pour un civil, une menace grave et individuelle liée à la violence indiscriminée d’un conflit armé interne ou international suffit également."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776167",
+    "numero": "L512-2",
+    "local": {
+      "resume": "Des raisons sérieuses de soupçonner un crime contre la paix, de guerre, contre l’humanité, un crime grave ou des actes contraires aux buts et principes des Nations unies excluent la protection subsidiaire, y compris pour instigation, complicité ou implication personnelle. Sont aussi visées une activité menaçant gravement l’ordre ou la sécurité publics ou la sûreté de l’État et la fuite exclusivement destinée à échapper aux sanctions d’autres crimes antérieurs à l’entrée et passibles de prison en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776165",
+    "numero": "L512-3",
+    "local": {
+      "resume": "D’office ou sur demande administrative, l’OFPRA met fin à la protection subsidiaire si ses causes disparaissent ou changent assez profondément et durablement pour la rendre inutile. Elle demeure si des atteintes graves passées justifient par des raisons impérieuses le refus de la protection du pays. L’Office y met également fin à tout moment pour fraude ou exclusion selon L512-2, initiale ou liée à des faits ultérieurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776163",
+    "numero": "L512-4",
+    "local": {
+      "resume": "Dans les cas des 1° et 2° de L512-3, l’OFPRA ou le ministre chargé de l’asile peut saisir la CNDA ou le Conseil d’État ayant accordé la protection subsidiaire pour y mettre fin, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776159",
+    "numero": "L513-1",
+    "local": {
+      "resume": "L’OFPRA ou la CNDA reconnaît la qualité de réfugié ou accorde la protection subsidiaire selon les chapitres I et II respectivement du titre III."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "resume": "Les persécutions, atteintes graves ou menaces peuvent provenir de l’État ou de groupes contrôlant celui-ci ou une part substantielle du territoire. Des acteurs non étatiques sont aussi concernés si les autorités de L513-3 refusent ou ne peuvent assurer la protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776155",
+    "numero": "L513-3",
+    "local": {
+      "resume": "La protection de l’État ou des groupes ou organisations, même internationales, contrôlant celui-ci ou une partie importante du territoire doit être effective et durable. Elle suppose en principe des mesures préventives appropriées, notamment une justice capable de détecter, poursuivre et sanctionner les actes, et un accès réel du demandeur à cette protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776153",
+    "numero": "L513-4",
+    "local": {
+      "resume": "Les événements ou activités après le départ du pays peuvent fonder la crainte de persécution ou le risque d’atteintes graves, notamment si les activités prolongent des convictions ou orientations déjà affichées sur place."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776151",
+    "numero": "L513-5",
+    "local": {
+      "resume": "L’asile peut être refusé si une région du pays offre une protection sans crainte de persécution ou d’atteinte grave, reste accessible légalement et sans danger et permet raisonnablement une installation. La décision tient compte des conditions locales, de la situation personnelle et de l’identité ou qualité du persécuteur au moment de statuer."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776149",
+    "numero": "L513-6",
+    "local": {
+      "resume": "La justice transmet spontanément ou sur demande au directeur général de l’OFPRA et au président de la CNDA les éléments civils ou pénaux, même après non-lieu, laissant soupçonner une exclusion, un refus ou une fin de protection pour un demandeur ou bénéficiaire. Sont visés L511-6, L512-2, L511-7 et l’article premier de la convention sur les apatrides."
+    }
+  },
+  {
+    "id": "LEGIARTI000043829253",
+    "numero": "L513-7",
+    "local": {
+      "resume": "La justice transmet spontanément ou sur demande aux directeurs généraux de l’OFPRA et de l’OFII et au président de la CNDA les indices de fraude à l’asile recueillis en instance civile ou instruction pénale, même après non-lieu."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776143",
+    "numero": "L520-1",
+    "local": {
+      "resume": "Les autorités de l’asile peuvent organiser depuis un pays hors Union européenne la réinstallation de personnes vulnérables relevant de la protection internationale, éventuellement par des missions sur place. L’autorité compétente autorise leur installation en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776141",
+    "numero": "L520-2",
+    "local": {
+      "resume": "Le titre sur l’accès à l’asile s’applique aux personnes relevant du livre II, sauf pour la détermination de l’État responsable prévue à L521-1 et les articles L521-2, L521-5 et L522-1 à L522-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776135",
+    "numero": "L521-1",
+    "local": {
+      "resume": "En France, le demandeur d’asile se présente personnellement à l’administration compétente. Elle enregistre la demande et détermine l’État responsable selon le règlement 604/2013 ou des engagements identiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776133",
+    "numero": "L521-2",
+    "local": {
+      "resume": "Chaque demandeur reçoit les informations sur ses droits et obligations selon l’article 4 du règlement 604/2013 dans une langue comprise ou raisonnablement présumée comprise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776131",
+    "numero": "L521-3",
+    "local": {
+      "resume": "En France, la demande d’asile du parent accompagné de ses enfants mineurs vaut aussi pour eux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "resume": "Sans domiciliation préalable exigée, l’administration enregistre la demande dans les trois jours ouvrés de sa présentation, délai pouvant atteindre dix jours ouvrés en cas de nombreuses demandes simultanées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776127",
+    "numero": "L521-5",
+    "local": {
+      "resume": "Le titre VII s’applique si l’administration estime un autre État compétent pour examiner la demande et entend le saisir."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051252",
+    "numero": "L521-6",
+    "local": {
+      "resume": "À l’enregistrement, le demandeur est informé de la possibilité d’être accompagné à l’entretien par un avocat ou un représentant des associations visées. Rapidement informé des langues disponibles, il indique sa préférence, qui l’engage jusque devant la CNDA. Sans choix réalisable, une langue suffisamment connue peut servir. Il peut toujours demander le français. Seul le recours devant la CNDA contre la décision de l’Office permet de contester la langue selon L532-2 et L532-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776123",
+    "numero": "L521-7",
+    "local": {
+      "resume": "Après enregistrement, une attestation est remise, sauf demande à la frontière ou en rétention. Seuls les cas c ou d du 2° de L542-2 permettent un refus, même sans documents ou visas de L311-1. Un décret encadre délivrance et renouvellement, un arrêté ministériel fixe la durée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776119",
+    "numero": "L521-8",
+    "local": {
+      "resume": "Pour L521-9 à L521-12, le mineur non accompagné est privé temporairement ou définitivement de la protection de ses représentants légaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776117",
+    "numero": "L521-9",
+    "local": {
+      "resume": "Aussitôt informé par l’administration, le procureur désigne sans délai un administrateur ad hoc pour assister et représenter le mineur non accompagné dans les procédures administratives et judiciaires d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776115",
+    "numero": "L521-10",
+    "local": {
+      "resume": "Le procureur choisit l’administrateur ad hoc sur une liste de personnes physiques ou morales. Un décret en Conseil d’État règle la constitution de la liste et l’indemnisation. La tutelle met fin à la mission dès son prononcé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776113",
+    "numero": "L521-11",
+    "local": {
+      "resume": "La demande d’asile du mineur non accompagné est immédiatement signalée au président du conseil départemental pour évaluer sa situation et déterminer les aides et protections nécessaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776111",
+    "numero": "L521-12",
+    "local": {
+      "resume": "Après la demande d’asile, l’administration recherche dès que possible la famille du mineur non accompagné en protégeant son intérêt supérieur. La recherche reste confidentielle si sa vie ou son intégrité physique ou celles de ses proches parents risquent d’être menacées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776107",
+    "numero": "L521-13",
+    "local": {
+      "resume": "Le demandeur doit présenter tous ses documents d’identité ou de voyage et coopérer pour établir identité, nationalités, situation familiale, parcours et éventuelles demandes antérieures."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776101",
+    "numero": "L522-1",
+    "local": {
+      "resume": "Après entretien personnel, l’OFII évalue dans un délai raisonnable la vulnérabilité et les besoins particuliers d’accueil. Ceux-ci restent pris en compte pendant toute l’instruction, même révélés tardivement. L’entretien informe aussi sur l’examen de santé gratuit prévu par la sécurité sociale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776099",
+    "numero": "L522-2",
+    "local": {
+      "resume": "Des agents de l’OFII spécialement formés évaluent la vulnérabilité du demandeur d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776097",
+    "numero": "L522-3",
+    "local": {
+      "resume": "L’évaluation vise notamment les mineurs, accompagnés ou non, les personnes handicapées, âgées, gravement malades ou souffrant de troubles mentaux, les femmes enceintes et les parents isolés avec enfants mineurs. Elle recherche aussi les victimes de traite, torture, viol ou autres violences graves, dont les mutilations sexuelles féminines."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776095",
+    "numero": "L522-4",
+    "local": {
+      "resume": "Avec l’accord du demandeur, l’OFII transmet à l’OFPRA les éléments de vulnérabilité, sans préjuger de son appréciation ni du bien-fondé de la demande. Un traitement automatisé est possible selon la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776093",
+    "numero": "L522-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’évaluation de la vulnérabilité. La CNIL donne préalablement son avis sur les règles de transmission à l’OFPRA, conservation, actualisation, accès et habilitation concernant les données de vulnérabilité et de besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086370",
+    "numero": "L523-1",
+    "local": {
+      "resume": "L’administration peut assigner le demandeur menaçant l’ordre public sans document de séjour valide, attestation de L521-7 mise à part. Elle peut aussi assigner pour établir les fondements de la demande en cas de séjour irrégulier, de saisine d’une autre autorité que celle de L521-1 et de risque de fuite. La rétention suppose une insuffisance appréciée individuellement, en tenant compte pour la menace de sa gravité et de son actualité. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "local": {
+      "resume": "Sauf circonstance particulière, le risque de fuite peut notamment résulter d’une entrée ou présence irrégulière avec demande hors délai de 90 jours et garanties insuffisantes. Sont aussi visés le rejet antérieur en France ou dans l’Union, l’abandon injustifié ailleurs dans l’Union, le refus annoncé d’éloignement après rejet ou une soustraction antérieure. Vérifier les conditions précises concernant Schengen et les défauts cumulés de coopération sans motif légitime. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000049046697",
+    "numero": "L523-3",
+    "local": {
+      "resume": "L’assignation de L523-1 relève de L732-1, L732-3, L732-7, L733-1 et L733-3, avec sanctions selon L824-4 et L824-5. La rétention suit L741-4 à L741-10 et les chapitres II à IV du titre IV du livre VII sauf sections 2 et 4 du chapitre II. Au-delà de 48 heures après notification initiale, le juge des libertés et de la détention saisi par l’administration peut autoriser 28 jours de maintien."
+    }
+  },
+  {
+    "id": "LEGIARTI000049046699",
+    "numero": "L523-4",
+    "local": {
+      "resume": "Sous réserve de L754-2, l’OFPRA examine en procédure accélérée la demande d’asile en cas d’assignation ou rétention selon L523-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000049046701",
+    "numero": "L523-5",
+    "local": {
+      "resume": "La mesure de L523-1 prend fin si l’OFPRA estime la procédure accélérée impossible, reconnaît la qualité de réfugié ou accorde la protection subsidiaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086366",
+    "numero": "L523-6",
+    "local": {
+      "resume": "Après clôture, rejet ou irrecevabilité, une décision écrite motivée peut prolonger la rétention de L523-1 pour le temps strictement nécessaire, au maximum 24 heures, afin d’examiner le séjour et éventuellement décider, notifier et exécuter l’éloignement. Les règles du livre VII diffèrent selon la cause de la décision. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000049046705",
+    "numero": "L523-7",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les modalités d’assignation ou de rétention des demandeurs d’asile, notamment la prise en compte de leur vulnérabilité et de leurs besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776089",
+    "numero": "L530-1",
+    "local": {
+      "resume": "Les règles d’examen des demandes d’asile s’appliquent aux étrangers relevant du livre II, sauf le 1° de L531-27."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776081",
+    "numero": "L531-1",
+    "local": {
+      "resume": "L’OFPRA statue sur les demandes d’asile reçues sauf compétence d’un autre État selon le règlement 604/2013 ou des engagements identiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776077",
+    "numero": "L531-2",
+    "local": {
+      "resume": "Si la France est responsable, le demandeur saisit l’OFPRA dans le délai fixé par décret en Conseil d’État. L’enregistrement préalable et la remise de l’attestation sont indispensables et l’administration en informe immédiatement l’Office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776073",
+    "numero": "L531-3",
+    "local": {
+      "resume": "Après une instruction unique, l’OFPRA statue sur la qualité de réfugié ou la protection subsidiaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776071",
+    "numero": "L531-4",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe les conditions et délais d’instruction des demandes d’asile par l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776069",
+    "numero": "L531-5",
+    "local": {
+      "resume": "Le demandeur fournit au plus vite déclarations et documents disponibles sur son identité, son âge, ses nationalités, son histoire personnelle et familiale, ses voyages, résidences, demandes antérieures et motifs d’asile. L’OFPRA évalue avec lui les éléments pertinents."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776067",
+    "numero": "L531-6",
+    "local": {
+      "resume": "L’OFPRA apprécie la situation du pays au jour de sa décision, la situation personnelle, les déclarations, preuves et informations fournies. Il considère aussi les activités après le départ pouvant exposer à un danger au retour et la protection possible d’un autre pays dont le demandeur peut revendiquer la nationalité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776065",
+    "numero": "L531-7",
+    "local": {
+      "resume": "Les persécutions, atteintes graves ou menaces directes passées constituent un indice sérieux du risque sauf éléments précis et circonstanciés écartant leur répétition. Aucun justificatif supplémentaire n’est exigé pour les déclarations partiellement sans preuve si le demandeur respecte le premier alinéa de L531-5 et livre un récit cohérent, crédible et compatible avec les informations de l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776063",
+    "numero": "L531-8",
+    "local": {
+      "resume": "L’OFPRA doit recueillir les renseignements sans révéler la demande ni son contenu aux auteurs présumés des violences. Sous réserve de L532-9, il ne communique pas les informations du dossier ou sur leurs sources dont la divulgation compromettrait la sécurité des informateurs ou personnes concernées ou la collecte nécessaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776061",
+    "numero": "L531-9",
+    "local": {
+      "resume": "Les éléments nouveaux présentés en cours de procédure sont examinés dans celle-ci par l’OFPRA avant décision ou par la CNDA si elle est saisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776057",
+    "numero": "L531-10",
+    "local": {
+      "resume": "L’OFPRA peut adapter à tout moment l’examen aux besoins du demandeur en tenant compte des éléments de l’OFII et de ceux recueillis directement. Il peut traiter en priorité les demandes manifestement fondées ou celles des personnes vulnérables nécessitant un accueil ou un examen particulier. Il écarte la procédure accélérée si les garanties nécessaires, notamment pour un mineur ou une victime de violences graves, sont incompatibles avec elle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776053",
+    "numero": "L531-11",
+    "local": {
+      "resume": "L’OFPRA peut demander un examen médical et statuer malgré un refus. Les certificats sont appréciés avec les autres éléments et un arrêté encadre les médecins et la rédaction. En cas de risque de mutilation sexuelle pour une fille mineure ou de mutilation susceptible d’altérer les fonctions reproductrices d’un garçon mineur, le médecin transmet immédiatement le certificat à l’OFPRA et remet une copie en main propre aux parents ou au représentant légal."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776049",
+    "numero": "L531-12",
+    "local": {
+      "resume": "L’OFPRA convoque le demandeur à un entretien personnel de manière confidentielle et en garantissant la réception personnelle. Il peut s’en dispenser s’il va reconnaître la qualité de réfugié au vu du dossier ou si un empêchement médical durable et indépendant de la volonté du demandeur interdit l’entretien."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776047",
+    "numero": "L531-13",
+    "local": {
+      "resume": "Le demandeur se présente et répond personnellement à l’OFPRA dans la langue choisie ou une autre suffisamment maîtrisée selon L521-6."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776045",
+    "numero": "L531-14",
+    "local": {
+      "resume": "L’OFPRA entend chaque adulte séparément sans sa famille. Il peut faire de même pour un mineur si des persécutions ou atteintes graves ignorées des proches sont raisonnablement envisageables. Un entretien familial complémentaire reste possible si nécessaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776043",
+    "numero": "L531-15",
+    "local": {
+      "resume": "Un avocat ou un représentant agréé d’une association habilitée de défense des droits ou de lutte contre les persécutions visées peut accompagner le demandeur et présenter des observations seulement en fin d’entretien. L’association doit être indépendante des autorités des pays d’origine et aider tous les demandeurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776041",
+    "numero": "L531-16",
+    "local": {
+      "resume": "L’absence d’accompagnant n’empêche pas l’entretien. Sous réserve de L531-38, l’OFPRA peut statuer si le demandeur régulièrement convoqué est absent sans motif légitime. L’accompagnant doit garder le contenu confidentiel sauf nécessités contentieuses."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776039",
+    "numero": "L531-17",
+    "local": {
+      "resume": "Sur demande manifestement justifiée par la difficulté à exposer les motifs d’asile, notamment des violences sexuelles, le demandeur peut dans la mesure du possible choisir le sexe de l’agent et de l’interprète."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776037",
+    "numero": "L531-18",
+    "local": {
+      "resume": "Si le déroulement de l’entretien le justifie, la personne handicapée peut demander au directeur général de l’OFPRA l’autorisation d’être accompagnée par son professionnel de santé habituel ou un représentant associatif spécialisé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776035",
+    "numero": "L531-19",
+    "local": {
+      "resume": "L’entretien et les observations sont transcrits au dossier. Sur demande, la transcription est communiquée au demandeur, à son avocat ou au représentant associatif avant décision, éventuellement lors de sa notification en procédure accélérée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776033",
+    "numero": "L531-20",
+    "local": {
+      "resume": "L’enregistrement de l’entretien transcrit n’est accessible au demandeur qu’après notification d’une décision négative et pour la contester. L’accès sécurisé intervient auprès de l’OFPRA, de la CNDA saisie ou éventuellement du tribunal administratif pour L352-4. Toute diffusion expose à un an de prison et 15 000 euros d’amende."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051246",
+    "numero": "L531-21",
+    "local": {
+      "resume": "Le directeur général de l’OFPRA organise l’entretien. Un décret en Conseil d’État encadre transcription, enregistrement sonore, commentaires et recours à la visioconférence pour éloignement géographique, situation particulière ou cas des 1° et 2° de L531-32."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776027",
+    "numero": "L531-22",
+    "local": {
+      "resume": "L’OFPRA notifie sa décision écrite confidentiellement en garantissant sa réception personnelle. Tout rejet précise les motifs de fait et de droit ainsi que les voies et délais de recours. Le silence ne vaut jamais décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "local": {
+      "resume": "Pour les demandes parentales de L521-3, les enfants bénéficient de la protection la plus étendue accordée aux parents. La décision ne leur est pas opposable s’ils prouvent que le demandeur n’était pas habilité à agir."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050417",
+    "numero": "L531-24",
+    "local": {
+      "resume": "L’OFPRA statue en procédure accélérée pour les personnes provenant d’un pays d’origine sûr, les réexamens recevables, l’assignation ou la rétention de L523-1 et le maintien en rétention de L754-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776019",
+    "numero": "L531-25",
+    "local": {
+      "resume": "Un pays sûr doit présenter en droit et en pratique démocratique une absence générale et uniforme de persécutions, torture, traitements ou peines inhumains ou dégradants et menaces de violence indiscriminée en conflit armé, indépendamment du sexe et de l’orientation sexuelle. Le conseil d’administration de l’OFPRA établit et réexamine la liste, retire les pays ne répondant plus aux critères et peut suspendre une inscription en situation rapidement changeante et incertaine. Les présidents de commissions parlementaires et associations visés peuvent demander inscription ou radiation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776017",
+    "numero": "L531-26",
+    "local": {
+      "resume": "L’OFPRA peut accélérer de sa propre initiative en cas de tromperie sur l’identité, la nationalité ou l’entrée, de demandes sous plusieurs identités ou d’arguments exclusivement sans pertinence. Sont aussi visées les déclarations manifestement incohérentes et contradictoires, fausses ou peu plausibles contredisant des informations vérifiées sur le pays."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776013",
+    "numero": "L531-27",
+    "local": {
+      "resume": "À la demande de l’administration chargée de l’enregistrement, l’OFPRA accélère en cas de refus des empreintes obligatoires, tromperie à l’enregistrement ou demandes sous plusieurs identités. Sont aussi visés le dépassement injustifié des 90 jours après entrée en cas d’entrée ou maintien irrégulier, la demande uniquement destinée à empêcher l’éloignement et la menace grave pour l’ordre ou la sécurité publics ou la sûreté de l’État. L’assignation ou rétention de L753-1 est concernée sous réserve des c et d du 2° de L542-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776010",
+    "numero": "L531-28",
+    "local": {
+      "resume": "Sauf menace visée au 5° de L531-27, l’OFPRA peut écarter la procédure accélérée pour assurer un examen approprié, notamment si des raisons sérieuses liées à la situation personnelle et à la demande remettent en cause la sécurité du pays pourtant inscrit."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776008",
+    "numero": "L531-29",
+    "local": {
+      "resume": "Même en procédure accélérée, l’examen reste individuel avec les garanties de L531-2 à L531-23. Dans les cas du 3° de L531-24 et du 6° de L531-27, l’OFPRA statue sous 96 heures en tenant compte de la vulnérabilité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776006",
+    "numero": "L531-30",
+    "local": {
+      "resume": "Pour un mineur non accompagné, la procédure accélérée est limitée aux cas de L531-24 et aux menaces graves pour l’ordre public, la sécurité publique ou la sûreté de l’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776004",
+    "numero": "L531-31",
+    "local": {
+      "resume": "Le recours devant la CNDA contre la décision de l’OFPRA ne peut être doublé d’un recours administratif juridictionnel distinct contre les décisions de L531-26 ou L531-27 ou le refus d’appliquer L531-28."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051240",
+    "numero": "L531-32",
+    "local": {
+      "resume": "Par décision écrite motivée, l’OFPRA peut déclarer la demande irrecevable sans examen au fond si une protection effective existe dans l’Union européenne. Dans un État tiers, il faut un statut de réfugié ou une protection équivalente notamment contre le refoulement, une protection effective et une réadmission réellement possible. Un réexamen échouant au contrôle préliminaire de L531-42 peut aussi être déclaré irrecevable."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775998",
+    "numero": "L531-33",
+    "local": {
+      "resume": "À l’entretien, le demandeur doit pouvoir expliquer si le motif d’irrecevabilité du 1° ou du 2° de L531-32 s’applique à sa situation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775996",
+    "numero": "L531-34",
+    "local": {
+      "resume": "Malgré l’irrecevabilité selon L531-32, l’OFPRA peut examiner la demande fondée sur des persécutions pour action en faveur de la liberté ou sur un autre motif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775994",
+    "numero": "L531-35",
+    "local": {
+      "resume": "L’irrecevabilité est notifiée par écrit avec garantie de confidentialité et de réception personnelle et indication des voies et délais de recours."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051272",
+    "numero": "L531-36",
+    "local": {
+      "resume": "Informé du retrait par le demandeur, l’OFPRA clôt l’examen et l’inscrit au dossier."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775988",
+    "numero": "L531-37",
+    "local": {
+      "resume": "L’OFPRA prononce la clôture si l’intéressé n’a pas introduit sa demande auprès de lui sans motif légitime."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051265",
+    "numero": "L531-38",
+    "local": {
+      "resume": "L’OFPRA peut clôturer pour dépôt tardif après remise de l’attestation, absence à l’entretien ou abandon de l’hébergement de L552-8 sans motif légitime. Il le peut aussi pour refus délibéré et caractérisé de renseignements essentiels ou impossibilité de contacter le demandeur faute d’adresse communiquée dans un délai raisonnable."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051259",
+    "numero": "L531-39",
+    "local": {
+      "resume": "L’OFPRA notifie personnellement et confidentiellement la clôture de L531-37 ou L531-38 par écrit motivé en fait et en droit avec voies et délais de recours. Aux 3° et 4° de L531-38, la notification est réputée faite le jour de la décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775982",
+    "numero": "L531-40",
+    "local": {
+      "resume": "Moins de neuf mois après clôture selon L531-37 ou L531-38, une demande de réouverture ou une nouvelle demande entraîne la reprise au stade interrompu, une seule fois. La demande de réouverture préalable conditionne la recevabilité du recours administratif juridictionnel de droit commun. Passé neuf mois, la clôture est définitive et toute nouvelle demande relève du réexamen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775978",
+    "numero": "L531-41",
+    "local": {
+      "resume": "Après décision définitive, une nouvelle demande relève du réexamen malgré retrait explicite antérieur, clôture selon L531-37 ou L531-38 ou départ même vers le pays d’origine, sous réserve du règlement 604/2013."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775976",
+    "numero": "L531-42",
+    "local": {
+      "resume": "Le demandeur expose par écrit les faits et fournit les éléments justifiant le réexamen. L’OFPRA vérifie préalablement, éventuellement sans entretien, les nouveautés survenues ou dont la connaissance n’était possible qu’après la décision définitive. Il peut déclarer la demande irrecevable si elles n’augmentent pas significativement la probabilité d’obtenir une protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000054215129",
+    "numero": "L532-1",
+    "local": {
+      "resume": "La CNDA statue sur les recours contre les décisions de l’OFPRA relevant de L511-1 à L511-8, L512-1 à L512-3, L513-1 à L513-5, L531-1 à L531-35, L531-41 et L531-42. Cette règle vise les recours devant la CNDA contre les décisions de L532-1 sur les demandes introduites à compter du 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775968",
+    "numero": "L532-2",
+    "local": {
+      "resume": "Juge de plein contentieux, la CNDA statue elle-même sur le droit à protection selon les faits connus au moment de sa décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775966",
+    "numero": "L532-3",
+    "local": {
+      "resume": "La CNDA ne peut annuler avec renvoi à l’OFPRA que si elle ne peut immédiatement accorder la protection et constate un défaut d’examen individuel, une omission illégale d’entretien ou une impossibilité de se faire comprendre imputable à l’interprétariat de l’Office. Ce dernier grief doit être soulevé dans le délai de recours en indiquant la langue souhaitée à l’audience. À défaut d’interprète disponible, une langue raisonnablement présumée comprise est utilisée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775964",
+    "numero": "L532-4",
+    "local": {
+      "resume": "Le réfugié visé par une mesure des articles 31 à 33 de la convention de Genève dispose d’une semaine pour saisir la CNDA. Ce recours suspend l’exécution et la Cour donne un avis sur le maintien ou l’annulation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775960",
+    "numero": "L532-5",
+    "local": {
+      "resume": "Par décision sans recours, la CNDA peut soumettre au Conseil d’État une question de droit nouvelle, sérieusement difficile et commune à de nombreux litiges. Elle attend son avis ou l’expiration de trois mois avant de juger au fond."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052157",
+    "numero": "L532-6",
+    "local": {
+      "resume": "La CNDA statue dans les cinq mois de sa saisine, notamment en formation collégiale selon L131-7. Sous réserve de L532-8, le délai est de cinq semaines en procédure accélérée, pour irrecevabilité selon L531-32 ou fin du statut selon L511-7 ou de la protection subsidiaire selon les 1° ou 3° de L512-3 pour le motif du 4° de L512-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000049052151",
+    "numero": "L532-8",
+    "local": {
+      "resume": "Les présidents compétents de la CNDA peuvent statuer par ordonnance si une formation de jugement ne se justifie pas. Un décret encadre notamment les recours sans élément sérieux après instruction contre une irrecevabilité ou un rejet."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775952",
+    "numero": "L532-9",
+    "local": {
+      "resume": "La CNDA recueille les informations sans révéler la demande aux persécuteurs présumés. L’OFPRA doit justifier auprès du président toute confidentialité pour raison de sécurité. Si elle est admise ou maintenue par l’Office malgré un avis contraire, les éléments concernés sont résumés pour la formation, le rapporteur et le requérant, avec communication du reste. Les informations de source confidentielle ne peuvent seules fonder la décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "local": {
+      "resume": "Sous réserve de L532-3, l’enregistrement ne peut appuyer qu’une contestation dans le délai de recours visant une erreur de traduction ou un contresens précisément identifié dans la transcription et potentiellement déterminant pour la protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775946",
+    "numero": "L532-11",
+    "local": {
+      "resume": "Après lecture du rapport, les débats de la CNDA sont publics sauf huis clos de droit à la demande du requérant ou décidé par le président pour protéger ordre public, intimité ou secrets légaux. Il peut interdire l’accès à certains ou tous les mineurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775944",
+    "numero": "L532-12",
+    "local": {
+      "resume": "Devant la CNDA, les requérants peuvent s’expliquer et se faire assister d’un conseil et d’un interprète."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051485",
+    "numero": "L532-13",
+    "local": {
+      "resume": "Le président de la CNDA peut organiser une audience vidéo en direct depuis une salle publique judiciaire plus accessible, avec confidentialité et qualité garanties. Le requérant dispose du dossier complet et son éventuel conseil reste auprès de lui. L’interprète est sur place ou, en cas de difficulté, présent auprès de la Cour pendant toute l’audience. Un procès-verbal dans chaque salle ou un enregistrement est requis. Une transmission insuffisante gênant les explications peut entraîner une suspension."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775940",
+    "numero": "L532-14",
+    "local": {
+      "resume": "Avec l’accord du président de la juridiction d’accueil, le président de la CNDA peut organiser des audiences délocalisées dans une juridiction administrative ou judiciaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775938",
+    "numero": "L532-15",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’application de L532-12 à L532-14 sur les audiences de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775934",
+    "numero": "L540-1",
+    "local": {
+      "resume": "Selon L240-1, le titre relatif au maintien en France s’applique aussi aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775930",
+    "numero": "L541-1",
+    "local": {
+      "resume": "Le demandeur peut rester en France si elle est compétente et s’il a introduit sa demande auprès de l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775928",
+    "numero": "L541-2",
+    "local": {
+      "resume": "Après introduction auprès de l’OFPRA, l’attestation de L521-7 autorise provisoirement le séjour et peut être renouvelée jusqu’à décision de l’Office et éventuellement de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775926",
+    "numero": "L541-3",
+    "local": {
+      "resume": "L’éloignement décidé selon le livre VI avant la demande d’asile ne peut être exécuté pendant le droit au maintien de L542-1 et L542-2, sous réserve de L753-1 à L753-4 et L754-1 à L754-8."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051418",
+    "numero": "L542-1",
+    "local": {
+      "resume": "Sans recours dans le délai visé à L532-1, le maintien prend fin à la notification de la décision de l’OFPRA. Après recours à temps contre un rejet, il cesse à la lecture publique de la décision de la CNDA ou à la signature de son ordonnance. Dans ce dernier cas, l’exécution de l’obligation de quitter la France doit attendre la notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "local": {
+      "resume": "Le maintien cesse dès les décisions d’irrecevabilité, de rejet ou de clôture de l’OFPRA précisément visées au 1°. La réouverture selon L531-40 le rétablit. Sont aussi concernés le retrait déclaré, le premier réexamen irrecevable uniquement destiné à empêcher l’éloignement, un nouveau réexamen après rejet définitif du premier, l’extradition définitive hors pays d’origine et les remises européennes ou pénales internationales visées. Les garanties des articles 33 de la convention de Genève et 3 de la convention européenne des droits de l’homme demeurent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "resume": "Après la fin du maintien selon L542-1 ou L542-2, l’attestation peut être refusée, retirée ou non renouvelée selon les conditions fixées par décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051276",
+    "numero": "L542-4",
+    "local": {
+      "resume": "Après refus définitif de protection ou fin du maintien selon L542-2, l’étranger sans autre possibilité de séjour doit partir. Sauf admission envisagée pour un autre motif, l’administration prononce une obligation de quitter la France selon le 4° de L611-1 dans le délai réglementaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775914",
+    "numero": "L542-5",
+    "local": {
+      "resume": "Après fin du maintien selon les b ou d du 1° de L542-2 et obligation de quitter la France, l’administration peut assigner à résidence ou placer en rétention selon L752-1 à L752-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "resume": "Une suspension de l’éloignement peut être demandée après fin du maintien selon le 1° de L542-2. Les b et d relèvent de L752-5 à L752-12 et le c de L753-7 à L753-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775908",
+    "numero": "L550-1",
+    "local": {
+      "resume": "Ce titre fixe les conditions d’accueil des demandeurs d’asile au sens de la directive 2013/33/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775906",
+    "numero": "L550-2",
+    "local": {
+      "resume": "Pendant l’instruction, l’Office de l’immigration et de l’intégration peut déléguer par convention à des personnes morales certaines prestations d’accueil, d’information et d’accompagnement social, juridique et administratif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775904",
+    "numero": "L550-3",
+    "local": {
+      "resume": "Les conditions d’accueil de ce titre s’appliquent aux étrangers relevant du livre II sans citoyenneté de l’Union européenne."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775898",
+    "numero": "L551-1",
+    "local": {
+      "resume": "Le ministre chargé de l’asile arrête le schéma national répartissant demandeurs et hébergements entre régions après avis des ministres chargés du logement et des affaires sociales. Le schéma est transmis au Parlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775896",
+    "numero": "L551-2",
+    "local": {
+      "resume": "Après consultation d’une commission réunissant collectivités, éducation nationale, gestionnaires et associations, le représentant régional de l’État établit un schéma conforme au schéma national. Il organise hébergement, enregistrement, accompagnement et intégration des réfugiés, y compris la répartition des hébergements provisoires avec services pour les personnes sans domicile stable avant remise de l’attestation. Il tient compte du plan départemental de logement des personnes défavorisées auquel il est annexé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775894",
+    "numero": "L551-3",
+    "local": {
+      "resume": "L’OFII choisit la région de résidence selon la répartition nationale, les besoins évalués, la situation personnelle et familiale et les structures adaptées aux victimes de traite ou de graves violences physiques ou sexuelles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "resume": "Si l’accueil régional dépasse à la fois la part nationale prévue et les capacités disponibles, le demandeur peut être orienté vers une autre région où il doit résider pendant l’examen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775890",
+    "numero": "L551-5",
+    "local": {
+      "resume": "Sauf motif impérieux ou convocation administrative ou judiciaire, une sortie temporaire de la région nécessite une demande d’autorisation à l’OFII, qui statue rapidement selon la situation personnelle et familiale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775888",
+    "numero": "L551-6",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les règles d’orientation de L551-3 à L551-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775884",
+    "numero": "L551-7",
+    "local": {
+      "resume": "Sans domicile stable, le demandeur doit élire domicile auprès d’une personne morale conventionnée à cette fin par département, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775880",
+    "numero": "L551-8",
+    "local": {
+      "resume": "Les conditions matérielles d’accueil comprennent les prestations et l’allocation des chapitres II et III."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775876",
+    "numero": "L551-9",
+    "local": {
+      "resume": "Après enregistrement administratif de la demande d’asile, l’OFII propose à chaque demandeur les conditions matérielles d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775874",
+    "numero": "L551-10",
+    "local": {
+      "resume": "Le demandeur est informé dans une langue comprise ou raisonnablement présumée comprise des possibilités de refus ou de cessation de l’accueil matériel selon L551-15 et L551-16."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775870",
+    "numero": "L551-11",
+    "local": {
+      "resume": "L’hébergement cesse à la fin du mois où prend fin le droit au maintien selon L542-1 ou L542-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775868",
+    "numero": "L551-12",
+    "local": {
+      "resume": "Un décret en Conseil d’État détermine comment les réfugiés, bénéficiaires de protection subsidiaire et personnes définitivement déboutées peuvent exceptionnellement rester temporairement dans un hébergement de L552-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775866",
+    "numero": "L551-13",
+    "local": {
+      "resume": "L’allocation cesse en fin de mois lorsque le droit au maintien prend fin selon L542-1 ou L542-2. Pour les réfugiés et bénéficiaires de protection subsidiaire, elle cesse à la fin du mois suivant la notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775864",
+    "numero": "L551-14",
+    "local": {
+      "resume": "Après fin du maintien selon les b ou d du 1° de L542-2, l’accueil cesse en fin de mois. Pour l’obligation de quitter la France du 4° de L611-1, retenir l’expiration du délai sans recours ou la notification du rejet du recours ou du refus de suspension. Sinon, retenir l’expiration du délai contre la décision de l’OFPRA ou, sur recours, la lecture publique de la décision de la CNDA ou la notification de son ordonnance. L’allocation peut être adaptée ou remplacée par des aides matérielles selon les règles réglementaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "resume": "L’accueil matériel est refusé totalement ou partiellement pour refus de région ou d’hébergement proposé, réexamen ou demande tardive injustifiée selon le 3° de L531-27. La décision écrite motivée tient compte de la vulnérabilité et respecte l’article 20 de la directive 2013/33/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051282",
+    "numero": "L551-16",
+    "local": {
+      "resume": "L’accueil cesse totalement ou partiellement pour départ de la région ou de l’hébergement, non-coopération, ressources cachées, mensonge familial ou demandes sous plusieurs identités. La décision écrite motivée tient compte de la vulnérabilité après possibilité d’observations écrites. Pour les trois premiers motifs disparus, le demandeur peut solliciter le rétablissement auprès de l’OFII, qui examine notamment vulnérabilité et raisons du manquement. Un décret prévoit les sanctions pour violence ou violation grave du règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775852",
+    "numero": "L552-1",
+    "local": {
+      "resume": "Les hébergements comprennent les centres d’accueil de L348-1 du code de l’action sociale et des familles et les structures soumises à déclaration financées pour cet accueil par le ministère chargé de l’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775850",
+    "numero": "L552-2",
+    "local": {
+      "resume": "Les structures de L552-1 accueillent les demandeurs pendant l’instruction ou jusqu’au transfert effectif vers un autre État européen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775848",
+    "numero": "L552-3",
+    "local": {
+      "resume": "L’État finance accueil et hébergement sous réserve d’une participation des demandeurs selon leurs ressources."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775846",
+    "numero": "L552-4",
+    "local": {
+      "resume": "Le gestionnaire peut demander une caution selon les conditions fixées par arrêté. Elle est restituée au départ après déduction des éventuelles dettes d’hébergement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775844",
+    "numero": "L552-5",
+    "local": {
+      "resume": "Les gestionnaires déclarent les places libres à l’OFII par traitement automatisé. Ils alertent l’administration en cas d’absence prolongée injustifiée, de violence ou de violation grave du règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775842",
+    "numero": "L552-6",
+    "local": {
+      "resume": "L’OFII coordonne les hébergements de L552-1 et gère un traitement automatisé des capacités, de leur utilisation et des personnes accueillies, conformément au RGPD et à la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775840",
+    "numero": "L552-7",
+    "local": {
+      "resume": "Chaque mois, le service intégré d’accueil et d’orientation transmet à l’OFII les listes des demandeurs hébergés selon L345-2-2 du code de l’action sociale et des familles et des bénéficiaires de protection. Le traitement automatisé est possible sous garanties légales. Un décret précise les modalités après avis de la CNIL pour les règles de conservation, actualisation et accès."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775836",
+    "numero": "L552-8",
+    "local": {
+      "resume": "L’OFII propose un hébergement selon les besoins et la vulnérabilité évalués, la situation familiale et personnelle, les places disponibles et la répartition régionale des demandeurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775834",
+    "numero": "L552-9",
+    "local": {
+      "resume": "Après consultation du directeur, l’OFII décide des admissions et changements d’hébergement selon la situation du demandeur et les schémas national et éventuellement régional."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775832",
+    "numero": "L552-10",
+    "local": {
+      "resume": "Le préfet, ou le préfet de police à Paris, peut s’opposer à une admission pour ordre public. L’OFII doit alors décider d’une nouvelle admission et contrôle la présence des personnes orientées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775830",
+    "numero": "L552-11",
+    "local": {
+      "resume": "Refuser ou abandonner l’hébergement exclut les établissements visés au 8° du I de L312-1 ou à L322-1 du code de l’action sociale et des familles et le bénéfice de L300-1 du code de la construction, sous réserve de L345-2-2 du premier code. Un décret après avis de la CNIL précise les données transmises par l’OFII au service intégré."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775828",
+    "numero": "L552-12",
+    "local": {
+      "resume": "Avant enregistrement, une personne sans hébergement stable souhaitant demander l’asile peut être accueillie selon le 2° de L552-1. L’OFII décide de l’admission et de la sortie selon sa situation personnelle et familiale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775824",
+    "numero": "L552-13",
+    "local": {
+      "resume": "Les demandeurs hébergés selon L552-1 bénéficient d’un accompagnement social et administratif dont les normes minimales fixées par décret visent une harmonisation progressive."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775820",
+    "numero": "L552-14",
+    "local": {
+      "resume": "Après consultation du directeur, l’OFII décide des sorties d’hébergement selon la situation du demandeur et les schémas national et éventuellement régional."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775818",
+    "numero": "L552-15",
+    "local": {
+      "resume": "Après fin d’hébergement selon L551-11 à L551-14 et mise en demeure infructueuse, l’administration ou le gestionnaire peut demander l’évacuation de l’occupant sans titre au président du tribunal administratif. Son ordonnance est immédiatement exécutoire. La procédure exclut les réfugiés et bénéficiaires de protection subsidiaire mais vise les personnes violentes ou enfreignant gravement le règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775814",
+    "numero": "L553-1",
+    "local": {
+      "resume": "Après acceptation des conditions matérielles d’accueil, le demandeur remplissant les conditions d’âge et de ressources bénéficie d’une allocation dont l’OFII ordonne le versement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775812",
+    "numero": "L553-2",
+    "local": {
+      "resume": "Un décret fixe barème et versement selon les ressources, l’hébergement, ses prestations et le nombre d’adultes et enfants accompagnants de la famille. Des adaptations sont possibles outre-mer."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775810",
+    "numero": "L553-3",
+    "local": {
+      "resume": "L’allocation ne peut être cédée ni saisie, même par blocage bancaire. Pour récupérer un indu, l’OFII peut pratiquer des retenues plafonnées sur les échéances futures sauf remboursement intégral choisi en une fois. En France, l’intéressé dispose de deux ans depuis l’ouverture des droits pour agir en paiement. Le recouvrement des indus se prescrit aussi par deux ans depuis le paiement sauf fraude ou fausse déclaration."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775806",
+    "numero": "L554-1",
+    "local": {
+      "resume": "Le travail peut être autorisé si l’OFPRA n’a pas statué six mois après introduction de la demande pour des raisons indépendantes du demandeur. Le 24 février 2022, le Conseil d’État a annulé l’exclusion des demandeurs visés par une décision de transfert selon le règlement 604/2013."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775804",
+    "numero": "L554-2",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise comment le mineur non accompagné relevant du deuxième alinéa de L5221-5 du code du travail peut poursuivre son contrat pendant l’examen de sa demande d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "local": {
+      "resume": "Les règles ordinaires d’autorisation de travail des étrangers s’appliquent. Sans notification dans les deux mois suivant réception de la demande, l’autorisation est acquise. Elle vaut pendant le droit au maintien en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775800",
+    "numero": "L554-4",
+    "local": {
+      "resume": "Le demandeur accédant au marché du travail selon ce chapitre bénéficie des formations professionnelles continues de L6313-1 du code du travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000049078393",
+    "numero": "L555-1",
+    "local": {
+      "resume": "Le refus ou la cessation, même partiels, des conditions matérielles d’accueil peuvent être contestés devant le tribunal administratif selon L921-1. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775796",
+    "numero": "L560-1",
+    "local": {
+      "resume": "Le titre sur le contenu et la fin de la protection s’applique aux personnes relevant du livre II selon L240-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775790",
+    "numero": "L561-1",
+    "local": {
+      "resume": "Réfugiés et bénéficiaires de protection subsidiaire reçoivent un titre de séjour selon le chapitre IV du titre II du livre IV."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775786",
+    "numero": "L561-2",
+    "local": {
+      "resume": "Sauf menace pour l’ordre public, le réfugié ou bénéficiaire de protection subsidiaire peut demander à être rejoint par son conjoint ou partenaire civil majeur si l’union précède la demande d’asile, ou par son concubin majeur en cas de vie commune antérieure suffisamment stable et continue. Sont aussi concernés les enfants non mariés du couple n’ayant pas dépassé leur dix-neuvième anniversaire. Le mineur non marié peut faire venir ses parents avec leurs enfants mineurs non mariés effectivement à charge. L’âge des enfants s’apprécie au dépôt de la demande de réunification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775784",
+    "numero": "L561-3",
+    "local": {
+      "resume": "La réunification est refusée au proche menaçant l’ordre public ou dont la participation comme instigateur, auteur ou complice des persécutions ou atteintes ayant motivé la protection est établie. Elle est aussi refusée au demandeur ou proche méconnaissant les principes essentiels de la vie familiale en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775782",
+    "numero": "L561-4",
+    "local": {
+      "resume": "La réunification familiale n’exige ni durée préalable de séjour régulier, ni ressources, ni logement. L434-1, L434-3 à L434-5 et le premier alinéa de L434-9 s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "local": {
+      "resume": "Les proches demandent aux autorités diplomatiques et consulaires un visa pour plus de trois mois avec les actes justifiant identité et liens familiaux. Elles statuent rapidement. Si les actes manquent ou paraissent douteux, la possession d’état ou les documents établis ou authentifiés par l’OFPRA peuvent servir. La possession d’état vaut jusqu’à preuve contraire et les documents établis par l’Office jusqu’à inscription de faux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775776",
+    "numero": "L561-6",
+    "local": {
+      "resume": "La représentation légale du mineur non accompagné protégé est assurée dès que possible. Toute décision, notamment de placement ou recherche familiale, tient compte de son intérêt supérieur, de ses besoins et de son avis selon son âge et sa maturité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775774",
+    "numero": "L561-7",
+    "local": {
+      "resume": "Après protection du mineur non accompagné, la recherche familiale commence dès que possible si nécessaire. Elle reste confidentielle en cas de danger pour la vie ou l’intégrité du mineur ou de ses proches restés au pays."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775772",
+    "numero": "L561-8",
+    "local": {
+      "resume": "Tant que la mineure protégée reste exposée aux mutilations sexuelles, l’OFPRA demande un contrôle médical, espacé d’au moins trois ans sauf motifs réels et sérieux de soupçonner une mutilation passée ou possible. Le médecin transmet aussitôt le certificat à l’Office et remet copie en main propre aux parents ou représentants légaux. L’Office signale au procureur tout refus ou constat de mutilation. Le constat seul ne met pas fin à la protection et les parents ne peuvent y faire mettre fin tant que le risque persiste."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775768",
+    "numero": "L561-9",
+    "local": {
+      "resume": "Le réfugié toujours protégé par l’OFPRA avec titre de séjour valide peut obtenir un titre de voyage sauf raisons impérieuses de sécurité nationale ou d’ordre public. Il peut demander à se rendre partout sauf dans les États où ses craintes de persécution sont reconnues."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775766",
+    "numero": "L561-10",
+    "local": {
+      "resume": "Le bénéficiaire de protection subsidiaire toujours protégé par l’OFPRA avec titre de séjour valide peut obtenir un titre d’identité et de voyage sauf raisons impérieuses de sécurité nationale ou d’ordre public. Les États où son exposition aux atteintes graves de L512-1 est établie sont exclus."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775764",
+    "numero": "L561-11",
+    "local": {
+      "resume": "L’enfant étranger mineur en France d’un réfugié ou bénéficiaire de protection subsidiaire, sans protection possible au titre de l’asile, peut obtenir le document de L561-10 sauf raisons impérieuses de sécurité nationale ou d’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775762",
+    "numero": "L561-12",
+    "local": {
+      "resume": "Le IV de l’article 953 du code général des impôts fixe la validité des documents de voyage de L561-9 à L561-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775760",
+    "numero": "L561-13",
+    "local": {
+      "resume": "Des raisons impérieuses de sécurité nationale ou d’ordre public apparues après délivrance peuvent justifier le retrait ou le non-renouvellement du document de voyage de L561-9 à L561-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775756",
+    "numero": "L561-14",
+    "local": {
+      "resume": "Le réfugié ou bénéficiaire de protection subsidiaire signataire du contrat d’intégration républicaine bénéficie d’un accompagnement personnalisé vers l’emploi et le logement organisé par convention entre administration, collectivités et organismes concernés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775754",
+    "numero": "L561-15",
+    "local": {
+      "resume": "L’exercice des droits des réfugiés et bénéficiaires de protection subsidiaire doit tenir compte de la situation spécifique des personnes vulnérables ayant des besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775752",
+    "numero": "L561-16",
+    "local": {
+      "resume": "En attendant l’état civil définitif de l’OFPRA, les personnes protégées peuvent demander leurs droits au travail, à la sécurité sociale, à l’action sociale et au logement selon la composition familiale retenue pour l’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775748",
+    "numero": "L562-1",
+    "local": {
+      "resume": "L’OFPRA informe par écrit la personne de l’ouverture et des motifs de la procédure envisagée pour mettre fin au statut de réfugié ou à la protection subsidiaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775746",
+    "numero": "L562-2",
+    "local": {
+      "resume": "La personne doit pouvoir présenter par écrit ses raisons de conserver la protection. Si l’OFPRA juge un entretien nécessaire, L531-12 à L531-21 s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775744",
+    "numero": "L562-3",
+    "local": {
+      "resume": "L’OFPRA notifie personnellement et confidentiellement la fin de protection par écrit motivé en fait et en droit précisant les voies et délais de recours."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775738",
+    "numero": "L571-1",
+    "local": {
+      "resume": "Si l’administration entend saisir un autre État jugé responsable selon le règlement 604/2013, la demande reste enregistrée. L’attestation indique la procédure et reste renouvelable pendant la détermination de l’État responsable puis éventuellement jusqu’au transfert effectif. La France conserve le droit d’accorder l’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "local": {
+      "resume": "La vulnérabilité des demandeurs de L571-1 est évaluée selon le chapitre II du titre II pour déterminer leurs besoins particuliers d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775728",
+    "numero": "L572-1",
+    "local": {
+      "resume": "Sous réserve de L571-1, un transfert vers l’État responsable est possible par décision administrative écrite motivée. La notification indique voies et délais de recours et droit de prévenir ou faire prévenir consulat, conseil ou personne choisie. Sans conseil, les points essentiels sont communiqués dans une langue comprise ou raisonnablement présumée comprise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775726",
+    "numero": "L572-2",
+    "local": {
+      "resume": "L’exécution forcée du transfert doit attendre quinze jours, réduits à 48 heures en cas d’assignation ou rétention simultanément notifiée selon L751-2 ou L751-9 ou déjà en cours selon les articles énumérés. Si le tribunal administratif est saisi, sa décision doit être attendue."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775724",
+    "numero": "L572-3",
+    "local": {
+      "resume": "Les défaillances systémiques visées à l’article 3, paragraphe 2, du règlement 604/2013 interdisent d’engager le transfert vers l’État concerné."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056384",
+    "numero": "L572-4",
+    "local": {
+      "resume": "Sous réserve de L352-4, le transfert peut être contesté devant le tribunal administratif selon L921-1 ou, en rétention administrative, L921-2. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775713",
+    "numero": "L572-7",
+    "local": {
+      "resume": "L’annulation du transfert met immédiatement fin aux mesures de surveillance du livre VII et oblige l’administration à statuer de nouveau."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775707",
+    "numero": "L573-1",
+    "local": {
+      "resume": "Si l’administration estime un autre État compétent, le demandeur peut rester en France jusqu’à la détermination de l’État responsable puis éventuellement jusqu’au transfert effectif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775705",
+    "numero": "L573-2",
+    "local": {
+      "resume": "Une demande de prise ou reprise en charge selon le règlement 604/2013 peut entraîner une assignation à résidence selon L751-2 à L751-7."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775701",
+    "numero": "L573-3",
+    "local": {
+      "resume": "Les conditions d’accueil du titre V s’appliquent en cas de compétence d’un autre État sous réserve des règles de cette section."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "local": {
+      "resume": "L’hébergement prévu à L552-1 se poursuit jusqu’au transfert effectif vers l’autre État européen responsable."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775697",
+    "numero": "L573-5",
+    "local": {
+      "resume": "L’allocation de L553-1 cesse le jour du transfert vers l’autre État européen responsable."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775695",
+    "numero": "L573-6",
+    "local": {
+      "resume": "Après notification du transfert de L572-1, l’allocation peut être adaptée ou remplacée par des aides matérielles selon décret."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775691",
+    "numero": "L580-1",
+    "local": {
+      "resume": "Le chapitre I sur les autres protections internationales s’applique aux ressortissants de pays tiers visés à L200-3 à L200-5 conformément à L240-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775687",
+    "numero": "L581-1",
+    "local": {
+      "resume": "Ce chapitre régit l’entrée et le séjour en France des groupes bénéficiant de la protection temporaire prévue par la directive 2001/55/CE en cas d’afflux massif de personnes déplacées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775685",
+    "numero": "L581-2",
+    "local": {
+      "resume": "Le Conseil de l’Union européenne définit par décision les groupes bénéficiant de la protection temporaire et sa date d’effet. La décision précise notamment les capacités d’accueil signalées par les États."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775683",
+    "numero": "L581-3",
+    "local": {
+      "resume": "La protection temporaire débute à la date décidée par le Conseil pour un an renouvelable dans la limite de trois ans. Le Conseil peut y mettre fin à tout moment. Le document provisoire de séjour, éventuellement assorti d’une autorisation provisoire de travail, est renouvelé pendant la protection. Il peut être refusé si un autre État membre autorise déjà le séjour à ce titre et si L581-6 ne s’applique pas."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775681",
+    "numero": "L581-4",
+    "local": {
+      "resume": "La protection temporaire ne préjuge pas de la reconnaissance comme réfugié et ne se cumule pas avec le statut de demandeur d’asile. Elle reste applicable pendant l’instruction de l’asile et, en cas de refus des deux protections demandées, tant qu’elle reste en vigueur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775679",
+    "numero": "L581-5",
+    "local": {
+      "resume": "La protection temporaire peut être exclue pour menace à l’ordre public, la sécurité publique ou la sûreté de l’État. Des indices graves ou concordants de crime contre la paix, de guerre, contre l’humanité, de crime grave de droit commun commis hors de France avant admission ou d’actes contraires aux buts et principes des Nations unies peuvent aussi justifier l’exclusion."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775677",
+    "numero": "L581-6",
+    "local": {
+      "resume": "Les proches soumis à titre de séjour autorisés à rejoindre un bénéficiaire selon l’article 15 de la directive 2001/55/CE reçoivent de plein droit un document provisoire de même nature sauf menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775675",
+    "numero": "L581-7",
+    "local": {
+      "resume": "La protection temporaire peut s’étendre selon l’article 7 de la directive 2001/55/CE à des groupes supplémentaires déplacés pour les mêmes raisons depuis le même pays ou la même région. L581-3 à L581-6 s’appliquent alors."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775673",
+    "numero": "L581-8",
+    "local": {
+      "resume": "Après exclusion ou perte de la protection temporaire, faute d’autre possibilité de séjour, l’étranger doit partir sous peine d’obligation de quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775671",
+    "numero": "L581-9",
+    "local": {
+      "resume": "Sous conditions d’âge et de ressources, les bénéficiaires de protection temporaire peuvent percevoir l’allocation de L553-1 pendant une durée déterminée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775667",
+    "numero": "L581-10",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’application du chapitre sur la protection temporaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775660",
+    "numero": "L582-1",
+    "local": {
+      "resume": "La qualité d’apatride est reconnue aux personnes répondant à la définition de l’article premier de la convention de New York du 28 septembre 1954, qui régit leur statut."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775656",
+    "numero": "L582-2",
+    "local": {
+      "resume": "L’OFPRA reconnaît la qualité d’apatride selon L582-1 au terme d’une procédure fixée par décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775654",
+    "numero": "L582-3",
+    "local": {
+      "resume": "L’OFPRA notifie sa décision écrite confidentiellement avec garantie de réception personnelle. Le rejet précise motifs de fait et de droit, voies et délais de recours. Le silence ne vaut pas décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775650",
+    "numero": "L582-4",
+    "local": {
+      "resume": "L’OFPRA protège juridiquement et administrativement les apatrides selon L121-10. Il peut délivrer les pièces nécessaires à la vie civile et authentifier les documents selon L121-9."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775648",
+    "numero": "L582-5",
+    "local": {
+      "resume": "L’apatride titulaire de la carte de L424-18 ou L424-21 peut demander la réunification familiale aux conditions applicables aux réfugiés selon L561-2 à L561-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775646",
+    "numero": "L582-6",
+    "local": {
+      "resume": "L561-6 et L561-7 s’appliquent au mineur non accompagné reconnu apatride."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775644",
+    "numero": "L582-7",
+    "local": {
+      "resume": "Avec un titre de séjour valide, l’apatride peut obtenir un titre de voyage hors de France dont la durée relève du IV de l’article 953 du code général des impôts. Des raisons impérieuses de sécurité nationale ou d’ordre public peuvent empêcher sa délivrance ou justifier ensuite retrait ou refus de renouvellement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775640",
+    "numero": "L582-8",
+    "local": {
+      "resume": "La justice transmet au directeur général de l’OFPRA spontanément ou sur demande les indices civils ou pénaux, même après non-lieu, d’une exclusion selon la convention de New York concernant un demandeur ou titulaire du statut d’apatride."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775638",
+    "numero": "L582-9",
+    "local": {
+      "resume": "Quelle que soit l’issue de l’instance civile ou de l’instruction pénale, la justice transmet spontanément ou sur demande au directeur général de l’OFPRA les indices de fraude au statut d’apatride."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775632",
+    "numero": "L591-1",
+    "local": {
+      "resume": "Le livre V s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775630",
+    "numero": "L591-2",
+    "local": {
+      "resume": "En Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon, les références administratives visent le représentant de l’État et le président de l’exécutif local. Sont notamment écartés la détermination de l’État responsable de L521-1, L521-2, L521-5 et le titre VII. Vérifier également les exclusions partielles concernant procédure accélérée, réexamen, hébergement et protection temporaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775628",
+    "numero": "L591-3",
+    "local": {
+      "resume": "En Guyane, le 3° de L531-27 retient soixante au lieu de quatre-vingt-dix."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050016",
+    "numero": "L591-4",
+    "local": {
+      "resume": "À Mayotte, la demande enregistrée localement peut ouvrir droit à un hébergement selon le 2° de L552-1 et à des aides matérielles. Le 1° de L552-1 et L553-2 et L553-3 sont écartés. L542-7 renvoie à l’article 19 de l’ordonnance du 20 décembre 1996."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050013",
+    "numero": "L591-5",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, L542-7 renvoie à l’article 8-5 de l’ordonnance du 26 septembre 1977. Pour L552-6 et L552-7, les références au RGPD visent les règles métropolitaines prises pour son application."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564384",
+    "numero": "L592-1",
+    "local": {
+      "resume": "Le tableau par titre indique les dispositions du livre V applicables à Saint-Barthélemy sous réserve des adaptations locales. Consulter les versions dérogeant à l’ordonnance du 16 décembre 2020 et les applications de plein droit, notamment L553-1 à L553-3. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, les références territoriales et administratives sont adaptées et la détermination européenne de l’État responsable de L521-1 supprimée. Le demandeur reçoit les autorisations nécessaires pour une audition décidée hors collectivité. Vérifier les exceptions détaillées, notamment pour la procédure accélérée, les données d’hébergement, le travail, le logement et la protection temporaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564361",
+    "numero": "L593-1",
+    "local": {
+      "resume": "Le tableau par titre indique les dispositions du livre V applicables à Saint-Martin sous réserve des adaptations locales. Vérifier les versions dérogeant à l’ordonnance du 16 décembre 2020 et les applications de plein droit, notamment L555-1. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "local": {
+      "resume": "À Saint-Martin, les références administratives et territoriales sont adaptées et la détermination européenne de l’État responsable de L521-1 supprimée. Une audition décidée hors collectivité donne lieu aux autorisations nécessaires. Consulter les exceptions précises pour la procédure accélérée, le réexamen, l’hébergement, le travail, le logement et la protection temporaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564336",
+    "numero": "L594-1",
+    "local": {
+      "resume": "Le tableau classe par titre les dispositions du livre V applicables à Wallis et Futuna sous réserve des adaptations locales. Consulter les versions dérogeant à l’ordonnance du 16 décembre 2020, notamment pour L555-1, seul article cité au titre V. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908697",
+    "numero": "L594-2",
+    "local": {
+      "resume": "À Wallis et Futuna, les substitutions territoriales comportent des exceptions, notamment pour l’obligation de quitter le territoire français. L521-1 ne prévoit plus la détermination européenne de l’État responsable. L’accompagnement de L561-14 devient un bilan de compétences possible. Consulter les adaptations sur la vulnérabilité, la procédure accélérée, le réexamen, la réunification, la protection sociale et le logement."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564311",
+    "numero": "L595-1",
+    "local": {
+      "resume": "Le tableau par titre détermine les dispositions du livre V applicables en Polynésie française sous réserve des adaptations locales. Vérifier les exceptions à la rédaction du 16 décembre 2020, notamment L555-1 applicable de plein droit, seul article cité au titre V. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908690",
+    "numero": "L595-2",
+    "local": {
+      "resume": "En Polynésie française, les références territoriales sont adaptées sauf exceptions, notamment pour l’obligation de quitter le territoire français. La détermination européenne de l’État responsable de L521-1 disparaît. L’accompagnement de L561-14 devient un bilan professionnel possible. Vérifier les modifications relatives à la vulnérabilité, à la procédure accélérée, au réexamen, à la réunification et aux règles locales de travail, protection sociale et logement."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564289",
+    "numero": "L596-1",
+    "local": {
+      "resume": "Le tableau par titre détermine les dispositions du livre V applicables en Nouvelle-Calédonie sous réserve des adaptations locales. Vérifier les exceptions à la rédaction du 16 décembre 2020, notamment L555-1 applicable de plein droit, seul article cité au titre V. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908703",
+    "numero": "L596-2",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, les références territoriales sont adaptées sauf exceptions, notamment pour l’obligation de quitter le territoire français. La détermination européenne de l’État responsable de L521-1 disparaît. L’accompagnement de L561-14 devient un bilan professionnel possible. Vérifier les modifications relatives à la vulnérabilité, à la procédure accélérée, au réexamen, à la réunification et aux règles locales de travail, protection sociale et logement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775588",
+    "numero": "L597-1",
+    "local": {
+      "resume": "Dans les Terres australes et antarctiques françaises, l’administration entend le demandeur, recueille sa demande et remet un récépissé. Il est invité à rejoindre sans délai La Réunion pour l’instruction. Sans moyens propres, il peut rester en attendant le transport organisé sur décision de l’administrateur supérieur par le transporteur initial, la marine nationale ou un navire ou aéronef affrété."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056388",
+    "numero": "L610-1",
+    "local": {
+      "resume": "Pour les étrangers du livre II, s’appliquent L611-3, le second alinéa de L613-3, L613-5-1, la première phrase de L613-6 et le chapitre IV relatif à l’obligation de quitter la France. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "local": {
+      "resume": "L’administration peut obliger à quitter la France en cas d’entrée régulière non justifiée sans titre valide, de maintien après visa ou trois mois de dispense sans titre ou renouvellement demandé, ou de refus, non-renouvellement ou retrait des documents visés. Sont aussi concernés le refus définitif d’asile ou la fin du maintien sans document du 3°, ainsi que la menace pour l’ordre public ou la violation de L5221-5 du code du travail sans résidence régulière depuis plus de trois mois. Après refus de séjour selon L431-2, le 4° peut suffire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775576",
+    "numero": "L611-2",
+    "local": {
+      "resume": "En provenance directe d’un État Schengen, les 1° et 2° de L611-1 peuvent s’appliquer faute de preuve d’entrée ou de maintien en métropole conforme aux dispositions citées des articles 19 à 21 de la convention."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050381",
+    "numero": "L611-3",
+    "local": {
+      "resume": "Aucun étranger de moins de 18 ans ne peut faire l’objet d’une obligation de quitter le territoire français."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775568",
+    "numero": "L612-1",
+    "local": {
+      "resume": "Le départ volontaire doit intervenir dans les trente jours de la notification de l’obligation de quitter la France. Des circonstances individuelles peuvent justifier un délai initial exceptionnellement supérieur ou une prolongation adaptée signalée par écrit."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775566",
+    "numero": "L612-2",
+    "local": {
+      "resume": "L’administration peut refuser le délai de départ volontaire pour menace à l’ordre public, refus de délivrance ou renouvellement d’un document de séjour pour demande manifestement infondée ou frauduleuse ou risque de soustraction à l’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "local": {
+      "resume": "Sauf circonstance particulière, le risque de soustraction peut notamment résulter d’une entrée régulière non justifiée ou du dépassement du visa ou des trois mois de dispense sans demande de titre, ou du maintien plus d’un mois après expiration du document sans renouvellement demandé. Sont également visés le refus explicite de partir, une soustraction antérieure, certaines situations irrégulières dans Schengen, la fraude documentaire et les garanties insuffisantes. Consulter les précisions sur identité, empreintes, résidence et obligations précédentes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775562",
+    "numero": "L612-4",
+    "local": {
+      "resume": "Pour une arrivée directe d’un État Schengen, les 1° et 2° de L612-3 peuvent s’appliquer faute de preuve d’entrée ou maintien en métropole conforme aux dispositions citées des articles 19 à 21 de la convention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775560",
+    "numero": "L612-5",
+    "local": {
+      "resume": "L’administration peut supprimer le délai de départ volontaire si un motif de refus apparaît après notification de la décision relative au délai."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051162",
+    "numero": "L612-6",
+    "local": {
+      "resume": "Sans délai de départ volontaire, l’administration prononce aussi une interdiction de retour sauf justification humanitaire. Sa durée maximale depuis l’exécution de l’obligation de quitter la France est de cinq ans, dix en cas de menace grave pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051158",
+    "numero": "L612-7",
+    "local": {
+      "resume": "Le maintien irrégulier après le délai de départ volontaire entraîne une interdiction de retour sauf justification humanitaire. Sa durée maximale est de cinq ans après exécution de l’obligation de quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051154",
+    "numero": "L612-8",
+    "local": {
+      "resume": "Hors L612-6 et L612-7, l’administration peut assortir l’obligation de quitter la France d’une interdiction de retour limitée à cinq ans depuis son exécution."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775550",
+    "numero": "L612-9",
+    "local": {
+      "resume": "Les interdictions de L612-6 à L612-8 sont écartées si le départ est imposé pour retrait ou non-renouvellement du titre de L425-1 ou L425-3 ou défaut de retour dans les délais vers l’État de l’Union ayant délivré un titre équivalent. Exception en cas d’obligation de départ antérieure inexécutée ou de menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "resume": "Pour fixer la durée des interdictions de retour, décider celle de L612-8 ou prolonger selon L612-11, l’administration considère durée de présence, nature et ancienneté des liens avec la France, antécédents d’éloignement et menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775546",
+    "numero": "L612-11",
+    "local": {
+      "resume": "L’administration peut prolonger l’interdiction de retour de deux ans maximum en cas de maintien irrégulier malgré départ immédiat imposé ou délai expiré, ou de retour avant fin de l’interdiction après départ. Sauf menace grave pour l’ordre public, le total est plafonné à cinq ans depuis l’exécution du départ obligatoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775542",
+    "numero": "L612-12",
+    "local": {
+      "resume": "L’obligation de quitter la France indique le pays de renvoi fixé selon L721-3 pour une exécution forcée."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050376",
+    "numero": "L613-1",
+    "local": {
+      "resume": "L’obligation de quitter la France doit être motivée après vérification du droit au séjour, notamment selon durée de présence, liens avec la France et considérations humanitaires. Au 3° de L611-1, les motifs du séjour peuvent suffire, mais les décisions sur le délai de départ et l’interdiction de retour doivent être motivées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775533",
+    "numero": "L613-2",
+    "local": {
+      "resume": "Refuser ou supprimer le délai de départ volontaire, interdire le retour ou prolonger cette interdiction exige une décision motivée distincte de l’obligation de quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775529",
+    "numero": "L613-3",
+    "local": {
+      "resume": "La notification écrite de l’obligation de quitter la France indique les conditions d’exécution forcée de L722-3 et L722-7. Sans délai de départ volontaire, l’intéressé doit rapidement pouvoir avertir un conseil, son consulat ou une personne choisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775527",
+    "numero": "L613-4",
+    "local": {
+      "resume": "La notification de l’obligation de quitter la France informe de la possibilité d’obtenir les principaux éléments des décisions des chapitres I et II traduits dans une langue comprise ou raisonnablement présumée comprise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775525",
+    "numero": "L613-5",
+    "local": {
+      "resume": "Lors de la notification de l’interdiction de retour, l’étranger est informé du signalement de non-admission dans le système Schengen. Un règlement précise sa suppression après annulation ou abrogation."
+    }
+  },
+  {
+    "id": "LEGIARTI000049046678",
+    "numero": "L613-5-1",
+    "local": {
+      "resume": "Dès notification de l’obligation de quitter la France, le détenu est informé dans une langue comprise qu’il peut demander au président du tribunal administratif un interprète et un conseil avant même le recours. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "resume": "L’administration abroge l’obligation de quitter la France après reconnaissance comme réfugié ou apatride ou octroi de la protection subsidiaire. Elle délivre au réfugié la carte de résident de L424-1 et une carte pluriannuelle aux autres selon L424-18 ou L424-9 respectivement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775517",
+    "numero": "L613-7",
+    "local": {
+      "resume": "L’administration peut abroger à tout moment l’interdiction de retour. Pour le demander, il faut prouver une résidence hors de France sauf pendant une peine ferme en France ou une assignation selon L731-1 ou L731-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775515",
+    "numero": "L613-8",
+    "local": {
+      "resume": "L’interdiction de L612-8 est abrogée si le départ dans le délai accordé est prouvé au plus tard deux mois après expiration de celui-ci. Un refus motivé reste possible pour circonstances particulières liées à la situation et au comportement."
+    }
+  },
+  {
+    "id": "LEGIARTI000049044515",
+    "numero": "L613-9",
+    "local": {
+      "resume": "Tous les cinq ans depuis son prononcé, l’interdiction de retour est réexaminée selon l’évolution de la menace, la situation personnelle et familiale et les garanties de réinsertion. Des observations écrites sont possibles. Sans abrogation explicite notifiée sous deux mois, le refus implicite peut être contesté."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056408",
+    "numero": "L614-1",
+    "local": {
+      "resume": "Le tribunal administratif peut être saisi selon L911-1 contre l’obligation de quitter la France et les décisions associées de séjour, délai de départ et interdiction de retour. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056405",
+    "numero": "L614-2",
+    "local": {
+      "resume": "Le recours au tribunal administratif contre l’obligation de quitter la France et les décisions associées sur séjour, délai et retour suit L921-1 en cas d’assignation selon L731-1 et L921-2 en rétention. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056402",
+    "numero": "L614-3",
+    "local": {
+      "resume": "En détention, l’obligation de quitter la France et les décisions associées de séjour, délai et retour se contestent devant le tribunal administratif selon L921-1. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056399",
+    "numero": "L614-4",
+    "local": {
+      "resume": "L’interdiction de retour ultérieure selon L612-7 se conteste devant le tribunal administratif selon L921-1 ou L921-2 en rétention. Saisi séparément contre cette interdiction et l’obligation de départ, le tribunal statue ensemble dans le délai applicable à cette dernière. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775465",
+    "numero": "L614-16",
+    "local": {
+      "resume": "L’annulation de l’obligation de quitter la France met immédiatement fin aux surveillances de L721-6, L721-7, L731-1, L731-3, L741-1 et L743-13. Une autorisation provisoire de séjour est délivrée jusqu’à nouvelle décision administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775463",
+    "numero": "L614-17",
+    "local": {
+      "resume": "L’annulation du refus de délai arrête immédiatement les surveillances de L731-1, L731-3, L741-1 et L743-13. Le juge rappelle l’obligation de partir dans le délai fixé par l’administration, courant dès sa notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775461",
+    "numero": "L614-18",
+    "local": {
+      "resume": "L’annulation de l’assignation de L731-1 y met immédiatement fin et le juge rappelle l’obligation de quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056456",
+    "numero": "L614-19",
+    "local": {
+      "resume": "L’annulation de la décision de séjour entraîne l’abrogation de l’obligation de départ et de l’éventuelle interdiction de retour même après rejet du recours contre elles. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775453",
+    "numero": "L615-1",
+    "local": {
+      "resume": "L’administration peut appliquer la décision étrangère en cas de présence irrégulière en métropole avec signalement Schengen pour refus d’entrée ou éloignement exécutoire. Elle le peut aussi si, pendant la présence en France, un autre État de l’Union, l’Islande, le Liechtenstein, la Norvège ou la Suisse a décidé un éloignement exécutoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056453",
+    "numero": "L615-2",
+    "local": {
+      "resume": "La décision de L615-1 se conteste selon L921-1 en cas d’assignation de L731-1 et selon L921-2 en rétention administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "local": {
+      "resume": "Dans les cas de L621-2 à L621-7, les conventions ou le droit européen permettent une remise à un autre État par dérogation à L332-1, L611-1 et L615-1. La décision administrative est écrite et motivée. L’étranger doit pouvoir présenter ses observations et faire prévenir ou prévenir son consulat, un conseil ou toute personne choisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775437",
+    "numero": "L621-2",
+    "local": {
+      "resume": "En cas d’entrée ou séjour en France contraire à L311-1, L311-2 et L411-1, une remise à l’État de l’Union, à l’Islande, au Liechtenstein, à la Norvège ou à la Suisse ayant admis l’étranger est possible selon les conventions en vigueur au 13 janvier 2009."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775435",
+    "numero": "L621-3",
+    "local": {
+      "resume": "La remise de L621-2 peut viser une personne venant directement d’un État Schengen en cas de violation des règles de circulation citées des articles 19 à 21 ou d’omission de la déclaration d’entrée obligatoire de l’article 22."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775431",
+    "numero": "L621-4",
+    "local": {
+      "resume": "L’étranger en séjour irrégulier en France peut être remis à l’État membre ayant délivré son titre de résident de longue durée UE encore valide, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775429",
+    "numero": "L621-5",
+    "local": {
+      "resume": "Le titulaire d’une carte bleue européenne peut être remis à l’État membre qui l’a délivrée si la carte de L421-11 est refusée ou si sa carte expire ou est retirée pendant l’examen. Sa famille peut également être remise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775427",
+    "numero": "L621-6",
+    "local": {
+      "resume": "En détachement temporaire intragroupe, le travailleur et sa famille peuvent être remis à l’État membre de séjour en cas d’expiration ou retrait du titre pendant la mobilité, notification manquante ou conditions du titre ou de mobilité non respectées. Sont aussi visés l’opposition jusqu’à 90 jours et le rejet au-delà."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775425",
+    "numero": "L621-7",
+    "local": {
+      "resume": "L’étudiant, le chercheur et la famille du chercheur en mobilité peuvent être remis à l’État membre de séjour si le titre expire ou est retiré pendant la mobilité, si les conditions manquent, si la notification fait défaut ou si l’administration s’oppose."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775421",
+    "numero": "L622-1",
+    "local": {
+      "resume": "Sous réserve de L622-2, la remise selon L621-1 à un État où l’étranger possède un titre de séjour peut s’accompagner d’une interdiction motivée de circuler en France de trois ans maximum."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775419",
+    "numero": "L622-2",
+    "local": {
+      "resume": "Pour les remises de L621-4 à L621-7, l’interdiction de circulation exige un abus de droit ou un comportement menaçant réellement, actuellement et assez gravement un intérêt fondamental de la société au regard de l’ordre ou de la sécurité publics."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775417",
+    "numero": "L622-3",
+    "local": {
+      "resume": "Pour décider de l’interdiction de circulation et de sa durée, l’administration examine durée de présence, nature et ancienneté des liens avec la France, antécédents d’éloignement et menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775415",
+    "numero": "L622-4",
+    "local": {
+      "resume": "L’administration peut abroger l’interdiction de circulation à tout moment. La demande exige une résidence hors de France depuis au moins un an sauf emprisonnement ferme en France ou assignation selon L731-1 ou L731-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056450",
+    "numero": "L623-1",
+    "local": {
+      "resume": "La remise et l’éventuelle interdiction de circulation se contestent selon L921-1 en cas d’assignation de L731-1 ou selon L921-2 en rétention administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775407",
+    "numero": "L630-1",
+    "local": {
+      "resume": "Les règles d’expulsion de L631-1 à L631-4 et L632-1 à L632-7 s’appliquent aux étrangers du livre II selon L253-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775403",
+    "numero": "L631-1",
+    "local": {
+      "resume": "Une présence menaçant gravement l’ordre public peut justifier une expulsion administrative sous réserve des protections particulières de L631-2 et L631-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050678",
+    "numero": "L631-2",
+    "local": {
+      "resume": "Sous réserve de L631-3, l’expulsion exige une nécessité impérieuse de sûreté de l’État ou de sécurité publique pour certains parents contribuant à l’entretien et à l’éducation d’un mineur français depuis la naissance ou un an, conjoints de Français depuis trois ans avec vie commune continue, résidents réguliers depuis plus de dix ans sauf séjour exclusivement étudiant et titulaires d’une rente professionnelle française avec incapacité permanente d’au moins 20 %. Vérifier les dérogations pour condamnation définitive encourant trois ans ou plus, polygamie, faits contre proches, élus ou personnes protégées et irrégularité du séjour sauf certains retraits ou refus."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050672",
+    "numero": "L631-3",
+    "local": {
+      "resume": "L’expulsion exige en principe des comportements menaçant les intérêts fondamentaux de l’État, liés au terrorisme ou provoquant explicitement et délibérément discrimination, haine ou violence. Sont protégés sous conditions les résidents habituels depuis treize ans d’âge au plus, résidents réguliers depuis plus de vingt ans ou plus de dix ans avec mariage de quatre ans ou enfant français, et malades exposés à des conséquences exceptionnellement graves sans traitement accessible au retour. Vérifier les dérogations pour polygamie, faits contre proches ou personnes protégées, condamnations définitives pour infractions punies de cinq ans ou plus ou trois ans en réitération et certains séjours irréguliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775397",
+    "numero": "L631-4",
+    "local": {
+      "resume": "Un étranger de moins de 18 ans ne peut être expulsé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775391",
+    "numero": "L632-1",
+    "local": {
+      "resume": "Sauf urgence absolue, l’expulsion exige information préalable et convocation pour audition devant une commission réunie à la demande de l’administration. Elle comprend deux magistrats judiciaires, dont le président du tribunal du chef-lieu ou son délégué qui préside, et un conseiller de tribunal administratif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775389",
+    "numero": "L632-2",
+    "local": {
+      "resume": "La convocation remise au moins quinze jours avant la commission d’expulsion indique les droits à assistance, interprète et demande d’aide juridictionnelle, provisoirement accordable par le président. En séance publique, l’étranger peut exposer tous ses arguments. L’administration reçoit procès-verbal et avis motivé, également communiqué à l’intéressé pour l’avis. La commission dispose d’un mois après remise de la convocation ou, en cas de renvoi légitime demandé, d’au plus un mois après son octroi. À expiration, la consultation est réputée accomplie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "resume": "Une décision d’expulsion peut être abrogée à tout moment."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775383",
+    "numero": "L632-4",
+    "local": {
+      "resume": "Cinq ans après exécution effective de l’expulsion, une demande d’abrogation ne peut être rejetée sans avis de la commission de L632-1 devant laquelle l’intéressé peut se faire représenter."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775381",
+    "numero": "L632-5",
+    "local": {
+      "resume": "Plus de deux mois après notification de l’expulsion, l’abrogation sur demande exige une résidence hors de France sauf application de L632-6, emprisonnement ferme en France ou assignation selon L731-3 à L731-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775379",
+    "numero": "L632-6",
+    "local": {
+      "resume": "Tous les cinq ans depuis la décision, les motifs d’expulsion sont réexaminés sans commission selon menace actuelle, situation personnelle et familiale et garanties de réinsertion. Des observations écrites sont possibles. Sans abrogation explicite notifiée sous deux mois, le refus implicite peut être contesté."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775377",
+    "numero": "L632-7",
+    "local": {
+      "resume": "Pour une expulsion antérieure à l’entrée en vigueur de la loi du 26 novembre 2003 puis abrogée, le résident hors de France obtient un visa sauf menace motivée pour l’ordre public s’il relevait alors des 1° à 4° de L631-3 et entre dans L423-1, L423-7 ou le chapitre IV du titre III du livre IV. Après condamnation en France pour violences ou menaces contre ascendant, conjoint ou enfant, les ascendants, conjoint et enfants vivant en France doivent consentir."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775373",
+    "numero": "L640-1",
+    "local": {
+      "resume": "La peine d’interdiction du territoire français prévue par ce titre s’applique aussi aux étrangers du livre II selon L253-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050668",
+    "numero": "L641-1",
+    "local": {
+      "resume": "Les articles 131-30 et 131-30-2 du code pénal régissent l’interdiction du territoire français pouvant sanctionner un étranger coupable de crime ou délit."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775367",
+    "numero": "L641-2",
+    "local": {
+      "resume": "Le relèvement de l’interdiction du territoire exige une résidence hors de France sauf emprisonnement ferme en France ou assignation selon L731-3 à L731-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775365",
+    "numero": "L641-3",
+    "local": {
+      "resume": "Après relèvement, exécution intégrale ou peine devenue non avenue, le résident hors de France bénéficie d’un visa sauf menace motivée pour l’ordre public si l’interdiction était définitive avant l’entrée en vigueur de la loi du 26 novembre 2003. Il devait relever au prononcé des 1° à 4° de l’article 131-30-2 du code pénal et doit relever de L423-1, L423-7 ou du chapitre IV du titre III du livre IV. Après condamnation en France pour violences ou menaces envers ascendant, conjoint ou enfant, leur accord est requis pour ceux vivant en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775354",
+    "numero": "L651-1",
+    "local": {
+      "resume": "Le livre VI sur l’éloignement s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775348",
+    "numero": "L651-2",
+    "local": {
+      "resume": "En Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon, L611-2, L612-4 et le 1° de L615-1 sont écartés. Sauf à Saint-Pierre-et-Miquelon, L632-1 vise le tribunal judiciaire territorialement compétent."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050010",
+    "numero": "L651-3",
+    "local": {
+      "resume": "En Guadeloupe, la demande d’annulation de l’obligation de quitter la France devant le tribunal administratif peut inclure une demande de suspension sous réserve du 1° de L761-3. L614-1 à L614-4 et L614-16 à L614-18 sont écartés. L922-3 régit l’audience de suspension fondée sur L521-2 du code de justice administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050007",
+    "numero": "L651-4",
+    "local": {
+      "resume": "En Guyane, la demande d’annulation de l’obligation de quitter la France devant le tribunal administratif peut inclure une demande de suspension sous réserve du 1° de L761-5. L614-1 à L614-4 et L614-16 à L614-18 sont écartés. L922-3 régit l’audience de suspension fondée sur L521-2 du code de justice administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775337",
+    "numero": "L651-5",
+    "local": {
+      "resume": "En Guyane, les marins d’un navire de pêche illicite contraints de débarquer peuvent être éloignés d’office avec leur accord aux frais de l’État vers leur pays de nationalité parmi Venezuela, Brésil, Surinam et Guyana. L’administration prend les mesures nécessaires sous 48 heures."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050004",
+    "numero": "L651-6",
+    "local": {
+      "resume": "À Mayotte, la demande d’annulation de l’obligation de quitter la France devant le tribunal administratif peut inclure une demande de suspension sous réserve du 1° de L761-9. L614-1 à L614-4 et L614-16 à L614-18 sont écartés. L922-3 régit l’audience de suspension fondée sur L521-2 du code de justice administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775331",
+    "numero": "L651-7",
+    "local": {
+      "resume": "À Mayotte, si les magistrats de la commission de L632-1 ou leurs remplaçants ne peuvent être réunis, les empêchés peuvent suivre l’audition en vidéo directe depuis un autre lieu de la République. Un magistrat au moins doit être sur place."
+    }
+  },
+  {
+    "id": "LEGIARTI000052093458",
+    "numero": "L651-7-1",
+    "local": {
+      "resume": "À Mayotte, malgré les protections des 1° à 4° de L631-2 et 1° à 5° de L631-3, une expulsion selon L631-1 est possible après condamnation définitive pour les violences, viols, incestes ou agressions sexuelles visés par les dispositions pénales citées. La rédaction issue du titre VI de la loi du 11 août 2025 entre en vigueur par décret au plus tard le 1er janvier 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775327",
+    "numero": "L651-8",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, L632-1 vise le tribunal de première instance au lieu du tribunal judiciaire du chef-lieu du département."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908779",
+    "numero": "L652-1",
+    "local": {
+      "resume": "À Saint-Barthélemy, le tableau répartit par titre les règles d’éloignement applicables sous réserve des adaptations du chapitre. Vérifier les dérogations à la version du 16 décembre 2020 et les applications de plein droit, notamment L614-1 à L614-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775321",
+    "numero": "L652-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, le premier alinéa de L614-11 et le 1° de L615-1 sont écartés. L632-1 vise le tribunal judiciaire territorialement compétent."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908802",
+    "numero": "L652-3",
+    "local": {
+      "resume": "À Saint-Barthélemy, la demande d’annulation de l’obligation de quitter la France devant le tribunal administratif peut inclure une demande de suspension sous réserve du 1° de L762-3. L614-1 à L614-4 et L614-16 à L614-18 sont écartés. L922-3 régit l’audience de suspension fondée sur L521-2 du code de justice administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908762",
+    "numero": "L653-1",
+    "local": {
+      "resume": "À Saint-Martin, le tableau répartit par titre les règles d’éloignement applicables sous réserve des adaptations du chapitre. Vérifier les dérogations à la version du 16 décembre 2020 et les applications de plein droit, notamment L614-1 à L614-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775313",
+    "numero": "L653-2",
+    "local": {
+      "resume": "À Saint-Martin, le premier alinéa de L614-11 et le 1° de L615-1 sont écartés. L632-1 vise le tribunal judiciaire territorialement compétent."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908796",
+    "numero": "L653-3",
+    "local": {
+      "resume": "À Saint-Martin, la demande d’annulation de l’obligation de quitter la France devant le tribunal administratif peut inclure une demande de suspension sous réserve du 1° de L763-3. L614-1 à L614-4 et L614-16 à L614-18 sont écartés. L922-3 régit l’audience de suspension fondée sur L521-2 du code de justice administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908744",
+    "numero": "L654-1",
+    "local": {
+      "resume": "À Wallis et Futuna, le tableau du livre VI classe par titre les articles applicables sous réserve des adaptations locales. Vérifier les exceptions à la rédaction du 16 décembre 2020, notamment L614-1 à L614-4 dans la version de la loi du 26 janvier 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "local": {
+      "resume": "À Wallis et Futuna, L611-1 vise l’emploi étranger selon le droit local et ajoute certaines condamnations définitives liées au titre de séjour et l’entrée régulière non justifiée ou le dépassement du séjour permis sans titre local valide. Si le séjour est admis ailleurs en France, la décision se limite aux îles. Vérifier les exclusions de références européennes, les adaptations judiciaires, la composition de la commission et l’aide juridictionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908727",
+    "numero": "L655-1",
+    "local": {
+      "resume": "En Polynésie française, le tableau du livre VI classe par titre les dispositions applicables sous réserve des adaptations locales. Vérifier les versions dérogeant à l’ordonnance du 16 décembre 2020 et les applications de plein droit comme L615-2 et L623-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "local": {
+      "resume": "En Polynésie française, L611-1 vise les règles locales d’emploi étranger et ajoute certaines condamnations définitives liées au titre de séjour et l’entrée régulière non justifiée ou le dépassement du séjour permis sans titre local valide. Si le séjour est admis ailleurs en France, la décision se limite à la collectivité. Vérifier les adaptations judiciaires et les exclusions de références européennes, du premier alinéa de L614-11 et du 1° de L615-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000051908710",
+    "numero": "L656-1",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, le tableau du livre VI classe par titre les dispositions applicables sous réserve des adaptations locales. Vérifier les versions dérogeant à l’ordonnance du 16 décembre 2020 et les applications de plein droit comme L615-2 et L623-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "local": {
+      "resume": "En Nouvelle-Calédonie, L611-1 vise les règles locales d’emploi étranger et ajoute certaines condamnations définitives liées au titre de séjour et l’entrée régulière non justifiée ou le dépassement du séjour permis sans titre local valide. Si le séjour est admis ailleurs en France, la décision se limite à la collectivité. Vérifier les adaptations judiciaires et les exclusions de références européennes, du premier alinéa de L614-11 et du 1° de L615-1. L632-2 renvoie à l’ordonnance du 12 octobre 1992 pour l’aide juridictionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775285",
+    "numero": "L700-1",
+    "local": {
+      "resume": "Le livre VII régit l’exécution des obligations de départ, interdictions de retour et de circulation, décisions étrangères mises en œuvre, remises, expulsions et interdictions pénales du territoire. Il couvre aussi les interdictions administratives du territoire si l’étranger est présent en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775283",
+    "numero": "L700-2",
+    "local": {
+      "resume": "Le chapitre I du titre V règle aussi l’exécution des transferts de L572-1 et des requêtes de prise ou reprise en charge selon le règlement 604/2013."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775279",
+    "numero": "L710-1",
+    "local": {
+      "resume": "L711-1 et le troisième alinéa de L711-2 s’appliquent aux étrangers du livre II selon L264-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775275",
+    "numero": "L711-1",
+    "local": {
+      "resume": "L’étranger doit exécuter la mesure d’éloignement immédiatement ou avant expiration du délai de départ volontaire accordé pour quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775273",
+    "numero": "L711-2",
+    "local": {
+      "resume": "Pour les décisions des 1° et 2° de L700-1, l’étranger rejoint son pays ou un autre pays d’admission légale hors Union européenne, Islande, Liechtenstein, Norvège et Suisse. S’il accompagne un mineur ressortissant de ces États dont il assure seul la garde effective, rejoindre l’un de ces États suffit. Une aide au retour au pays d’origine peut être demandée en cas d’obligation de quitter la France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775269",
+    "numero": "L720-1",
+    "local": {
+      "resume": "Les articles L721-2 à L721-5, L722-1 à L722-8 et L722-11 sur l’exécution administrative s’appliquent aux étrangers du livre II selon L264-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775265",
+    "numero": "L721-1",
+    "local": {
+      "resume": "La préparation de l’exécution forcée est possible dès la décision d’éloignement et pendant toute la procédure jusqu’au départ effectif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775259",
+    "numero": "L721-2",
+    "local": {
+      "resume": "Sur demande administrative, le directeur général de l’OFPRA transmet aux agents habilités les pièces d’état civil ou de voyage établissant la nationalité du demandeur débouté ou à défaut leurs copies. La transmission doit être nécessaire à l’éloignement et sans danger pour lui ou ses proches."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775253",
+    "numero": "L721-3",
+    "local": {
+      "resume": "Pour l’exécution forcée des obligations de départ, interdictions de retour, de circulation et du territoire, expulsions et décisions étrangères mises en œuvre, l’administration fixe le pays de renvoi par décision distincte."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "local": {
+      "resume": "Le pays de nationalité peut être retenu sauf protection reconnue ou demande d’asile en attente. Autres possibilités, un pays couvert par un document de voyage valide selon un accord de réadmission ou, avec consentement, tout pays d’admission légale. Aucun renvoi si l’étranger établit une menace pour sa vie ou sa liberté ou un risque de traitements contraires à l’article 3 de la convention européenne des droits de l’homme."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056446",
+    "numero": "L721-5",
+    "local": {
+      "resume": "Le pays de renvoi se conteste comme l’obligation de départ, l’interdiction de retour ou de circulation ou la mise en œuvre de la décision étrangère. Pour une peine d’interdiction du territoire, L921-1 s’applique en assignation de L731-1 et L921-2 en rétention. Un recours commun est possible. Si le pays est notifié ensuite, il reste contestable même après validation ou impossibilité de contester l’éloignement. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775244",
+    "numero": "L721-6",
+    "local": {
+      "resume": "Dès notification de l’obligation de départ, l’administration peut imposer une résidence déterminée au plus tard jusqu’à expiration du délai de départ volontaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775242",
+    "numero": "L721-7",
+    "local": {
+      "resume": "Dès notification de l’obligation de départ et au plus tard jusqu’à expiration du délai volontaire, l’étranger peut devoir présenter ses démarches de départ à l’administration, la police ou la gendarmerie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775240",
+    "numero": "L721-8",
+    "local": {
+      "resume": "Pendant le délai de départ, l’administration peut imposer la remise du passeport ou d’un justificatif d’identité selon L814-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775238",
+    "numero": "L721-9",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les décisions possibles pendant le délai de départ volontaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775232",
+    "numero": "L722-1",
+    "local": {
+      "resume": "Si l’intéressé n’exécute pas son éloignement, l’administration peut prendre les mesures nécessaires des titres III et IV, sous réserve des conditions d’éloignement effectif de L722-7 à L722-10."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775230",
+    "numero": "L722-2",
+    "local": {
+      "resume": "En cas d’expulsion ou d’interdiction pénale ou administrative du territoire, la procédure de L733-8 est possible sans assignation préalable ni impossibilité d’exécution forcée due à une obstruction volontaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775226",
+    "numero": "L722-3",
+    "local": {
+      "resume": "L’administration peut engager l’exécution forcée à expiration du délai volontaire, dès notification de l’obligation de quitter la France sans délai ou dès notification de l’interruption du délai."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775224",
+    "numero": "L722-4",
+    "local": {
+      "resume": "Pour les autres mesures d’éloignement que l’obligation de quitter la France, l’exécution forcée peut commencer dès notification. Après exécution de la remise ou de l’obligation de départ ou retour en France, l’interdiction de retour ou de circulation encore valable peut être exécutée d’office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775222",
+    "numero": "L722-5",
+    "local": {
+      "resume": "L’administration ne peut exécuter d’office une interdiction administrative du territoire contre un mineur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775218",
+    "numero": "L722-6",
+    "local": {
+      "resume": "L’interdiction du territoire prononcée pour crime ou délit est exécutoire selon les deuxième à quatrième alinéas de l’article 131-30 du code pénal."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775212",
+    "numero": "L722-7",
+    "local": {
+      "resume": "L’éloignement effectif doit attendre l’expiration des délais de contestation de l’obligation de départ et du pays de renvoi, même notifié ultérieurement, et le jugement du tribunal administratif si saisi. Assignation et rétention restent possibles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775210",
+    "numero": "L722-8",
+    "local": {
+      "resume": "Si l’obligation de quitter la France ne permet pas l’éloignement, l’interdiction de retour qui l’accompagne ne peut être exécutée d’office."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775206",
+    "numero": "L722-9",
+    "local": {
+      "resume": "Avant l’éloignement selon L615-1, l’étranger doit pouvoir présenter ses observations et prévenir ou faire prévenir son consulat, un conseil ou toute personne choisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775202",
+    "numero": "L722-10",
+    "local": {
+      "resume": "Avant la remise effective du titre II du livre VI, l’étranger doit pouvoir présenter ses observations et prévenir ou faire prévenir son consulat, un conseil ou toute personne choisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775198",
+    "numero": "L722-11",
+    "local": {
+      "resume": "Le juge ou tribunal de l’application des peines peut accorder la libération conditionnelle selon l’article 729-2 du code de procédure pénale au condamné privé de liberté visé par L700-1 hors 4°, une extradition ou une remise sur mandat d’arrêt européen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775194",
+    "numero": "L722-12",
+    "local": {
+      "resume": "En transit aéroportuaire français pour un éloignement décidé par un État de l’Union, l’Islande, le Liechtenstein, la Norvège ou la Suisse, l’escorte relève du ministre de l’intérieur. Sans pouvoir d’interpellation, elle peut agir en légitime défense ou employer raisonnablement et proportionnellement la force pour assister les autorités françaises."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050403",
+    "numero": "L730-1",
+    "local": {
+      "resume": "Faute de départ immédiat possible, l’administration peut assigner à résidence l’étranger visé par un éloignement sans délai volontaire ou dont le délai a expiré, même accompagné d’un mineur. À Mayotte, cette disposition s’applique à partir du 1er janvier 2027."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "local": {
+      "resume": "Pour les étrangers du livre II, s’appliquent les 6° à 8° de L731-1 et L731-3, le dernier alinéa de L731-1, L731-2, L731-4, L731-5, L732-1 à L732-9 et L733-1 à L733-17."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "local": {
+      "resume": "Si le départ immédiat est impossible mais l’éloignement reste raisonnablement envisageable, l’assignation est possible notamment pour une obligation de quitter la France de moins de trois ans sans délai ou à délai expiré. Sont aussi visées les interdictions de retour, de circulation et du territoire, la décision étrangère, la remise et l’expulsion. Après assignation ou rétention selon L741-1 ou L741-2, une nouvelle assignation est possible pour inexécution ou retour pendant que la décision reste exécutoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775180",
+    "numero": "L731-2",
+    "local": {
+      "resume": "La rétention de L741-1 devient possible si la personne assignée selon L731-1 ne présente plus de garanties effectives contre le risque de soustraction apprécié selon les critères de L612-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775176",
+    "numero": "L731-3",
+    "local": {
+      "resume": "Si l’étranger prouve qu’il ne peut partir ou rejoindre son pays ni aucun autre, l’administration peut autoriser provisoirement son maintien sous assignation jusqu’à perspective raisonnable d’exécution. Sont visés le départ obligatoire sans délai ou délai expiré, les interdictions de retour, circulation ou territoire, l’exécution d’une décision étrangère, la remise et l’expulsion."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775174",
+    "numero": "L731-4",
+    "local": {
+      "resume": "Après expulsion non exécutée, l’administration peut assigner si l’absence de soins risque des conséquences exceptionnellement graves et qu’un traitement approprié n’est pas effectivement accessible dans le pays de renvoi."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775172",
+    "numero": "L731-5",
+    "local": {
+      "resume": "Une expulsion selon L631-2 peut donner lieu exceptionnellement à une assignation probatoire. L’administration peut y mettre fin à tout moment pour manquement aux obligations citées ou faits nouveaux préjudiciables à l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775166",
+    "numero": "L732-1",
+    "local": {
+      "resume": "L’assignation à résidence et chaque renouvellement doivent être motivés."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050949",
+    "numero": "L732-2",
+    "local": {
+      "resume": "En cas d’expulsion ou d’interdiction pénale ou administrative du territoire, l’administration peut imposer à l’étranger, où qu’il se trouve, une résidence à ses frais en tout lieu choisi sur le territoire de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050944",
+    "numero": "L732-3",
+    "local": {
+      "resume": "L’assignation de L731-1 dure au maximum 45 jours, renouvelables deux fois pour 45 jours maximum chaque fois."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "local": {
+      "resume": "L’assignation des 1° à 5° de L731-3 dure au maximum un an, renouvelable deux fois dans cette limite. Aux 2° et 5°, le renouvellement suppose que l’interdiction de retour ou de circulation reste exécutoire. À chaque renouvellement, selon la réserve du Conseil constitutionnel, l’administration doit adapter les lieux et conditions de l’assignation au temps déjà passé sous ce régime et aux liens familiaux et personnels noués."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "local": {
+      "resume": "Le plafond annuel ne concerne pas les 6° à 8° de L731-3 ni L731-4 et L731-5. Au 7° de L731-3, dépasser cinq ans exige une motivation spéciale exposant les circonstances particulières, notamment garanties de représentation insuffisantes ou menace grave pour l’ordre public. À chaque renouvellement, selon la réserve du Conseil constitutionnel, l’administration doit adapter les lieux et conditions de l’assignation au temps déjà passé sous ce régime et aux liens familiaux et personnels noués."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775156",
+    "numero": "L732-6",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les dispositions générales régissant les assignations à résidence."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775150",
+    "numero": "L732-7",
+    "local": {
+      "resume": "Les personnes assignées selon L731-1 reçoivent une information sur l’exercice de leurs droits, leurs obligations et l’éventuelle aide au retour."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056438",
+    "numero": "L732-8",
+    "local": {
+      "resume": "L’assignation des 1° à 5° de L731-1 se conteste selon L921-1, éventuellement avec l’éloignement. Notifiée plus tard, elle reste contestable même si l’éloignement est confirmé par le juge ou devenu incontestable. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775142",
+    "numero": "L732-9",
+    "local": {
+      "resume": "Les assignations de L731-4 et L731-5 s’accompagnent d’une autorisation de travail."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775136",
+    "numero": "L733-1",
+    "local": {
+      "resume": "La personne assignée doit se présenter périodiquement à la police ou la gendarmerie et, sur demande administrative, au consulat pour obtenir un document de voyage."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775134",
+    "numero": "L733-2",
+    "local": {
+      "resume": "Pour préparer le départ en tenant compte de la vie privée et familiale, l’administration peut imposer jusqu’à trois heures consécutives à domicile par 24 heures. Ce maximum passe à dix heures en cas d’expulsion, d’interdiction pénale ou administrative du territoire ou de menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775132",
+    "numero": "L733-3",
+    "local": {
+      "resume": "Face à une menace particulièrement grave pour l’ordre public, l’administration peut faire conduire l’étranger au lieu d’assignation par la police ou la gendarmerie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775130",
+    "numero": "L733-4",
+    "local": {
+      "resume": "L’administration peut imposer à la personne assignée la remise du passeport ou d’un justificatif d’identité selon L814-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775128",
+    "numero": "L733-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les mesures applicables aux personnes assignées selon L733-1 à L733-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775122",
+    "numero": "L733-6",
+    "local": {
+      "resume": "Après absence injustifiée au consulat du pays de nationalité raisonnablement présumée, l’administration peut faire conduire la personne assignée selon L731-1 ou L731-3 à L731-5 par police ou gendarmerie pour obtenir un document de voyage, dans les conditions et le temps strictement nécessaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446937",
+    "numero": "L733-7",
+    "local": {
+      "resume": "Si une obstruction volontaire constatée empêche la conduite au consulat, le magistrat du siège du tribunal judiciaire vérifie l’absence injustifiée et peut autoriser sur demande administrative une visite policière du domicile pour vérifier la présence, conduire au consulat et éventuellement notifier la rétention. Sur demande motivée, il peut aussi autoriser la recherche et la retenue des justificatifs de nationalité selon L814-1. L733-9 à L733-12 s’appliquent. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446933",
+    "numero": "L733-8",
+    "local": {
+      "resume": "Après obstruction volontaire constatée d’une personne assignée, l’administration peut demander au magistrat judiciaire une visite policière du domicile pour vérifier sa présence, l’éloigner ou notifier la rétention si le départ immédiat est impossible. Le juge vérifie le caractère exécutoire de la mesure et l’obstruction, notamment une convocation restée sans réponse. Il peut aussi autoriser sur demande motivée la recherche et la retenue des justificatifs de nationalité selon L814-1. L733-9 à L733-12 s’appliquent. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446929",
+    "numero": "L733-9",
+    "local": {
+      "resume": "Saisi selon L733-7 ou L733-8, le magistrat judiciaire statue sous 24 heures. Sa décision doit être motivée sous peine de nullité et préciser l’adresse de visite. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446926",
+    "numero": "L733-10",
+    "local": {
+      "resume": "L’ordonnance de visite est exécutoire pendant 144 heures sur la seule minute. Elle est notifiée sur place dans une langue comprise à l’étranger ou à défaut à l’occupant avec copie intégrale contre récépissé et indication des recours. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446923",
+    "numero": "L733-11",
+    "local": {
+      "resume": "La visite commence entre 6 et 21 heures sous contrôle du magistrat pouvant venir sur place et doit exclusivement viser l’éloignement autorisé sous peine de nullité. Le procès-verbal précise horaires, déroulement, documents retenus et restitution. Présenté à la signature de l’étranger ou à défaut de l’occupant, il mentionne tout refus et ses raisons déclarées. Le magistrat le reçoit et l’intéressé en obtient copie. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "resume": "L’appel contre l’ordonnance de visite est sans formalité et non suspensif. Le premier président de la cour d’appel ou son délégué statue sous 48 heures après saisine et peut rejeter par ordonnance motivée sans convocation un appel manifestement irrecevable."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775104",
+    "numero": "L733-13",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les procédures de L733-6 à L733-12 en cas d’obstruction."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775100",
+    "numero": "L733-14",
+    "local": {
+      "resume": "Avec son accord, l’étranger assigné selon les 6° ou 7° de L731-3 ou L731-4 pour interdiction du territoire ou expulsion liée au terrorisme peut être placé sous surveillance électronique mobile trois mois renouvelables par périodes identiques dans la limite de deux ans. Il porte en permanence un émetteur de localisation nationale. Un prestataire privé habilité peut assurer la technique. L’administration peut modifier les obligations spontanément ou sur demande."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775098",
+    "numero": "L733-15",
+    "local": {
+      "resume": "Pour la sécurité publique, l’administration peut interdire à une personne assignée selon les 6° ou 7° de L731-3 ou L731-4 après interdiction du territoire ou expulsion liée au terrorisme tout contact direct ou indirect avec des personnes nommées liées au terrorisme. La décision écrite motivée dure six mois maximum, renouvelables par décision motivée dans cette limite. Elle cesse dès disparition des conditions ou levée de l’assignation."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775094",
+    "numero": "L733-16",
+    "local": {
+      "resume": "Après l’assignation du 7° de L731-3, l’étranger interdit du territoire peut devoir déclarer son adresse et répondre aux convocations administratives ou policières pour exécuter la peine. Sur demande, il doit se présenter au consulat pour un document de voyage, avec application de L733-6 et L733-7."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775090",
+    "numero": "L733-17",
+    "local": {
+      "resume": "Les manquements à l’assignation, à la surveillance électronique mobile ou aux interdictions de contact liées au terrorisme sont sanctionnés selon L824-4 à L824-7."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775086",
+    "numero": "L740-1",
+    "local": {
+      "resume": "L’administration peut placer l’étranger en rétention pour exécuter son éloignement dans les conditions du présent titre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775084",
+    "numero": "L740-2",
+    "local": {
+      "resume": "Le titre relatif à la rétention administrative s’applique aussi aux étrangers du livre II selon L264-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086436",
+    "numero": "L741-1",
+    "local": {
+      "resume": "Dans les cas de L731-1, l’administration peut ordonner 96 heures de rétention si les garanties de représentation ne préviennent pas efficacement le risque de soustraction et si aucune autre mesure ne suffit. Ce risque s’apprécie selon L612-3 ou la menace pour l’ordre public. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086433",
+    "numero": "L741-2",
+    "local": {
+      "resume": "L’interdiction du territoire comme peine principale avec exécution provisoire entraîne automatiquement 96 heures de rétention avec application de L741-8, L741-9 et des chapitres II à IV. Comme peine complémentaire, elle permet une rétention selon L741-1, éventuellement en fin d’emprisonnement. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775074",
+    "numero": "L741-3",
+    "local": {
+      "resume": "La rétention doit durer uniquement le temps strictement nécessaire au départ, que l’administration doit préparer avec diligence."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775072",
+    "numero": "L741-4",
+    "local": {
+      "resume": "Le placement en rétention tient compte de la vulnérabilité et de tout handicap. Ses conditions intègrent le handicap moteur, cognitif ou psychique et les besoins d’accompagnement."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050395",
+    "numero": "L741-5",
+    "local": {
+      "resume": "Aucun étranger de moins de 18 ans ne peut être placé en rétention. À Mayotte, cette disposition s’applique à partir du 1er janvier 2027."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086299",
+    "numero": "L741-6",
+    "local": {
+      "resume": "L’administration décide par écrit motivé après interpellation, pendant la vérification du séjour ou de la circulation ou en fin de garde à vue ou d’incarcération. La notification déclenche la rétention. Après refus caractérisé et information des conséquences, empreintes et photos forcées exigent une identification certaine impossible autrement, l’autorisation préalable du procureur sur demande motivée, la présence de l’avocat et une contrainte proportionnée tenant compte de la vulnérabilité. Le procès-verbal, dont la signature peut être refusée, est transmis au procureur et copié à l’intéressé. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "local": {
+      "resume": "Pour le même éloignement, une nouvelle rétention exige menace persistante pour l’ordre public, soustraction à la surveillance ou circonstances nouvelles. La décision spécialement motivée tient compte des rétentions antérieures et attend 48 heures sauf si la soustraction a mis fin au placement précédent. Maximum de cinq placements et 360 jours cumulés, portés à 540 jours après prolongation selon L742-6. Le magistrat saisi du nouveau placement ou de sa prolongation contrôle la nécessité de la contrainte au regard des périodes antérieures."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527420",
+    "numero": "L741-7-1",
+    "local": {
+      "resume": "Pour l’article 15, paragraphes 5 et 6, de la directive 2008/115/CE, les durées du II de L741-7 constituent les plafonds de rétention pour une même décision d’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775062",
+    "numero": "L741-8",
+    "local": {
+      "resume": "Tout placement en rétention doit être immédiatement signalé au procureur de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775060",
+    "numero": "L741-9",
+    "local": {
+      "resume": "La personne placée en rétention est informée de ses droits selon L744-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086430",
+    "numero": "L741-10",
+    "local": {
+      "resume": "La personne retenue dispose de 96 heures après notification pour contester le placement devant le magistrat du siège du tribunal judiciaire selon L743-3 à L743-18. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086427",
+    "numero": "L742-1",
+    "local": {
+      "resume": "Sur saisine administrative, le magistrat du siège du tribunal judiciaire peut autoriser le maintien au-delà de 96 heures après notification du placement initial. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775048",
+    "numero": "L742-2",
+    "local": {
+      "resume": "La personne reste à disposition de la justice selon les conditions fixées par le procureur uniquement le temps nécessaire à l’audience et au prononcé de l’ordonnance."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086424",
+    "numero": "L742-3",
+    "local": {
+      "resume": "La première prolongation judiciaire dure 26 jours à partir de l’expiration des 96 heures de L741-1. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086319",
+    "numero": "L742-4",
+    "local": {
+      "resume": "Au-delà de trente jours, le magistrat peut être ressaisi en cas d’urgence absolue, menace pour l’ordre public ou éloignement empêché par perte ou destruction des documents, dissimulation d’identité, obstruction volontaire, documents consulaires absents ou tardifs ou manque de transport. La prolongation court dès la fin de la précédente période pour trente jours maximum, soit soixante jours au total. Un renouvellement dans les mêmes conditions porte le plafond à 90 jours. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "local": {
+      "resume": "Au-delà de 90 jours, le juge peut prolonger si l’éloignement reste raisonnablement envisageable et l’assignation insuffisante, pour interdiction du territoire ou expulsion liée aux activités terroristes pénalement constatées visées. Exceptionnellement, une menace réelle, actuelle et particulièrement grave pour l’ordre public avec condamnation définitive pour une infraction énumérée punie d’au moins cinq ans permet aussi cette prolongation. Vérifier la liste pénale exacte, notamment pour l’association de malfaiteurs. Chaque période dure au plus trente jours dans la limite totale de 180 jours."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "local": {
+      "resume": "Exceptionnellement, dans les cas des 2° et 3° de L742-4, le magistrat peut prolonger au-delà du plafond de L742-6 pour trente jours maximum sans dépasser 210 jours au total."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446905",
+    "numero": "L742-8",
+    "local": {
+      "resume": "Hors audience de prolongation, la personne peut saisir le magistrat du siège du tribunal judiciaire pour demander sa libération selon les dispositions citées du chapitre III. Seul le juge administratif peut connaître de la contestation du maintien de L754-3 concernant un demandeur d’asile. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775024",
+    "numero": "L742-9",
+    "local": {
+      "resume": "L’annulation de l’éloignement par le juge administratif entraîne immédiatement la fin de la rétention et la délivrance d’une autorisation provisoire de séjour jusqu’à nouvelle décision administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446902",
+    "numero": "L742-10",
+    "local": {
+      "resume": "Si la rétention cesse pour une autre raison que l’annulation, l’abrogation ou le retrait de l’éloignement, de l’interdiction administrative ou du transfert, le magistrat ou l’administration rappelle l’obligation d’exécution. Une assignation selon L731-1 reste possible. L’omission du rappel n’affecte pas les procédures ultérieures d’éloignement ou rétention. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446992",
+    "numero": "L743-1",
+    "local": {
+      "resume": "Le procureur ou le magistrat du siège peut à tout moment contrôler sur place les conditions de rétention et consulter le registre de L744-2. Le procureur visite les lieux au moins annuellement et chaque fois que nécessaire. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "resume": "Après possibilité d’observations administratives, le magistrat judiciaire peut libérer à tout moment d’office ou sur demande du parquet si les faits ou le droit le justifient. Le maintien d’un demandeur d’asile relève exclusivement du juge administratif. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775010",
+    "numero": "L743-3",
+    "local": {
+      "resume": "Cette section régit les contestations du placement par l’étranger, les demandes administratives de prolongation et les demandes de libération hors audience de prolongation selon L742-8."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "resume": "Le magistrat judiciaire statue par ordonnance dans les 48 heures suivant l’expiration du délai du premier alinéa de L741-10 ou sa saisine selon L742-1 ou L742-4 à L742-7. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446983",
+    "numero": "L743-5",
+    "local": {
+      "resume": "Lorsque l’étranger conteste le placement selon L741-10 et que l’administration demande la prolongation selon L742-1, le magistrat tient une audience commune et rend une ordonnance unique. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446980",
+    "numero": "L743-6",
+    "local": {
+      "resume": "Le magistrat entend l’intéressé ou son conseil ainsi que le représentant administratif régulièrement convoqué s’il est présent avant de statuer. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446995",
+    "numero": "L743-7",
+    "local": {
+      "resume": "L’audience se tient près du lieu de rétention ou, faute de salle disponible, au tribunal judiciaire local. Le juge peut siéger au tribunal avec liaison vidéo directe confidentielle de qualité entre salles publiques. Conseil et représentant administratif choisissent leur salle, avec entretien confidentiel avocat-client, dossier intégral accessible et procès-verbal dans chaque salle. Une mauvaise transmission gênant les explications peut justifier une suspension. En compétence territoriale dérogatoire, l’audience se tient au tribunal du juge compétent avec vidéo possible. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446977",
+    "numero": "L743-8",
+    "local": {
+      "resume": "Le magistrat judiciaire statue publiquement sur la rétention sauf exception prévue par décret en Conseil d’État. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446974",
+    "numero": "L743-9",
+    "local": {
+      "resume": "Saisi d’une prolongation, le magistrat rappelle les droits et vérifie au registre signé que l’étranger a été rapidement informé après notification et a pu les exercer dès son arrivée. Les délais s’apprécient selon les circonstances, notamment les placements simultanés nombreux. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774989",
+    "numero": "L743-10",
+    "local": {
+      "resume": "Une demande d’aide au retour pendant la rétention ne suffit pas à justifier le refus de prolongation."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446971",
+    "numero": "L743-11",
+    "local": {
+      "resume": "Après une audience ayant abouti à une prolongation, toute irrégularité antérieure invoquée à une audience ultérieure est déclarée irrecevable d’office. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446968",
+    "numero": "L743-12",
+    "local": {
+      "resume": "Une violation de forme sanctionnée de nullité ou d’une formalité substantielle ne permet la levée de la rétention que si les droits ont été substantiellement atteints sans rétablissement effectif avant clôture des débats. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446965",
+    "numero": "L743-13",
+    "local": {
+      "resume": "Avec des garanties effectives de représentation, le juge peut ordonner l’assignation après remise à la police ou gendarmerie du passeport original et des justificatifs d’identité contre récépissé valant preuve d’identité et mentionnant l’éloignement. Une soustraction antérieure à une décision de L700-1 hors 4° exige une motivation spéciale. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446962",
+    "numero": "L743-14",
+    "local": {
+      "resume": "Le magistrat fixe les lieux d’assignation. Sur demande du juge, l’étranger prouve que le domicile principal proposé offre des garanties effectives de représentation. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774975",
+    "numero": "L743-15",
+    "local": {
+      "resume": "La personne assignée selon L743-13 se présente chaque jour à la police ou gendarmerie locale pour l’exécution de l’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774973",
+    "numero": "L743-16",
+    "local": {
+      "resume": "L’assignation de L743-13 relève aussi de L732-7 et L733-6 à L733-12 selon des modalités fixées par décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "resume": "Tout manquement aux prescriptions de l’assignation est sanctionné selon L824-4 et le procureur est saisi au plus vite."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446959",
+    "numero": "L743-18",
+    "local": {
+      "resume": "Hors audience de prolongation, le magistrat peut rejeter sans convocation la demande de libération si aucun fait ou élément juridique nouveau n’est intervenu depuis le placement ou sa prolongation ou si les éléments sont manifestement insuffisants. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527423",
+    "numero": "L743-19",
+    "local": {
+      "resume": "L’ordonnance mettant fin à la rétention ou assignant à résidence est immédiatement notifiée au procureur. Sauf décision contraire de celui-ci, l’étranger reste dix heures à disposition de la justice dès cette notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446953",
+    "numero": "L743-20",
+    "local": {
+      "resume": "Le magistrat communique immédiatement par tout moyen le sens de sa décision au tribunal administratif saisi contre l’éloignement. L’omission ne compromet pas les procédures ultérieures d’exécution. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446950",
+    "numero": "L743-21",
+    "local": {
+      "resume": "L’étranger, le parquet et l’administration peuvent faire appel sans formalité devant le premier président de la cour d’appel ou son délégué, qui statue sous 48 heures après saisine. Sous cette réserve, les règles judiciaires du chapitre restent applicables. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "local": {
+      "resume": "L’appel ne suspend normalement pas la décision. Le parquet peut demander la suspension avec son appel pour garanties insuffisantes ou menace grave à l’ordre public. Le premier président ou son délégué statue immédiatement par ordonnance contradictoire motivée sans recours. L’intéressé reste disponible pour la justice jusque-là et, si suspension, jusqu’au jugement au fond. Pour les interdictions pénales ou éloignements liés au terrorisme visés, l’appel contre la libération suspend automatiquement celle-ci jusqu’au fond. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446947",
+    "numero": "L743-23",
+    "local": {
+      "resume": "Le premier président ou son délégué peut rejeter sans convocation par ordonnance motivée un appel manifestement irrecevable. Pour L741-10 et L742-8, le rejet sans convocation est aussi possible sans circonstance nouvelle depuis placement ou renouvellement ou si les éléments ne justifient manifestement pas la libération. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446944",
+    "numero": "L743-24",
+    "local": {
+      "resume": "L’étranger peut demander au magistrat un conseil d’office et bénéficier de l’aide juridictionnelle. Le juge l’informe des recours possibles et de leurs délais pour chaque décision. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774947",
+    "numero": "L743-25",
+    "local": {
+      "resume": "Pendant le maintien à disposition de la justice selon L742-2, l’étranger doit pouvoir à sa demande joindre son avocat et un tiers, voir un médecin et s’alimenter."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774941",
+    "numero": "L744-1",
+    "local": {
+      "resume": "Les locaux de rétention administrative ne relèvent pas de l’administration pénitentiaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774939",
+    "numero": "L744-2",
+    "local": {
+      "resume": "Chaque lieu tient un registre de l’état civil et des conditions de placement ou maintien, incluant l’identité et l’accueil des mineurs accompagnants. Sur demande, l’administration communique le lieu précis et les dates et heures du placement et des prolongations."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774937",
+    "numero": "L744-3",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les conditions d’accessibilité adaptées aux lieux de rétention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774931",
+    "numero": "L744-4",
+    "local": {
+      "resume": "La personne retenue est informée au plus vite dans une langue comprise, même en cas de placements simultanés nombreux, de son droit de demander interprète, conseil et médecin et de communiquer avec son consulat et toute personne choisie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774929",
+    "numero": "L744-5",
+    "local": {
+      "resume": "Chaque lieu de rétention offre un local pour les entretiens confidentiels avec l’avocat, accessible à sa demande en toutes circonstances sauf force majeure."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774925",
+    "numero": "L744-6",
+    "local": {
+      "resume": "Dès son arrivée au centre, l’étranger reçoit notification de ses droits en matière d’asile, notamment des conditions de recevabilité de L754-1. Une assistance juridique et linguistique est possible."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774923",
+    "numero": "L744-7",
+    "local": {
+      "resume": "Le responsable informe des déplacements prévus pour audiences, consulat et départ sauf menace pour l’ordre public ou apparente incapacité psychologique à recevoir ces informations. Une omission n’affecte pas les procédures de rétention ou d’éloignement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774921",
+    "numero": "L744-8",
+    "local": {
+      "resume": "Chaque lieu met à disposition dans les langues courantes un document expliquant droits et exercice pendant la rétention et l’éloignement. Son absence n’affecte ni la régularité ni le bien-fondé des procédures."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774919",
+    "numero": "L744-9",
+    "local": {
+      "resume": "La personne retenue bénéficie de mesures d’accueil, d’information et de soutien pour exercer effectivement ses droits et préparer son départ selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774915",
+    "numero": "L744-10",
+    "local": {
+      "resume": "En rétention, l’appel pénal ou le pourvoi en cassation peut être déclaré au responsable des lieux. Celui-ci date et signe la déclaration, également signée par l’étranger sauf impossibilité mentionnée. Original ou copie est transmis immédiatement au greffe de la juridiction concernée pour inscription et annexion."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774913",
+    "numero": "L744-11",
+    "local": {
+      "resume": "Si l’interdiction du territoire prononcée en première instance comme peine principale avec exécution provisoire entraîne un départ avant l’audience d’appel, l’avocat est entendu sur demande. Cela vaut aussi pour l’avocat commis d’office si le recours demandait un conseil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774909",
+    "numero": "L744-12",
+    "local": {
+      "resume": "Députés, sénateurs et parlementaires européens élus en France peuvent visiter les lieux de rétention à tout moment avec un ou plusieurs journalistes titulaires de la carte professionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774907",
+    "numero": "L744-13",
+    "local": {
+      "resume": "Le délégué du Haut-Commissariat des Nations unies pour les réfugiés et ses représentants peuvent être autorisés à visiter les lieux de rétention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774905",
+    "numero": "L744-14",
+    "local": {
+      "resume": "Les représentants des associations humanitaires peuvent obtenir une autorisation de visite des lieux de rétention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774903",
+    "numero": "L744-15",
+    "local": {
+      "resume": "Les journalistes titulaires de la carte professionnelle peuvent être admis sous réserve de dignité, sécurité et bon fonctionnement. Images, sons et diffusion nécessitent l’accord préalable des personnes concernées. L’anonymat du nom et de l’apparence est obligatoire pour les mineurs et, sauf accord exprès contraire, les adultes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774901",
+    "numero": "L744-16",
+    "local": {
+      "resume": "Un décret en Conseil d’État fixe l’accès aux lieux de rétention du délégué du HCR et de ses représentants, des représentants humanitaires et des journalistes titulaires de la carte professionnelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000048447017",
+    "numero": "L744-17",
+    "local": {
+      "resume": "Si nécessaire, l’administration peut transférer la personne entre lieux de rétention en informant les procureurs du départ et de l’arrivée ainsi que les tribunaux judiciaires compétents après première ordonnance de prolongation. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774893",
+    "numero": "L750-1",
+    "local": {
+      "resume": "Les mesures liées à l’asile de L752-1 à L752-12, L753-1 à L753-12, L754-1 et L754-3 à L754-8 concernent aussi les étrangers du livre II selon L264-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774889",
+    "numero": "L751-1",
+    "local": {
+      "resume": "Ce chapitre vise les requêtes de prise ou reprise en charge selon le règlement 604/2013 et les transferts décidés selon L572-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "local": {
+      "resume": "L’assignation est possible le temps strictement nécessaire pour déterminer l’État responsable. Son refus y met immédiatement fin sauf réexamen demandé rapidement ou autre État susceptible d’être saisi. Après notification du transfert, elle peut continuer si le départ immédiat est impossible mais le transfert raisonnablement envisageable, ou être décidée même sans assignation préalable. Après assignation ou rétention, elle peut être renouvelée en cas d’inexécution ou retour pendant la validité exécutoire de la décision."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774881",
+    "numero": "L751-3",
+    "local": {
+      "resume": "Un risque non négligeable de fuite défini à L751-10 permet la rétention selon L751-9 de la personne assignée en vertu de L751-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774879",
+    "numero": "L751-4",
+    "local": {
+      "resume": "L’assignation de L751-2 relève de L572-7, L732-1, L732-3, L732-7, L733-1 à L733-4 et L733-8 à L733-12, avec trois renouvellements possibles. Les manquements relèvent des sanctions de L824-4 et L824-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "local": {
+      "resume": "La personne assignée selon L751-2 doit répondre aux demandes, convocations et entretiens concernant l’État responsable ou le transfert. La remise des justificatifs d’identité peut être imposée. L’absence injustifiée permet une conduite policière strictement nécessaire. En cas d’obstruction volontaire vérifiée, le magistrat peut autoriser sur demande administrative une visite selon L733-9 à L733-12 exclusivement pour vérifier la présence, conduire l’intéressé et éventuellement notifier transfert et rétention, sous peine de nullité. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774873",
+    "numero": "L751-6",
+    "local": {
+      "resume": "Si la personne visée par un transfert prouve qu’elle ne peut partir ou rejoindre son pays ni aucun autre, l’administration peut autoriser son maintien sous assignation jusqu’à perspective raisonnable de transfert."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774871",
+    "numero": "L751-7",
+    "local": {
+      "resume": "L’assignation de L751-6 relève de L732-1, L732-4, L733-1 à L733-4 et L733-8 à L733-12. Les manquements sont sanctionnés selon L824-4 et L824-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774869",
+    "numero": "L751-8",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les modalités de L751-2 à L751-4 et L751-6 relatives à l’assignation en vue du transfert."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "local": {
+      "resume": "La rétention de 96 heures suppose un risque non négligeable de fuite selon L751-10, une mesure proportionnée et l’impossibilité d’appliquer efficacement L751-2. Elle dure le strict nécessaire pour déterminer l’État responsable et cesse immédiatement après refus sauf réexamen rapidement demandé ou autre État susceptible d’être saisi. Après accord, le transfert est rapidement notifié. La rétention peut continuer le strict nécessaire si le départ immédiat est impossible mais le transfert raisonnablement envisageable. Un placement après notification reste possible. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "local": {
+      "resume": "Sauf circonstance particulière, le risque non négligeable de fuite peut résulter de soustractions antérieures, rejet dans l’État responsable, retour après transfert, fraude documentaire pour rester ou dissimulation. L’absence de papiers valides ne prouve pas seule la dissimulation. Vérifier les conditions précises concernant l’absence de résidence justifiée, le refus ou l’abandon d’hébergement, les défauts de coopération, les obligations méconnues, le refus explicite de la procédure et le refus ou l’altération volontaire des empreintes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "local": {
+      "resume": "La rétention de L751-9 relève de L741-4 à L741-10 et des chapitres II à IV du titre IV."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774859",
+    "numero": "L751-12",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise comment prendre en compte en rétention la vulnérabilité et les besoins particuliers des demandeurs d’asile et personnes visées par une prise ou reprise en charge ou un transfert."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774855",
+    "numero": "L751-13",
+    "local": {
+      "resume": "L’étranger exécute le transfert selon L711-1. L’administration peut agir selon L722-4 mais le transfert effectif doit attendre l’expiration du délai de contestation et la décision du tribunal administratif si saisi. Assignation et rétention restent possibles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774847",
+    "numero": "L752-1",
+    "local": {
+      "resume": "Pour accélérer et suivre la demande d’asile, l’administration peut assigner la personne obligée de quitter la France après fin du maintien selon les b ou d du 1° de L542-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774845",
+    "numero": "L752-2",
+    "local": {
+      "resume": "La rétention de la personne visée à L752-1 est possible si nécessaire pour déterminer les fondements de sa demande, notamment prévenir une soustraction selon les critères de L612-3, ou si la sécurité nationale ou l’ordre public l’exigent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774841",
+    "numero": "L752-3",
+    "local": {
+      "resume": "L’assignation de L752-1 relève de L732-1, L732-3, L732-7 et L733-1 à L733-3. Les manquements sont sanctionnés selon L824-4 et L824-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774839",
+    "numero": "L752-4",
+    "local": {
+      "resume": "La rétention de L752-2 relève de L741-3 à L741-10 et des chapitres II à IV du titre IV."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774833",
+    "numero": "L752-5",
+    "local": {
+      "resume": "Après fin du maintien selon les b ou d du 1° de L542-2, le demandeur peut solliciter du tribunal administratif la suspension du départ obligatoire jusqu’à expiration du délai de recours devant la CNDA ou, si saisie, lecture publique de sa décision ou notification de son ordonnance."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056435",
+    "numero": "L752-6",
+    "local": {
+      "resume": "Avant jugement du recours en annulation de l’obligation de départ selon L614-1 ou L614-2, l’étranger peut demander la suspension au juge déjà saisi. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "resume": "Si l’obligation de départ notifiée avant la décision de l’OFPRA est définitive et suivie après cette décision d’une assignation ou rétention pour l’exécuter, le président du tribunal administratif peut être saisi pour suspension. Les délais courent dès notification de l’assignation selon L921-1 ou de la rétention selon L921-2. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "resume": "Aucun éloignement effectif pendant le délai de demande de suspension de L752-7 ni, après saisine, avant décision du président du tribunal administratif ou du magistrat désigné. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056424",
+    "numero": "L752-10",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise la procédure de suspension du départ obligatoire définitif et la prise en compte de la vulnérabilité et des besoins particuliers. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774812",
+    "numero": "L752-11",
+    "local": {
+      "resume": "Saisi selon L752-6 ou L752-7, le président du tribunal administratif ou le magistrat désigné accorde la suspension si des éléments sérieux liés à la demande d’asile justifient le maintien pendant le recours devant la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774810",
+    "numero": "L752-12",
+    "local": {
+      "resume": "La suspension judiciaire de l’obligation de départ met fin à l’assignation ou à la rétention sauf rejet par l’OFPRA accompagné d’une menace grave pour l’ordre public, la sécurité publique ou la sûreté de l’État selon le 5° de L531-27."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774802",
+    "numero": "L753-1",
+    "local": {
+      "resume": "En cas d’expulsion ou d’interdiction pénale ou administrative du territoire, l’administration peut assigner ou retenir le demandeur le temps strictement nécessaire à l’examen par l’OFPRA, même si la demande précède la notification de l’éloignement. Après rejet ou irrecevabilité, la mesure peut continuer jusqu’au départ."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774800",
+    "numero": "L753-2",
+    "local": {
+      "resume": "La rétention exige des raisons impérieuses d’ordre public ou de sécurité nationale établies individuellement et l’impossibilité d’appliquer efficacement une mesure moins contraignante. La vulnérabilité doit être prise en compte."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774796",
+    "numero": "L753-3",
+    "local": {
+      "resume": "L’assignation de L753-1 relève de L732-1 à L732-3, L732-7 et L733-1 à L733-3. Les manquements sont sanctionnés selon L824-4 et L824-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774794",
+    "numero": "L753-4",
+    "local": {
+      "resume": "La rétention de L753-1 relève de L741-3 à L741-10 et des chapitres II à IV du titre IV."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774790",
+    "numero": "L753-5",
+    "local": {
+      "resume": "Sur demande administrative, l’OFPRA statue sur l’asile de la personne assignée ou retenue selon L753-1 suivant les modalités et le délai de L531-29 sous réserve des c et d du 2° de L542-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774788",
+    "numero": "L753-6",
+    "local": {
+      "resume": "La reconnaissance comme réfugié ou l’octroi de la protection subsidiaire par l’OFPRA met fin à la rétention sans exclure d’autres surveillances administratives ou judiciaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056416",
+    "numero": "L753-7",
+    "local": {
+      "resume": "Après rejet ou irrecevabilité par l’OFPRA, le président du tribunal administratif peut être saisi pour suspendre l’éloignement jusqu’à expiration du délai de recours devant la CNDA ou, sur recours, lecture publique de sa décision ou notification de son ordonnance. Les délais de L921-1 ou de L921-2 en rétention courent dès notification de la décision de l’OFPRA. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056420",
+    "numero": "L753-8",
+    "local": {
+      "resume": "Aucun éloignement effectif pendant le délai de saisine selon L753-7 ni, après saisine, avant décision du président du tribunal administratif ou du magistrat désigné. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774778",
+    "numero": "L753-10",
+    "local": {
+      "resume": "Le président du tribunal administratif ou le magistrat désigné accorde la suspension si des éléments sérieux liés à la demande d’asile justifient le maintien pendant le recours devant la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774776",
+    "numero": "L753-11",
+    "local": {
+      "resume": "Malgré la suspension de l’éloignement, l’assignation ou la rétention continue dans les conditions et limites du livre VII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774772",
+    "numero": "L753-12",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les mesures liées à une demande d’asile en cas d’expulsion ou d’interdiction du territoire, notamment la prise en compte de la vulnérabilité et des besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774768",
+    "numero": "L754-1",
+    "local": {
+      "resume": "En rétention, la demande d’asile est irrecevable plus de cinq jours après notification des droits sauf faits survenus après ce délai. Pour une personne provenant d’un pays d’origine sûr selon L531-25, l’administration peut opposer l’irrecevabilité après les cinq premiers jours de rétention si la demande vise uniquement à empêcher un éloignement effectif imminent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774766",
+    "numero": "L754-2",
+    "local": {
+      "resume": "Lors d’une demande d’asile en rétention, l’administration peut déterminer l’État responsable selon L571-1 et éventuellement exécuter d’office le transfert selon L751-13."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446941",
+    "numero": "L754-3",
+    "local": {
+      "resume": "Si la France est responsable et que des critères objectifs indiquent que la demande vise uniquement à empêcher l’éloignement, l’administration peut maintenir la rétention par décision écrite motivée le strict temps nécessaire à l’examen par l’OFPRA puis, après rejet ou irrecevabilité, jusqu’au départ. Le contrôle judiciaire demeure. Sans cette décision, la rétention cesse immédiatement et l’attestation de L521-7 est délivrée. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056412",
+    "numero": "L754-4",
+    "local": {
+      "resume": "L’étranger peut contester selon L921-2 le maintien de L754-3 en contestant le but exclusivement dilatoire attribué à sa demande. Le juge administratif statue après notification de la décision de l’OFPRA et joint le recours encore pendant contre l’obligation de départ. L’annulation entraîne libération immédiate et remise de l’attestation de L521-7, avec assignation possible selon L731-3. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774760",
+    "numero": "L754-5",
+    "local": {
+      "resume": "Sauf cas des b et c du 2° de L542-2, l’éloignement doit attendre la décision de l’OFPRA ou, si le président du tribunal administratif est saisi, sa décision ou celle du magistrat désigné."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "resume": "L’OFPRA examine en procédure accélérée la demande d’asile présentée en rétention conformément au 3° de L531-24."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774756",
+    "numero": "L754-7",
+    "local": {
+      "resume": "La rétention cesse si l’OFPRA juge la procédure accélérée impossible, reconnaît la qualité de réfugié ou accorde la protection subsidiaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774754",
+    "numero": "L754-8",
+    "local": {
+      "resume": "Sauf pour L754-1, un décret en Conseil d’État précise les modalités des demandes d’asile en rétention, notamment la prise en compte de la vulnérabilité et des besoins particuliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774748",
+    "numero": "L761-1",
+    "local": {
+      "resume": "Le livre VII régissant l’exécution des éloignements s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774746",
+    "numero": "L761-2",
+    "local": {
+      "resume": "En Guadeloupe, sont exclus L700-2, L722-7, L722-12, L732-8, L743-20, L751-1 à L751-13, L754-2, L754-4 et L754-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774744",
+    "numero": "L761-3",
+    "local": {
+      "resume": "En Guadeloupe, sur demande consulaire, l’éloignement doit attendre un jour franc après notification de l’obligation de départ. En cas de saisine selon L521-2 du code de justice administrative, il faut attendre l’information des parties sur la tenue ou non d’une audience publique puis, si elle est annoncée, la décision du juge des référés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774742",
+    "numero": "L761-4",
+    "local": {
+      "resume": "En Guyane, sont exclus L700-2, L722-7, L722-12, L732-8, L743-20, L751-1 à L751-13, L754-2, L754-4 et L754-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774740",
+    "numero": "L761-5",
+    "local": {
+      "resume": "En Guyane, sur demande consulaire, l’éloignement doit attendre un jour franc après notification de l’obligation de départ. En cas de saisine selon L521-2 du code de justice administrative, il faut attendre l’information des parties sur la tenue ou non d’une audience publique puis, si elle est annoncée, la décision du juge des référés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774738",
+    "numero": "L761-6",
+    "local": {
+      "resume": "En Martinique, L700-2, L722-12, L751-1 à L751-13 et L754-2 ne s’appliquent pas."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774736",
+    "numero": "L761-7",
+    "local": {
+      "resume": "À La Réunion, L700-2, L722-12, L751-1 à L751-13 et L754-2 ne s’appliquent pas."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086790",
+    "numero": "L761-8",
+    "local": {
+      "resume": "À Mayotte, les délais de 96 heures visés passent à 120 heures, notamment pour contester le placement. Après 120 heures, le juge saisi pour prolongation statue sous 24 heures et L742-3 prévoit 25 jours. Les références d’appel visent la chambre de Mamoudzou. Vérifier les exclusions énumérées et les possibilités d’aide exceptionnelle au retour, de réinsertion avec projet viable ou d’accompagnement avec enfants mineurs. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774732",
+    "numero": "L761-9",
+    "local": {
+      "resume": "À Mayotte, sur demande consulaire, l’éloignement doit attendre un jour franc après notification de l’obligation de départ. En cas de saisine selon L521-2 du code de justice administrative, il faut attendre l’information des parties sur la tenue ou non d’une audience publique puis, si elle est annoncée, la décision du juge des référés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774730",
+    "numero": "L761-10",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, L700-2, L722-12, L751-1 à L751-13 et L754-2 sont écartés. Le premier président du tribunal supérieur d’appel et le tribunal de première instance remplacent respectivement le premier président de la cour d’appel et le tribunal judiciaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527570",
+    "numero": "L762-1",
+    "local": {
+      "resume": "À Saint-Barthélemy, le tableau classe par titre les dispositions applicables à l’exécution des éloignements sous réserve des adaptations locales. Consulter les versions dérogeant à l’ordonnance du 16 décembre 2020, notamment celles de la loi 2026-667 sur la rétention, et les applications de plein droit comme L721-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774724",
+    "numero": "L762-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, l’autorisation de travail de L732-9 suit la réglementation locale. Les renvois indiqués à L722-7, L732-8, L743-20, L754-2, L754-4 et L754-5 sont supprimés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774722",
+    "numero": "L762-3",
+    "local": {
+      "resume": "À Saint-Barthélemy, sur demande consulaire, l’éloignement doit attendre un jour franc après notification de l’obligation de départ. En cas de saisine selon L521-2 du code de justice administrative, il faut attendre l’information des parties sur la tenue ou non d’une audience publique puis, si elle est annoncée, la décision du juge des référés."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527536",
+    "numero": "L763-1",
+    "local": {
+      "resume": "À Saint-Martin, le tableau par titre indique les dispositions applicables à l’exécution des éloignements sous réserve des adaptations locales, les exceptions à la rédaction du 16 décembre 2020 et les applications de plein droit. Consulter le détail, notamment les versions relatives à la rétention. Les plages débutant à L752-1 et L753-1 ont des bornes finales incomplètes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774716",
+    "numero": "L763-2",
+    "local": {
+      "resume": "À Saint-Martin, l’autorisation de travail de L732-9 suit la réglementation locale. Les renvois indiqués à L722-7, L732-8, L743-20, L754-2, L754-4 et L754-5 sont supprimés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774714",
+    "numero": "L763-3",
+    "local": {
+      "resume": "À Saint-Martin, sur demande consulaire, l’éloignement doit attendre un jour franc après notification de l’obligation de départ. En cas de saisine selon L521-2 du code de justice administrative, il faut attendre l’information des parties sur la tenue ou non d’une audience publique puis, si elle est annoncée, la décision du juge des référés."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527496",
+    "numero": "L764-1",
+    "local": {
+      "resume": "À Wallis et Futuna, le tableau classe par titre les dispositions applicables à l’exécution des éloignements sous réserve des adaptations locales. Consulter les exceptions à la rédaction du 16 décembre 2020, notamment les versions de L741-7, L741-7-1, L742-6, L742-7 et L743-19 issues de la loi 2026-667."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564450",
+    "numero": "L764-2",
+    "local": {
+      "resume": "À Wallis et Futuna, les délais de 96 heures visés passent à 120 heures, notamment pour contester la rétention. L742-3 prévoit 25 jours et L743-4 cinq jours. Violer les interdictions de L733-15 expose à un an de prison. Vérifier les adaptations concernant le tribunal de première instance, les références européennes, l’aide au retour, le travail, les journalistes et le procureur. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774706",
+    "numero": "L764-3",
+    "local": {
+      "resume": "Les interdictions du territoire prononcées par les juridictions siégeant à Wallis et Futuna et les expulsions décidées par le représentant local de l’État valent dans toute la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527461",
+    "numero": "L765-1",
+    "local": {
+      "resume": "En Polynésie française, le tableau classe par titre les dispositions applicables à l’exécution des éloignements sous réserve des adaptations locales. Consulter les exceptions à la rédaction du 16 décembre 2020, notamment les versions de la loi 2026-667 sur la rétention et les dispositions applicables de plein droit comme L754-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000052564444",
+    "numero": "L765-2",
+    "local": {
+      "resume": "En Polynésie française, aux Australes, Tuamotu, Gambier et Marquises, les délais de rétention visés passent à 120 heures, y compris pour contester, avec 25 jours selon L742-3 et cinq jours selon L743-4. Ce dernier délai passe à trois jours dans les îles du Vent et Sous-le-Vent sauf Tahiti. Violer les interdictions de L733-15 expose à un an de prison. Vérifier les adaptations judiciaires, professionnelles et relatives au retour. La rédaction de l’ordonnance du 10 novembre 2025 vise les assignations, placements et maintiens en zone d’attente ou en rétention décidés à compter du 12 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774698",
+    "numero": "L765-3",
+    "local": {
+      "resume": "Les interdictions du territoire prononcées par les juridictions siégeant en Polynésie française et les expulsions prononcées par le représentant local de l’État valent dans toute la République."
+    }
+  }
+]

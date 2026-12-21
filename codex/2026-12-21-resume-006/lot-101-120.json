@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042775944",
+    "numero": "L532-12",
+    "local": {
+      "resume": "Devant la CNDA, les requérants peuvent s’expliquer et se faire assister d’un conseil et d’un interprète."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051485",
+    "numero": "L532-13",
+    "local": {
+      "resume": "Le président de la CNDA peut organiser une audience vidéo en direct depuis une salle publique judiciaire plus accessible, avec confidentialité et qualité garanties. Le requérant dispose du dossier complet et son éventuel conseil reste auprès de lui. L’interprète est sur place ou, en cas de difficulté, présent auprès de la Cour pendant toute l’audience. Un procès-verbal dans chaque salle ou un enregistrement est requis. Une transmission insuffisante gênant les explications peut entraîner une suspension."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775940",
+    "numero": "L532-14",
+    "local": {
+      "resume": "Avec l’accord du président de la juridiction d’accueil, le président de la CNDA peut organiser des audiences délocalisées dans une juridiction administrative ou judiciaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775938",
+    "numero": "L532-15",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’application de L532-12 à L532-14 sur les audiences de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775934",
+    "numero": "L540-1",
+    "local": {
+      "resume": "Selon L240-1, le titre relatif au maintien en France s’applique aussi aux étrangers relevant du livre II."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775930",
+    "numero": "L541-1",
+    "local": {
+      "resume": "Le demandeur peut rester en France si elle est compétente et s’il a introduit sa demande auprès de l’OFPRA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775928",
+    "numero": "L541-2",
+    "local": {
+      "resume": "Après introduction auprès de l’OFPRA, l’attestation de L521-7 autorise provisoirement le séjour et peut être renouvelée jusqu’à décision de l’Office et éventuellement de la CNDA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775926",
+    "numero": "L541-3",
+    "local": {
+      "resume": "L’éloignement décidé selon le livre VI avant la demande d’asile ne peut être exécuté pendant le droit au maintien de L542-1 et L542-2, sous réserve de L753-1 à L753-4 et L754-1 à L754-8."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051418",
+    "numero": "L542-1",
+    "local": {
+      "resume": "Sans recours dans le délai visé à L532-1, le maintien prend fin à la notification de la décision de l’OFPRA. Après recours à temps contre un rejet, il cesse à la lecture publique de la décision de la CNDA ou à la signature de son ordonnance. Dans ce dernier cas, l’exécution de l’obligation de quitter la France doit attendre la notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "local": {
+      "resume": "Le maintien cesse dès les décisions d’irrecevabilité, de rejet ou de clôture de l’OFPRA précisément visées au 1°. La réouverture selon L531-40 le rétablit. Sont aussi concernés le retrait déclaré, le premier réexamen irrecevable uniquement destiné à empêcher l’éloignement, un nouveau réexamen après rejet définitif du premier, l’extradition définitive hors pays d’origine et les remises européennes ou pénales internationales visées. Les garanties des articles 33 de la convention de Genève et 3 de la convention européenne des droits de l’homme demeurent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "resume": "Après la fin du maintien selon L542-1 ou L542-2, l’attestation peut être refusée, retirée ou non renouvelée selon les conditions fixées par décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051276",
+    "numero": "L542-4",
+    "local": {
+      "resume": "Après refus définitif de protection ou fin du maintien selon L542-2, l’étranger sans autre possibilité de séjour doit partir. Sauf admission envisagée pour un autre motif, l’administration prononce une obligation de quitter la France selon le 4° de L611-1 dans le délai réglementaire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775914",
+    "numero": "L542-5",
+    "local": {
+      "resume": "Après fin du maintien selon les b ou d du 1° de L542-2 et obligation de quitter la France, l’administration peut assigner à résidence ou placer en rétention selon L752-1 à L752-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "resume": "Une suspension de l’éloignement peut être demandée après fin du maintien selon le 1° de L542-2. Les b et d relèvent de L752-5 à L752-12 et le c de L753-7 à L753-11."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775908",
+    "numero": "L550-1",
+    "local": {
+      "resume": "Ce titre fixe les conditions d’accueil des demandeurs d’asile au sens de la directive 2013/33/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775906",
+    "numero": "L550-2",
+    "local": {
+      "resume": "Pendant l’instruction, l’Office de l’immigration et de l’intégration peut déléguer par convention à des personnes morales certaines prestations d’accueil, d’information et d’accompagnement social, juridique et administratif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775904",
+    "numero": "L550-3",
+    "local": {
+      "resume": "Les conditions d’accueil de ce titre s’appliquent aux étrangers relevant du livre II sans citoyenneté de l’Union européenne."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775898",
+    "numero": "L551-1",
+    "local": {
+      "resume": "Le ministre chargé de l’asile arrête le schéma national répartissant demandeurs et hébergements entre régions après avis des ministres chargés du logement et des affaires sociales. Le schéma est transmis au Parlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775896",
+    "numero": "L551-2",
+    "local": {
+      "resume": "Après consultation d’une commission réunissant collectivités, éducation nationale, gestionnaires et associations, le représentant régional de l’État établit un schéma conforme au schéma national. Il organise hébergement, enregistrement, accompagnement et intégration des réfugiés, y compris la répartition des hébergements provisoires avec services pour les personnes sans domicile stable avant remise de l’attestation. Il tient compte du plan départemental de logement des personnes défavorisées auquel il est annexé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775894",
+    "numero": "L551-3",
+    "local": {
+      "resume": "L’OFII choisit la région de résidence selon la répartition nationale, les besoins évalués, la situation personnelle et familiale et les structures adaptées aux victimes de traite ou de graves violences physiques ou sexuelles."
+    }
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042775062",
+    "numero": "L741-8",
+    "local": {
+      "resume": "Tout placement en rétention doit être immédiatement signalé au procureur de la République."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775060",
+    "numero": "L741-9",
+    "local": {
+      "resume": "La personne placée en rétention est informée de ses droits selon L744-4."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086430",
+    "numero": "L741-10",
+    "local": {
+      "resume": "La personne retenue dispose de 96 heures après notification pour contester le placement devant le magistrat du siège du tribunal judiciaire selon L743-3 à L743-18. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086427",
+    "numero": "L742-1",
+    "local": {
+      "resume": "Sur saisine administrative, le magistrat du siège du tribunal judiciaire peut autoriser le maintien au-delà de 96 heures après notification du placement initial. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775048",
+    "numero": "L742-2",
+    "local": {
+      "resume": "La personne reste à disposition de la justice selon les conditions fixées par le procureur uniquement le temps nécessaire à l’audience et au prononcé de l’ordonnance."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086424",
+    "numero": "L742-3",
+    "local": {
+      "resume": "La première prolongation judiciaire dure 26 jours à partir de l’expiration des 96 heures de L741-1. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000052086319",
+    "numero": "L742-4",
+    "local": {
+      "resume": "Au-delà de trente jours, le magistrat peut être ressaisi en cas d’urgence absolue, menace pour l’ordre public ou éloignement empêché par perte ou destruction des documents, dissimulation d’identité, obstruction volontaire, documents consulaires absents ou tardifs ou manque de transport. La prolongation court dès la fin de la précédente période pour trente jours maximum, soit soixante jours au total. Un renouvellement dans les mêmes conditions porte le plafond à 90 jours. Entrée en vigueur par décret en Conseil d’État au plus tard le 11 novembre 2025."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "local": {
+      "resume": "Au-delà de 90 jours, le juge peut prolonger si l’éloignement reste raisonnablement envisageable et l’assignation insuffisante, pour interdiction du territoire ou expulsion liée aux activités terroristes pénalement constatées visées. Exceptionnellement, une menace réelle, actuelle et particulièrement grave pour l’ordre public avec condamnation définitive pour une infraction énumérée punie d’au moins cinq ans permet aussi cette prolongation. Vérifier la liste pénale exacte, notamment pour l’association de malfaiteurs. Chaque période dure au plus trente jours dans la limite totale de 180 jours."
+    }
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "local": {
+      "resume": "Exceptionnellement, dans les cas des 2° et 3° de L742-4, le magistrat peut prolonger au-delà du plafond de L742-6 pour trente jours maximum sans dépasser 210 jours au total."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446905",
+    "numero": "L742-8",
+    "local": {
+      "resume": "Hors audience de prolongation, la personne peut saisir le magistrat du siège du tribunal judiciaire pour demander sa libération selon les dispositions citées du chapitre III. Seul le juge administratif peut connaître de la contestation du maintien de L754-3 concernant un demandeur d’asile. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775024",
+    "numero": "L742-9",
+    "local": {
+      "resume": "L’annulation de l’éloignement par le juge administratif entraîne immédiatement la fin de la rétention et la délivrance d’une autorisation provisoire de séjour jusqu’à nouvelle décision administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446902",
+    "numero": "L742-10",
+    "local": {
+      "resume": "Si la rétention cesse pour une autre raison que l’annulation, l’abrogation ou le retrait de l’éloignement, de l’interdiction administrative ou du transfert, le magistrat ou l’administration rappelle l’obligation d’exécution. Une assignation selon L731-1 reste possible. L’omission du rappel n’affecte pas les procédures ultérieures d’éloignement ou rétention. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446992",
+    "numero": "L743-1",
+    "local": {
+      "resume": "Le procureur ou le magistrat du siège peut à tout moment contrôler sur place les conditions de rétention et consulter le registre de L744-2. Le procureur visite les lieux au moins annuellement et chaque fois que nécessaire. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "resume": "Après possibilité d’observations administratives, le magistrat judiciaire peut libérer à tout moment d’office ou sur demande du parquet si les faits ou le droit le justifient. Le maintien d’un demandeur d’asile relève exclusivement du juge administratif. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775010",
+    "numero": "L743-3",
+    "local": {
+      "resume": "Cette section régit les contestations du placement par l’étranger, les demandes administratives de prolongation et les demandes de libération hors audience de prolongation selon L742-8."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "resume": "Le magistrat judiciaire statue par ordonnance dans les 48 heures suivant l’expiration du délai du premier alinéa de L741-10 ou sa saisine selon L742-1 ou L742-4 à L742-7. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446983",
+    "numero": "L743-5",
+    "local": {
+      "resume": "Lorsque l’étranger conteste le placement selon L741-10 et que l’administration demande la prolongation selon L742-1, le magistrat tient une audience commune et rend une ordonnance unique. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446980",
+    "numero": "L743-6",
+    "local": {
+      "resume": "Le magistrat entend l’intéressé ou son conseil ainsi que le représentant administratif régulièrement convoqué s’il est présent avant de statuer. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446995",
+    "numero": "L743-7",
+    "local": {
+      "resume": "L’audience se tient près du lieu de rétention ou, faute de salle disponible, au tribunal judiciaire local. Le juge peut siéger au tribunal avec liaison vidéo directe confidentielle de qualité entre salles publiques. Conseil et représentant administratif choisissent leur salle, avec entretien confidentiel avocat-client, dossier intégral accessible et procès-verbal dans chaque salle. Une mauvaise transmission gênant les explications peut justifier une suspension. En compétence territoriale dérogatoire, l’audience se tient au tribunal du juge compétent avec vidéo possible. Entrée en vigueur le 1er septembre 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000048446977",
+    "numero": "L743-8",
+    "local": {
+      "resume": "Le magistrat judiciaire statue publiquement sur la rétention sauf exception prévue par décret en Conseil d’État. Entrée en vigueur le 1er septembre 2024."
+    }
+  }
+]

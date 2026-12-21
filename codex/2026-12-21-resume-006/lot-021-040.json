@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042776143",
+    "numero": "L520-1",
+    "local": {
+      "resume": "Les autorités de l’asile peuvent organiser depuis un pays hors Union européenne la réinstallation de personnes vulnérables relevant de la protection internationale, éventuellement par des missions sur place. L’autorité compétente autorise leur installation en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776141",
+    "numero": "L520-2",
+    "local": {
+      "resume": "Le titre sur l’accès à l’asile s’applique aux personnes relevant du livre II, sauf pour la détermination de l’État responsable prévue à L521-1 et les articles L521-2, L521-5 et L522-1 à L522-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776135",
+    "numero": "L521-1",
+    "local": {
+      "resume": "En France, le demandeur d’asile se présente personnellement à l’administration compétente. Elle enregistre la demande et détermine l’État responsable selon le règlement 604/2013 ou des engagements identiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776133",
+    "numero": "L521-2",
+    "local": {
+      "resume": "Chaque demandeur reçoit les informations sur ses droits et obligations selon l’article 4 du règlement 604/2013 dans une langue comprise ou raisonnablement présumée comprise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776131",
+    "numero": "L521-3",
+    "local": {
+      "resume": "En France, la demande d’asile du parent accompagné de ses enfants mineurs vaut aussi pour eux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "resume": "Sans domiciliation préalable exigée, l’administration enregistre la demande dans les trois jours ouvrés de sa présentation, délai pouvant atteindre dix jours ouvrés en cas de nombreuses demandes simultanées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776127",
+    "numero": "L521-5",
+    "local": {
+      "resume": "Le titre VII s’applique si l’administration estime un autre État compétent pour examiner la demande et entend le saisir."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051252",
+    "numero": "L521-6",
+    "local": {
+      "resume": "À l’enregistrement, le demandeur est informé de la possibilité d’être accompagné à l’entretien par un avocat ou un représentant des associations visées. Rapidement informé des langues disponibles, il indique sa préférence, qui l’engage jusque devant la CNDA. Sans choix réalisable, une langue suffisamment connue peut servir. Il peut toujours demander le français. Seul le recours devant la CNDA contre la décision de l’Office permet de contester la langue selon L532-2 et L532-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776123",
+    "numero": "L521-7",
+    "local": {
+      "resume": "Après enregistrement, une attestation est remise, sauf demande à la frontière ou en rétention. Seuls les cas c ou d du 2° de L542-2 permettent un refus, même sans documents ou visas de L311-1. Un décret encadre délivrance et renouvellement, un arrêté ministériel fixe la durée."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776119",
+    "numero": "L521-8",
+    "local": {
+      "resume": "Pour L521-9 à L521-12, le mineur non accompagné est privé temporairement ou définitivement de la protection de ses représentants légaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776117",
+    "numero": "L521-9",
+    "local": {
+      "resume": "Aussitôt informé par l’administration, le procureur désigne sans délai un administrateur ad hoc pour assister et représenter le mineur non accompagné dans les procédures administratives et judiciaires d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776115",
+    "numero": "L521-10",
+    "local": {
+      "resume": "Le procureur choisit l’administrateur ad hoc sur une liste de personnes physiques ou morales. Un décret en Conseil d’État règle la constitution de la liste et l’indemnisation. La tutelle met fin à la mission dès son prononcé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776113",
+    "numero": "L521-11",
+    "local": {
+      "resume": "La demande d’asile du mineur non accompagné est immédiatement signalée au président du conseil départemental pour évaluer sa situation et déterminer les aides et protections nécessaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776111",
+    "numero": "L521-12",
+    "local": {
+      "resume": "Après la demande d’asile, l’administration recherche dès que possible la famille du mineur non accompagné en protégeant son intérêt supérieur. La recherche reste confidentielle si sa vie ou son intégrité physique ou celles de ses proches parents risquent d’être menacées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776107",
+    "numero": "L521-13",
+    "local": {
+      "resume": "Le demandeur doit présenter tous ses documents d’identité ou de voyage et coopérer pour établir identité, nationalités, situation familiale, parcours et éventuelles demandes antérieures."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776101",
+    "numero": "L522-1",
+    "local": {
+      "resume": "Après entretien personnel, l’OFII évalue dans un délai raisonnable la vulnérabilité et les besoins particuliers d’accueil. Ceux-ci restent pris en compte pendant toute l’instruction, même révélés tardivement. L’entretien informe aussi sur l’examen de santé gratuit prévu par la sécurité sociale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776099",
+    "numero": "L522-2",
+    "local": {
+      "resume": "Des agents de l’OFII spécialement formés évaluent la vulnérabilité du demandeur d’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776097",
+    "numero": "L522-3",
+    "local": {
+      "resume": "L’évaluation vise notamment les mineurs, accompagnés ou non, les personnes handicapées, âgées, gravement malades ou souffrant de troubles mentaux, les femmes enceintes et les parents isolés avec enfants mineurs. Elle recherche aussi les victimes de traite, torture, viol ou autres violences graves, dont les mutilations sexuelles féminines."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776095",
+    "numero": "L522-4",
+    "local": {
+      "resume": "Avec l’accord du demandeur, l’OFII transmet à l’OFPRA les éléments de vulnérabilité, sans préjuger de son appréciation ni du bien-fondé de la demande. Un traitement automatisé est possible selon la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776093",
+    "numero": "L522-5",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise l’évaluation de la vulnérabilité. La CNIL donne préalablement son avis sur les règles de transmission à l’OFPRA, conservation, actualisation, accès et habilitation concernant les données de vulnérabilité et de besoins particuliers."
+    }
+  }
+]

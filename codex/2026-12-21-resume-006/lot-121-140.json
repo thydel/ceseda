@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "resume": "Si l’accueil régional dépasse à la fois la part nationale prévue et les capacités disponibles, le demandeur peut être orienté vers une autre région où il doit résider pendant l’examen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775890",
+    "numero": "L551-5",
+    "local": {
+      "resume": "Sauf motif impérieux ou convocation administrative ou judiciaire, une sortie temporaire de la région nécessite une demande d’autorisation à l’OFII, qui statue rapidement selon la situation personnelle et familiale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775888",
+    "numero": "L551-6",
+    "local": {
+      "resume": "Un décret en Conseil d’État précise les règles d’orientation de L551-3 à L551-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775884",
+    "numero": "L551-7",
+    "local": {
+      "resume": "Sans domicile stable, le demandeur doit élire domicile auprès d’une personne morale conventionnée à cette fin par département, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775880",
+    "numero": "L551-8",
+    "local": {
+      "resume": "Les conditions matérielles d’accueil comprennent les prestations et l’allocation des chapitres II et III."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775876",
+    "numero": "L551-9",
+    "local": {
+      "resume": "Après enregistrement administratif de la demande d’asile, l’OFII propose à chaque demandeur les conditions matérielles d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775874",
+    "numero": "L551-10",
+    "local": {
+      "resume": "Le demandeur est informé dans une langue comprise ou raisonnablement présumée comprise des possibilités de refus ou de cessation de l’accueil matériel selon L551-15 et L551-16."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775870",
+    "numero": "L551-11",
+    "local": {
+      "resume": "L’hébergement cesse à la fin du mois où prend fin le droit au maintien selon L542-1 ou L542-2."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775868",
+    "numero": "L551-12",
+    "local": {
+      "resume": "Un décret en Conseil d’État détermine comment les réfugiés, bénéficiaires de protection subsidiaire et personnes définitivement déboutées peuvent exceptionnellement rester temporairement dans un hébergement de L552-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775866",
+    "numero": "L551-13",
+    "local": {
+      "resume": "L’allocation cesse en fin de mois lorsque le droit au maintien prend fin selon L542-1 ou L542-2. Pour les réfugiés et bénéficiaires de protection subsidiaire, elle cesse à la fin du mois suivant la notification."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775864",
+    "numero": "L551-14",
+    "local": {
+      "resume": "Après fin du maintien selon les b ou d du 1° de L542-2, l’accueil cesse en fin de mois. Pour l’obligation de quitter la France du 4° de L611-1, retenir l’expiration du délai sans recours ou la notification du rejet du recours ou du refus de suspension. Sinon, retenir l’expiration du délai contre la décision de l’OFPRA ou, sur recours, la lecture publique de la décision de la CNDA ou la notification de son ordonnance. L’allocation peut être adaptée ou remplacée par des aides matérielles selon les règles réglementaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "resume": "L’accueil matériel est refusé totalement ou partiellement pour refus de région ou d’hébergement proposé, réexamen ou demande tardive injustifiée selon le 3° de L531-27. La décision écrite motivée tient compte de la vulnérabilité et respecte l’article 20 de la directive 2013/33/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051282",
+    "numero": "L551-16",
+    "local": {
+      "resume": "L’accueil cesse totalement ou partiellement pour départ de la région ou de l’hébergement, non-coopération, ressources cachées, mensonge familial ou demandes sous plusieurs identités. La décision écrite motivée tient compte de la vulnérabilité après possibilité d’observations écrites. Pour les trois premiers motifs disparus, le demandeur peut solliciter le rétablissement auprès de l’OFII, qui examine notamment vulnérabilité et raisons du manquement. Un décret prévoit les sanctions pour violence ou violation grave du règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775852",
+    "numero": "L552-1",
+    "local": {
+      "resume": "Les hébergements comprennent les centres d’accueil de L348-1 du code de l’action sociale et des familles et les structures soumises à déclaration financées pour cet accueil par le ministère chargé de l’asile."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775850",
+    "numero": "L552-2",
+    "local": {
+      "resume": "Les structures de L552-1 accueillent les demandeurs pendant l’instruction ou jusqu’au transfert effectif vers un autre État européen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775848",
+    "numero": "L552-3",
+    "local": {
+      "resume": "L’État finance accueil et hébergement sous réserve d’une participation des demandeurs selon leurs ressources."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775846",
+    "numero": "L552-4",
+    "local": {
+      "resume": "Le gestionnaire peut demander une caution selon les conditions fixées par arrêté. Elle est restituée au départ après déduction des éventuelles dettes d’hébergement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775844",
+    "numero": "L552-5",
+    "local": {
+      "resume": "Les gestionnaires déclarent les places libres à l’OFII par traitement automatisé. Ils alertent l’administration en cas d’absence prolongée injustifiée, de violence ou de violation grave du règlement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775842",
+    "numero": "L552-6",
+    "local": {
+      "resume": "L’OFII coordonne les hébergements de L552-1 et gère un traitement automatisé des capacités, de leur utilisation et des personnes accueillies, conformément au RGPD et à la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775840",
+    "numero": "L552-7",
+    "local": {
+      "resume": "Chaque mois, le service intégré d’accueil et d’orientation transmet à l’OFII les listes des demandeurs hébergés selon L345-2-2 du code de l’action sociale et des familles et des bénéficiaires de protection. Le traitement automatisé est possible sous garanties légales. Un décret précise les modalités après avis de la CNIL pour les règles de conservation, actualisation et accès."
+    }
+  }
+]

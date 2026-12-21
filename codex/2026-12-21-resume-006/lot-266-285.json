@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042775429",
+    "numero": "L621-5",
+    "local": {
+      "resume": "Le titulaire d’une carte bleue européenne peut être remis à l’État membre qui l’a délivrée si la carte de L421-11 est refusée ou si sa carte expire ou est retirée pendant l’examen. Sa famille peut également être remise."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775427",
+    "numero": "L621-6",
+    "local": {
+      "resume": "En détachement temporaire intragroupe, le travailleur et sa famille peuvent être remis à l’État membre de séjour en cas d’expiration ou retrait du titre pendant la mobilité, notification manquante ou conditions du titre ou de mobilité non respectées. Sont aussi visés l’opposition jusqu’à 90 jours et le rejet au-delà."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775425",
+    "numero": "L621-7",
+    "local": {
+      "resume": "L’étudiant, le chercheur et la famille du chercheur en mobilité peuvent être remis à l’État membre de séjour si le titre expire ou est retiré pendant la mobilité, si les conditions manquent, si la notification fait défaut ou si l’administration s’oppose."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775421",
+    "numero": "L622-1",
+    "local": {
+      "resume": "Sous réserve de L622-2, la remise selon L621-1 à un État où l’étranger possède un titre de séjour peut s’accompagner d’une interdiction motivée de circuler en France de trois ans maximum."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775419",
+    "numero": "L622-2",
+    "local": {
+      "resume": "Pour les remises de L621-4 à L621-7, l’interdiction de circulation exige un abus de droit ou un comportement menaçant réellement, actuellement et assez gravement un intérêt fondamental de la société au regard de l’ordre ou de la sécurité publics."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775417",
+    "numero": "L622-3",
+    "local": {
+      "resume": "Pour décider de l’interdiction de circulation et de sa durée, l’administration examine durée de présence, nature et ancienneté des liens avec la France, antécédents d’éloignement et menace pour l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775415",
+    "numero": "L622-4",
+    "local": {
+      "resume": "L’administration peut abroger l’interdiction de circulation à tout moment. La demande exige une résidence hors de France depuis au moins un an sauf emprisonnement ferme en France ou assignation selon L731-1 ou L731-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049056450",
+    "numero": "L623-1",
+    "local": {
+      "resume": "La remise et l’éventuelle interdiction de circulation se contestent selon L921-1 en cas d’assignation de L731-1 ou selon L921-2 en rétention administrative. La règle s’applique aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775407",
+    "numero": "L630-1",
+    "local": {
+      "resume": "Les règles d’expulsion de L631-1 à L631-4 et L632-1 à L632-7 s’appliquent aux étrangers du livre II selon L253-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775403",
+    "numero": "L631-1",
+    "local": {
+      "resume": "Une présence menaçant gravement l’ordre public peut justifier une expulsion administrative sous réserve des protections particulières de L631-2 et L631-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050678",
+    "numero": "L631-2",
+    "local": {
+      "resume": "Sous réserve de L631-3, l’expulsion exige une nécessité impérieuse de sûreté de l’État ou de sécurité publique pour certains parents contribuant à l’entretien et à l’éducation d’un mineur français depuis la naissance ou un an, conjoints de Français depuis trois ans avec vie commune continue, résidents réguliers depuis plus de dix ans sauf séjour exclusivement étudiant et titulaires d’une rente professionnelle française avec incapacité permanente d’au moins 20 %. Vérifier les dérogations pour condamnation définitive encourant trois ans ou plus, polygamie, faits contre proches, élus ou personnes protégées et irrégularité du séjour sauf certains retraits ou refus."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050672",
+    "numero": "L631-3",
+    "local": {
+      "resume": "L’expulsion exige en principe des comportements menaçant les intérêts fondamentaux de l’État, liés au terrorisme ou provoquant explicitement et délibérément discrimination, haine ou violence. Sont protégés sous conditions les résidents habituels depuis treize ans d’âge au plus, résidents réguliers depuis plus de vingt ans ou plus de dix ans avec mariage de quatre ans ou enfant français, et malades exposés à des conséquences exceptionnellement graves sans traitement accessible au retour. Vérifier les dérogations pour polygamie, faits contre proches ou personnes protégées, condamnations définitives pour infractions punies de cinq ans ou plus ou trois ans en réitération et certains séjours irréguliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775397",
+    "numero": "L631-4",
+    "local": {
+      "resume": "Un étranger de moins de 18 ans ne peut être expulsé."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775391",
+    "numero": "L632-1",
+    "local": {
+      "resume": "Sauf urgence absolue, l’expulsion exige information préalable et convocation pour audition devant une commission réunie à la demande de l’administration. Elle comprend deux magistrats judiciaires, dont le président du tribunal du chef-lieu ou son délégué qui préside, et un conseiller de tribunal administratif."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775389",
+    "numero": "L632-2",
+    "local": {
+      "resume": "La convocation remise au moins quinze jours avant la commission d’expulsion indique les droits à assistance, interprète et demande d’aide juridictionnelle, provisoirement accordable par le président. En séance publique, l’étranger peut exposer tous ses arguments. L’administration reçoit procès-verbal et avis motivé, également communiqué à l’intéressé pour l’avis. La commission dispose d’un mois après remise de la convocation ou, en cas de renvoi légitime demandé, d’au plus un mois après son octroi. À expiration, la consultation est réputée accomplie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "resume": "Une décision d’expulsion peut être abrogée à tout moment."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775383",
+    "numero": "L632-4",
+    "local": {
+      "resume": "Cinq ans après exécution effective de l’expulsion, une demande d’abrogation ne peut être rejetée sans avis de la commission de L632-1 devant laquelle l’intéressé peut se faire représenter."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775381",
+    "numero": "L632-5",
+    "local": {
+      "resume": "Plus de deux mois après notification de l’expulsion, l’abrogation sur demande exige une résidence hors de France sauf application de L632-6, emprisonnement ferme en France ou assignation selon L731-3 à L731-5."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775379",
+    "numero": "L632-6",
+    "local": {
+      "resume": "Tous les cinq ans depuis la décision, les motifs d’expulsion sont réexaminés sans commission selon menace actuelle, situation personnelle et familiale et garanties de réinsertion. Des observations écrites sont possibles. Sans abrogation explicite notifiée sous deux mois, le refus implicite peut être contesté."
+    }
+  },
+  {
+    "id": "LEGIARTI000042775377",
+    "numero": "L632-7",
+    "local": {
+      "resume": "Pour une expulsion antérieure à l’entrée en vigueur de la loi du 26 novembre 2003 puis abrogée, le résident hors de France obtient un visa sauf menace motivée pour l’ordre public s’il relevait alors des 1° à 4° de L631-3 et entre dans L423-1, L423-7 ou le chapitre IV du titre III du livre IV. Après condamnation en France pour violences ou menaces contre ascendant, conjoint ou enfant, les ascendants, conjoint et enfants vivant en France doivent consentir."
+    }
+  }
+]

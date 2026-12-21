@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042776189",
+    "numero": "L511-1",
+    "local": {
+      "resume": "Relèvent du régime des réfugiés de la convention de Genève les personnes persécutées pour leur action en faveur de la liberté, celles sous mandat du HCR selon les articles 6 et 7 de son statut et celles répondant aux définitions de l’article premier de la convention."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776187",
+    "numero": "L511-2",
+    "local": {
+      "resume": "Les actes et motifs de persécution au sens de la convention de Genève s’apprécient selon les articles 9 (paragraphes 1 et 2) et 10 (paragraphe 1) de la directive 2011/95/UE."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776185",
+    "numero": "L511-3",
+    "local": {
+      "resume": "Le sexe, l’identité de genre et l’orientation sexuelle sont pris en compte pour caractériser un groupe social ou reconnaître l’appartenance à ce groupe comme motif de persécution."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776183",
+    "numero": "L511-4",
+    "local": {
+      "resume": "La reconnaissance comme réfugié exige un lien entre un motif invoqué et les persécutions ou l’absence de protection contre elles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776181",
+    "numero": "L511-5",
+    "local": {
+      "resume": "Pour apprécier la crainte de persécution, les caractéristiques attribuées par le persécuteur comptent autant que celles réellement possédées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776179",
+    "numero": "L511-6",
+    "local": {
+      "resume": "Les exclusions de l’article premier, sections D à F, de la convention de Genève empêchent l’octroi du statut de réfugié. La section F vise aussi les instigateurs, complices et autres personnes personnellement impliquées."
+    }
+  },
+  {
+    "id": "LEGIARTI000043982333",
+    "numero": "L511-7",
+    "local": {
+      "resume": "Le statut est refusé ou retiré si des raisons sérieuses indiquent que la présence en France menace gravement la sûreté de l’État. Il en va de même en cas de menace grave pour la société française avec condamnation en dernier ressort en France, dans l’Union européenne ou dans un État tiers désigné par décret pour crime, délit terroriste, apologie publique du terrorisme ou délit puni de dix ans de prison."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776175",
+    "numero": "L511-8",
+    "local": {
+      "resume": "D’office ou sur demande administrative, l’OFPRA met fin au statut dans les cas de cessation de la convention de Genève. Pour les points 5 et 6 de la section C, le changement doit être assez important et durable pour dissiper le fondement des craintes. L’Office met aussi fin au statut à tout moment pour fraude ou exclusion initiale ou ultérieure relevant des sections D à F."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776173",
+    "numero": "L511-9",
+    "local": {
+      "resume": "Si la CNDA ou le Conseil d’État a reconnu la qualité de réfugié, l’OFPRA ou le ministre chargé de l’asile peut saisir cette juridiction pour mettre fin au statut dans les cas des 1° et 2° de L511-8, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "resume": "À défaut de remplir les conditions du statut de réfugié, la personne obtient la protection subsidiaire si des motifs sérieux et avérés établissent un risque réel dans son pays de peine de mort, exécution, torture ou traitements ou peines inhumains ou dégradants. Pour un civil, une menace grave et individuelle liée à la violence indiscriminée d’un conflit armé interne ou international suffit également."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776167",
+    "numero": "L512-2",
+    "local": {
+      "resume": "Des raisons sérieuses de soupçonner un crime contre la paix, de guerre, contre l’humanité, un crime grave ou des actes contraires aux buts et principes des Nations unies excluent la protection subsidiaire, y compris pour instigation, complicité ou implication personnelle. Sont aussi visées une activité menaçant gravement l’ordre ou la sécurité publics ou la sûreté de l’État et la fuite exclusivement destinée à échapper aux sanctions d’autres crimes antérieurs à l’entrée et passibles de prison en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776165",
+    "numero": "L512-3",
+    "local": {
+      "resume": "D’office ou sur demande administrative, l’OFPRA met fin à la protection subsidiaire si ses causes disparaissent ou changent assez profondément et durablement pour la rendre inutile. Elle demeure si des atteintes graves passées justifient par des raisons impérieuses le refus de la protection du pays. L’Office y met également fin à tout moment pour fraude ou exclusion selon L512-2, initiale ou liée à des faits ultérieurs."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776163",
+    "numero": "L512-4",
+    "local": {
+      "resume": "Dans les cas des 1° et 2° de L512-3, l’OFPRA ou le ministre chargé de l’asile peut saisir la CNDA ou le Conseil d’État ayant accordé la protection subsidiaire pour y mettre fin, selon décret en Conseil d’État."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776159",
+    "numero": "L513-1",
+    "local": {
+      "resume": "L’OFPRA ou la CNDA reconnaît la qualité de réfugié ou accorde la protection subsidiaire selon les chapitres I et II respectivement du titre III."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "resume": "Les persécutions, atteintes graves ou menaces peuvent provenir de l’État ou de groupes contrôlant celui-ci ou une part substantielle du territoire. Des acteurs non étatiques sont aussi concernés si les autorités de L513-3 refusent ou ne peuvent assurer la protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776155",
+    "numero": "L513-3",
+    "local": {
+      "resume": "La protection de l’État ou des groupes ou organisations, même internationales, contrôlant celui-ci ou une partie importante du territoire doit être effective et durable. Elle suppose en principe des mesures préventives appropriées, notamment une justice capable de détecter, poursuivre et sanctionner les actes, et un accès réel du demandeur à cette protection."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776153",
+    "numero": "L513-4",
+    "local": {
+      "resume": "Les événements ou activités après le départ du pays peuvent fonder la crainte de persécution ou le risque d’atteintes graves, notamment si les activités prolongent des convictions ou orientations déjà affichées sur place."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776151",
+    "numero": "L513-5",
+    "local": {
+      "resume": "L’asile peut être refusé si une région du pays offre une protection sans crainte de persécution ou d’atteinte grave, reste accessible légalement et sans danger et permet raisonnablement une installation. La décision tient compte des conditions locales, de la situation personnelle et de l’identité ou qualité du persécuteur au moment de statuer."
+    }
+  },
+  {
+    "id": "LEGIARTI000042776149",
+    "numero": "L513-6",
+    "local": {
+      "resume": "La justice transmet spontanément ou sur demande au directeur général de l’OFPRA et au président de la CNDA les éléments civils ou pénaux, même après non-lieu, laissant soupçonner une exclusion, un refus ou une fin de protection pour un demandeur ou bénéficiaire. Sont visés L511-6, L512-2, L511-7 et l’article premier de la convention sur les apatrides."
+    }
+  },
+  {
+    "id": "LEGIARTI000043829253",
+    "numero": "L513-7",
+    "local": {
+      "resume": "La justice transmet spontanément ou sur demande aux directeurs généraux de l’OFPRA et de l’OFII et au président de la CNDA les indices de fraude à l’asile recueillis en instance civile ou instruction pénale, même après non-lieu."
+    }
+  }
+]

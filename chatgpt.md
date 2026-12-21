@@ -14,6 +14,7 @@
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 - [Préparation du premier deck par priorité](#préparation-du-premier-deck-par-priorité)
+- [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -593,3 +594,12 @@ Le [plan P2](tasks/deck-p2.md) prévoit un pilote comparatif par critère sur
 adaptées au quota réellement mesuré. Les résultats des pilotes ne sont
 pas une validation juridique. Le YAML canonique est inchangé ; les P1
 et P0 restent en attente. Aucun enrichissement ni deck lancé.
+
+## Resume-006 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-006/resume.json) de L511-1 à L765-3.
+Les 28 checkpoints couvrent 500 articles et 411 727 caractères en entrée.
+Du premier relevé au contrôle de couverture, 11 min 28 s. Quota et crédits
+non observables. Le [bilan](md/resume.md) précise les contrôles, les
+42 comparaisons historiques et les lacunes du tableau de Saint-Martin.
+Arrêt à 1 000 sur 2 498 sans assemblage global.
