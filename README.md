@@ -1,5 +1,17 @@
 # CESEDA — Vers un deck Anki pour les permanences
 
+## TL;DR — données disponibles
+
+- **[ceseda-text+local-p2.json](out/ceseda-text+local-p2.json)** : corpus complet
+  de 2 498 articles et annexes, avec textes, notes, résumés et enrichissements.
+  Les trois scores (importance, fréquence, danger) sont renseignés ou
+  explicitement indéterminés pour les 1 136 articles de priorité 2 retenus.
+- **[ceseda-p2.json](out/ceseda-p2.json)** : version légère de ces 1 136 articles
+  évalués, hors dispositions exclusivement ultramarines, sans texte ni HTML
+  ni notes brutes. Elle conserve les résumés, les scores motivés, la hiérarchie
+  et les liens vers Légifrance. C'est le point de départ pour sélectionner
+  les premières fiches Anki.
+
 Projet expérimental d'aide à l'apprentissage du Code de l'entrée et du séjour
 des étrangers et du droit d'asile (CESEDA), destiné notamment à une personne
 bénévole accompagnant des étrangers en métropole, dans le contexte de la
@@ -19,6 +31,7 @@ C'est une initiative personnelle, et non une publication officielle de la Cimade
 | Priorité de traitement | 2 498 articles, dont 1 287 prioritaires | [JSON](out/priorite.json) · [bilan](md/priorite.md) |
 | Résumés | 2 498 résumés validés structurellement | [JSON](out/resume.json) · [bilan](md/resume.md) |
 | Corpus enrichi | Fusion des quatre enrichissements, corpus préservé | [JSON](out/ceseda-text+local.json) · [provenance](codex/2026-12-21-merge-001/provenance.md) |
+| Scores P2 | 1 136 articles évalués sur trois critères | [Corpus complet](out/ceseda-text+local-p2.json) · [projection légère](out/ceseda-p2.json) |
 
 Les premiers essais d'importance, de fréquence présumée, de danger et de
 résumé sur 158 articles sont conservés à titre historique dans
@@ -34,8 +47,8 @@ résumé sur 158 articles sont conservés à titre historique dans
    lecture assistée par LLM. Conserver les prompts, résultats, justifications,
    points de reprise et contrôles.
 4. Consolider les enrichissements sur l'identifiant de version LEGIARTI.
-   Les résumés sont terminés ; préparer l'évaluation de 1 136 articles de
-   priorité 2, hors dispositions exclusivement ultramarines. Le pilote
+   Les résumés et l'évaluation des 1 136 articles de priorité 2 retenus
+   (hors dispositions exclusivement ultramarines) sont terminés. Le pilote
    [importance](tasks/eval-importance-001.md) motive le recours aux résumés
    pour la suite ; les autres critères n'ont pas fait l'objet du même test.
 5. Sélectionner les premières fiches en combinant importance, fréquence
@@ -63,8 +76,8 @@ jq 'group_by(.local.priorite.valeur) | map({priorite: .[0].local.priorite.valeur
   schémas de sortie, critères et prompts rejouables ;
   [variante de production P2](src/ceseda-p2-prompt.yaml) sur les résumés.
 - [Suivi des tâches](tasks.md) et [plan du premier deck](tasks/deck-p2.md) :
-  état des traitements et plan révisé. La prochaine tâche de production
-  est [scores-p2-001](tasks/scores-p2-001.md).
+  état des traitements et plan révisé. Les scores sont fusionnés ; la
+  prochaine étape est la sélection des fiches.
 - [Instructions pour les agents](AGENTS.md) et [artefacts Codex](codex/) :
   déroulement des traitements supervisés et reprise par lots.
 
