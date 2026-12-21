@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054215129",
+    "numero": "L532-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La compétence de la CNDA pour les décisions listées et la note temporelle permettent d'orienter le recours approprié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours contre les décisions d'asile de l'OFPRA constituent une démarche ordinaire de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition attribue la compétence de recours à la Cour pour les décisions référencées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775966",
+    "numero": "L532-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions limitatives du renvoi à l'OFPRA et la nécessité de soulever le grief d'interprétation dans le délai déterminent la défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours invoquant une irrégularité d'entretien, d'interprétation ou d'examen constituent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un grief d'interprétation non soulevé dans le délai ou hors conditions peut empêcher le renvoi à l'Office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775964",
+    "numero": "L532-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'une semaine et l'effet suspensif permettent de protéger le réfugié visé par une mesure conventionnelle."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recours du réfugié visé par les mesures des articles 31 à 33 constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La brièveté du délai de saisine peut faire perdre l'effet protecteur du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'identification précise de l'erreur de traduction déterminante dans le délai de recours permet de mobiliser l'enregistrement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'erreurs de traduction lors d'un entretien est une configuration particulière du contentieux d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les limites à l'utilisation de l'enregistrement peuvent empêcher d'étayer utilement un grief tardif ou imprécis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775930",
+    "numero": "L541-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'introduction de la demande lorsque la France est responsable ouvre le droit au maintien sur le territoire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le droit au maintien concerne transversalement les demandes d'asile introduites en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit le maintien du demandeur remplissant les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775928",
+    "numero": "L541-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'attestation renouvelable jusqu'à la décision pertinente justifie le séjour pendant l'examen de l'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La preuve du séjour par l'attestation concerne la démarche ordinaire d'asile en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle autorise provisoirement le séjour et prévoit le renouvellement de l'attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775926",
+    "numero": "L541-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'exécuter un éloignement antérieur durant le droit au maintien constitue une garantie essentielle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandeurs d'asile sous une mesure d'éloignement déjà prononcée constituent un groupe spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition protège contre l'exécution pendant le maintien sous les réserves légales indiquées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051418",
+    "numero": "L542-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les événements précis mettant fin au maintien et la notification nécessaire avant exécution sur ordonnance déterminent la protection du demandeur."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La fin du maintien après décision de l'OFPRA ou de la CNDA concerne le déroulement ordinaire de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le rejet et la fin du maintien aux dates prévues peuvent exposer la personne à l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des fins anticipées du maintien et son rétablissement après réouverture permettent de vérifier les protections encore disponibles."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les irrecevabilités, clôtures, accélérations et réexamens concernent plusieurs situations ordinaires de défense de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La décision de l'OFPRA ou les autres événements énumérés peuvent mettre fin immédiatement au droit au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le refus, retrait ou non-renouvellement de l'attestation après fin du maintien impose de vérifier cette dernière avant contestation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La situation documentaire des demandeurs dont le maintien cesse est une question ordinaire d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La perte de l'attestation prive le demandeur de son document provisoire de séjour."
+      }
+    }
+  }
+]

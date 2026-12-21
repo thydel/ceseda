@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775790",
+    "numero": "L561-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection reconnue ouvre un titre de séjour selon les dispositions propres aux réfugiés et protégés subsidiaires."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance de titre après protection internationale est une démarche ordinaire de séjour des bénéficiaires."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit un titre de séjour aux personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775786",
+    "numero": "L561-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les liens antérieurs à l'asile, les conditions d'âge et la réunification des mineurs isolés définissent les proches admissibles."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La réunification des proches constitue une démarche familiale majeure des bénéficiaires de protection."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'âge, la date de constitution du couple ou la menace d'ordre public peuvent empêcher la réunification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775784",
+    "numero": "L561-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus liés à l'ordre public, aux persécutions ou aux principes familiaux doivent être identifiés avant de contester une décision."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les exclusions de proches pour les motifs visés concernent une partie spécifique des demandes de réunification."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La réunification familiale est refusée pour les motifs de menace ou de participation aux persécutions énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775782",
+    "numero": "L561-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La dispense de durée de séjour, de ressources et de logement distingue la réunification du regroupement familial ordinaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les conditions matérielles de réunification concernent transversalement les bénéficiaires de protection demandant à être rejoints."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition dispense les familles protégées de trois conditions ordinaires de regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les preuves alternatives à l'état civil et leur force probante permettent de constituer le dossier de visa malgré des actes manquants."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés documentaires et la demande de visa des proches sont des situations ordinaires de réunification."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit des preuves alternatives et garantit leur valeur probante."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775776",
+    "numero": "L561-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La représentation légale et la prise en compte de l'intérêt et de l'avis du mineur permettent de défendre les décisions le concernant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prise en charge des mineurs protégés non accompagnés concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose des garanties de représentation et de respect de l'intérêt supérieur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775774",
+    "numero": "L561-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La recherche familiale confidentielle en cas de danger permet d'accompagner le mineur sans exposer ses proches."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La recherche de famille de mineurs protégés non accompagnés constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte protège le mineur et ses proches lors des recherches familiales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775772",
+    "numero": "L561-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle médical encadré et l'interdiction de perdre la protection par le seul constat de mutilation permettent de protéger la mineure."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mineures protégées contre un risque de mutilation sexuelle constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'examen obligatoire et le signalement au procureur en cas de refus constituent des contraintes significatives malgré la protection maintenue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775768",
+    "numero": "L561-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions du titre de voyage et l'interdiction de destination vers les pays de persécution permettent de préparer le déplacement du réfugié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'obtention d'un document de voyage par les réfugiés reconnus constitue une démarche ordinaire de mobilité."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les raisons impérieuses de sécurité ou d'ordre public peuvent empêcher la délivrance et certains États sont exclus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775766",
+    "numero": "L561-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le titre d'identité et de voyage du protégé subsidiaire permet de préparer ses déplacements sous les restrictions prévues."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de documents de voyage des bénéficiaires de protection subsidiaire constituent une démarche ordinaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les raisons impérieuses de sécurité ou d'ordre public peuvent bloquer le document et les pays de risque sont exclus."
+      }
+    }
+  }
+]

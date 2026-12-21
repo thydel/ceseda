@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000054215129",
+    "numero": "L532-1",
+    "critere": "importance",
+    "motif": "Vérifier la liste de décisions et la note d'applicabilité aux demandes introduites dès le 12 juin 2026."
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "critere": "importance",
+    "motif": "Lire les références exactes et les exceptions à la fin anticipée du maintien."
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "critere": "danger",
+    "motif": "Vérifier chacune des causes immédiates de fin du maintien et les garanties conventionnelles."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775568",
+    "numero": "L612-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trente jours et la possibilité de prolongation selon les circonstances permettent d'organiser la défense et le départ."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le délai de départ volontaire concerne une grande partie des démarches liées à une OQTF."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration du délai expose à l'exécution de l'éloignement et impose d'agir à temps."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775566",
+    "numero": "L612-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de refus du départ volontaire permettent de contester une OQTF sans délai."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les refus de délai fondés sur le risque de fuite ou les autres motifs constituent une situation ordinaire du contentieux d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La suppression du délai volontaire peut exposer à un éloignement rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit présomptions de soustraction et l'exception de circonstance particulière permettent de contester le refus de délai."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés documentaires, de résidence ou les antécédents de séjour visés concernent diverses situations d'OQTF."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le risque de fuite présumé peut entraîner la privation du délai de départ volontaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775562",
+    "numero": "L612-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'application des présomptions après arrivée directe de Schengen impose de vérifier les documents d'entrée et de maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations d'arrivée directe d'un autre État Schengen concernent une configuration spécifique d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de preuve conforme peut conduire à présumer un risque de soustraction et à refuser le délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775560",
+    "numero": "L612-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suppression ultérieure du délai impose de surveiller les motifs nouveaux survenant après notification."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'apparition d'un motif de refus au cours du délai volontaire concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut supprimer un délai déjà accordé et accélérer l'exécution de l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051162",
+    "numero": "L612-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de retour obligatoire sauf motif humanitaire et les plafonds de cinq ou dix ans déterminent la portée de l'OQTF sans délai."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interdictions associées aux OQTF sans délai constituent une situation importante de défense du séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence de délai de départ peut entraîner une interdiction de retour de plusieurs années jusqu'à dix ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051158",
+    "numero": "L612-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien après expiration du délai et l'exception humanitaire déterminent le prononcé de l'interdiction de retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai volontaire après OQTF est une situation ordinaire de défense de l'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le maintien irrégulier au-delà du délai peut entraîner une interdiction de retour de cinq ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051154",
+    "numero": "L612-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La faculté d'ajouter une interdiction de retour et son plafond permettent de vérifier la mesure accessoire même hors cas obligatoires."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interdictions facultatives accompagnant une OQTF concernent des situations ordinaires du contentieux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut interdire le retour pendant cinq ans même hors des cas d'interdiction obligatoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775550",
+    "numero": "L612-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions protégeant les victimes titulaires des titres visés et leurs limites permettent de contester une interdiction de retour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La perte des titres liés à la traite ou au proxénétisme avec OQTF constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une OQTF antérieure inexécutée ou la menace d'ordre public peut écarter la protection contre une interdiction de retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre critères de situation personnelle permettent de défendre le prononcé, la durée et la prolongation d'une interdiction de retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'appréciation des liens et antécédents concerne les contestations ordinaires d'interdictions de retour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose des critères d'appréciation individualisée de l'interdiction."
+      }
+    }
+  }
+]

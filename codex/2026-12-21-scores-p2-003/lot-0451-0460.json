@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775515",
+    "numero": "L613-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve du départ dans le délai puis sa production sous deux mois permettent de demander l'abrogation de l'interdiction facultative."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La preuve du départ volontaire pour obtenir la levée d'une interdiction concerne une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai probatoire ou un refus motivé pour circonstances particulières peut maintenir l'interdiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044515",
+    "numero": "L613-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le réexamen quinquennal, les observations et le recours contre le refus implicite permettent de contester une interdiction persistante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le réexamen d'une interdiction de retour encore en cours après cinq ans concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence d'abrogation explicite laisse subsister l'interdiction malgré le réexamen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056408",
+    "numero": "L614-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de contester l'OQTF et ses quatre composantes devant le tribunal administratif permet d'organiser un recours complet."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le recours contre l'OQTF et ses mesures associées constitue une démarche centrale de défense des étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre les recours contre les décisions énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056405",
+    "numero": "L614-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre le régime de recours en assignation et en rétention permet d'identifier la procédure à mobiliser."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours OQTF pendant une mesure de contrainte concernent un domaine important de défense du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte précise les voies de recours applicables aux personnes contraintes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056402",
+    "numero": "L614-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renvoi à la procédure applicable en détention permet d'organiser le recours du détenu destinataire d'une OQTF."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les recours contre une OQTF en milieu carcéral concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un accès au tribunal administratif en détention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056399",
+    "numero": "L614-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contestation d'une interdiction de retour prononcée ensuite et le jugement conjoint permettent d'organiser les recours liés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les interdictions ultérieures après expiration du délai constituent une situation spécifique de contentieux."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle permet de contester la décision ultérieure et organise le traitement des recours connexes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775465",
+    "numero": "L614-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin immédiate des surveillances et la délivrance d'une autorisation provisoire après annulation permettent d'exiger ces conséquences."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les effets des annulations d'OQTF constituent une situation importante dans les parcours de recours."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte impose la cessation des mesures et l'autorisation provisoire de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775463",
+    "numero": "L614-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin immédiate des surveillances après annulation du refus de délai permet de faire respecter la décision judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'annulation de la seule décision de refus du délai constitue un résultat contentieux spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit la cessation des mesures restrictives liées au refus annulé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775461",
+    "numero": "L614-18",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'annulation de l'assignation impose sa cessation immédiate malgré l'obligation de départ persistante."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'annulation d'une assignation liée à une OQTF constitue une situation contentieuse spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la fin immédiate de l'assignation annulée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056456",
+    "numero": "L614-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'annulation du refus de séjour impose l'abrogation de l'OQTF et de l'interdiction même après rejet de leurs recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La réussite du recours contre le séjour après rejet du recours d'éloignement est une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle fait disparaître les décisions accessoires à la décision de séjour annulée."
+      }
+    }
+  }
+]

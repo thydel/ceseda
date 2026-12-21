@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775683",
+    "numero": "L581-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document provisoire renouvelable et les conditions de refus liées à une protection dans un autre État déterminent le séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance et le renouvellement des documents provisoires concernent les bénéficiaires de protection temporaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin de protection décidée par le Conseil ou le refus lié à une autorisation ailleurs peut compromettre le droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775681",
+    "numero": "L581-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La continuité de la protection temporaire pendant l'examen de l'asile ou après refus permet de préserver le séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile d'un bénéficiaire de protection temporaire constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit le bénéfice de la protection temporaire tant qu'elle reste en vigueur dans les cas prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775679",
+    "numero": "L581-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de menace ou d'implication dans les crimes visés déterminent les possibilités d'exclusion de la protection temporaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les exclusions pour motifs graves concernent des circonstances spécialisées de protection temporaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les menaces ou indices de crimes graves peuvent entraîner l'exclusion de la protection temporaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775677",
+    "numero": "L581-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au document provisoire des proches autorisés à rejoindre un bénéficiaire permet d'assurer la continuité familiale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les démarches des proches de bénéficiaires de protection temporaire constituent une situation familiale spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La menace d'ordre public peut empêcher la délivrance du document provisoire au proche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775675",
+    "numero": "L581-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'extension possible aux groupes déplacés pour les mêmes raisons permet de repérer une protection supplémentaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'extension à des groupes non initialement désignés constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit une possibilité d'élargissement de la protection temporaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775673",
+    "numero": "L581-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exclusion ou fin de protection impose de rechercher un autre fondement de séjour pour prévenir l'éloignement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La recherche d'un autre titre après fin de protection temporaire constitue une situation spécifique de transition."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence d'autre droit au séjour peut entraîner une obligation de quitter la France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775671",
+    "numero": "L581-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'allocation ouverte sous conditions permet d'orienter les bénéficiaires de protection temporaire vers un soutien matériel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de soutien financier des personnes protégées temporairement constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les conditions d'âge, de ressources et de durée peuvent limiter l'accès à l'allocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775660",
+    "numero": "L582-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le renvoi à la définition conventionnelle de l'apatridie permet d'identifier le fondement de reconnaissance du statut."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les démarches de reconnaissance de l'apatridie constituent un domaine spécialisé distinct de l'asile ordinaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la reconnaissance aux personnes répondant à la définition conventionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775656",
+    "numero": "L582-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFPRA permet d'orienter correctement une demande de reconnaissance d'apatridie."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de reconnaissance de la qualité d'apatride constituent un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle identifie l'autorité chargée de la reconnaissance sans obstacle propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775654",
+    "numero": "L582-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification personnelle motivée et l'indication des délais permettent de défendre le recours contre un rejet d'apatridie."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les rejets et recours relatifs à la demande d'apatridie constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La notification et l'exclusion d'une décision implicite protègent l'exercice des droits."
+      }
+    }
+  }
+]

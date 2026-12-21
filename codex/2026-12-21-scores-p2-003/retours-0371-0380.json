@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042775830",
+    "numero": "L552-11",
+    "critere": "danger",
+    "motif": "Vérifier la portée exacte des exclusions et la réserve à l'exclusion d'hébergement."
+  },
+  {
+    "id": "LEGIARTI000042775818",
+    "numero": "L552-15",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions et la portée de l'exécution immédiate après mise en demeure."
+  },
+  {
+    "id": "LEGIARTI000042775806",
+    "numero": "L554-1",
+    "critere": "importance",
+    "motif": "Vérifier l'annulation partielle par le Conseil d'État concernant les demandeurs sous transfert."
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775419",
+    "numero": "L622-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil d'abus de droit ou de menace réelle, actuelle et grave permet de contester une interdiction liée à la mobilité."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les interdictions de circulation accompagnant les remises de personnes mobiles concernent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un abus de droit ou une menace répondant au seuil prévu peut entraîner une interdiction de circulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775417",
+    "numero": "L622-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen de la présence, des liens et des antécédents permet de défendre la décision et la durée de l'interdiction."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'individualisation des interdictions de circulation concerne les personnes faisant l'objet d'une remise."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose des critères d'appréciation individualisée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775415",
+    "numero": "L622-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un an de résidence hors de France et les exceptions déterminent la recevabilité d'une demande de levée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'abrogation d'interdiction de circulation après remise constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résidence hors de France durant un an peut empêcher de demander immédiatement l'abrogation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056450",
+    "numero": "L623-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contestation de la remise et de l'interdiction selon la mesure de contrainte permet d'identifier le régime de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours en assignation ou rétention contre une remise constituent un contentieux spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition prévoit les voies de recours contre les deux décisions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775407",
+    "numero": "L630-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'application des règles d'expulsion aux personnes du livre II permet de repérer le régime pertinent sous le renvoi indiqué."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les procédures d'expulsion visant les étrangers du régime européen constituent un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le renvoi à un ensemble de dispositions selon L253-1 ne précise pas les effets défavorables propres dans ce régime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775403",
+    "numero": "L631-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La menace grave pour l'ordre public et les protections particulières déterminent le fondement de l'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les procédures d'expulsion pour menace grave concernent un ensemble spécifique de personnes."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une menace grave peut entraîner une expulsion administrative sous réserve des protections prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050678",
+    "numero": "L631-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre catégories protégées et leurs nombreuses dérogations permettent de vérifier le seuil de menace nécessaire à l'expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les expulsions de résidents durables, parents ou conjoints de Français constituent des situations spécifiques de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les condamnations ou autres dérogations peuvent rendre expulsable une personne normalement protégée par le seuil de nécessité impérieuse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050672",
+    "numero": "L631-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq protections renforcées et leurs dérogations déterminent la défense des résidents anciens, familles et personnes gravement malades."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les procédures visant les résidents très anciens ou gravement malades constituent des situations spécifiques d'expulsion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs graves et les dérogations peuvent entraîner l'expulsion malgré les protections renforcées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775397",
+    "numero": "L631-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction d'expulsion d'un mineur constitue une garantie déterminante en cas de procédure envisagée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les situations d'expulsion envisagée contre un mineur constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit l'expulsion de tout étranger de moins de 18 ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775391",
+    "numero": "L632-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information préalable et l'audition devant la commission permettent d'exercer les droits avant expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La consultation de la commission est une étape spécifique des procédures d'expulsion."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'urgence absolue permet de se dispenser de la garantie préalable d'information et d'audition."
+      }
+    }
+  }
+]

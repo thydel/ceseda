@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775870",
+    "numero": "L551-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin de l'hébergement au terme du mois où cesse le maintien permet d'anticiper la perte du logement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La sortie de l'hébergement après fin du maintien constitue une étape habituelle des parcours d'asile achevés."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La cessation de l'hébergement peut laisser la personne sans logement à la fin du mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775868",
+    "numero": "L551-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de maintien exceptionnel dans l'hébergement permet de rechercher une solution transitoire après protection ou rejet définitif."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation exceptionnelle d'hébergement après décision définitive concerne un groupe spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de maintien temporaire dans les structures visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775866",
+    "numero": "L551-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La date de cessation de l'allocation et le mois supplémentaire pour les protégés permettent d'anticiper leurs ressources."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La fin de l'allocation après décision d'asile concerne des situations ordinaires de transition."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La cessation de l'allocation peut priver la personne de ses moyens de subsistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775864",
+    "numero": "L551-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dates de fin d'accueil selon le recours OQTF, le recours CNDA ou la suspension permettent de défendre les droits matériels."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les fins anticipées du maintien avec procédures contentieuses concernent un ensemble spécifique de demandeurs."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les échéances prévues entraînent la perte des conditions matérielles d'accueil et peuvent modifier la forme de l'allocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre motifs de refus, la motivation et l'examen de vulnérabilité permettent de contester une privation de l'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les refus d'orientation ou d'hébergement, réexamens et demandes tardives concernent divers dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus total ou partiel de l'accueil peut priver le demandeur de logement et de moyens de subsistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051282",
+    "numero": "L551-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les six motifs de cessation, la présentation d'observations et le rétablissement dans certains cas déterminent la défense des droits matériels."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés d'hébergement, de coopération ou de déclaration de ressources touchent diverses situations d'accueil."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La cessation totale des conditions matérielles d'accueil peut priver le demandeur de ressources et d'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775850",
+    "numero": "L552-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien de l'accueil pendant l'instruction ou jusqu'au transfert effectif permet de défendre la continuité de l'hébergement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La durée d'hébergement concerne les demandeurs accueillis pendant la procédure d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'accueil pendant la procédure ou jusqu'au transfert effectif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775836",
+    "numero": "L552-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les besoins, la vulnérabilité et la situation familiale doivent guider l'offre d'hébergement de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La proposition d'hébergement est une démarche habituelle de l'accueil des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La disponibilité des places et la répartition régionale limitent le choix du lieu d'hébergement malgré les critères personnels."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775834",
+    "numero": "L552-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFII et la consultation du directeur permettent d'identifier les interlocuteurs lors d'un changement d'hébergement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les admissions et changements d'hébergement sont des démarches ordinaires de l'accueil en asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La décision d'hébergement dépend des places et de l'organisation des schémas applicables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775832",
+    "numero": "L552-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'opposition préfectorale pour ordre public et l'obligation de nouvelle admission permettent d'identifier la solution à demander."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'opposition préfectorale à une admission pour ordre public constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'opposition peut empêcher l'admission dans une structure déterminée malgré l'obligation de rechercher une autre admission."
+      }
+    }
+  }
+]

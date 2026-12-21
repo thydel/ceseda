@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LEGIARTI000042775377",
+    "numero": "L632-7",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives, la limite temporelle et l'accord des proches."
+  },
+  {
+    "id": "LEGIARTI000042775365",
+    "numero": "L641-3",
+    "critere": "danger",
+    "motif": "Vérifier la limite aux peines anciennes et les conditions du visa après relèvement ou exécution."
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "critere": "importance",
+    "motif": "Identifier les adaptations précises judiciaires et les motifs locaux d'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "critere": "danger",
+    "motif": "Vérifier la rédaction des motifs supplémentaires et la limitation territoriale."
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations judiciaires et les exclusions précises."
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "critere": "danger",
+    "motif": "Vérifier les motifs supplémentaires et la portée territoriale de l'OQTF."
+  }
+]

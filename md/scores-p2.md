@@ -40,3 +40,18 @@ sur les notes 4 et 5.
 **État de la série : 300 / 1 136 articles, 900 / 3 408 critères.**
 Prochain article : L521-6 (LEGIARTI000049051252), rang 301. Aucun
 assemblage global.
+
+
+## Lot 003 du 21 décembre 2026
+
+[Lot 003](../tasks/scores-p2-003.md) complet : 200 articles, 600 critères,
+51 traces par critère sur 39 articles. [Scores](../codex/2026-12-21-scores-p2-003/scores.json),
+[retours](../codex/2026-12-21-scores-p2-003/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-003/rapport.md).
+Rangs 301 à 500, L521-6 à L722-1, aucun recouvrement ni lacune avec les
+deux lots précédents. Deux null motivés en danger : L610-1 et L630-1.
+Empreintes des sources et projection vérifiées, vingt checkpoints validés.
+
+**État de la série : 500 / 1 136 articles, 1 500 / 3 408 critères.**
+Prochain article : L722-2 (LEGIARTI000042775230), rang 501. Aucun
+assemblage global.

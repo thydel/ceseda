@@ -200,3 +200,17 @@ premier ; les détails utiles restent disponibles, sans résumé redondant
 pour les sections déjà courtes. Application aux deux premiers rapports
 scores-p2 et à la section de réorientation du présent journal. Les archives
 ne sont pas réécrites rétroactivement.
+
+
+## Scores-p2-003 du 21 décembre 2026 — Codex
+
+Le [lot 003](tasks/scores-p2-003.md) couvre les rangs 301 à 500 de la
+projection partagée, de L521-6 à L722-1. Les vingt checkpoints et les
+[600 valeurs](codex/2026-12-21-scores-p2-003/scores.json) sont validés ;
+51 retours au texte par critère pour 39 articles, deux null motivés
+en danger. 51 884 caractères de résumé et 55 785 caractères de texte
+et nota. Le [rapport](codex/2026-12-21-scores-p2-003/rapport.md)
+indique les distributions, limites et contrôles. Du relevé initial à
+la validation assemblée, 8 min 10 s. Quotas finaux et crédits non
+observés. Le [bilan de série](md/scores-p2.md) fixe la reprise au rang
+501, L722-2. Arrêt à 500 articles sur 1 136, sans fusion.

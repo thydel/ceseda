@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "critere": "importance",
+    "motif": "Identifier les adaptations précises de procédure, aide juridictionnelle et motifs locaux."
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "critere": "danger",
+    "motif": "Lire les motifs locaux supplémentaires et vérifier les limites territoriales."
+  },
+  {
+    "id": "LEGIARTI000042775273",
+    "numero": "L711-2",
+    "critere": "danger",
+    "motif": "Vérifier la liste des pays écartés et l'exception de garde effective du mineur."
+  },
+  {
+    "id": "LEGIARTI000049056446",
+    "numero": "L721-5",
+    "critere": "importance",
+    "motif": "Vérifier les voies de recours spécifiques et la possibilité de recours distinct après notification ultérieure."
+  }
+]

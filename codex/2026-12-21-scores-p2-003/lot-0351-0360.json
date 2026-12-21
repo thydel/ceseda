@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049051276",
+    "numero": "L542-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin de protection ou du maintien impose d'examiner un autre motif de séjour avant l'OQTF."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les déboutés de l'asile ou demandeurs dont le maintien cesse constituent un public ordinaire de défense du séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Sans autre fondement de séjour l'administration prononce l'obligation de quitter la France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775914",
+    "numero": "L542-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux cas de fin du maintien après OQTF permettent d'identifier le régime d'assignation ou rétention applicable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation ou rétention de demandeurs dont le maintien cesse constitue une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut restreindre ou priver de liberté la personne visée après fin du maintien et OQTF."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suspension éventuelle de l'éloignement après fin du maintien permet d'identifier une voie déterminante de défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de suspension après certaines fins anticipées du maintien concernent un contentieux spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de suspension dans les cas référencés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775904",
+    "numero": "L550-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'application des conditions d'accueil aux personnes non citoyennes de l'Union relevant du livre II permet de vérifier leur régime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'accueil de proches non citoyens relevant du régime européen constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend le bénéfice du régime d'accueil au public visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775894",
+    "numero": "L551-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte des besoins et de la situation personnelle dans l'orientation régionale permet de défendre un accueil adapté."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'orientation par l'OFII est une étape habituelle des conditions d'accueil des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La détermination administrative de la région peut limiter le choix du lieu de résidence malgré les critères personnels."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les critères de dépassement des capacités et l'obligation de résidence dans la région orientée déterminent l'accompagnement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'orientation régionale après enregistrement concerne les demandeurs bénéficiant des conditions d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'orientation dans une autre région impose une résidence pendant l'examen et peut bouleverser les attaches personnelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775890",
+    "numero": "L551-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions et l'autorisation de sortie de région permettent d'organiser les déplacements sans méconnaître l'orientation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les déplacements hors de la région assignée concernent les situations ordinaires de demandeurs orientés."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation d'autorisation hors motifs prévus limite la liberté de déplacement temporaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775884",
+    "numero": "L551-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La domiciliation auprès d'un organisme conventionné permet au demandeur sans domicile stable de recevoir les communications."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La domiciliation est une démarche transversale pour les demandeurs d'asile dépourvus de logement stable."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut de domiciliation auprès d'un organisme habilité peut compromettre le suivi des démarches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775880",
+    "numero": "L551-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La définition des conditions matérielles d'accueil permet de repérer les prestations et l'allocation à mobiliser."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les prestations et l'allocation concernent transversalement les besoins matériels des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie les composantes de l'accueil sans restriction propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775876",
+    "numero": "L551-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La proposition des conditions matérielles d'accueil dès l'enregistrement permet d'en réclamer le bénéfice auprès de l'OFII."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La proposition d'accueil après enregistrement concerne chaque demandeur d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte impose la proposition des conditions matérielles d'accueil."
+      }
+    }
+  }
+]

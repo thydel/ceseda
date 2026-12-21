@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775650",
+    "numero": "L582-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection juridique et la délivrance de documents par l'OFPRA permettent de résoudre les difficultés d'état civil des apatrides."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les démarches documentaires d'apatrides reconnus concernent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre les prestations documentaires et la protection juridique de l'Office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775648",
+    "numero": "L582-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit à la réunification selon le régime des réfugiés permet à l'apatride titulaire des cartes visées d'être rejoint."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de réunification de familles d'apatrides constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend le bénéfice de la réunification familiale aux apatrides concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775646",
+    "numero": "L582-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'extension des garanties de représentation et de recherche familiale protège les mineurs apatrides non accompagnés."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le mineur isolé reconnu apatride constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition rend applicables les garanties protectrices des mineurs visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775644",
+    "numero": "L582-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le titre de voyage de l'apatride en séjour valide et ses conditions de refus ou retrait permettent de préparer ses déplacements."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titre de voyage d'apatrides reconnus constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les raisons impérieuses de sécurité ou d'ordre public peuvent empêcher ou retirer le document de voyage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les adaptations locales de l'asile, notamment l'absence de détermination européenne et les garanties d'audition, déterminent les procédures applicables."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les adaptations touchent de nombreuses démarches d'asile, d'accueil et de protection temporaire à Saint-Barthélemy."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La suppression de la réserve à la procédure accélérée et les conditions locales d'emploi peuvent restreindre les droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les adaptations de Saint-Martin modifient l'enregistrement, l'accélération, les droits matériels et les conditions de travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les adaptations concernent diverses démarches ordinaires de demandeurs d'asile et personnes protégées à Saint-Martin."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La suppression de la réserve à l'accélération et les règles locales d'emploi peuvent affecter la procédure et les droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056388",
+    "numero": "L610-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des dispositions générales d'OQTF applicables au public du livre II permet de vérifier les garanties et procédures pertinentes."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'éloignement des personnes relevant du régime européen constitue un ensemble spécifique de procédures."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le texte désigne plusieurs articles et un chapitre sans en exposer les effets défavorables complets."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les six motifs d'OQTF et leurs conditions permettent de vérifier et contester le fondement de l'éloignement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les situations de séjour irrégulier, de refus de titre et de fin de maintien concernent de nombreux dossiers de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs énumérés peuvent entraîner la décision d'éloignement du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775576",
+    "numero": "L611-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les règles concernant l'arrivée directe depuis Schengen permettent d'identifier le fondement d'une OQTF liée à l'entrée ou au maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations d'entrée en métropole depuis un autre État Schengen concernent une configuration spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de preuve d'une entrée ou d'un maintien conforme peut entraîner une OQTF."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050381",
+    "numero": "L611-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction absolue d'OQTF pour les mineurs constitue une garantie déterminante en cas d'éloignement envisagé."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La protection des mineurs étrangers est une question importante des démarches de défense du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte interdit de prononcer une OQTF contre tout étranger de moins de 18 ans."
+      }
+    }
+  }
+]

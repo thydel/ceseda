@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775830",
+    "numero": "L552-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions d'autres dispositifs d'hébergement après refus ou abandon de l'offre doivent être vérifiées avec la réserve légale."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le refus ou abandon d'un hébergement proposé concerne une partie spécifique des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exclusion des établissements et dispositifs de logement référencés peut exposer à une absence d'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775828",
+    "numero": "L552-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accueil possible avant enregistrement permet d'orienter vers l'OFII une personne souhaitant demander l'asile sans logement stable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'attente d'enregistrement sans domicile stable est une situation importante de l'accueil initial."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité d'hébergement avant même l'enregistrement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775824",
+    "numero": "L552-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit à l'accompagnement social et administratif permet de solliciter une aide dans les lieux d'hébergement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les demandeurs hébergés constituent un public ordinaire de l'accompagnement social et administratif."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'accompagnement des personnes hébergées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775818",
+    "numero": "L552-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La mise en demeure préalable, les exclusions protectrices et l'exécution immédiate de l'ordonnance permettent de défendre la sortie d'hébergement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'évacuation judiciaire d'occupants après fin d'hébergement concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'ordonnance immédiatement exécutoire peut entraîner une évacuation et la perte du logement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775814",
+    "numero": "L553-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'acceptation de l'accueil et les conditions d'âge et de ressources ouvrent le bénéfice de l'allocation pour demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'allocation est une prestation centrale pour les demandeurs d'asile remplissant les conditions d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'acceptation ou des conditions matérielles peut empêcher l'accès à l'allocation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775810",
+    "numero": "L553-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'insaisissabilité et les délais de deux ans permettent de défendre le paiement et contester la récupération d'indus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le versement de l'allocation et les difficultés de paiement ou d'indu concernent diverses situations d'accueil."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les retenues ou la prescription de l'action en paiement peuvent réduire les moyens de subsistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775806",
+    "numero": "L554-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de six mois sans décision imputable à l'OFPRA et la nota d'annulation déterminent l'accès possible au travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandeurs attendant une décision pendant plusieurs mois et recherchant un emploi constituent un public ordinaire d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de six mois et la condition relative aux causes du retard peuvent empêcher l'accès au marché du travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775804",
+    "numero": "L554-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La poursuite du contrat du mineur non accompagné pendant l'asile permet d'identifier une voie de continuité professionnelle."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mineurs isolés déjà sous contrat relevant de la disposition citée constituent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte prévoit des modalités de poursuite du contrat pendant l'examen de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation acquise après deux mois de silence permet de faire valoir l'accès au travail pendant le droit au maintien."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'autorisation professionnelle par les demandeurs d'asile éligibles constituent une démarche ordinaire de ce public."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les règles de droit commun et la limitation à la durée du maintien peuvent faire obstacle à la poursuite du travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049078393",
+    "numero": "L555-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours devant le tribunal administratif permet de contester les refus ou cessations même partiels de l'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations des conditions matérielles d'accueil constituent un domaine important de défense des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre le recours contre ces décisions défavorables."
+      }
+    }
+  }
+]

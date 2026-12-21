@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000042776123",
+    "numero": "L521-7",
+    "critere": "danger",
+    "motif": "Vérifier la formulation des refus et exclusions de délivrance de l'attestation."
+  },
+  {
+    "id": "LEGIARTI000052086370",
+    "numero": "L523-1",
+    "critere": "danger",
+    "motif": "Vérifier les conditions précises distinguant assignation et rétention et le champ par type de document."
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "critere": "importance",
+    "motif": "Identifier les critères complets du risque de fuite et les circonstances cumulatives."
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "critere": "danger",
+    "motif": "Vérifier les conditions Schengen et la formulation cumulative du défaut de coopération."
+  }
+]

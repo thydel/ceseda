@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776049",
+    "numero": "L531-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La convocation confidentielle et les deux dispenses limitatives permettent de faire respecter le droit à l'entretien personnel."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'entretien personnel est une étape habituelle de l'examen des demandes d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'entretien sous réserve des exceptions favorables ou médicalement nécessaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776041",
+    "numero": "L531-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'absence de motif légitime après convocation permet à l'Office de statuer sans entretien, ce qui impose de réagir rapidement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés de présence du demandeur ou de son accompagnant concernent des situations ordinaires d'entretien d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une absence injustifiée peut entraîner une décision sur la demande sans audition personnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776027",
+    "numero": "L531-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification écrite motivée et l'indication des délais de recours permettent de défendre le droit à un recours effectif."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La notification de la décision est une étape transversale de toutes les demandes traitées par l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit les motifs, voies et délais de recours et exclut une décision implicite."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection la plus étendue des parents bénéficie aux enfants avec une garantie en cas de représentation non autorisée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'instruction des demandes parentales avec mineurs concerne des familles demandeuses d'asile ordinaires."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend le bénéfice de protection et permet de contester une représentation irrégulière."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050417",
+    "numero": "L531-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre catégories d'examen accéléré permettent de repérer le régime procédural applicable à la demande."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les pays sûrs, réexamens recevables et mesures de contrainte concernent différents dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le placement en procédure accélérée peut réduire le temps disponible pour préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776017",
+    "numero": "L531-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de tromperie, d'incohérence manifeste et d'absence de pertinence délimitent l'accélération par l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accélération pour anomalies documentaires ou incohérences concerne une catégorie spécifique de demandes."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les motifs énumérés peuvent entraîner une procédure accélérée défavorable à la préparation du dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776013",
+    "numero": "L531-27",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les six situations d'accélération et le motif légitime permettant d'écarter le délai de 90 jours sont déterminants pour défendre la procédure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La demande tardive, les empreintes et les situations d'éloignement concernent divers dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le refus d'empreintes et les autres motifs réglementant l'enregistrement peuvent entraîner l'examen accéléré."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776010",
+    "numero": "L531-28",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours à l'examen ordinaire malgré un classement en procédure accélérée peut être demandé au regard de la situation personnelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les contestations d'une accélération notamment liée à un pays sûr constituent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exception pour menace grave empêche de bénéficier de cette faculté d'écartement de la procédure accélérée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776008",
+    "numero": "L531-29",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 96 heures et la préservation des garanties individuelles imposent une défense rapide dans les cas de contrainte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'examen accéléré sous mesure d'assignation ou rétention concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de 96 heures peut compromettre la préparation complète du dossier malgré les garanties maintenues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776006",
+    "numero": "L531-30",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions limitatives pour les mineurs isolés permettent de vérifier la légalité d'une procédure accélérée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'accélération d'une demande de mineur non accompagné dans les catégories visées constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un mineur isolé peut néanmoins être soumis à l'accélération dans les cas permis par le texte."
+      }
+    }
+  }
+]

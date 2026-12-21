@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775764",
+    "numero": "L561-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de voyage ouvert au mineur non protégé d'un parent protégé permet de préparer son déplacement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de documents de voyage pour enfants mineurs de personnes protégées sont des démarches familiales spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les raisons impérieuses de sécurité ou d'ordre public peuvent empêcher la délivrance du document au mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775756",
+    "numero": "L561-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accompagnement personnalisé vers l'emploi et le logement permet de mobiliser les aides à l'intégration après protection."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'accès à l'emploi et au logement concerne des démarches ordinaires de bénéficiaires de protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un accompagnement personnalisé aux signataires visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775752",
+    "numero": "L561-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La composition familiale retenue pour l'asile permet d'accéder aux droits sociaux sans attendre l'état civil définitif."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'attente des actes d'état civil définitifs et l'accès aux prestations concernent des situations ordinaires après protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte permet de demander les droits sociaux et professionnels avant délivrance des actes définitifs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775748",
+    "numero": "L562-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information écrite sur les motifs d'ouverture d'une procédure de fin de protection permet de préparer la défense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les procédures de cessation de protection constituent une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'information préalable sur la procédure et ses motifs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775746",
+    "numero": "L562-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les observations écrites et les garanties d'entretien permettent à la personne de défendre le maintien de sa protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'examen d'une cessation de protection concerne une catégorie spécifique de dossiers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit la possibilité de présenter ses raisons et encadre l'entretien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775744",
+    "numero": "L562-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification motivée et l'indication des délais permettent de contester une décision de fin de protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les notifications de cessation du statut ou de protection subsidiaire constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose une notification personnelle motivée indiquant les voies de recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775738",
+    "numero": "L571-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renouvellement de l'attestation jusqu'au transfert effectif et la faculté française d'examiner l'asile préservent les droits pendant la détermination."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les procédures de détermination de l'État responsable sont une situation importante de l'accompagnement en asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte protège l'enregistrement et l'attestation malgré la saisine envisagée d'un autre État."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'évaluation de vulnérabilité permet de réclamer un accueil adapté même pendant la détermination de l'État responsable."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les vulnérabilités des demandeurs soumis à la procédure de responsabilité d'un autre État constituent un ensemble spécifique important."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'évaluation des besoins particuliers d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775728",
+    "numero": "L572-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La décision motivée de transfert et la communication des droits et recours permettent d'organiser sa contestation."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les décisions de transfert vers un autre État constituent une situation ordinaire du contentieux de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La décision peut entraîner le transfert forcé hors de France malgré les garanties de notification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775726",
+    "numero": "L572-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de quinze jours ou 48 heures et l'attente de décision du tribunal déterminent l'urgence de la défense."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les transferts avec ou sans mesures de contrainte concernent des situations ordinaires de la procédure de responsabilité."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai réduit à 48 heures en cas de contrainte peut permettre un transfert très rapide."
+      }
+    }
+  }
+]

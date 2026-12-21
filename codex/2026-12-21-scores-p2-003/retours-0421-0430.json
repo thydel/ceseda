@@ -1,0 +1,50 @@
+[
+  {
+    "id": "LEGIARTI000042775646",
+    "numero": "L582-6",
+    "critere": "importance",
+    "motif": "Vérifier si les garanties de représentation et recherche familiale sont explicitées ou seulement référencées."
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations locales précises occultées par la synthèse."
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "critere": "danger",
+    "motif": "Vérifier les suppressions de réserves et les adaptations d'emploi et logement."
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations locales précises de procédure et d'accueil."
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions à la procédure et les règles locales d'accès aux droits."
+  },
+  {
+    "id": "LEGIARTI000049056388",
+    "numero": "L610-1",
+    "critere": "danger",
+    "motif": "Vérifier si le texte expose les conséquences des dispositions applicables ou seulement leurs références."
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "critere": "importance",
+    "motif": "Lire les six fondements et conditions exactes de l'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "critere": "danger",
+    "motif": "Vérifier les réserves, notamment le titre valide, le droit au maintien et la durée du séjour régulier."
+  }
+]

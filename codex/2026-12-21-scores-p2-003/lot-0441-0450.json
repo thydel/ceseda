@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775546",
+    "numero": "L612-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de prolongation et le plafond cumulé permettent de contrôler la durée de l'interdiction de retour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation après non-exécution ou retour anticipé concerne une partie spécifique des interdictions."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une prolongation de deux ans et l'exception au plafond pour menace grave peuvent durablement empêcher le retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775542",
+    "numero": "L612-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'indication du pays de renvoi permet de vérifier et contester la destination d'une exécution forcée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La fixation du pays de destination accompagne les procédures ordinaires d'OQTF."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose l'identification du pays de renvoi dans la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050376",
+    "numero": "L613-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La vérification du droit au séjour et la motivation des décisions permettent de contester une OQTF insuffisamment examinée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La motivation et l'examen individuel concernent transversalement les décisions d'OQTF."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose un examen préalable et une motivation des décisions défavorables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775533",
+    "numero": "L613-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence de décisions distinctes motivées permet de contester séparément le délai et l'interdiction de retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les mesures accessoires à l'OQTF motivent de nombreux recours en matière d'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose une motivation distincte des mesures accessoires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775529",
+    "numero": "L613-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur l'exécution forcée et la faculté d'avertir un conseil après OQTF sans délai protègent l'exercice des droits."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La notification d'une OQTF concerne transversalement les personnes faisant l'objet d'une telle décision."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle garantit l'information et la possibilité de prévenir un conseil ou un tiers."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775527",
+    "numero": "L613-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'obtenir les éléments traduits permet de faire comprendre rapidement la décision à la personne accompagnée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés linguistiques lors de notifications d'OQTF concernent diverses situations de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte impose l'information sur la faculté d'obtenir une traduction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775525",
+    "numero": "L613-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le signalement Schengen et sa suppression après annulation ou abrogation permettent de vérifier les conséquences de l'interdiction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'information sur le signalement concerne les destinataires des interdictions de retour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le signalement de non-admission associé à l'interdiction peut compromettre l'entrée dans l'espace Schengen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049046678",
+    "numero": "L613-5-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information du détenu sur l'interprète et le conseil avant recours permet de préserver la défense malgré l'incarcération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La notification d'une OQTF en détention constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'information et l'accès à une assistance avant même la saisine du tribunal."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance d'une protection ou de l'apatridie impose l'abrogation de l'OQTF et la délivrance du titre correspondant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'obtention d'une protection après prononcé d'une OQTF concerne une situation spécifique de régularisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la disparition de l'OQTF et la délivrance d'un titre protecteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775517",
+    "numero": "L613-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'abrogation possible à tout moment et les exceptions à la résidence hors de France déterminent la recevabilité de la demande."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de levée d'interdiction de retour constituent une démarche spécifique après éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de résidence hors de France peut empêcher de demander l'abrogation sauf exceptions prévues."
+      }
+    }
+  }
+]

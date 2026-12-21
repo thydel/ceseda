@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775724",
+    "numero": "L572-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de transfert vers un État présentant les défaillances systémiques visées permet de défendre le maintien en France."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'un transfert fondée sur des défaillances systémiques constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'engagement du transfert dans les circonstances protectrices prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056384",
+    "numero": "L572-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours contre le transfert et la procédure distincte en rétention permettent d'orienter vers le bon régime contentieux."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours contre les décisions de transfert constituent une démarche ordinaire de défense dans cette procédure."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre un recours au tribunal administratif sous les règles procédurales référencées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775713",
+    "numero": "L572-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'annulation du transfert impose la fin immédiate des mesures de surveillance et un nouvel examen administratif."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'annulation juridictionnelle d'un transfert concerne une partie spécifique des recours."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte impose la cessation des mesures restrictives après l'annulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775707",
+    "numero": "L573-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au maintien jusqu'à la détermination puis au transfert effectif permet de défendre le séjour du demandeur."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le maintien pendant la procédure de responsabilité d'un autre État est une question ordinaire de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit temporairement le maintien sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775705",
+    "numero": "L573-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'assignation après demande de prise ou reprise en charge impose de vérifier le cadre de la mesure."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation dans le cadre de la détermination d'un autre État responsable concerne des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La demande de prise ou reprise en charge peut entraîner une restriction de la liberté de déplacement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775701",
+    "numero": "L573-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'application du régime général d'accueil permet d'orienter le demandeur vers les prestations malgré la procédure de transfert."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les conditions matérielles d'accueil concernent ordinairement les demandeurs soumis à la détermination d'un autre État responsable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend le bénéfice des conditions d'accueil sous les réserves prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La continuité de l'hébergement jusqu'au transfert effectif permet de contester une sortie prématurée de structure."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'hébergement des demandeurs en attente de transfert constitue une situation ordinaire de l'accueil de ce public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit le maintien de l'hébergement jusqu'au transfert effectif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775697",
+    "numero": "L573-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation de l'allocation le jour du transfert permet de défendre son paiement jusqu'au départ effectif."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le paiement de l'allocation pendant la procédure de transfert concerne ordinairement les demandeurs bénéficiaires."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle préserve l'allocation jusqu'au transfert effectif vers l'autre État."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775687",
+    "numero": "L581-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le champ de la protection temporaire permet d'orienter les personnes déplacées relevant des groupes protégés vers le régime adéquat."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La protection temporaire concerne un ensemble spécifique de personnes déplacées lors d'afflux massifs."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition définit le champ du régime protecteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775685",
+    "numero": "L581-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La décision du Conseil de l'Union permet de vérifier les groupes concernés et la date d'effet de la protection."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La vérification de l'appartenance aux groupes désignés concerne les démarches des personnes déplacées demandant la protection temporaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie l'autorité compétente pour déterminer le champ de la protection."
+      }
+    }
+  }
+]

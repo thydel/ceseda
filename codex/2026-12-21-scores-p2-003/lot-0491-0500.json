@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs locaux supplémentaires, la limitation territoriale et les règles judiciaires déterminent la défense de l'éloignement en Nouvelle-Calédonie."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les adaptations couvrent diverses procédures ordinaires d'éloignement et d'expulsion dans la collectivité."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs locaux liés à certaines condamnations et à l'irrégularité peuvent entraîner une OQTF."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775275",
+    "numero": "L711-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exécution immédiate ou avant l'échéance du délai volontaire impose de repérer la date de départ exigée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'obligation de départ concerne transversalement les mesures d'éloignement prononcées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'intéressé est tenu de quitter la France immédiatement ou dans le délai accordé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775273",
+    "numero": "L711-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le choix limité du pays de destination, l'exception de garde du mineur et l'aide au retour permettent d'organiser le départ."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le choix de la destination et l'aide au retour concernent des situations ordinaires d'exécution de l'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exclusion de plusieurs États de destination peut limiter les possibilités de départ vers un pays d'admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775265",
+    "numero": "L721-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La préparation de l'exécution forcée dès prononcé de la décision permet d'anticiper les démarches administratives."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La préparation de l'exécution concerne transversalement les procédures d'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut préparer le départ forcé pendant toute la procédure malgré un départ effectif encore à venir."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775253",
+    "numero": "L721-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence d'une décision distincte fixant le pays permet de contester spécifiquement la destination du renvoi."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La désignation du pays concerne la préparation des différents types d'éloignement forcé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose une décision distincte sur la destination."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de renvoi en cas de menace ou traitement prohibé permet de défendre la destination face au risque établi."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La vérification du pays de renvoi et des risques au retour est transversale aux procédures d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le renvoi vers un pays autorisé peut être exécuté si le risque invoqué ne permet pas de bénéficier de l'interdiction protectrice."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056446",
+    "numero": "L721-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La contestation distincte ou commune du pays de renvoi reste possible même après validation de la décision d'éloignement notifiée auparavant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les recours relatifs à la destination du renvoi constituent un domaine ordinaire de défense de l'éloignement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle ouvre le recours contre la destination même si la décision d'éloignement ne peut plus être contestée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775244",
+    "numero": "L721-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de résidence pendant le délai volontaire doit être identifiée pour prévenir et contester une restriction de liberté."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les mesures de surveillance pendant le délai volontaire concernent les destinataires d'OQTF disposant d'un délai."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'administration peut imposer une résidence déterminée jusqu'à expiration du délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775242",
+    "numero": "L721-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'obligation de présenter les démarches de départ pendant le délai permet d'accompagner le respect de la surveillance."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les obligations de présentation au cours du délai volontaire concernent des situations ordinaires d'exécution d'OQTF."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La personne peut être astreinte à justifier ses démarches auprès des autorités jusqu'à l'expiration du délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775232",
+    "numero": "L722-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de mesures d'exécution d'office et les conditions du renvoi effectif permettent d'identifier le cadre de contrainte."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'inexécution d'une mesure d'éloignement constitue une situation transversale de préparation de l'exécution forcée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'autorité peut prendre les mesures coercitives prévues pour exécuter l'éloignement en cas d'inexécution."
+      }
+    }
+  }
+]

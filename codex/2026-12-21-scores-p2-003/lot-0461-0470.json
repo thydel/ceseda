@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775453",
+    "numero": "L615-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux situations d'exécution en France d'une décision étrangère d'éloignement doivent être identifiées pour préparer la défense."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'exécution d'une mesure d'éloignement étrangère en France concerne un groupe spécifique de dossiers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une décision exécutoire étrangère ou un signalement peut conduire à un éloignement depuis la France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056453",
+    "numero": "L615-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre assignation et rétention permet d'orienter le recours contre l'exécution d'une décision étrangère."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le contentieux d'une décision étrangère exécutée en France avec mesure de contrainte est spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre les voies de recours correspondant aux mesures de contrainte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation écrite, les observations et l'accès à un conseil permettent de défendre la personne avant sa remise à un autre État."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les décisions de remise selon les conventions ou le droit européen constituent une procédure spécifique d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La décision de remise peut contraindre la personne à quitter la France malgré les garanties procédurales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775437",
+    "numero": "L621-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'admission antérieure et l'exigence de convention en vigueur à la date visée permettent de vérifier la remise."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les remises après entrée ou séjour irrégulier d'une personne admise par un autre État constituent des situations spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'entrée ou le séjour irrégulier peut donner lieu à une remise aux autorités d'un autre État."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775435",
+    "numero": "L621-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de circulation Schengen et la déclaration d'entrée requise déterminent le fondement de la remise après arrivée directe."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les remises liées à une arrivée directe depuis un État Schengen concernent une configuration spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une violation des règles de circulation ou un défaut de déclaration peut conduire à une remise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775431",
+    "numero": "L621-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée de validité du titre longue durée-UE étranger et l'irrégularité en France déterminent la possibilité de remise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les résidents longue durée d'un autre État en séjour irrégulier en France constituent un groupe spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'irrégularité du séjour peut entraîner une remise à l'État délivrant le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775429",
+    "numero": "L621-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus de carte bleue française ou la disparition du titre étranger peut affecter le séjour du titulaire et de sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les titulaires de carte bleue en mobilité dont la demande échoue et leurs familles constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le refus, l'expiration ou le retrait du titre peut entraîner la remise du titulaire et de ses proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775427",
+    "numero": "L621-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les six motifs de remise en mobilité intragroupe permettent de vérifier la notification, les conditions et le régime applicable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le détachement ICT non conforme avec éventuelle famille constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'expiration du titre, l'absence de notification ou une opposition peuvent entraîner la remise du travailleur et de sa famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775425",
+    "numero": "L621-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements aux conditions de mobilité ou la disparition du titre permettent de repérer le risque de remise des étudiants et chercheurs."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mobilités européennes non conformes d'étudiants, de chercheurs et de leurs proches sont des circonstances spécialisées."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de condition, de notification ou l'opposition administrative peut entraîner la remise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775421",
+    "numero": "L622-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'interdiction de circulation après remise et son plafond de trois ans permettent de défendre la mobilité future."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les interdictions accompagnant une remise à un État de séjour constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une remise peut s'accompagner d'une interdiction de circulation en France jusqu'à trois ans."
+      }
+    }
+  }
+]

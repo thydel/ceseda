@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "critere": "importance",
+    "motif": "Identifier les huit situations complètes caractérisant le risque de fuite."
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "critere": "danger",
+    "motif": "Lire les conditions relatives aux documents, empreintes et garanties de représentation."
+  },
+  {
+    "id": "LEGIARTI000042775550",
+    "numero": "L612-9",
+    "critere": "danger",
+    "motif": "Vérifier les titres protégés et les exceptions à cette protection."
+  }
+]

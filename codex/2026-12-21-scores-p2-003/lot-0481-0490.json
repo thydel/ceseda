@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042775389",
+    "numero": "L632-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La convocation quinze jours avant, l'assistance et les délais de la commission permettent d'exercer les droits avant expulsion."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'audition devant la commission d'expulsion concerne une procédure spécialisée de défense."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La consultation réputée accomplie à l'expiration du délai peut permettre une décision sans avis effectivement rendu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'abrogation à tout moment permet d'orienter vers une démarche de levée d'une décision d'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de levée d'une expulsion concerne une situation spécialisée après prononcé de la mesure."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la possibilité d'abroger l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775381",
+    "numero": "L632-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La condition de résidence hors de France après deux mois et ses exceptions déterminent la recevabilité de la demande d'abrogation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'abrogation après notification ancienne constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résidence hors de France exigée peut empêcher de demander l'abrogation sur place hors exceptions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775379",
+    "numero": "L632-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le réexamen quinquennal et le recours contre le refus implicite permettent de contester une expulsion persistante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le réexamen des expulsions après cinq ans concerne une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le refus implicite laisse subsister la mesure d'expulsion malgré le réexamen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775377",
+    "numero": "L632-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit au visa après abrogation d'une expulsion antérieure à 2003 permet de rechercher un retour pour les catégories protégées."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le retour après abrogation d'une expulsion antérieure à la loi de 2003 constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La menace d'ordre public ou l'absence de consentement des proches dans les cas de violences peut empêcher le visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050668",
+    "numero": "L641-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renvoi aux dispositions pénales permet d'identifier le cadre de la peine d'interdiction du territoire français."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations d'interdiction pénale du territoire après infraction concernent un domaine spécifique de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La peine prononcée pour crime ou délit peut interdire la présence de l'étranger sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775367",
+    "numero": "L641-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La condition de résidence hors de France et les exceptions à cette condition déterminent la recevabilité du relèvement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de relèvement d'une interdiction pénale constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résidence hors de France exigée peut empêcher le relèvement sauf exceptions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775365",
+    "numero": "L641-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit au visa après extinction ou relèvement d'une ancienne interdiction permet de vérifier les conditions de retour des catégories protégées."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le retour après interdiction pénale définitive antérieure à la loi de 2003 constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La menace pour l'ordre public ou l'absence d'accord des proches dans les cas visés peut empêcher le visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs locaux supplémentaires d'OQTF, les limitations territoriales et les adaptations judiciaires déterminent la défense à Wallis et Futuna."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les adaptations couvrent les différentes procédures d'éloignement et d'expulsion dans la collectivité."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les condamnations ou l'irrégularité locale ajoutées aux motifs peuvent entraîner un éloignement malgré les limitations prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs locaux supplémentaires d'OQTF et la limitation à la collectivité si le séjour est admis ailleurs permettent de contester l'éloignement en Polynésie."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les adaptations visent diverses procédures ordinaires de défense de l'éloignement en Polynésie française."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs locaux de condamnation, d'entrée ou maintien irrégulier peuvent permettre de prononcer une OQTF."
+      }
+    }
+  }
+]

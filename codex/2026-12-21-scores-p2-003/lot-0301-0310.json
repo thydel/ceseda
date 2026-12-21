@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049051252",
+    "numero": "L521-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le choix de langue engage la procédure jusqu'à la CNDA et impose de vérifier la compréhension dès l'enregistrement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le choix de la langue et l'information sur l'accompagnement concernent les demandes d'asile en général."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La langue choisie engage le demandeur et sa contestation est limitée au recours contre la décision de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776123",
+    "numero": "L521-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La délivrance de l'attestation malgré l'absence de documents d'entrée permet de justifier la situation du demandeur."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'attestation est un document central de l'enregistrement des demandes d'asile en France."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les refus limitativement référencés et l'exclusion de la frontière et de la rétention privent certaines personnes de cette attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776119",
+    "numero": "L521-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La définition du mineur non accompagné permet d'identifier le public des garanties spécifiques d'enregistrement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile de mineurs privés de protection légale concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La définition détermine l'accès aux garanties des mineurs sans mesure défavorable propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776117",
+    "numero": "L521-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation sans délai d'un administrateur ad hoc assure la représentation du mineur dans sa procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'enregistrement des demandes de mineurs non accompagnés constitue une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La représentation obligatoire protège les droits procéduraux du mineur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776113",
+    "numero": "L521-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le signalement immédiat au département permet d'organiser l'évaluation et la protection du mineur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'asile de mineurs non accompagnés nécessitent cette démarche spécifique de protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose une évaluation des aides et protections nécessaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776111",
+    "numero": "L521-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La recherche de famille dans l'intérêt du mineur et la confidentialité en cas de risque constituent des garanties importantes."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La recherche de proches concerne les mineurs non accompagnés demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle impose de protéger l'intérêt supérieur et la sécurité du mineur lors des recherches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776101",
+    "numero": "L522-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entretien de vulnérabilité et sa réévaluation pendant l'instruction permettent de défendre les besoins particuliers d'accueil."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'évaluation de vulnérabilité concerne transversalement les demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'évaluation et la prise en compte des besoins même tardivement révélés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776097",
+    "numero": "L522-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des vulnérabilités permet de repérer des besoins particuliers à présenter à l'OFII."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les besoins liés à la minorité, la santé, la grossesse et les violences se rencontrent dans divers dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte identifie les publics nécessitant une attention particulière."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086370",
+    "numero": "L523-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'ordre public ou de risque de fuite et l'insuffisance de l'assignation doivent être vérifiées avant rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandeurs en situation irrégulière présentant un risque de fuite ou une menace constituent un groupe spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le placement en rétention peut priver de liberté le demandeur d'asile dans les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq situations de risque de fuite et l'exception de circonstance particulière permettent de contester une assignation ou rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les présomptions de fuite concernent notamment des demandes tardives, rejets antérieurs ou défauts de coopération."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La présomption de fuite peut fonder une mesure restrictive ou privative de liberté."
+      }
+    }
+  }
+]

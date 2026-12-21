@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042776004",
+    "numero": "L531-31",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'impossibilité d'un recours juridictionnel distinct contre l'accélération impose d'intégrer sa contestation au recours devant la CNDA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation du classement accéléré concerne une partie des contentieux d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La règle limite les voies de recours immédiates contre la décision procédurale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051240",
+    "numero": "L531-32",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs d'irrecevabilité et les conditions de protection et réadmission dans un État tiers déterminent l'accès à l'examen au fond."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les protections antérieures et demandes de réexamen sont des situations spécifiques de procédure d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une décision d'irrecevabilité peut priver le demandeur d'un examen au fond en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775994",
+    "numero": "L531-35",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification personnelle et l'indication des délais permettent de préserver les recours contre l'irrecevabilité."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification de l'irrecevabilité concerne les demandeurs faisant l'objet de cette décision spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit une information écrite sur les voies de recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051272",
+    "numero": "L531-36",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le retrait volontaire de la demande entraîne sa clôture et nécessite de mesurer les conséquences avant de le formaliser."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait volontaire d'une demande en cours constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La clôture interrompt l'examen de la demande de protection retirée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775988",
+    "numero": "L531-37",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'introduction de la demande auprès de l'OFPRA est indispensable pour prévenir une clôture en l'absence de motif légitime."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La remise du dossier après enregistrement est une étape habituelle de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'absence d'introduction sans motif légitime entraîne la clôture de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051265",
+    "numero": "L531-38",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de clôture et leurs conditions permettent de prévenir la perte de la procédure et de contester une décision irrégulière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les retards, absences, difficultés de contact ou d'hébergement peuvent concerner divers dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un retard injustifié, une absence ou les autres motifs prévus peuvent entraîner la clôture de l'examen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051259",
+    "numero": "L531-39",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification réputée faite à la date de décision dans deux cas impose une surveillance particulière des délais de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les décisions de clôture et leurs notifications concernent une phase spécifique de procédure."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La notification réputée acquise sans réception personnelle pour défaut de contact ou abandon d'hébergement peut faire perdre un recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775982",
+    "numero": "L531-40",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de neuf mois et la reprise unique conditionnent la réouverture et la recevabilité du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de réouverture après clôture constituent une démarche spécifique d'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Après neuf mois la clôture devient définitive et la nouvelle demande relève du réexamen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775978",
+    "numero": "L531-41",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La qualification en réexamen après décision définitive permet d'anticiper le régime applicable même après retrait ou départ."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les nouvelles demandes après une première procédure terminée constituent des situations spécifiques d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La qualification de réexamen entraîne un régime procédural distinct plus restrictif que la première demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775976",
+    "numero": "L531-42",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen préliminaire des faits nouveaux et leur pertinence significative déterminent la recevabilité du réexamen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandeurs sollicitant un réexamen sur éléments nouveaux constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'OFPRA peut déclarer la demande irrecevable sans entretien si les éléments nouveaux sont insuffisamment probants."
+      }
+    }
+  }
+]

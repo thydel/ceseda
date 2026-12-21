@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049046697",
+    "numero": "L523-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les règles d'assignation, les exclusions du régime général et le contrôle judiciaire après 48 heures déterminent la défense de la liberté."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation et la rétention fondées sur L523-1 concernent les demandeurs soumis à ces mesures spécifiques."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les sanctions du manquement et le maintien judiciaire de 28 jours peuvent entraîner de graves restrictions de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049046699",
+    "numero": "L523-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'examen accéléré de l'asile en cas d'assignation ou rétention impose de préparer rapidement le dossier."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes des personnes assignées ou retenues selon L523-1 constituent un groupe spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La procédure accélérée peut réduire le temps disponible pour organiser la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049046701",
+    "numero": "L523-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin obligatoire de la mesure si l'accélération est impossible ou si une protection est accordée permet d'exiger la libération."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La fin d'une mesure visant un demandeur d'asile dépend de l'examen de son dossier par l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la cessation de la mesure dans les cas protecteurs cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086366",
+    "numero": "L523-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 24 heures et l'exigence de motivation permettent de surveiller la poursuite de rétention après décision de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La poursuite de rétention après clôture, rejet ou irrecevabilité concerne une phase spécifique de l'asile en rétention."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rétention peut être prolongée pour prononcer et exécuter un éloignement après la décision d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776081",
+    "numero": "L531-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFPRA ou d'un autre État détermine l'autorité auprès de laquelle la demande est examinée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La détermination de l'autorité d'examen concerne le parcours habituel des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La compétence d'un autre État peut empêcher l'examen de la demande par l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776077",
+    "numero": "L531-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'introduction et l'enregistrement préalable conditionnent la saisine de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'introduction de la demande est une étape transversale de l'asile en France."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le non-respect du délai ou l'absence d'enregistrement et d'attestation peut faire obstacle à l'introduction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776073",
+    "numero": "L531-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'instruction unique des deux formes de protection permet d'orienter le demandeur vers une seule demande d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'instruction du statut de réfugié et de la protection subsidiaire concerne toute demande examinée par l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte organise une instruction commune des protections sans restriction propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776065",
+    "numero": "L531-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les atteintes passées comme indice sérieux et la dispense de preuve supplémentaire sous conditions permettent de défendre le récit d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La preuve du risque et la crédibilité sont des questions transversales des dossiers d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition établit des garanties probatoires pour les demandeurs remplissant les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776061",
+    "numero": "L531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prise en compte des éléments nouveaux dans la procédure en cours permet de compléter utilement le dossier avant décision."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'ajout d'éléments pendant l'instruction ou le recours est une situation ordinaire de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit l'examen des éléments nouveaux par l'autorité déjà saisie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776057",
+    "numero": "L531-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les adaptations de l'examen et l'écartement obligatoire de l'accélération en cas d'incompatibilité des garanties protègent les personnes vulnérables."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les besoins particuliers d'examen concernent des situations diverses de vulnérabilité ou de protection manifeste."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle permet d'adapter et de prioriser l'examen et d'écarter l'accélération incompatible."
+      }
+    }
+  }
+]
