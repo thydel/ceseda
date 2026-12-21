@@ -1,0 +1,3278 @@
+{
+  "seuil": 0.8,
+  "unite": "caracteres Unicode",
+  "corpus": {
+    "articles": 2498,
+    "non_comparables": {
+      "resume": 0,
+      "texte_vide": 0,
+      "texte_nota_vide": 0
+    },
+    "caracteres": {
+      "resume": 671300,
+      "texte": 2106814,
+      "texte_nota": 2437359
+    },
+    "comparaisons": {
+      "texte": {
+        "comparables": 2498,
+        "ratio_median": 0.5239,
+        "ratio_global": 0.3186,
+        "ge_80_pct": 267,
+        "ge_90_pct": 163,
+        "ge_100_pct": 102,
+        "ge_seuil": 267
+      },
+      "texte_nota": {
+        "comparables": 2498,
+        "ratio_median": 0.387,
+        "ratio_global": 0.2754,
+        "ge_80_pct": 21,
+        "ge_90_pct": 9,
+        "ge_100_pct": 5,
+        "ge_seuil": 21
+      }
+    },
+    "articles_au_seuil": [
+      {
+        "id": "LEGIARTI000049975704",
+        "numero": "R922-18",
+        "caracteres_resume": 162,
+        "caracteres_texte": 75,
+        "caracteres_texte_nota": 314,
+        "ratio_texte": 2.16,
+        "ratio_texte_nota": 0.5159
+      },
+      {
+        "id": "LEGIARTI000054603998",
+        "numero": "R131-5-1",
+        "caracteres_resume": 263,
+        "caracteres_texte": 133,
+        "caracteres_texte_nota": 526,
+        "ratio_texte": 1.9774,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000042776454",
+        "numero": "L426-16",
+        "caracteres_resume": 176,
+        "caracteres_texte": 96,
+        "caracteres_texte_nota": 226,
+        "ratio_texte": 1.8333,
+        "ratio_texte_nota": 0.7788
+      },
+      {
+        "id": "LEGIARTI000054227130",
+        "numero": "D591-13",
+        "caracteres_resume": 225,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 464,
+        "ratio_texte": 1.8145,
+        "ratio_texte_nota": 0.4849
+      },
+      {
+        "id": "LEGIARTI000049975759",
+        "numero": "R271-1",
+        "caracteres_resume": 192,
+        "caracteres_texte": 109,
+        "caracteres_texte_nota": 348,
+        "ratio_texte": 1.7615,
+        "ratio_texte_nota": 0.5517
+      },
+      {
+        "id": "LEGIARTI000054604006",
+        "numero": "R131-6-1",
+        "caracteres_resume": 346,
+        "caracteres_texte": 204,
+        "caracteres_texte_nota": 597,
+        "ratio_texte": 1.6961,
+        "ratio_texte_nota": 0.5796
+      },
+      {
+        "id": "LEGIARTI000054225385",
+        "numero": "D591-13-4",
+        "caracteres_resume": 239,
+        "caracteres_texte": 141,
+        "caracteres_texte_nota": 481,
+        "ratio_texte": 1.695,
+        "ratio_texte_nota": 0.4969
+      },
+      {
+        "id": "LEGIARTI000049975526",
+        "numero": "R900-2",
+        "caracteres_resume": 210,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 363,
+        "ratio_texte": 1.6935,
+        "ratio_texte_nota": 0.5785
+      },
+      {
+        "id": "LEGIARTI000049975647",
+        "numero": "R922-7",
+        "caracteres_resume": 194,
+        "caracteres_texte": 115,
+        "caracteres_texte_nota": 354,
+        "ratio_texte": 1.687,
+        "ratio_texte_nota": 0.548
+      },
+      {
+        "id": "LEGIARTI000049975694",
+        "numero": "R922-13",
+        "caracteres_resume": 156,
+        "caracteres_texte": 94,
+        "caracteres_texte_nota": 333,
+        "ratio_texte": 1.6596,
+        "ratio_texte_nota": 0.4685
+      },
+      {
+        "id": "LEGIARTI000054227104",
+        "numero": "D553-7",
+        "caracteres_resume": 242,
+        "caracteres_texte": 147,
+        "caracteres_texte_nota": 487,
+        "ratio_texte": 1.6463,
+        "ratio_texte_nota": 0.4969
+      },
+      {
+        "id": "LEGIARTI000049975601",
+        "numero": "R911-2",
+        "caracteres_resume": 188,
+        "caracteres_texte": 115,
+        "caracteres_texte_nota": 354,
+        "ratio_texte": 1.6348,
+        "ratio_texte_nota": 0.5311
+      },
+      {
+        "id": "LEGIARTI000046855789",
+        "numero": "L436-12",
+        "caracteres_resume": 208,
+        "caracteres_texte": 132,
+        "caracteres_texte_nota": 331,
+        "ratio_texte": 1.5758,
+        "ratio_texte_nota": 0.6284
+      },
+      {
+        "id": "LEGIARTI000049975710",
+        "numero": "R922-21",
+        "caracteres_resume": 225,
+        "caracteres_texte": 144,
+        "caracteres_texte_nota": 383,
+        "ratio_texte": 1.5625,
+        "ratio_texte_nota": 0.5875
+      },
+      {
+        "id": "LEGIARTI000048446885",
+        "numero": "L342-7",
+        "caracteres_resume": 181,
+        "caracteres_texte": 117,
+        "caracteres_texte_nota": 514,
+        "ratio_texte": 1.547,
+        "ratio_texte_nota": 0.3521
+      },
+      {
+        "id": "LEGIARTI000049047825",
+        "numero": "L931-3",
+        "caracteres_resume": 169,
+        "caracteres_texte": 110,
+        "caracteres_texte_nota": 632,
+        "ratio_texte": 1.5364,
+        "ratio_texte_nota": 0.2674
+      },
+      {
+        "id": "LEGIARTI000049047827",
+        "numero": "L931-4",
+        "caracteres_resume": 169,
+        "caracteres_texte": 110,
+        "caracteres_texte_nota": 632,
+        "ratio_texte": 1.5364,
+        "ratio_texte_nota": 0.2674
+      },
+      {
+        "id": "LEGIARTI000049047823",
+        "numero": "L931-2",
+        "caracteres_resume": 173,
+        "caracteres_texte": 114,
+        "caracteres_texte_nota": 636,
+        "ratio_texte": 1.5175,
+        "ratio_texte_nota": 0.272
+      },
+      {
+        "id": "LEGIARTI000049050246",
+        "numero": "L900-2",
+        "caracteres_resume": 188,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 615,
+        "ratio_texte": 1.5161,
+        "ratio_texte_nota": 0.3057
+      },
+      {
+        "id": "LEGIARTI000049978197",
+        "numero": "R931-3",
+        "caracteres_resume": 168,
+        "caracteres_texte": 111,
+        "caracteres_texte_nota": 350,
+        "ratio_texte": 1.5135,
+        "ratio_texte_nota": 0.48
+      },
+      {
+        "id": "LEGIARTI000049978199",
+        "numero": "R931-4",
+        "caracteres_resume": 168,
+        "caracteres_texte": 111,
+        "caracteres_texte_nota": 350,
+        "ratio_texte": 1.5135,
+        "ratio_texte_nota": 0.48
+      },
+      {
+        "id": "LEGIARTI000049978195",
+        "numero": "R931-2",
+        "caracteres_resume": 172,
+        "caracteres_texte": 115,
+        "caracteres_texte_nota": 354,
+        "ratio_texte": 1.4957,
+        "ratio_texte_nota": 0.4859
+      },
+      {
+        "id": "LEGIARTI000042807018",
+        "numero": "R430-1",
+        "caracteres_resume": 136,
+        "caracteres_texte": 92,
+        "caracteres_texte_nota": 216,
+        "ratio_texte": 1.4783,
+        "ratio_texte_nota": 0.6296
+      },
+      {
+        "id": "LEGIARTI000049047821",
+        "numero": "L931-1",
+        "caracteres_resume": 291,
+        "caracteres_texte": 200,
+        "caracteres_texte_nota": 722,
+        "ratio_texte": 1.455,
+        "ratio_texte_nota": 0.403
+      },
+      {
+        "id": "LEGIARTI000049975603",
+        "numero": "R911-3",
+        "caracteres_resume": 184,
+        "caracteres_texte": 127,
+        "caracteres_texte_nota": 366,
+        "ratio_texte": 1.4488,
+        "ratio_texte_nota": 0.5027
+      },
+      {
+        "id": "LEGIARTI000049050355",
+        "numero": "L271-1",
+        "caracteres_resume": 157,
+        "caracteres_texte": 109,
+        "caracteres_texte_nota": 600,
+        "ratio_texte": 1.4404,
+        "ratio_texte_nota": 0.2617
+      },
+      {
+        "id": "LEGIARTI000045998269",
+        "numero": "D312-7-1",
+        "caracteres_resume": 229,
+        "caracteres_texte": 159,
+        "caracteres_texte_nota": 260,
+        "ratio_texte": 1.4403,
+        "ratio_texte_nota": 0.8808
+      },
+      {
+        "id": "LEGIARTI000054212024",
+        "numero": "R343-11-1",
+        "caracteres_resume": 335,
+        "caracteres_texte": 234,
+        "caracteres_texte_nota": 600,
+        "ratio_texte": 1.4316,
+        "ratio_texte_nota": 0.5583
+      },
+      {
+        "id": "LEGIARTI000042777390",
+        "numero": "L231-3",
+        "caracteres_resume": 127,
+        "caracteres_texte": 90,
+        "caracteres_texte_nota": 220,
+        "ratio_texte": 1.4111,
+        "ratio_texte_nota": 0.5773
+      },
+      {
+        "id": "LEGIARTI000049050395",
+        "numero": "L741-5",
+        "caracteres_resume": 136,
+        "caracteres_texte": 97,
+        "caracteres_texte_nota": 244,
+        "ratio_texte": 1.4021,
+        "ratio_texte_nota": 0.5574
+      },
+      {
+        "id": "LEGIARTI000045998669",
+        "numero": "D312-4",
+        "caracteres_resume": 193,
+        "caracteres_texte": 138,
+        "caracteres_texte_nota": 239,
+        "ratio_texte": 1.3986,
+        "ratio_texte_nota": 0.8075
+      },
+      {
+        "id": "LEGIARTI000045998695",
+        "numero": "D363-4",
+        "caracteres_resume": 204,
+        "caracteres_texte": 149,
+        "caracteres_texte_nota": 250,
+        "ratio_texte": 1.3691,
+        "ratio_texte_nota": 0.816
+      },
+      {
+        "id": "LEGIARTI000045998692",
+        "numero": "D362-4",
+        "caracteres_resume": 208,
+        "caracteres_texte": 153,
+        "caracteres_texte_nota": 254,
+        "ratio_texte": 1.3595,
+        "ratio_texte_nota": 0.8189
+      },
+      {
+        "id": "LEGIARTI000042777105",
+        "numero": "L341-4",
+        "caracteres_resume": 125,
+        "caracteres_texte": 92,
+        "caracteres_texte_nota": 222,
+        "ratio_texte": 1.3587,
+        "ratio_texte_nota": 0.5631
+      },
+      {
+        "id": "LEGIARTI000045998704",
+        "numero": "D366-6",
+        "caracteres_resume": 211,
+        "caracteres_texte": 156,
+        "caracteres_texte_nota": 257,
+        "ratio_texte": 1.3526,
+        "ratio_texte_nota": 0.821
+      },
+      {
+        "id": "LEGIARTI000045998701",
+        "numero": "D365-6",
+        "caracteres_resume": 212,
+        "caracteres_texte": 157,
+        "caracteres_texte_nota": 258,
+        "ratio_texte": 1.3503,
+        "ratio_texte_nota": 0.8217
+      },
+      {
+        "id": "LEGIARTI000049975722",
+        "numero": "R922-28",
+        "caracteres_resume": 239,
+        "caracteres_texte": 179,
+        "caracteres_texte_nota": 418,
+        "ratio_texte": 1.3352,
+        "ratio_texte_nota": 0.5718
+      },
+      {
+        "id": "LEGIARTI000042777372",
+        "numero": "L233-6",
+        "caracteres_resume": 120,
+        "caracteres_texte": 90,
+        "caracteres_texte_nota": 220,
+        "ratio_texte": 1.3333,
+        "ratio_texte_nota": 0.5455
+      },
+      {
+        "id": "LEGIARTI000048446873",
+        "numero": "L342-16",
+        "caracteres_resume": 302,
+        "caracteres_texte": 229,
+        "caracteres_texte_nota": 626,
+        "ratio_texte": 1.3188,
+        "ratio_texte_nota": 0.4824
+      },
+      {
+        "id": "LEGIARTI000049976005",
+        "numero": "R615-6",
+        "caracteres_resume": 182,
+        "caracteres_texte": 138,
+        "caracteres_texte_nota": 377,
+        "ratio_texte": 1.3188,
+        "ratio_texte_nota": 0.4828
+      },
+      {
+        "id": "LEGIARTI000048446977",
+        "numero": "L743-8",
+        "caracteres_resume": 153,
+        "caracteres_texte": 117,
+        "caracteres_texte_nota": 514,
+        "ratio_texte": 1.3077,
+        "ratio_texte_nota": 0.2977
+      },
+      {
+        "id": "LEGIARTI000049978193",
+        "numero": "R931-1",
+        "caracteres_resume": 252,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 437,
+        "ratio_texte": 1.2727,
+        "ratio_texte_nota": 0.5767
+      },
+      {
+        "id": "LEGIARTI000043293170",
+        "numero": "R441-4",
+        "caracteres_resume": 108,
+        "caracteres_texte": 85,
+        "caracteres_texte_nota": 209,
+        "ratio_texte": 1.2706,
+        "ratio_texte_nota": 0.5167
+      },
+      {
+        "id": "LEGIARTI000042805892",
+        "numero": "D591-15",
+        "caracteres_resume": 231,
+        "caracteres_texte": 183,
+        "caracteres_texte_nota": 307,
+        "ratio_texte": 1.2623,
+        "ratio_texte_nota": 0.7524
+      },
+      {
+        "id": "LEGIARTI000045998698",
+        "numero": "D364-6",
+        "caracteres_resume": 208,
+        "caracteres_texte": 165,
+        "caracteres_texte_nota": 266,
+        "ratio_texte": 1.2606,
+        "ratio_texte_nota": 0.782
+      },
+      {
+        "id": "LEGIARTI000049988568",
+        "numero": "R342-6",
+        "caracteres_resume": 213,
+        "caracteres_texte": 173,
+        "caracteres_texte_nota": 412,
+        "ratio_texte": 1.2312,
+        "ratio_texte_nota": 0.517
+      },
+      {
+        "id": "LEGIARTI000049975700",
+        "numero": "R922-16",
+        "caracteres_resume": 240,
+        "caracteres_texte": 195,
+        "caracteres_texte_nota": 434,
+        "ratio_texte": 1.2308,
+        "ratio_texte_nota": 0.553
+      },
+      {
+        "id": "LEGIARTI000042805470",
+        "numero": "R733-7",
+        "caracteres_resume": 145,
+        "caracteres_texte": 118,
+        "caracteres_texte_nota": 242,
+        "ratio_texte": 1.2288,
+        "ratio_texte_nota": 0.5992
+      },
+      {
+        "id": "LEGIARTI000042805218",
+        "numero": "R744-46",
+        "caracteres_resume": 146,
+        "caracteres_texte": 120,
+        "caracteres_texte_nota": 244,
+        "ratio_texte": 1.2167,
+        "ratio_texte_nota": 0.5984
+      },
+      {
+        "id": "LEGIARTI000046855837",
+        "numero": "L441-6-1",
+        "caracteres_resume": 211,
+        "caracteres_texte": 174,
+        "caracteres_texte_nota": 373,
+        "ratio_texte": 1.2126,
+        "ratio_texte_nota": 0.5657
+      },
+      {
+        "id": "LEGIARTI000042776601",
+        "numero": "L423-20",
+        "caracteres_resume": 128,
+        "caracteres_texte": 106,
+        "caracteres_texte_nota": 236,
+        "ratio_texte": 1.2075,
+        "ratio_texte_nota": 0.5424
+      },
+      {
+        "id": "LEGIARTI000049050045",
+        "numero": "L281-5",
+        "caracteres_resume": 169,
+        "caracteres_texte": 140,
+        "caracteres_texte_nota": 633,
+        "ratio_texte": 1.2071,
+        "ratio_texte_nota": 0.267
+      },
+      {
+        "id": "LEGIARTI000049077908",
+        "numero": "L900-1",
+        "caracteres_resume": 236,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 689,
+        "ratio_texte": 1.1919,
+        "ratio_texte_nota": 0.3425
+      },
+      {
+        "id": "LEGIARTI000052086448",
+        "numero": "L342-1",
+        "caracteres_resume": 361,
+        "caracteres_texte": 306,
+        "caracteres_texte_nota": 594,
+        "ratio_texte": 1.1797,
+        "ratio_texte_nota": 0.6077
+      },
+      {
+        "id": "LEGIARTI000049045465",
+        "numero": "L131-9",
+        "caracteres_resume": 108,
+        "caracteres_texte": 92,
+        "caracteres_texte_nota": 92,
+        "ratio_texte": 1.1739,
+        "ratio_texte_nota": 1.1739
+      },
+      {
+        "id": "LEGIARTI000051904057",
+        "numero": "L933-1",
+        "caracteres_resume": 141,
+        "caracteres_texte": 121,
+        "caracteres_texte_nota": 121,
+        "ratio_texte": 1.1653,
+        "ratio_texte_nota": 1.1653
+      },
+      {
+        "id": "LEGIARTI000051904051",
+        "numero": "L932-1",
+        "caracteres_resume": 145,
+        "caracteres_texte": 125,
+        "caracteres_texte_nota": 125,
+        "ratio_texte": 1.16,
+        "ratio_texte_nota": 1.16
+      },
+      {
+        "id": "LEGIARTI000049995933",
+        "numero": "R412-1",
+        "caracteres_resume": 396,
+        "caracteres_texte": 342,
+        "caracteres_texte_nota": 757,
+        "ratio_texte": 1.1579,
+        "ratio_texte_nota": 0.5231
+      },
+      {
+        "id": "LEGIARTI000051904071",
+        "numero": "L936-1",
+        "caracteres_resume": 148,
+        "caracteres_texte": 128,
+        "caracteres_texte_nota": 128,
+        "ratio_texte": 1.1562,
+        "ratio_texte_nota": 1.1562
+      },
+      {
+        "id": "LEGIARTI000051904067",
+        "numero": "L935-1",
+        "caracteres_resume": 149,
+        "caracteres_texte": 129,
+        "caracteres_texte_nota": 129,
+        "ratio_texte": 1.155,
+        "ratio_texte_nota": 1.155
+      },
+      {
+        "id": "LEGIARTI000049976055",
+        "numero": "R721-3-1",
+        "caracteres_resume": 232,
+        "caracteres_texte": 201,
+        "caracteres_texte_nota": 440,
+        "ratio_texte": 1.1542,
+        "ratio_texte_nota": 0.5273
+      },
+      {
+        "id": "LEGIARTI000049050051",
+        "numero": "L281-4",
+        "caracteres_resume": 162,
+        "caracteres_texte": 141,
+        "caracteres_texte_nota": 634,
+        "ratio_texte": 1.1489,
+        "ratio_texte_nota": 0.2555
+      },
+      {
+        "id": "LEGIARTI000042776314",
+        "numero": "L434-12",
+        "caracteres_resume": 102,
+        "caracteres_texte": 90,
+        "caracteres_texte_nota": 220,
+        "ratio_texte": 1.1333,
+        "ratio_texte_nota": 0.4636
+      },
+      {
+        "id": "LEGIARTI000049975605",
+        "numero": "R911-4",
+        "caracteres_resume": 256,
+        "caracteres_texte": 227,
+        "caracteres_texte_nota": 466,
+        "ratio_texte": 1.1278,
+        "ratio_texte_nota": 0.5494
+      },
+      {
+        "id": "LEGIARTI000046855791",
+        "numero": "L436-13",
+        "caracteres_resume": 332,
+        "caracteres_texte": 296,
+        "caracteres_texte_nota": 495,
+        "ratio_texte": 1.1216,
+        "ratio_texte_nota": 0.6707
+      },
+      {
+        "id": "LEGIARTI000042806680",
+        "numero": "R510-1",
+        "caracteres_resume": 160,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 267,
+        "ratio_texte": 1.1189,
+        "ratio_texte_nota": 0.5993
+      },
+      {
+        "id": "LEGIARTI000049975714",
+        "numero": "R922-23",
+        "caracteres_resume": 229,
+        "caracteres_texte": 205,
+        "caracteres_texte_nota": 444,
+        "ratio_texte": 1.1171,
+        "ratio_texte_nota": 0.5158
+      },
+      {
+        "id": "LEGIARTI000049975716",
+        "numero": "R922-24",
+        "caracteres_resume": 275,
+        "caracteres_texte": 247,
+        "caracteres_texte_nota": 486,
+        "ratio_texte": 1.1134,
+        "ratio_texte_nota": 0.5658
+      },
+      {
+        "id": "LEGIARTI000042775156",
+        "numero": "L732-6",
+        "caracteres_resume": 102,
+        "caracteres_texte": 92,
+        "caracteres_texte_nota": 222,
+        "ratio_texte": 1.1087,
+        "ratio_texte_nota": 0.4595
+      },
+      {
+        "id": "LEGIARTI000042776193",
+        "numero": "L510-1",
+        "caracteres_resume": 157,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 273,
+        "ratio_texte": 1.0979,
+        "ratio_texte_nota": 0.5751
+      },
+      {
+        "id": "LEGIARTI000042807612",
+        "numero": "R343-27",
+        "caracteres_resume": 74,
+        "caracteres_texte": 68,
+        "caracteres_texte_nota": 192,
+        "ratio_texte": 1.0882,
+        "ratio_texte_nota": 0.3854
+      },
+      {
+        "id": "LEGIARTI000042805244",
+        "numero": "R744-35",
+        "caracteres_resume": 76,
+        "caracteres_texte": 70,
+        "caracteres_texte_nota": 194,
+        "ratio_texte": 1.0857,
+        "ratio_texte_nota": 0.3918
+      },
+      {
+        "id": "LEGIARTI000049978097",
+        "numero": "R743-13-1",
+        "caracteres_resume": 318,
+        "caracteres_texte": 293,
+        "caracteres_texte_nota": 532,
+        "ratio_texte": 1.0853,
+        "ratio_texte_nota": 0.5977
+      },
+      {
+        "id": "LEGIARTI000042806194",
+        "numero": "D551-22",
+        "caracteres_resume": 155,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 267,
+        "ratio_texte": 1.0839,
+        "ratio_texte_nota": 0.5805
+      },
+      {
+        "id": "LEGIARTI000049056424",
+        "numero": "L752-10",
+        "caracteres_resume": 253,
+        "caracteres_texte": 234,
+        "caracteres_texte_nota": 725,
+        "ratio_texte": 1.0812,
+        "ratio_texte_nota": 0.349
+      },
+      {
+        "id": "LEGIARTI000049975612",
+        "numero": "R911-7",
+        "caracteres_resume": 309,
+        "caracteres_texte": 286,
+        "caracteres_texte_nota": 525,
+        "ratio_texte": 1.0804,
+        "ratio_texte_nota": 0.5886
+      },
+      {
+        "id": "LEGIARTI000049988586",
+        "numero": "R743-5",
+        "caracteres_resume": 191,
+        "caracteres_texte": 179,
+        "caracteres_texte_nota": 418,
+        "ratio_texte": 1.067,
+        "ratio_texte_nota": 0.4569
+      },
+      {
+        "id": "LEGIARTI000042776918",
+        "numero": "L367-6",
+        "caracteres_resume": 194,
+        "caracteres_texte": 182,
+        "caracteres_texte_nota": 312,
+        "ratio_texte": 1.0659,
+        "ratio_texte_nota": 0.6218
+      },
+      {
+        "id": "LEGIARTI000042807626",
+        "numero": "R*343-22",
+        "caracteres_resume": 132,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 248,
+        "ratio_texte": 1.0645,
+        "ratio_texte_nota": 0.5323
+      },
+      {
+        "id": "LEGIARTI000042775238",
+        "numero": "L721-9",
+        "caracteres_resume": 98,
+        "caracteres_texte": 93,
+        "caracteres_texte_nota": 223,
+        "ratio_texte": 1.0538,
+        "ratio_texte_nota": 0.4395
+      },
+      {
+        "id": "LEGIARTI000042805228",
+        "numero": "R744-42",
+        "caracteres_resume": 124,
+        "caracteres_texte": 118,
+        "caracteres_texte_nota": 242,
+        "ratio_texte": 1.0508,
+        "ratio_texte_nota": 0.5124
+      },
+      {
+        "id": "LEGIARTI000042776284",
+        "numero": "L436-9",
+        "caracteres_resume": 91,
+        "caracteres_texte": 87,
+        "caracteres_texte_nota": 217,
+        "ratio_texte": 1.046,
+        "ratio_texte_nota": 0.4194
+      },
+      {
+        "id": "LEGIARTI000042775128",
+        "numero": "L733-5",
+        "caracteres_resume": 106,
+        "caracteres_texte": 102,
+        "caracteres_texte_nota": 232,
+        "ratio_texte": 1.0392,
+        "ratio_texte_nota": 0.4569
+      },
+      {
+        "id": "LEGIARTI000054214365",
+        "numero": "R921-2",
+        "caracteres_resume": 376,
+        "caracteres_texte": 363,
+        "caracteres_texte_nota": 778,
+        "ratio_texte": 1.0358,
+        "ratio_texte_nota": 0.4833
+      },
+      {
+        "id": "LEGIARTI000042775062",
+        "numero": "L741-8",
+        "caracteres_resume": 90,
+        "caracteres_texte": 87,
+        "caracteres_texte_nota": 217,
+        "ratio_texte": 1.0345,
+        "ratio_texte_nota": 0.4147
+      },
+      {
+        "id": "LEGIARTI000042777380",
+        "numero": "L233-2",
+        "caracteres_resume": 492,
+        "caracteres_texte": 477,
+        "caracteres_texte_nota": 1357,
+        "ratio_texte": 1.0314,
+        "ratio_texte_nota": 0.3626
+      },
+      {
+        "id": "LEGIARTI000042806918",
+        "numero": "R432-13",
+        "caracteres_resume": 72,
+        "caracteres_texte": 70,
+        "caracteres_texte_nota": 194,
+        "ratio_texte": 1.0286,
+        "ratio_texte_nota": 0.3711
+      },
+      {
+        "id": "LEGIARTI000045998271",
+        "numero": "D312-7-2",
+        "caracteres_resume": 229,
+        "caracteres_texte": 223,
+        "caracteres_texte_nota": 324,
+        "ratio_texte": 1.0269,
+        "ratio_texte_nota": 0.7068
+      },
+      {
+        "id": "LEGIARTI000049998845",
+        "numero": "R413-2",
+        "caracteres_resume": 367,
+        "caracteres_texte": 359,
+        "caracteres_texte_nota": 774,
+        "ratio_texte": 1.0223,
+        "ratio_texte_nota": 0.4742
+      },
+      {
+        "id": "LEGIARTI000054301706",
+        "numero": "R422-2",
+        "caracteres_resume": 301,
+        "caracteres_texte": 295,
+        "caracteres_texte_nota": 707,
+        "ratio_texte": 1.0203,
+        "ratio_texte_nota": 0.4257
+      },
+      {
+        "id": "LEGIARTI000042775385",
+        "numero": "L632-3",
+        "caracteres_resume": 57,
+        "caracteres_texte": 56,
+        "caracteres_texte_nota": 186,
+        "ratio_texte": 1.0179,
+        "ratio_texte_nota": 0.3065
+      },
+      {
+        "id": "LEGIARTI000042774869",
+        "numero": "L751-8",
+        "caracteres_resume": 125,
+        "caracteres_texte": 123,
+        "caracteres_texte_nota": 253,
+        "ratio_texte": 1.0163,
+        "ratio_texte_nota": 0.4941
+      },
+      {
+        "id": "LEGIARTI000049978201",
+        "numero": "R931-5",
+        "caracteres_resume": 255,
+        "caracteres_texte": 251,
+        "caracteres_texte_nota": 490,
+        "ratio_texte": 1.0159,
+        "ratio_texte_nota": 0.5204
+      },
+      {
+        "id": "LEGIARTI000045998265",
+        "numero": "D312-5-2",
+        "caracteres_resume": 269,
+        "caracteres_texte": 265,
+        "caracteres_texte_nota": 366,
+        "ratio_texte": 1.0151,
+        "ratio_texte_nota": 0.735
+      },
+      {
+        "id": "LEGIARTI000042777171",
+        "numero": "L320-1",
+        "caracteres_resume": 145,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 273,
+        "ratio_texte": 1.014,
+        "ratio_texte_nota": 0.5311
+      },
+      {
+        "id": "LEGIARTI000042806074",
+        "numero": "R560-1",
+        "caracteres_resume": 145,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 267,
+        "ratio_texte": 1.014,
+        "ratio_texte_nota": 0.5431
+      },
+      {
+        "id": "LEGIARTI000049975726",
+        "numero": "R922-26",
+        "caracteres_resume": 243,
+        "caracteres_texte": 240,
+        "caracteres_texte_nota": 586,
+        "ratio_texte": 1.0125,
+        "ratio_texte_nota": 0.4147
+      },
+      {
+        "id": "LEGIARTI000045998267",
+        "numero": "D312-5-3",
+        "caracteres_resume": 268,
+        "caracteres_texte": 265,
+        "caracteres_texte_nota": 366,
+        "ratio_texte": 1.0113,
+        "ratio_texte_nota": 0.7322
+      },
+      {
+        "id": "LEGIARTI000042775667",
+        "numero": "L581-10",
+        "caracteres_resume": 91,
+        "caracteres_texte": 90,
+        "caracteres_texte_nota": 220,
+        "ratio_texte": 1.0111,
+        "ratio_texte_nota": 0.4136
+      },
+      {
+        "id": "LEGIARTI000049050426",
+        "numero": "L732-4",
+        "caracteres_resume": 425,
+        "caracteres_texte": 425,
+        "caracteres_texte_nota": 1344,
+        "ratio_texte": 1.0,
+        "ratio_texte_nota": 0.3162
+      },
+      {
+        "id": "LEGIARTI000045998263",
+        "numero": "D312-5-1",
+        "caracteres_resume": 297,
+        "caracteres_texte": 297,
+        "caracteres_texte_nota": 398,
+        "ratio_texte": 1.0,
+        "ratio_texte_nota": 0.7462
+      },
+      {
+        "id": "LEGIARTI000042805070",
+        "numero": "R*762-1",
+        "caracteres_resume": 95,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 1.0,
+        "ratio_texte_nota": 0.4338
+      },
+      {
+        "id": "LEGIARTI000042805110",
+        "numero": "R754-16",
+        "caracteres_resume": 74,
+        "caracteres_texte": 75,
+        "caracteres_texte_nota": 199,
+        "ratio_texte": 0.9867,
+        "ratio_texte_nota": 0.3719
+      },
+      {
+        "id": "LEGIARTI000042805836",
+        "numero": "R597-3",
+        "caracteres_resume": 153,
+        "caracteres_texte": 156,
+        "caracteres_texte_nota": 280,
+        "ratio_texte": 0.9808,
+        "ratio_texte_nota": 0.5464
+      },
+      {
+        "id": "LEGIARTI000042805664",
+        "numero": "R*651-2",
+        "caracteres_resume": 93,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 0.9789,
+        "ratio_texte_nota": 0.4247
+      },
+      {
+        "id": "LEGIARTI000042805652",
+        "numero": "R*651-6",
+        "caracteres_resume": 93,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 0.9789,
+        "ratio_texte_nota": 0.4247
+      },
+      {
+        "id": "LEGIARTI000049988215",
+        "numero": "R754-8",
+        "caracteres_resume": 262,
+        "caracteres_texte": 268,
+        "caracteres_texte_nota": 507,
+        "ratio_texte": 0.9776,
+        "ratio_texte_nota": 0.5168
+      },
+      {
+        "id": "LEGIARTI000042777101",
+        "numero": "L341-5",
+        "caracteres_resume": 170,
+        "caracteres_texte": 174,
+        "caracteres_texte_nota": 304,
+        "ratio_texte": 0.977,
+        "ratio_texte_nota": 0.5592
+      },
+      {
+        "id": "LEGIARTI000054215315",
+        "numero": "R521-7",
+        "caracteres_resume": 281,
+        "caracteres_texte": 288,
+        "caracteres_texte_nota": 654,
+        "ratio_texte": 0.9757,
+        "ratio_texte_nota": 0.4297
+      },
+      {
+        "id": "LEGIARTI000049975524",
+        "numero": "R900-1",
+        "caracteres_resume": 238,
+        "caracteres_texte": 245,
+        "caracteres_texte_nota": 484,
+        "ratio_texte": 0.9714,
+        "ratio_texte_nota": 0.4917
+      },
+      {
+        "id": "LEGIARTI000042805198",
+        "numero": "R751-3",
+        "caracteres_resume": 124,
+        "caracteres_texte": 128,
+        "caracteres_texte_nota": 252,
+        "ratio_texte": 0.9688,
+        "ratio_texte_nota": 0.4921
+      },
+      {
+        "id": "LEGIARTI000042805646",
+        "numero": "R*651-8",
+        "caracteres_resume": 92,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 0.9684,
+        "ratio_texte_nota": 0.4201
+      },
+      {
+        "id": "LEGIARTI000042807596",
+        "numero": "R343-34",
+        "caracteres_resume": 114,
+        "caracteres_texte": 118,
+        "caracteres_texte_nota": 242,
+        "ratio_texte": 0.9661,
+        "ratio_texte_nota": 0.4711
+      },
+      {
+        "id": "LEGIARTI000048446877",
+        "numero": "L342-11",
+        "caracteres_resume": 332,
+        "caracteres_texte": 344,
+        "caracteres_texte_nota": 741,
+        "ratio_texte": 0.9651,
+        "ratio_texte_nota": 0.448
+      },
+      {
+        "id": "LEGIARTI000042805010",
+        "numero": "R811-3",
+        "caracteres_resume": 94,
+        "caracteres_texte": 98,
+        "caracteres_texte_nota": 222,
+        "ratio_texte": 0.9592,
+        "ratio_texte_nota": 0.4234
+      },
+      {
+        "id": "LEGIARTI000042777089",
+        "numero": "L342-2",
+        "caracteres_resume": 211,
+        "caracteres_texte": 220,
+        "caracteres_texte_nota": 350,
+        "ratio_texte": 0.9591,
+        "ratio_texte_nota": 0.6029
+      },
+      {
+        "id": "LEGIARTI000042774905",
+        "numero": "L744-14",
+        "caracteres_resume": 114,
+        "caracteres_texte": 119,
+        "caracteres_texte_nota": 249,
+        "ratio_texte": 0.958,
+        "ratio_texte_nota": 0.4578
+      },
+      {
+        "id": "LEGIARTI000042805062",
+        "numero": "R*763-1",
+        "caracteres_resume": 87,
+        "caracteres_texte": 91,
+        "caracteres_texte_nota": 215,
+        "ratio_texte": 0.956,
+        "ratio_texte_nota": 0.4047
+      },
+      {
+        "id": "LEGIARTI000042777619",
+        "numero": "L110-1",
+        "caracteres_resume": 193,
+        "caracteres_texte": 202,
+        "caracteres_texte_nota": 332,
+        "ratio_texte": 0.9554,
+        "ratio_texte_nota": 0.5813
+      },
+      {
+        "id": "LEGIARTI000042776217",
+        "numero": "L445-4",
+        "caracteres_resume": 217,
+        "caracteres_texte": 228,
+        "caracteres_texte_nota": 358,
+        "ratio_texte": 0.9518,
+        "ratio_texte_nota": 0.6061
+      },
+      {
+        "id": "LEGIARTI000042807658",
+        "numero": "R343-9",
+        "caracteres_resume": 78,
+        "caracteres_texte": 82,
+        "caracteres_texte_nota": 206,
+        "ratio_texte": 0.9512,
+        "ratio_texte_nota": 0.3786
+      },
+      {
+        "id": "LEGIARTI000049995935",
+        "numero": "R412-2",
+        "caracteres_resume": 388,
+        "caracteres_texte": 409,
+        "caracteres_texte_nota": 824,
+        "ratio_texte": 0.9487,
+        "ratio_texte_nota": 0.4709
+      },
+      {
+        "id": "LEGIARTI000042774602",
+        "numero": "L813-16",
+        "caracteres_resume": 128,
+        "caracteres_texte": 135,
+        "caracteres_texte_nota": 265,
+        "ratio_texte": 0.9481,
+        "ratio_texte_nota": 0.483
+      },
+      {
+        "id": "LEGIARTI000042806700",
+        "numero": "R*446-1",
+        "caracteres_resume": 72,
+        "caracteres_texte": 76,
+        "caracteres_texte_nota": 200,
+        "ratio_texte": 0.9474,
+        "ratio_texte_nota": 0.36
+      },
+      {
+        "id": "LEGIARTI000049056427",
+        "numero": "L752-8",
+        "caracteres_resume": 264,
+        "caracteres_texte": 279,
+        "caracteres_texte_nota": 770,
+        "ratio_texte": 0.9462,
+        "ratio_texte_nota": 0.3429
+      },
+      {
+        "id": "LEGIARTI000054214863",
+        "numero": "R531-38",
+        "caracteres_resume": 210,
+        "caracteres_texte": 222,
+        "caracteres_texte_nota": 409,
+        "ratio_texte": 0.9459,
+        "ratio_texte_nota": 0.5134
+      },
+      {
+        "id": "LEGIARTI000049976062",
+        "numero": "R623-1",
+        "caracteres_resume": 206,
+        "caracteres_texte": 218,
+        "caracteres_texte_nota": 457,
+        "ratio_texte": 0.945,
+        "ratio_texte_nota": 0.4508
+      },
+      {
+        "id": "LEGIARTI000042776205",
+        "numero": "L446-4",
+        "caracteres_resume": 205,
+        "caracteres_texte": 217,
+        "caracteres_texte_nota": 347,
+        "ratio_texte": 0.9447,
+        "ratio_texte_nota": 0.5908
+      },
+      {
+        "id": "LEGIARTI000042776809",
+        "numero": "L414-15",
+        "caracteres_resume": 136,
+        "caracteres_texte": 144,
+        "caracteres_texte_nota": 274,
+        "ratio_texte": 0.9444,
+        "ratio_texte_nota": 0.4964
+      },
+      {
+        "id": "LEGIARTI000042777029",
+        "numero": "L343-6",
+        "caracteres_resume": 214,
+        "caracteres_texte": 227,
+        "caracteres_texte_nota": 357,
+        "ratio_texte": 0.9427,
+        "ratio_texte_nota": 0.5994
+      },
+      {
+        "id": "LEGIARTI000049056365",
+        "numero": "L251-7",
+        "caracteres_resume": 273,
+        "caracteres_texte": 290,
+        "caracteres_texte_nota": 781,
+        "ratio_texte": 0.9414,
+        "ratio_texte_nota": 0.3496
+      },
+      {
+        "id": "LEGIARTI000049975614",
+        "numero": "R911-8",
+        "caracteres_resume": 223,
+        "caracteres_texte": 237,
+        "caracteres_texte_nota": 476,
+        "ratio_texte": 0.9409,
+        "ratio_texte_nota": 0.4685
+      },
+      {
+        "id": "LEGIARTI000042777149",
+        "numero": "L330-1",
+        "caracteres_resume": 189,
+        "caracteres_texte": 201,
+        "caracteres_texte_nota": 331,
+        "ratio_texte": 0.9403,
+        "ratio_texte_nota": 0.571
+      },
+      {
+        "id": "LEGIARTI000048446980",
+        "numero": "L743-6",
+        "caracteres_resume": 185,
+        "caracteres_texte": 197,
+        "caracteres_texte_nota": 594,
+        "ratio_texte": 0.9391,
+        "ratio_texte_nota": 0.3114
+      },
+      {
+        "id": "LEGIARTI000052086452",
+        "numero": "L341-2",
+        "caracteres_resume": 416,
+        "caracteres_texte": 444,
+        "caracteres_texte_nota": 732,
+        "ratio_texte": 0.9369,
+        "ratio_texte_nota": 0.5683
+      },
+      {
+        "id": "LEGIARTI000042805658",
+        "numero": "R*651-4",
+        "caracteres_resume": 89,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 0.9368,
+        "ratio_texte_nota": 0.4064
+      },
+      {
+        "id": "LEGIARTI000042805640",
+        "numero": "R*651-10",
+        "caracteres_resume": 89,
+        "caracteres_texte": 95,
+        "caracteres_texte_nota": 219,
+        "ratio_texte": 0.9368,
+        "ratio_texte_nota": 0.4064
+      },
+      {
+        "id": "LEGIARTI000042775806",
+        "numero": "L554-1",
+        "caracteres_resume": 281,
+        "caracteres_texte": 300,
+        "caracteres_texte_nota": 1312,
+        "ratio_texte": 0.9367,
+        "ratio_texte_nota": 0.2142
+      },
+      {
+        "id": "LEGIARTI000049043444",
+        "numero": "L312-3-1",
+        "caracteres_resume": 273,
+        "caracteres_texte": 292,
+        "caracteres_texte_nota": 292,
+        "ratio_texte": 0.9349,
+        "ratio_texte_nota": 0.9349
+      },
+      {
+        "id": "LEGIARTI000052006859",
+        "numero": "R610-1",
+        "caracteres_resume": 138,
+        "caracteres_texte": 148,
+        "caracteres_texte_nota": 148,
+        "ratio_texte": 0.9324,
+        "ratio_texte_nota": 0.9324
+      },
+      {
+        "id": "LEGIARTI000042807598",
+        "numero": "R343-33",
+        "caracteres_resume": 151,
+        "caracteres_texte": 162,
+        "caracteres_texte_nota": 286,
+        "ratio_texte": 0.9321,
+        "ratio_texte_nota": 0.528
+      },
+      {
+        "id": "LEGIARTI000042774748",
+        "numero": "L761-1",
+        "caracteres_resume": 204,
+        "caracteres_texte": 219,
+        "caracteres_texte_nota": 349,
+        "ratio_texte": 0.9315,
+        "ratio_texte_nota": 0.5845
+      },
+      {
+        "id": "LEGIARTI000049056456",
+        "numero": "L614-19",
+        "caracteres_resume": 257,
+        "caracteres_texte": 276,
+        "caracteres_texte_nota": 767,
+        "ratio_texte": 0.9312,
+        "ratio_texte_nota": 0.3351
+      },
+      {
+        "id": "LEGIARTI000054214852",
+        "numero": "R531-6",
+        "caracteres_resume": 157,
+        "caracteres_texte": 169,
+        "caracteres_texte_nota": 356,
+        "ratio_texte": 0.929,
+        "ratio_texte_nota": 0.441
+      },
+      {
+        "id": "LEGIARTI000042776268",
+        "numero": "L441-3",
+        "caracteres_resume": 230,
+        "caracteres_texte": 248,
+        "caracteres_texte_nota": 378,
+        "ratio_texte": 0.9274,
+        "ratio_texte_nota": 0.6085
+      },
+      {
+        "id": "LEGIARTI000042774937",
+        "numero": "L744-3",
+        "caracteres_resume": 99,
+        "caracteres_texte": 107,
+        "caracteres_texte_nota": 237,
+        "ratio_texte": 0.9252,
+        "ratio_texte_nota": 0.4177
+      },
+      {
+        "id": "LEGIARTI000042777209",
+        "numero": "L312-3",
+        "caracteres_resume": 173,
+        "caracteres_texte": 187,
+        "caracteres_texte_nota": 317,
+        "ratio_texte": 0.9251,
+        "ratio_texte_nota": 0.5457
+      },
+      {
+        "id": "LEGIARTI000042806264",
+        "numero": "R540-1",
+        "caracteres_resume": 132,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 267,
+        "ratio_texte": 0.9231,
+        "ratio_texte_nota": 0.4944
+      },
+      {
+        "id": "LEGIARTI000049056355",
+        "numero": "L253-1",
+        "caracteres_resume": 368,
+        "caracteres_texte": 399,
+        "caracteres_texte_nota": 890,
+        "ratio_texte": 0.9223,
+        "ratio_texte_nota": 0.4135
+      },
+      {
+        "id": "LEGIARTI000049056388",
+        "numero": "L610-1",
+        "caracteres_resume": 270,
+        "caracteres_texte": 293,
+        "caracteres_texte_nota": 784,
+        "ratio_texte": 0.9215,
+        "ratio_texte_nota": 0.3444
+      },
+      {
+        "id": "LEGIARTI000042776641",
+        "numero": "L423-4",
+        "caracteres_resume": 128,
+        "caracteres_texte": 139,
+        "caracteres_texte_nota": 269,
+        "ratio_texte": 0.9209,
+        "ratio_texte_nota": 0.4758
+      },
+      {
+        "id": "LEGIARTI000045998273",
+        "numero": "D312-8-1",
+        "caracteres_resume": 300,
+        "caracteres_texte": 326,
+        "caracteres_texte_nota": 427,
+        "ratio_texte": 0.9202,
+        "ratio_texte_nota": 0.7026
+      },
+      {
+        "id": "LEGIARTI000051747320",
+        "numero": "D421-20",
+        "caracteres_resume": 119,
+        "caracteres_texte": 130,
+        "caracteres_texte_nota": 130,
+        "ratio_texte": 0.9154,
+        "ratio_texte_nota": 0.9154
+      },
+      {
+        "id": "LEGIARTI000054215297",
+        "numero": "R521-4",
+        "caracteres_resume": 313,
+        "caracteres_texte": 342,
+        "caracteres_texte_nota": 708,
+        "ratio_texte": 0.9152,
+        "ratio_texte_nota": 0.4421
+      },
+      {
+        "id": "LEGIARTI000048446881",
+        "numero": "L342-9",
+        "caracteres_resume": 363,
+        "caracteres_texte": 398,
+        "caracteres_texte_nota": 795,
+        "ratio_texte": 0.9121,
+        "ratio_texte_nota": 0.4566
+      },
+      {
+        "id": "LEGIARTI000052086424",
+        "numero": "L742-3",
+        "caracteres_resume": 180,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 486,
+        "ratio_texte": 0.9091,
+        "ratio_texte_nota": 0.3704
+      },
+      {
+        "id": "LEGIARTI000042777127",
+        "numero": "L333-2",
+        "caracteres_resume": 276,
+        "caracteres_texte": 304,
+        "caracteres_texte_nota": 434,
+        "ratio_texte": 0.9079,
+        "ratio_texte_nota": 0.6359
+      },
+      {
+        "id": "LEGIARTI000049056420",
+        "numero": "L753-8",
+        "caracteres_resume": 253,
+        "caracteres_texte": 279,
+        "caracteres_texte_nota": 770,
+        "ratio_texte": 0.9068,
+        "ratio_texte_nota": 0.3286
+      },
+      {
+        "id": "LEGIARTI000042774907",
+        "numero": "L744-13",
+        "caracteres_resume": 145,
+        "caracteres_texte": 160,
+        "caracteres_texte_nota": 290,
+        "ratio_texte": 0.9062,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000049988218",
+        "numero": "R753-5",
+        "caracteres_resume": 230,
+        "caracteres_texte": 254,
+        "caracteres_texte_nota": 493,
+        "ratio_texte": 0.9055,
+        "ratio_texte_nota": 0.4665
+      },
+      {
+        "id": "LEGIARTI000049044647",
+        "numero": "L312-1 A",
+        "caracteres_resume": 660,
+        "caracteres_texte": 729,
+        "caracteres_texte_nota": 2150,
+        "ratio_texte": 0.9053,
+        "ratio_texte_nota": 0.307
+      },
+      {
+        "id": "LEGIARTI000049055592",
+        "numero": "L412-9",
+        "caracteres_resume": 217,
+        "caracteres_texte": 240,
+        "caracteres_texte_nota": 240,
+        "ratio_texte": 0.9042,
+        "ratio_texte_nota": 0.9042
+      },
+      {
+        "id": "LEGIARTI000049046678",
+        "numero": "L613-5-1",
+        "caracteres_resume": 299,
+        "caracteres_texte": 331,
+        "caracteres_texte_nota": 822,
+        "ratio_texte": 0.9033,
+        "ratio_texte_nota": 0.3637
+      },
+      {
+        "id": "LEGIARTI000042774420",
+        "numero": "L831-1",
+        "caracteres_resume": 197,
+        "caracteres_texte": 219,
+        "caracteres_texte_nota": 349,
+        "ratio_texte": 0.8995,
+        "ratio_texte_nota": 0.5645
+      },
+      {
+        "id": "LEGIARTI000042777543",
+        "numero": "L131-1",
+        "caracteres_resume": 159,
+        "caracteres_texte": 177,
+        "caracteres_texte_nota": 307,
+        "ratio_texte": 0.8983,
+        "ratio_texte_nota": 0.5179
+      },
+      {
+        "id": "LEGIARTI000042805220",
+        "numero": "R744-45",
+        "caracteres_resume": 140,
+        "caracteres_texte": 156,
+        "caracteres_texte_nota": 280,
+        "ratio_texte": 0.8974,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000042774772",
+        "numero": "L753-12",
+        "caracteres_resume": 205,
+        "caracteres_texte": 229,
+        "caracteres_texte_nota": 359,
+        "ratio_texte": 0.8952,
+        "ratio_texte_nota": 0.571
+      },
+      {
+        "id": "LEGIARTI000042776390",
+        "numero": "L432-6",
+        "caracteres_resume": 339,
+        "caracteres_texte": 379,
+        "caracteres_texte_nota": 509,
+        "ratio_texte": 0.8945,
+        "ratio_texte_nota": 0.666
+      },
+      {
+        "id": "LEGIARTI000049975696",
+        "numero": "R922-14",
+        "caracteres_resume": 194,
+        "caracteres_texte": 217,
+        "caracteres_texte_nota": 456,
+        "ratio_texte": 0.894,
+        "ratio_texte_nota": 0.4254
+      },
+      {
+        "id": "LEGIARTI000042775104",
+        "numero": "L733-13",
+        "caracteres_resume": 92,
+        "caracteres_texte": 103,
+        "caracteres_texte_nota": 233,
+        "ratio_texte": 0.8932,
+        "ratio_texte_nota": 0.3948
+      },
+      {
+        "id": "LEGIARTI000042777087",
+        "numero": "L342-3",
+        "caracteres_resume": 186,
+        "caracteres_texte": 209,
+        "caracteres_texte_nota": 339,
+        "ratio_texte": 0.89,
+        "ratio_texte_nota": 0.5487
+      },
+      {
+        "id": "LEGIARTI000054748580",
+        "numero": "D553-10",
+        "caracteres_resume": 255,
+        "caracteres_texte": 287,
+        "caracteres_texte_nota": 627,
+        "ratio_texte": 0.8885,
+        "ratio_texte_nota": 0.4067
+      },
+      {
+        "id": "LEGIARTI000046855787",
+        "numero": "L436-11",
+        "caracteres_resume": 459,
+        "caracteres_texte": 519,
+        "caracteres_texte_nota": 718,
+        "ratio_texte": 0.8844,
+        "ratio_texte_nota": 0.6393
+      },
+      {
+        "id": "LEGIARTI000049774225",
+        "numero": "R743-21",
+        "caracteres_resume": 195,
+        "caracteres_texte": 221,
+        "caracteres_texte_nota": 351,
+        "ratio_texte": 0.8824,
+        "ratio_texte_nota": 0.5556
+      },
+      {
+        "id": "LEGIARTI000042777107",
+        "numero": "L341-3",
+        "caracteres_resume": 97,
+        "caracteres_texte": 110,
+        "caracteres_texte_nota": 240,
+        "ratio_texte": 0.8818,
+        "ratio_texte_nota": 0.4042
+      },
+      {
+        "id": "LEGIARTI000049975698",
+        "numero": "R922-15",
+        "caracteres_resume": 298,
+        "caracteres_texte": 338,
+        "caracteres_texte_nota": 577,
+        "ratio_texte": 0.8817,
+        "ratio_texte_nota": 0.5165
+      },
+      {
+        "id": "LEGIARTI000042777199",
+        "numero": "L312-6",
+        "caracteres_resume": 409,
+        "caracteres_texte": 466,
+        "caracteres_texte_nota": 596,
+        "ratio_texte": 0.8777,
+        "ratio_texte_nota": 0.6862
+      },
+      {
+        "id": "LEGIARTI000042776922",
+        "numero": "L367-4",
+        "caracteres_resume": 393,
+        "caracteres_texte": 448,
+        "caracteres_texte_nota": 578,
+        "ratio_texte": 0.8772,
+        "ratio_texte_nota": 0.6799
+      },
+      {
+        "id": "LEGIARTI000049975630",
+        "numero": "R922-2",
+        "caracteres_resume": 293,
+        "caracteres_texte": 335,
+        "caracteres_texte_nota": 574,
+        "ratio_texte": 0.8746,
+        "ratio_texte_nota": 0.5105
+      },
+      {
+        "id": "LEGIARTI000042777177",
+        "numero": "L313-7",
+        "caracteres_resume": 216,
+        "caracteres_texte": 247,
+        "caracteres_texte_nota": 377,
+        "ratio_texte": 0.8745,
+        "ratio_texte_nota": 0.5729
+      },
+      {
+        "id": "LEGIARTI000042806224",
+        "numero": "R551-10",
+        "caracteres_resume": 155,
+        "caracteres_texte": 178,
+        "caracteres_texte_nota": 302,
+        "ratio_texte": 0.8708,
+        "ratio_texte_nota": 0.5132
+      },
+      {
+        "id": "LEGIARTI000042777133",
+        "numero": "L332-3",
+        "caracteres_resume": 404,
+        "caracteres_texte": 464,
+        "caracteres_texte_nota": 1134,
+        "ratio_texte": 0.8707,
+        "ratio_texte_nota": 0.3563
+      },
+      {
+        "id": "LEGIARTI000042805008",
+        "numero": "R811-4",
+        "caracteres_resume": 232,
+        "caracteres_texte": 268,
+        "caracteres_texte_nota": 392,
+        "ratio_texte": 0.8657,
+        "ratio_texte_nota": 0.5918
+      },
+      {
+        "id": "LEGIARTI000042776629",
+        "numero": "L423-9",
+        "caracteres_resume": 114,
+        "caracteres_texte": 132,
+        "caracteres_texte_nota": 262,
+        "ratio_texte": 0.8636,
+        "ratio_texte_nota": 0.4351
+      },
+      {
+        "id": "LEGIARTI000049050381",
+        "numero": "L611-3",
+        "caracteres_resume": 107,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 124,
+        "ratio_texte": 0.8629,
+        "ratio_texte_nota": 0.8629
+      },
+      {
+        "id": "LEGIARTI000042775938",
+        "numero": "L532-15",
+        "caracteres_resume": 100,
+        "caracteres_texte": 116,
+        "caracteres_texte_nota": 246,
+        "ratio_texte": 0.8621,
+        "ratio_texte_nota": 0.4065
+      },
+      {
+        "id": "LEGIARTI000042777478",
+        "numero": "L151-2",
+        "caracteres_resume": 205,
+        "caracteres_texte": 238,
+        "caracteres_texte_nota": 368,
+        "ratio_texte": 0.8613,
+        "ratio_texte_nota": 0.5571
+      },
+      {
+        "id": "LEGIARTI000042775754",
+        "numero": "L561-15",
+        "caracteres_resume": 180,
+        "caracteres_texte": 209,
+        "caracteres_texte_nota": 339,
+        "ratio_texte": 0.8612,
+        "ratio_texte_nota": 0.531
+      },
+      {
+        "id": "LEGIARTI000042805388",
+        "numero": "R743-9",
+        "caracteres_resume": 130,
+        "caracteres_texte": 151,
+        "caracteres_texte_nota": 275,
+        "ratio_texte": 0.8609,
+        "ratio_texte_nota": 0.4727
+      },
+      {
+        "id": "LEGIARTI000042807798",
+        "numero": "R313-18",
+        "caracteres_resume": 222,
+        "caracteres_texte": 258,
+        "caracteres_texte_nota": 382,
+        "ratio_texte": 0.8605,
+        "ratio_texte_nota": 0.5812
+      },
+      {
+        "id": "LEGIARTI000042775373",
+        "numero": "L640-1",
+        "caracteres_resume": 123,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 273,
+        "ratio_texte": 0.8601,
+        "ratio_texte_nota": 0.4505
+      },
+      {
+        "id": "LEGIARTI000042807690",
+        "numero": "R342-20",
+        "caracteres_resume": 158,
+        "caracteres_texte": 184,
+        "caracteres_texte_nota": 308,
+        "ratio_texte": 0.8587,
+        "ratio_texte_nota": 0.513
+      },
+      {
+        "id": "LEGIARTI000042775166",
+        "numero": "L732-1",
+        "caracteres_resume": 72,
+        "caracteres_texte": 84,
+        "caracteres_texte_nota": 214,
+        "ratio_texte": 0.8571,
+        "ratio_texte_nota": 0.3364
+      },
+      {
+        "id": "LEGIARTI000042805000",
+        "numero": "R812-1",
+        "caracteres_resume": 90,
+        "caracteres_texte": 105,
+        "caracteres_texte_nota": 229,
+        "ratio_texte": 0.8571,
+        "ratio_texte_nota": 0.393
+      },
+      {
+        "id": "LEGIARTI000042804966",
+        "numero": "R821-3",
+        "caracteres_resume": 149,
+        "caracteres_texte": 174,
+        "caracteres_texte_nota": 298,
+        "ratio_texte": 0.8563,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000049975628",
+        "numero": "R922-1",
+        "caracteres_resume": 244,
+        "caracteres_texte": 285,
+        "caracteres_texte_nota": 524,
+        "ratio_texte": 0.8561,
+        "ratio_texte_nota": 0.4656
+      },
+      {
+        "id": "LEGIARTI000042777061",
+        "numero": "L342-14",
+        "caracteres_resume": 166,
+        "caracteres_texte": 194,
+        "caracteres_texte_nota": 324,
+        "ratio_texte": 0.8557,
+        "ratio_texte_nota": 0.5123
+      },
+      {
+        "id": "LEGIARTI000054241825",
+        "numero": "R744-10",
+        "caracteres_resume": 237,
+        "caracteres_texte": 278,
+        "caracteres_texte_nota": 483,
+        "ratio_texte": 0.8525,
+        "ratio_texte_nota": 0.4907
+      },
+      {
+        "id": "LEGIARTI000042777075",
+        "numero": "L342-8",
+        "caracteres_resume": 197,
+        "caracteres_texte": 232,
+        "caracteres_texte_nota": 362,
+        "ratio_texte": 0.8491,
+        "ratio_texte_nota": 0.5442
+      },
+      {
+        "id": "LEGIARTI000048447003",
+        "numero": "L342-12",
+        "caracteres_resume": 357,
+        "caracteres_texte": 421,
+        "caracteres_texte_nota": 818,
+        "ratio_texte": 0.848,
+        "ratio_texte_nota": 0.4364
+      },
+      {
+        "id": "LEGIARTI000048446986",
+        "numero": "L743-4",
+        "caracteres_resume": 211,
+        "caracteres_texte": 249,
+        "caracteres_texte_nota": 646,
+        "ratio_texte": 0.8474,
+        "ratio_texte_nota": 0.3266
+      },
+      {
+        "id": "LEGIARTI000042776480",
+        "numero": "L426-7",
+        "caracteres_resume": 216,
+        "caracteres_texte": 255,
+        "caracteres_texte_nota": 385,
+        "ratio_texte": 0.8471,
+        "ratio_texte_nota": 0.561
+      },
+      {
+        "id": "LEGIARTI000042805436",
+        "numero": "R733-21",
+        "caracteres_resume": 175,
+        "caracteres_texte": 207,
+        "caracteres_texte_nota": 331,
+        "ratio_texte": 0.8454,
+        "ratio_texte_nota": 0.5287
+      },
+      {
+        "id": "LEGIARTI000042804878",
+        "numero": "R*835-1",
+        "caracteres_resume": 49,
+        "caracteres_texte": 58,
+        "caracteres_texte_nota": 182,
+        "ratio_texte": 0.8448,
+        "ratio_texte_nota": 0.2692
+      },
+      {
+        "id": "LEGIARTI000042776336",
+        "numero": "L434-3",
+        "caracteres_resume": 265,
+        "caracteres_texte": 314,
+        "caracteres_texte_nota": 444,
+        "ratio_texte": 0.8439,
+        "ratio_texte_nota": 0.5968
+      },
+      {
+        "id": "LEGIARTI000054215361",
+        "numero": "R552-12",
+        "caracteres_resume": 297,
+        "caracteres_texte": 352,
+        "caracteres_texte_nota": 643,
+        "ratio_texte": 0.8438,
+        "ratio_texte_nota": 0.4619
+      },
+      {
+        "id": "LEGIARTI000045998245",
+        "numero": "D361-2-1",
+        "caracteres_resume": 258,
+        "caracteres_texte": 306,
+        "caracteres_texte_nota": 407,
+        "ratio_texte": 0.8431,
+        "ratio_texte_nota": 0.6339
+      },
+      {
+        "id": "LEGIARTI000049046705",
+        "numero": "L523-7",
+        "caracteres_resume": 188,
+        "caracteres_texte": 223,
+        "caracteres_texte_nota": 223,
+        "ratio_texte": 0.843,
+        "ratio_texte_nota": 0.843
+      },
+      {
+        "id": "LEGIARTI000042804870",
+        "numero": "R*836-1",
+        "caracteres_resume": 48,
+        "caracteres_texte": 57,
+        "caracteres_texte_nota": 181,
+        "ratio_texte": 0.8421,
+        "ratio_texte_nota": 0.2652
+      },
+      {
+        "id": "LEGIARTI000054225378",
+        "numero": "D591-13-1",
+        "caracteres_resume": 271,
+        "caracteres_texte": 322,
+        "caracteres_texte_nota": 662,
+        "ratio_texte": 0.8416,
+        "ratio_texte_nota": 0.4094
+      },
+      {
+        "id": "LEGIARTI000052086430",
+        "numero": "L741-10",
+        "caracteres_resume": 244,
+        "caracteres_texte": 290,
+        "caracteres_texte_nota": 578,
+        "ratio_texte": 0.8414,
+        "ratio_texte_nota": 0.4221
+      },
+      {
+        "id": "LEGIARTI000042776500",
+        "numero": "L426-1",
+        "caracteres_resume": 152,
+        "caracteres_texte": 181,
+        "caracteres_texte_nota": 311,
+        "ratio_texte": 0.8398,
+        "ratio_texte_nota": 0.4887
+      },
+      {
+        "id": "LEGIARTI000042806676",
+        "numero": "R511-1",
+        "caracteres_resume": 104,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 248,
+        "ratio_texte": 0.8387,
+        "ratio_texte_nota": 0.4194
+      },
+      {
+        "id": "LEGIARTI000049050177",
+        "numero": "L921-3",
+        "caracteres_resume": 259,
+        "caracteres_texte": 309,
+        "caracteres_texte_nota": 800,
+        "ratio_texte": 0.8382,
+        "ratio_texte_nota": 0.3237
+      },
+      {
+        "id": "LEGIARTI000042805182",
+        "numero": "R751-9",
+        "caracteres_resume": 93,
+        "caracteres_texte": 111,
+        "caracteres_texte_nota": 235,
+        "ratio_texte": 0.8378,
+        "ratio_texte_nota": 0.3957
+      },
+      {
+        "id": "LEGIARTI000042776538",
+        "numero": "L424-20",
+        "caracteres_resume": 170,
+        "caracteres_texte": 203,
+        "caracteres_texte_nota": 333,
+        "ratio_texte": 0.8374,
+        "ratio_texte_nota": 0.5105
+      },
+      {
+        "id": "LEGIARTI000049056435",
+        "numero": "L752-6",
+        "caracteres_resume": 236,
+        "caracteres_texte": 282,
+        "caracteres_texte_nota": 773,
+        "ratio_texte": 0.8369,
+        "ratio_texte_nota": 0.3053
+      },
+      {
+        "id": "LEGIARTI000042774634",
+        "numero": "L813-4",
+        "caracteres_resume": 87,
+        "caracteres_texte": 104,
+        "caracteres_texte_nota": 234,
+        "ratio_texte": 0.8365,
+        "ratio_texte_nota": 0.3718
+      },
+      {
+        "id": "LEGIARTI000049059467",
+        "numero": "L433-2",
+        "caracteres_resume": 188,
+        "caracteres_texte": 225,
+        "caracteres_texte_nota": 225,
+        "ratio_texte": 0.8356,
+        "ratio_texte_nota": 0.8356
+      },
+      {
+        "id": "LEGIARTI000049056371",
+        "numero": "L352-4",
+        "caracteres_resume": 228,
+        "caracteres_texte": 273,
+        "caracteres_texte_nota": 764,
+        "ratio_texte": 0.8352,
+        "ratio_texte_nota": 0.2984
+      },
+      {
+        "id": "LEGIARTI000049078393",
+        "numero": "L555-1",
+        "caracteres_resume": 235,
+        "caracteres_texte": 282,
+        "caracteres_texte_nota": 773,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.304
+      },
+      {
+        "id": "LEGIARTI000042806126",
+        "numero": "D553-9",
+        "caracteres_resume": 155,
+        "caracteres_texte": 186,
+        "caracteres_texte_nota": 310,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000045509841",
+        "numero": "R733-20",
+        "caracteres_resume": 150,
+        "caracteres_texte": 180,
+        "caracteres_texte_nota": 299,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.5017
+      },
+      {
+        "id": "LEGIARTI000042804902",
+        "numero": "R*832-1",
+        "caracteres_resume": 45,
+        "caracteres_texte": 54,
+        "caracteres_texte_nota": 178,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.2528
+      },
+      {
+        "id": "LEGIARTI000049043441",
+        "numero": "L312-1-1",
+        "caracteres_resume": 282,
+        "caracteres_texte": 339,
+        "caracteres_texte_nota": 339,
+        "ratio_texte": 0.8319,
+        "ratio_texte_nota": 0.8319
+      },
+      {
+        "id": "LEGIARTI000042777392",
+        "numero": "L231-2",
+        "caracteres_resume": 267,
+        "caracteres_texte": 321,
+        "caracteres_texte_nota": 451,
+        "ratio_texte": 0.8318,
+        "ratio_texte_nota": 0.592
+      },
+      {
+        "id": "LEGIARTI000052086427",
+        "numero": "L742-1",
+        "caracteres_resume": 242,
+        "caracteres_texte": 291,
+        "caracteres_texte_nota": 579,
+        "ratio_texte": 0.8316,
+        "ratio_texte_nota": 0.418
+      },
+      {
+        "id": "LEGIARTI000042775354",
+        "numero": "L651-1",
+        "caracteres_resume": 182,
+        "caracteres_texte": 219,
+        "caracteres_texte_nota": 349,
+        "ratio_texte": 0.8311,
+        "ratio_texte_nota": 0.5215
+      },
+      {
+        "id": "LEGIARTI000042777318",
+        "numero": "L251-8",
+        "caracteres_resume": 113,
+        "caracteres_texte": 136,
+        "caracteres_texte_nota": 266,
+        "ratio_texte": 0.8309,
+        "ratio_texte_nota": 0.4248
+      },
+      {
+        "id": "LEGIARTI000054215338",
+        "numero": "R531-3",
+        "caracteres_resume": 172,
+        "caracteres_texte": 207,
+        "caracteres_texte_nota": 380,
+        "ratio_texte": 0.8309,
+        "ratio_texte_nota": 0.4526
+      },
+      {
+        "id": "LEGIARTI000042806044",
+        "numero": "R561-11",
+        "caracteres_resume": 92,
+        "caracteres_texte": 111,
+        "caracteres_texte_nota": 235,
+        "ratio_texte": 0.8288,
+        "ratio_texte_nota": 0.3915
+      },
+      {
+        "id": "LEGIARTI000042777137",
+        "numero": "L332-1",
+        "caracteres_resume": 232,
+        "caracteres_texte": 281,
+        "caracteres_texte_nota": 411,
+        "ratio_texte": 0.8256,
+        "ratio_texte_nota": 0.5645
+      },
+      {
+        "id": "LEGIARTI000048446862",
+        "numero": "L343-3",
+        "caracteres_resume": 442,
+        "caracteres_texte": 536,
+        "caracteres_texte_nota": 933,
+        "ratio_texte": 0.8246,
+        "ratio_texte_nota": 0.4737
+      },
+      {
+        "id": "LEGIARTI000048446971",
+        "numero": "L743-11",
+        "caracteres_resume": 192,
+        "caracteres_texte": 233,
+        "caracteres_texte_nota": 630,
+        "ratio_texte": 0.824,
+        "ratio_texte_nota": 0.3048
+      },
+      {
+        "id": "LEGIARTI000042777071",
+        "numero": "L342-10",
+        "caracteres_resume": 135,
+        "caracteres_texte": 164,
+        "caracteres_texte_nota": 294,
+        "ratio_texte": 0.8232,
+        "ratio_texte_nota": 0.4592
+      },
+      {
+        "id": "LEGIARTI000042807090",
+        "numero": "R426-1",
+        "caracteres_resume": 163,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 322,
+        "ratio_texte": 0.8232,
+        "ratio_texte_nota": 0.5062
+      },
+      {
+        "id": "LEGIARTI000049052683",
+        "numero": "L421-21",
+        "caracteres_resume": 442,
+        "caracteres_texte": 537,
+        "caracteres_texte_nota": 667,
+        "ratio_texte": 0.8231,
+        "ratio_texte_nota": 0.6627
+      },
+      {
+        "id": "LEGIARTI000042774396",
+        "numero": "L831-9",
+        "caracteres_resume": 105,
+        "caracteres_texte": 128,
+        "caracteres_texte_nota": 258,
+        "ratio_texte": 0.8203,
+        "ratio_texte_nota": 0.407
+      },
+      {
+        "id": "LEGIARTI000042804894",
+        "numero": "R*833-1",
+        "caracteres_resume": 41,
+        "caracteres_texte": 50,
+        "caracteres_texte_nota": 174,
+        "ratio_texte": 0.82,
+        "ratio_texte_nota": 0.2356
+      },
+      {
+        "id": "LEGIARTI000042777364",
+        "numero": "L234-3",
+        "caracteres_resume": 282,
+        "caracteres_texte": 344,
+        "caracteres_texte_nota": 474,
+        "ratio_texte": 0.8198,
+        "ratio_texte_nota": 0.5949
+      },
+      {
+        "id": "LEGIARTI000042807566",
+        "numero": "R361-1",
+        "caracteres_resume": 179,
+        "caracteres_texte": 219,
+        "caracteres_texte_nota": 343,
+        "ratio_texte": 0.8174,
+        "ratio_texte_nota": 0.5219
+      },
+      {
+        "id": "LEGIARTI000049050422",
+        "numero": "L732-5",
+        "caracteres_resume": 492,
+        "caracteres_texte": 602,
+        "caracteres_texte_nota": 1521,
+        "ratio_texte": 0.8173,
+        "ratio_texte_nota": 0.3235
+      },
+      {
+        "id": "LEGIARTI000042807304",
+        "numero": "D421-30",
+        "caracteres_resume": 142,
+        "caracteres_texte": 174,
+        "caracteres_texte_nota": 298,
+        "ratio_texte": 0.8161,
+        "ratio_texte_nota": 0.4765
+      },
+      {
+        "id": "LEGIARTI000049975706",
+        "numero": "R922-19",
+        "caracteres_resume": 338,
+        "caracteres_texte": 415,
+        "caracteres_texte_nota": 654,
+        "ratio_texte": 0.8145,
+        "ratio_texte_nota": 0.5168
+      },
+      {
+        "id": "LEGIARTI000042776203",
+        "numero": "L446-5",
+        "caracteres_resume": 504,
+        "caracteres_texte": 619,
+        "caracteres_texte_nota": 749,
+        "ratio_texte": 0.8142,
+        "ratio_texte_nota": 0.6729
+      },
+      {
+        "id": "LEGIARTI000042777466",
+        "numero": "L153-2",
+        "caracteres_resume": 131,
+        "caracteres_texte": 161,
+        "caracteres_texte_nota": 291,
+        "ratio_texte": 0.8137,
+        "ratio_texte_nota": 0.4502
+      },
+      {
+        "id": "LEGIARTI000042805210",
+        "numero": "R750-1",
+        "caracteres_resume": 166,
+        "caracteres_texte": 204,
+        "caracteres_texte_nota": 328,
+        "ratio_texte": 0.8137,
+        "ratio_texte_nota": 0.5061
+      },
+      {
+        "id": "LEGIARTI000042807942",
+        "numero": "R281-1",
+        "caracteres_resume": 178,
+        "caracteres_texte": 219,
+        "caracteres_texte_nota": 343,
+        "ratio_texte": 0.8128,
+        "ratio_texte_nota": 0.519
+      },
+      {
+        "id": "LEGIARTI000042777167",
+        "numero": "L321-1",
+        "caracteres_resume": 272,
+        "caracteres_texte": 335,
+        "caracteres_texte_nota": 465,
+        "ratio_texte": 0.8119,
+        "ratio_texte_nota": 0.5849
+      },
+      {
+        "id": "LEGIARTI000042777117",
+        "numero": "L340-1",
+        "caracteres_resume": 116,
+        "caracteres_texte": 143,
+        "caracteres_texte_nota": 273,
+        "ratio_texte": 0.8112,
+        "ratio_texte_nota": 0.4249
+      },
+      {
+        "id": "LEGIARTI000042777394",
+        "numero": "L231-1",
+        "caracteres_resume": 119,
+        "caracteres_texte": 147,
+        "caracteres_texte_nota": 277,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.4296
+      },
+      {
+        "id": "LEGIARTI000048446944",
+        "numero": "L743-24",
+        "caracteres_resume": 221,
+        "caracteres_texte": 273,
+        "caracteres_texte_nota": 670,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.3299
+      },
+      {
+        "id": "LEGIARTI000042807378",
+        "numero": "D421-6",
+        "caracteres_resume": 153,
+        "caracteres_texte": 189,
+        "caracteres_texte_nota": 313,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.4888
+      },
+      {
+        "id": "LEGIARTI000052006880",
+        "numero": "R730-1",
+        "caracteres_resume": 165,
+        "caracteres_texte": 204,
+        "caracteres_texte_nota": 204,
+        "ratio_texte": 0.8088,
+        "ratio_texte_nota": 0.8088
+      },
+      {
+        "id": "LEGIARTI000049975027",
+        "numero": "R131-6-2",
+        "caracteres_resume": 296,
+        "caracteres_texte": 366,
+        "caracteres_texte_nota": 715,
+        "ratio_texte": 0.8087,
+        "ratio_texte_nota": 0.414
+      },
+      {
+        "id": "LEGIARTI000048446868",
+        "numero": "L342-17",
+        "caracteres_resume": 456,
+        "caracteres_texte": 564,
+        "caracteres_texte_nota": 961,
+        "ratio_texte": 0.8085,
+        "ratio_texte_nota": 0.4745
+      },
+      {
+        "id": "LEGIARTI000042776837",
+        "numero": "L414-2",
+        "caracteres_resume": 105,
+        "caracteres_texte": 130,
+        "caracteres_texte_nota": 260,
+        "ratio_texte": 0.8077,
+        "ratio_texte_nota": 0.4038
+      },
+      {
+        "id": "LEGIARTI000042806912",
+        "numero": "R432-15",
+        "caracteres_resume": 221,
+        "caracteres_texte": 274,
+        "caracteres_texte_nota": 398,
+        "ratio_texte": 0.8066,
+        "ratio_texte_nota": 0.5553
+      },
+      {
+        "id": "LEGIARTI000049975638",
+        "numero": "R922-3",
+        "caracteres_resume": 253,
+        "caracteres_texte": 315,
+        "caracteres_texte_nota": 554,
+        "ratio_texte": 0.8032,
+        "ratio_texte_nota": 0.4567
+      },
+      {
+        "id": "LEGIARTI000042777161",
+        "numero": "L322-1",
+        "caracteres_resume": 155,
+        "caracteres_texte": 193,
+        "caracteres_texte_nota": 323,
+        "ratio_texte": 0.8031,
+        "ratio_texte_nota": 0.4799
+      },
+      {
+        "id": "LEGIARTI000042807790",
+        "numero": "R*321-1",
+        "caracteres_resume": 102,
+        "caracteres_texte": 127,
+        "caracteres_texte_nota": 251,
+        "ratio_texte": 0.8031,
+        "ratio_texte_nota": 0.4064
+      },
+      {
+        "id": "LEGIARTI000048446889",
+        "numero": "L342-5",
+        "caracteres_resume": 460,
+        "caracteres_texte": 573,
+        "caracteres_texte_nota": 970,
+        "ratio_texte": 0.8028,
+        "ratio_texte_nota": 0.4742
+      },
+      {
+        "id": "LEGIARTI000042806052",
+        "numero": "R561-7",
+        "caracteres_resume": 81,
+        "caracteres_texte": 101,
+        "caracteres_texte_nota": 225,
+        "ratio_texte": 0.802,
+        "ratio_texte_nota": 0.36
+      },
+      {
+        "id": "LEGIARTI000042777031",
+        "numero": "L343-5",
+        "caracteres_resume": 255,
+        "caracteres_texte": 318,
+        "caracteres_texte_nota": 448,
+        "ratio_texte": 0.8019,
+        "ratio_texte_nota": 0.5692
+      },
+      {
+        "id": "LEGIARTI000042807414",
+        "numero": "D414-3",
+        "caracteres_resume": 105,
+        "caracteres_texte": 131,
+        "caracteres_texte_nota": 255,
+        "ratio_texte": 0.8015,
+        "ratio_texte_nota": 0.4118
+      },
+      {
+        "id": "LEGIARTI000051562098",
+        "numero": "L421-7",
+        "caracteres_resume": 248,
+        "caracteres_texte": 310,
+        "caracteres_texte_nota": 310,
+        "ratio_texte": 0.8,
+        "ratio_texte_nota": 0.8
+      },
+      {
+        "id": "LEGIARTI000042806390",
+        "numero": "R532-24",
+        "caracteres_resume": 136,
+        "caracteres_texte": 170,
+        "caracteres_texte_nota": 294,
+        "ratio_texte": 0.8,
+        "ratio_texte_nota": 0.4626
+      }
+    ]
+  },
+  "p2_hors_outre_mer": {
+    "articles": 1136,
+    "non_comparables": {
+      "resume": 0,
+      "texte_vide": 0,
+      "texte_nota_vide": 0
+    },
+    "caracteres": {
+      "resume": 337796,
+      "texte": 796172,
+      "texte_nota": 953837
+    },
+    "comparaisons": {
+      "texte": {
+        "comparables": 1136,
+        "ratio_median": 0.5257,
+        "ratio_global": 0.4243,
+        "ge_80_pct": 89,
+        "ge_90_pct": 43,
+        "ge_100_pct": 18,
+        "ge_seuil": 89
+      },
+      "texte_nota": {
+        "comparables": 1136,
+        "ratio_median": 0.3986,
+        "ratio_global": 0.3541,
+        "ge_80_pct": 6,
+        "ge_90_pct": 2,
+        "ge_100_pct": 0,
+        "ge_seuil": 6
+      }
+    },
+    "articles_au_seuil": [
+      {
+        "id": "LEGIARTI000054227104",
+        "numero": "D553-7",
+        "caracteres_resume": 242,
+        "caracteres_texte": 147,
+        "caracteres_texte_nota": 487,
+        "ratio_texte": 1.6463,
+        "ratio_texte_nota": 0.4969
+      },
+      {
+        "id": "LEGIARTI000054212024",
+        "numero": "R343-11-1",
+        "caracteres_resume": 335,
+        "caracteres_texte": 234,
+        "caracteres_texte_nota": 600,
+        "ratio_texte": 1.4316,
+        "ratio_texte_nota": 0.5583
+      },
+      {
+        "id": "LEGIARTI000049050395",
+        "numero": "L741-5",
+        "caracteres_resume": 136,
+        "caracteres_texte": 97,
+        "caracteres_texte_nota": 244,
+        "ratio_texte": 1.4021,
+        "ratio_texte_nota": 0.5574
+      },
+      {
+        "id": "LEGIARTI000045998669",
+        "numero": "D312-4",
+        "caracteres_resume": 193,
+        "caracteres_texte": 138,
+        "caracteres_texte_nota": 239,
+        "ratio_texte": 1.3986,
+        "ratio_texte_nota": 0.8075
+      },
+      {
+        "id": "LEGIARTI000048446873",
+        "numero": "L342-16",
+        "caracteres_resume": 302,
+        "caracteres_texte": 229,
+        "caracteres_texte_nota": 626,
+        "ratio_texte": 1.3188,
+        "ratio_texte_nota": 0.4824
+      },
+      {
+        "id": "LEGIARTI000049976005",
+        "numero": "R615-6",
+        "caracteres_resume": 182,
+        "caracteres_texte": 138,
+        "caracteres_texte_nota": 377,
+        "ratio_texte": 1.3188,
+        "ratio_texte_nota": 0.4828
+      },
+      {
+        "id": "LEGIARTI000049975700",
+        "numero": "R922-16",
+        "caracteres_resume": 240,
+        "caracteres_texte": 195,
+        "caracteres_texte_nota": 434,
+        "ratio_texte": 1.2308,
+        "ratio_texte_nota": 0.553
+      },
+      {
+        "id": "LEGIARTI000052086448",
+        "numero": "L342-1",
+        "caracteres_resume": 361,
+        "caracteres_texte": 306,
+        "caracteres_texte_nota": 594,
+        "ratio_texte": 1.1797,
+        "ratio_texte_nota": 0.6077
+      },
+      {
+        "id": "LEGIARTI000049976055",
+        "numero": "R721-3-1",
+        "caracteres_resume": 232,
+        "caracteres_texte": 201,
+        "caracteres_texte_nota": 440,
+        "ratio_texte": 1.1542,
+        "ratio_texte_nota": 0.5273
+      },
+      {
+        "id": "LEGIARTI000049975716",
+        "numero": "R922-24",
+        "caracteres_resume": 275,
+        "caracteres_texte": 247,
+        "caracteres_texte_nota": 486,
+        "ratio_texte": 1.1134,
+        "ratio_texte_nota": 0.5658
+      },
+      {
+        "id": "LEGIARTI000049975612",
+        "numero": "R911-7",
+        "caracteres_resume": 309,
+        "caracteres_texte": 286,
+        "caracteres_texte_nota": 525,
+        "ratio_texte": 1.0804,
+        "ratio_texte_nota": 0.5886
+      },
+      {
+        "id": "LEGIARTI000054214365",
+        "numero": "R921-2",
+        "caracteres_resume": 376,
+        "caracteres_texte": 363,
+        "caracteres_texte_nota": 778,
+        "ratio_texte": 1.0358,
+        "ratio_texte_nota": 0.4833
+      },
+      {
+        "id": "LEGIARTI000042777380",
+        "numero": "L233-2",
+        "caracteres_resume": 492,
+        "caracteres_texte": 477,
+        "caracteres_texte_nota": 1357,
+        "ratio_texte": 1.0314,
+        "ratio_texte_nota": 0.3626
+      },
+      {
+        "id": "LEGIARTI000049998845",
+        "numero": "R413-2",
+        "caracteres_resume": 367,
+        "caracteres_texte": 359,
+        "caracteres_texte_nota": 774,
+        "ratio_texte": 1.0223,
+        "ratio_texte_nota": 0.4742
+      },
+      {
+        "id": "LEGIARTI000054301706",
+        "numero": "R422-2",
+        "caracteres_resume": 301,
+        "caracteres_texte": 295,
+        "caracteres_texte_nota": 707,
+        "ratio_texte": 1.0203,
+        "ratio_texte_nota": 0.4257
+      },
+      {
+        "id": "LEGIARTI000042775385",
+        "numero": "L632-3",
+        "caracteres_resume": 57,
+        "caracteres_texte": 56,
+        "caracteres_texte_nota": 186,
+        "ratio_texte": 1.0179,
+        "ratio_texte_nota": 0.3065
+      },
+      {
+        "id": "LEGIARTI000049975726",
+        "numero": "R922-26",
+        "caracteres_resume": 243,
+        "caracteres_texte": 240,
+        "caracteres_texte_nota": 586,
+        "ratio_texte": 1.0125,
+        "ratio_texte_nota": 0.4147
+      },
+      {
+        "id": "LEGIARTI000049050426",
+        "numero": "L732-4",
+        "caracteres_resume": 425,
+        "caracteres_texte": 425,
+        "caracteres_texte_nota": 1344,
+        "ratio_texte": 1.0,
+        "ratio_texte_nota": 0.3162
+      },
+      {
+        "id": "LEGIARTI000049988215",
+        "numero": "R754-8",
+        "caracteres_resume": 262,
+        "caracteres_texte": 268,
+        "caracteres_texte_nota": 507,
+        "ratio_texte": 0.9776,
+        "ratio_texte_nota": 0.5168
+      },
+      {
+        "id": "LEGIARTI000048446877",
+        "numero": "L342-11",
+        "caracteres_resume": 332,
+        "caracteres_texte": 344,
+        "caracteres_texte_nota": 741,
+        "ratio_texte": 0.9651,
+        "ratio_texte_nota": 0.448
+      },
+      {
+        "id": "LEGIARTI000042774602",
+        "numero": "L813-16",
+        "caracteres_resume": 128,
+        "caracteres_texte": 135,
+        "caracteres_texte_nota": 265,
+        "ratio_texte": 0.9481,
+        "ratio_texte_nota": 0.483
+      },
+      {
+        "id": "LEGIARTI000049056427",
+        "numero": "L752-8",
+        "caracteres_resume": 264,
+        "caracteres_texte": 279,
+        "caracteres_texte_nota": 770,
+        "ratio_texte": 0.9462,
+        "ratio_texte_nota": 0.3429
+      },
+      {
+        "id": "LEGIARTI000049976062",
+        "numero": "R623-1",
+        "caracteres_resume": 206,
+        "caracteres_texte": 218,
+        "caracteres_texte_nota": 457,
+        "ratio_texte": 0.945,
+        "ratio_texte_nota": 0.4508
+      },
+      {
+        "id": "LEGIARTI000042777029",
+        "numero": "L343-6",
+        "caracteres_resume": 214,
+        "caracteres_texte": 227,
+        "caracteres_texte_nota": 357,
+        "ratio_texte": 0.9427,
+        "ratio_texte_nota": 0.5994
+      },
+      {
+        "id": "LEGIARTI000049056365",
+        "numero": "L251-7",
+        "caracteres_resume": 273,
+        "caracteres_texte": 290,
+        "caracteres_texte_nota": 781,
+        "ratio_texte": 0.9414,
+        "ratio_texte_nota": 0.3496
+      },
+      {
+        "id": "LEGIARTI000049975614",
+        "numero": "R911-8",
+        "caracteres_resume": 223,
+        "caracteres_texte": 237,
+        "caracteres_texte_nota": 476,
+        "ratio_texte": 0.9409,
+        "ratio_texte_nota": 0.4685
+      },
+      {
+        "id": "LEGIARTI000052086452",
+        "numero": "L341-2",
+        "caracteres_resume": 416,
+        "caracteres_texte": 444,
+        "caracteres_texte_nota": 732,
+        "ratio_texte": 0.9369,
+        "ratio_texte_nota": 0.5683
+      },
+      {
+        "id": "LEGIARTI000042775806",
+        "numero": "L554-1",
+        "caracteres_resume": 281,
+        "caracteres_texte": 300,
+        "caracteres_texte_nota": 1312,
+        "ratio_texte": 0.9367,
+        "ratio_texte_nota": 0.2142
+      },
+      {
+        "id": "LEGIARTI000049056456",
+        "numero": "L614-19",
+        "caracteres_resume": 257,
+        "caracteres_texte": 276,
+        "caracteres_texte_nota": 767,
+        "ratio_texte": 0.9312,
+        "ratio_texte_nota": 0.3351
+      },
+      {
+        "id": "LEGIARTI000042776268",
+        "numero": "L441-3",
+        "caracteres_resume": 230,
+        "caracteres_texte": 248,
+        "caracteres_texte_nota": 378,
+        "ratio_texte": 0.9274,
+        "ratio_texte_nota": 0.6085
+      },
+      {
+        "id": "LEGIARTI000042777209",
+        "numero": "L312-3",
+        "caracteres_resume": 173,
+        "caracteres_texte": 187,
+        "caracteres_texte_nota": 317,
+        "ratio_texte": 0.9251,
+        "ratio_texte_nota": 0.5457
+      },
+      {
+        "id": "LEGIARTI000049056388",
+        "numero": "L610-1",
+        "caracteres_resume": 270,
+        "caracteres_texte": 293,
+        "caracteres_texte_nota": 784,
+        "ratio_texte": 0.9215,
+        "ratio_texte_nota": 0.3444
+      },
+      {
+        "id": "LEGIARTI000042776641",
+        "numero": "L423-4",
+        "caracteres_resume": 128,
+        "caracteres_texte": 139,
+        "caracteres_texte_nota": 269,
+        "ratio_texte": 0.9209,
+        "ratio_texte_nota": 0.4758
+      },
+      {
+        "id": "LEGIARTI000045998273",
+        "numero": "D312-8-1",
+        "caracteres_resume": 300,
+        "caracteres_texte": 326,
+        "caracteres_texte_nota": 427,
+        "ratio_texte": 0.9202,
+        "ratio_texte_nota": 0.7026
+      },
+      {
+        "id": "LEGIARTI000051747320",
+        "numero": "D421-20",
+        "caracteres_resume": 119,
+        "caracteres_texte": 130,
+        "caracteres_texte_nota": 130,
+        "ratio_texte": 0.9154,
+        "ratio_texte_nota": 0.9154
+      },
+      {
+        "id": "LEGIARTI000054215297",
+        "numero": "R521-4",
+        "caracteres_resume": 313,
+        "caracteres_texte": 342,
+        "caracteres_texte_nota": 708,
+        "ratio_texte": 0.9152,
+        "ratio_texte_nota": 0.4421
+      },
+      {
+        "id": "LEGIARTI000052086424",
+        "numero": "L742-3",
+        "caracteres_resume": 180,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 486,
+        "ratio_texte": 0.9091,
+        "ratio_texte_nota": 0.3704
+      },
+      {
+        "id": "LEGIARTI000042777127",
+        "numero": "L333-2",
+        "caracteres_resume": 276,
+        "caracteres_texte": 304,
+        "caracteres_texte_nota": 434,
+        "ratio_texte": 0.9079,
+        "ratio_texte_nota": 0.6359
+      },
+      {
+        "id": "LEGIARTI000049056420",
+        "numero": "L753-8",
+        "caracteres_resume": 253,
+        "caracteres_texte": 279,
+        "caracteres_texte_nota": 770,
+        "ratio_texte": 0.9068,
+        "ratio_texte_nota": 0.3286
+      },
+      {
+        "id": "LEGIARTI000049988218",
+        "numero": "R753-5",
+        "caracteres_resume": 230,
+        "caracteres_texte": 254,
+        "caracteres_texte_nota": 493,
+        "ratio_texte": 0.9055,
+        "ratio_texte_nota": 0.4665
+      },
+      {
+        "id": "LEGIARTI000049044647",
+        "numero": "L312-1 A",
+        "caracteres_resume": 660,
+        "caracteres_texte": 729,
+        "caracteres_texte_nota": 2150,
+        "ratio_texte": 0.9053,
+        "ratio_texte_nota": 0.307
+      },
+      {
+        "id": "LEGIARTI000049055592",
+        "numero": "L412-9",
+        "caracteres_resume": 217,
+        "caracteres_texte": 240,
+        "caracteres_texte_nota": 240,
+        "ratio_texte": 0.9042,
+        "ratio_texte_nota": 0.9042
+      },
+      {
+        "id": "LEGIARTI000049046678",
+        "numero": "L613-5-1",
+        "caracteres_resume": 299,
+        "caracteres_texte": 331,
+        "caracteres_texte_nota": 822,
+        "ratio_texte": 0.9033,
+        "ratio_texte_nota": 0.3637
+      },
+      {
+        "id": "LEGIARTI000042776390",
+        "numero": "L432-6",
+        "caracteres_resume": 339,
+        "caracteres_texte": 379,
+        "caracteres_texte_nota": 509,
+        "ratio_texte": 0.8945,
+        "ratio_texte_nota": 0.666
+      },
+      {
+        "id": "LEGIARTI000049774225",
+        "numero": "R743-21",
+        "caracteres_resume": 195,
+        "caracteres_texte": 221,
+        "caracteres_texte_nota": 351,
+        "ratio_texte": 0.8824,
+        "ratio_texte_nota": 0.5556
+      },
+      {
+        "id": "LEGIARTI000049975698",
+        "numero": "R922-15",
+        "caracteres_resume": 298,
+        "caracteres_texte": 338,
+        "caracteres_texte_nota": 577,
+        "ratio_texte": 0.8817,
+        "ratio_texte_nota": 0.5165
+      },
+      {
+        "id": "LEGIARTI000042806224",
+        "numero": "R551-10",
+        "caracteres_resume": 155,
+        "caracteres_texte": 178,
+        "caracteres_texte_nota": 302,
+        "ratio_texte": 0.8708,
+        "ratio_texte_nota": 0.5132
+      },
+      {
+        "id": "LEGIARTI000042777133",
+        "numero": "L332-3",
+        "caracteres_resume": 404,
+        "caracteres_texte": 464,
+        "caracteres_texte_nota": 1134,
+        "ratio_texte": 0.8707,
+        "ratio_texte_nota": 0.3563
+      },
+      {
+        "id": "LEGIARTI000042776629",
+        "numero": "L423-9",
+        "caracteres_resume": 114,
+        "caracteres_texte": 132,
+        "caracteres_texte_nota": 262,
+        "ratio_texte": 0.8636,
+        "ratio_texte_nota": 0.4351
+      },
+      {
+        "id": "LEGIARTI000049050381",
+        "numero": "L611-3",
+        "caracteres_resume": 107,
+        "caracteres_texte": 124,
+        "caracteres_texte_nota": 124,
+        "ratio_texte": 0.8629,
+        "ratio_texte_nota": 0.8629
+      },
+      {
+        "id": "LEGIARTI000042807690",
+        "numero": "R342-20",
+        "caracteres_resume": 158,
+        "caracteres_texte": 184,
+        "caracteres_texte_nota": 308,
+        "ratio_texte": 0.8587,
+        "ratio_texte_nota": 0.513
+      },
+      {
+        "id": "LEGIARTI000049975628",
+        "numero": "R922-1",
+        "caracteres_resume": 244,
+        "caracteres_texte": 285,
+        "caracteres_texte_nota": 524,
+        "ratio_texte": 0.8561,
+        "ratio_texte_nota": 0.4656
+      },
+      {
+        "id": "LEGIARTI000042777075",
+        "numero": "L342-8",
+        "caracteres_resume": 197,
+        "caracteres_texte": 232,
+        "caracteres_texte_nota": 362,
+        "ratio_texte": 0.8491,
+        "ratio_texte_nota": 0.5442
+      },
+      {
+        "id": "LEGIARTI000048447003",
+        "numero": "L342-12",
+        "caracteres_resume": 357,
+        "caracteres_texte": 421,
+        "caracteres_texte_nota": 818,
+        "ratio_texte": 0.848,
+        "ratio_texte_nota": 0.4364
+      },
+      {
+        "id": "LEGIARTI000048446986",
+        "numero": "L743-4",
+        "caracteres_resume": 211,
+        "caracteres_texte": 249,
+        "caracteres_texte_nota": 646,
+        "ratio_texte": 0.8474,
+        "ratio_texte_nota": 0.3266
+      },
+      {
+        "id": "LEGIARTI000042776480",
+        "numero": "L426-7",
+        "caracteres_resume": 216,
+        "caracteres_texte": 255,
+        "caracteres_texte_nota": 385,
+        "ratio_texte": 0.8471,
+        "ratio_texte_nota": 0.561
+      },
+      {
+        "id": "LEGIARTI000042776336",
+        "numero": "L434-3",
+        "caracteres_resume": 265,
+        "caracteres_texte": 314,
+        "caracteres_texte_nota": 444,
+        "ratio_texte": 0.8439,
+        "ratio_texte_nota": 0.5968
+      },
+      {
+        "id": "LEGIARTI000054215361",
+        "numero": "R552-12",
+        "caracteres_resume": 297,
+        "caracteres_texte": 352,
+        "caracteres_texte_nota": 643,
+        "ratio_texte": 0.8438,
+        "ratio_texte_nota": 0.4619
+      },
+      {
+        "id": "LEGIARTI000052086430",
+        "numero": "L741-10",
+        "caracteres_resume": 244,
+        "caracteres_texte": 290,
+        "caracteres_texte_nota": 578,
+        "ratio_texte": 0.8414,
+        "ratio_texte_nota": 0.4221
+      },
+      {
+        "id": "LEGIARTI000042776500",
+        "numero": "L426-1",
+        "caracteres_resume": 152,
+        "caracteres_texte": 181,
+        "caracteres_texte_nota": 311,
+        "ratio_texte": 0.8398,
+        "ratio_texte_nota": 0.4887
+      },
+      {
+        "id": "LEGIARTI000042776538",
+        "numero": "L424-20",
+        "caracteres_resume": 170,
+        "caracteres_texte": 203,
+        "caracteres_texte_nota": 333,
+        "ratio_texte": 0.8374,
+        "ratio_texte_nota": 0.5105
+      },
+      {
+        "id": "LEGIARTI000049056435",
+        "numero": "L752-6",
+        "caracteres_resume": 236,
+        "caracteres_texte": 282,
+        "caracteres_texte_nota": 773,
+        "ratio_texte": 0.8369,
+        "ratio_texte_nota": 0.3053
+      },
+      {
+        "id": "LEGIARTI000042774634",
+        "numero": "L813-4",
+        "caracteres_resume": 87,
+        "caracteres_texte": 104,
+        "caracteres_texte_nota": 234,
+        "ratio_texte": 0.8365,
+        "ratio_texte_nota": 0.3718
+      },
+      {
+        "id": "LEGIARTI000049059467",
+        "numero": "L433-2",
+        "caracteres_resume": 188,
+        "caracteres_texte": 225,
+        "caracteres_texte_nota": 225,
+        "ratio_texte": 0.8356,
+        "ratio_texte_nota": 0.8356
+      },
+      {
+        "id": "LEGIARTI000049056371",
+        "numero": "L352-4",
+        "caracteres_resume": 228,
+        "caracteres_texte": 273,
+        "caracteres_texte_nota": 764,
+        "ratio_texte": 0.8352,
+        "ratio_texte_nota": 0.2984
+      },
+      {
+        "id": "LEGIARTI000049078393",
+        "numero": "L555-1",
+        "caracteres_resume": 235,
+        "caracteres_texte": 282,
+        "caracteres_texte_nota": 773,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.304
+      },
+      {
+        "id": "LEGIARTI000042806126",
+        "numero": "D553-9",
+        "caracteres_resume": 155,
+        "caracteres_texte": 186,
+        "caracteres_texte_nota": 310,
+        "ratio_texte": 0.8333,
+        "ratio_texte_nota": 0.5
+      },
+      {
+        "id": "LEGIARTI000042777392",
+        "numero": "L231-2",
+        "caracteres_resume": 267,
+        "caracteres_texte": 321,
+        "caracteres_texte_nota": 451,
+        "ratio_texte": 0.8318,
+        "ratio_texte_nota": 0.592
+      },
+      {
+        "id": "LEGIARTI000052086427",
+        "numero": "L742-1",
+        "caracteres_resume": 242,
+        "caracteres_texte": 291,
+        "caracteres_texte_nota": 579,
+        "ratio_texte": 0.8316,
+        "ratio_texte_nota": 0.418
+      },
+      {
+        "id": "LEGIARTI000042806044",
+        "numero": "R561-11",
+        "caracteres_resume": 92,
+        "caracteres_texte": 111,
+        "caracteres_texte_nota": 235,
+        "ratio_texte": 0.8288,
+        "ratio_texte_nota": 0.3915
+      },
+      {
+        "id": "LEGIARTI000042777137",
+        "numero": "L332-1",
+        "caracteres_resume": 232,
+        "caracteres_texte": 281,
+        "caracteres_texte_nota": 411,
+        "ratio_texte": 0.8256,
+        "ratio_texte_nota": 0.5645
+      },
+      {
+        "id": "LEGIARTI000048446971",
+        "numero": "L743-11",
+        "caracteres_resume": 192,
+        "caracteres_texte": 233,
+        "caracteres_texte_nota": 630,
+        "ratio_texte": 0.824,
+        "ratio_texte_nota": 0.3048
+      },
+      {
+        "id": "LEGIARTI000042807090",
+        "numero": "R426-1",
+        "caracteres_resume": 163,
+        "caracteres_texte": 198,
+        "caracteres_texte_nota": 322,
+        "ratio_texte": 0.8232,
+        "ratio_texte_nota": 0.5062
+      },
+      {
+        "id": "LEGIARTI000049052683",
+        "numero": "L421-21",
+        "caracteres_resume": 442,
+        "caracteres_texte": 537,
+        "caracteres_texte_nota": 667,
+        "ratio_texte": 0.8231,
+        "ratio_texte_nota": 0.6627
+      },
+      {
+        "id": "LEGIARTI000042777364",
+        "numero": "L234-3",
+        "caracteres_resume": 282,
+        "caracteres_texte": 344,
+        "caracteres_texte_nota": 474,
+        "ratio_texte": 0.8198,
+        "ratio_texte_nota": 0.5949
+      },
+      {
+        "id": "LEGIARTI000049050422",
+        "numero": "L732-5",
+        "caracteres_resume": 492,
+        "caracteres_texte": 602,
+        "caracteres_texte_nota": 1521,
+        "ratio_texte": 0.8173,
+        "ratio_texte_nota": 0.3235
+      },
+      {
+        "id": "LEGIARTI000049975706",
+        "numero": "R922-19",
+        "caracteres_resume": 338,
+        "caracteres_texte": 415,
+        "caracteres_texte_nota": 654,
+        "ratio_texte": 0.8145,
+        "ratio_texte_nota": 0.5168
+      },
+      {
+        "id": "LEGIARTI000042776203",
+        "numero": "L446-5",
+        "caracteres_resume": 504,
+        "caracteres_texte": 619,
+        "caracteres_texte_nota": 749,
+        "ratio_texte": 0.8142,
+        "ratio_texte_nota": 0.6729
+      },
+      {
+        "id": "LEGIARTI000042777167",
+        "numero": "L321-1",
+        "caracteres_resume": 272,
+        "caracteres_texte": 335,
+        "caracteres_texte_nota": 465,
+        "ratio_texte": 0.8119,
+        "ratio_texte_nota": 0.5849
+      },
+      {
+        "id": "LEGIARTI000042777394",
+        "numero": "L231-1",
+        "caracteres_resume": 119,
+        "caracteres_texte": 147,
+        "caracteres_texte_nota": 277,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.4296
+      },
+      {
+        "id": "LEGIARTI000048446944",
+        "numero": "L743-24",
+        "caracteres_resume": 221,
+        "caracteres_texte": 273,
+        "caracteres_texte_nota": 670,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.3299
+      },
+      {
+        "id": "LEGIARTI000042807378",
+        "numero": "D421-6",
+        "caracteres_resume": 153,
+        "caracteres_texte": 189,
+        "caracteres_texte_nota": 313,
+        "ratio_texte": 0.8095,
+        "ratio_texte_nota": 0.4888
+      },
+      {
+        "id": "LEGIARTI000048446868",
+        "numero": "L342-17",
+        "caracteres_resume": 456,
+        "caracteres_texte": 564,
+        "caracteres_texte_nota": 961,
+        "ratio_texte": 0.8085,
+        "ratio_texte_nota": 0.4745
+      },
+      {
+        "id": "LEGIARTI000042776837",
+        "numero": "L414-2",
+        "caracteres_resume": 105,
+        "caracteres_texte": 130,
+        "caracteres_texte_nota": 260,
+        "ratio_texte": 0.8077,
+        "ratio_texte_nota": 0.4038
+      },
+      {
+        "id": "LEGIARTI000049975638",
+        "numero": "R922-3",
+        "caracteres_resume": 253,
+        "caracteres_texte": 315,
+        "caracteres_texte_nota": 554,
+        "ratio_texte": 0.8032,
+        "ratio_texte_nota": 0.4567
+      },
+      {
+        "id": "LEGIARTI000042777161",
+        "numero": "L322-1",
+        "caracteres_resume": 155,
+        "caracteres_texte": 193,
+        "caracteres_texte_nota": 323,
+        "ratio_texte": 0.8031,
+        "ratio_texte_nota": 0.4799
+      },
+      {
+        "id": "LEGIARTI000048446889",
+        "numero": "L342-5",
+        "caracteres_resume": 460,
+        "caracteres_texte": 573,
+        "caracteres_texte_nota": 970,
+        "ratio_texte": 0.8028,
+        "ratio_texte_nota": 0.4742
+      },
+      {
+        "id": "LEGIARTI000051562098",
+        "numero": "L421-7",
+        "caracteres_resume": 248,
+        "caracteres_texte": 310,
+        "caracteres_texte_nota": 310,
+        "ratio_texte": 0.8,
+        "ratio_texte_nota": 0.8
+      },
+      {
+        "id": "LEGIARTI000042806390",
+        "numero": "R532-24",
+        "caracteres_resume": 136,
+        "caracteres_texte": 170,
+        "caracteres_texte_nota": 294,
+        "ratio_texte": 0.8,
+        "ratio_texte_nota": 0.4626
+      }
+    ]
+  }
+}

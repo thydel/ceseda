@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "critere": "danger",
+    "motif": "Vérifier la portée et les exceptions à la garantie du délai minimal avant entretien."
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "critere": "importance",
+    "motif": "Vérifier si les décisions susceptibles de recours sont décrites ou seulement désignées par renvoi."
+  },
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les exclusions d'asile sont explicitées au-delà des renvois dans la source."
+  },
+  {
+    "id": "LEGIARTI000049056365",
+    "numero": "L251-7",
+    "critere": "importance",
+    "motif": "Vérifier les modalités de recours et l'applicabilité temporelle en nota."
+  },
+  {
+    "id": "LEGIARTI000049050684",
+    "numero": "L252-2",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation de la protection décennale et de la dérogation liée à la condamnation."
+  },
+  {
+    "id": "LEGIARTI000042777294",
+    "numero": "L263-1",
+    "critere": "danger",
+    "motif": "Vérifier le renvoi inhabituel au chapitre I du titre IV et la portée de la rétention."
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "critere": "importance",
+    "motif": "Vérifier la portée exacte des réserves constitutionnelles sur le visa après OQTF."
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "critere": "danger",
+    "motif": "Vérifier le délai d'exécution et les exceptions humanitaires à l'obstacle de cinq ans."
+  },
+  {
+    "id": "LEGIARTI000042777195",
+    "numero": "L312-7",
+    "critere": "frequence",
+    "motif": "Vérifier si la nota précise le calendrier ou le champ de mise en œuvre de l'autorisation ETIAS."
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "critere": "importance",
+    "motif": "Vérifier le dispositif exact de l'annulation partielle relatif aux refus aux frontières intérieures."
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "critere": "danger",
+    "motif": "Vérifier les conditions précises de réadmission dans lesquelles un refus reste possible."
+  },
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "critere": "danger",
+    "motif": "Vérifier si les cas autorisant exceptionnellement le maintien du mineur sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "critere": "importance",
+    "motif": "Vérifier si le délai de recours est précisé dans le texte et contrôler la note d'entrée en vigueur."
+  },
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation du délai d'appel, de son caractère non suspensif et de l'exécution d'office."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "importance",
+    "motif": "Vérifier la liste des documents admis et les visas conférant les droits attachés aux cartes."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "danger",
+    "motif": "Vérifier les réserves et la portée de l'obligation de document de séjour."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "importance",
+    "motif": "Consulter la liste exhaustive des douze catégories dispensées, condensée dans le résumé."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de séjour et de régularisation concernées."
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "critere": "importance",
+    "motif": "Vérifier les catégories et références exactes des visas ouvrant droit à la carte correspondante."
+  },
+  {
+    "id": "LEGIARTI000049055594",
+    "numero": "L412-10",
+    "critere": "danger",
+    "motif": "Vérifier la formulation des exclusions au retrait ou au refus de renouvellement."
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "critere": "importance",
+    "motif": "Consulter les dix-sept catégories exactes dispensées du contrat."
+  },
+  {
+    "id": "LEGIARTI000051562103",
+    "numero": "L413-5",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de titres concernées."
+  },
+  {
+    "id": "LEGIARTI000049052366",
+    "numero": "L413-7",
+    "critere": "importance",
+    "motif": "Vérifier les premières cartes soumises à l'intégration et la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000042776833",
+    "numero": "L414-4",
+    "critere": "importance",
+    "motif": "Vérifier la liste exhaustive des huit situations de délivrance."
+  },
+  {
+    "id": "LEGIARTI000042776833",
+    "numero": "L414-4",
+    "critere": "danger",
+    "motif": "Vérifier les restrictions liées à la filiation et à la résidence."
+  },
+  {
+    "id": "LEGIARTI000049052363",
+    "numero": "L421-2",
+    "critere": "danger",
+    "motif": "Vérifier si les conditions supplémentaires de première carte pluriannuelle sont explicitées au-delà du renvoi."
+  },
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "critere": "importance",
+    "motif": "Vérifier la définition exacte des entreprises innovantes et les bénéficiaires de la garantie chômage."
+  },
+  {
+    "id": "LEGIARTI000049052463",
+    "numero": "L421-9",
+    "critere": "danger",
+    "motif": "Vérifier les conditions du titre et la limitation de la protection chômage."
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "critere": "importance",
+    "motif": "Vérifier les durées, conditions et motifs de refus ou de retrait condensés."
+  },
+  {
+    "id": "LEGIARTI000051562061",
+    "numero": "L421-11",
+    "critere": "danger",
+    "motif": "Lire les motifs obligatoires ou facultatifs de refus et de retrait liés à l'employeur."
+  },
+  {
+    "id": "LEGIARTI000051562049",
+    "numero": "L421-22",
+    "critere": "importance",
+    "motif": "Vérifier le renouvellement de plein droit et les conditions des proches, notamment le renvoi final."
+  },
+  {
+    "id": "LEGIARTI000042776707",
+    "numero": "L421-31",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation entre l'autorisation de travailler et l'exclusion expresse du salariat."
+  },
+  {
+    "id": "LEGIARTI000049052674",
+    "numero": "L421-35",
+    "critere": "importance",
+    "motif": "Identifier les fondements exacts de titres délivrés de droit aux jeunes souhaitant travailler."
+  },
+  {
+    "id": "LEGIARTI000049052674",
+    "numero": "L421-35",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre les catégories de droit et les titres seulement sollicitables."
+  },
+  {
+    "id": "LEGIARTI000042776603",
+    "numero": "L423-19",
+    "critere": "danger",
+    "motif": "Vérifier si les catégories exclues du retrait sont précisées et la portée de l'avis préalable."
+  },
+  {
+    "id": "LEGIARTI000049059507",
+    "numero": "L424-6",
+    "critere": "importance",
+    "motif": "Vérifier la formulation de la réserve au retrait après cinq ans de séjour régulier."
+  },
+  {
+    "id": "LEGIARTI000049059507",
+    "numero": "L424-6",
+    "critere": "danger",
+    "motif": "Lire la réserve atypique relative à la menace grave et au retour volontaire sans en inverser la formulation."
+  },
+  {
+    "id": "LEGIARTI000042776560",
+    "numero": "L424-10",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi aux exceptions du droit au travail de L414-11."
+  },
+  {
+    "id": "LEGIARTI000042776540",
+    "numero": "L424-19",
+    "critere": "importance",
+    "motif": "Vérifier la formulation du point de départ retenu pour les unions postérieures dans le régime des apatrides."
+  },
+  {
+    "id": "LEGIARTI000042776500",
+    "numero": "L426-1",
+    "critere": "frequence",
+    "motif": "Vérifier si les conditions d'acquisition de nationalité sont décrites dans le texte au-delà du renvoi."
+  },
+  {
+    "id": "LEGIARTI000042776490",
+    "numero": "L426-4",
+    "critere": "importance",
+    "motif": "Identifier les cartes admissibles et les renvois applicables à la carte permanente."
+  },
+  {
+    "id": "LEGIARTI000042776490",
+    "numero": "L426-4",
+    "critere": "danger",
+    "motif": "Vérifier les dispositions applicables et le titre de substitution après retrait."
+  },
+  {
+    "id": "LEGIARTI000049052657",
+    "numero": "L426-11",
+    "critere": "importance",
+    "motif": "Identifier les titres exacts délivrables et les ressources admissibles."
+  },
+  {
+    "id": "LEGIARTI000049052657",
+    "numero": "L426-11",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions, ressources et délai de demande."
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "critere": "danger",
+    "motif": "Vérifier les allocations exclues du calcul et les dispenses distinctes de ressources."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "importance",
+    "motif": "Lire la liste exhaustive des titres exclus."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "frequence",
+    "motif": "Identifier toutes les catégories concernées par les exclusions."
+  },
+  {
+    "id": "LEGIARTI000049052504",
+    "numero": "L426-18",
+    "critere": "danger",
+    "motif": "Vérifier les limites exactes de l'exclusion de L426-17."
+  },
+  {
+    "id": "LEGIARTI000049043201",
+    "numero": "L432-1-1",
+    "critere": "importance",
+    "motif": "Identifier les références exactes et les conditions des faits pénaux visés."
+  },
+  {
+    "id": "LEGIARTI000049043201",
+    "numero": "L432-1-1",
+    "critere": "danger",
+    "motif": "Vérifier que les faits exposant à condamnation et les conditions liées à la victime sont bien les motifs retenus."
+  },
+  {
+    "id": "LEGIARTI000051562086",
+    "numero": "L432-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions exactes à la résidence habituelle et au défaut d'activité."
+  },
+  {
+    "id": "LEGIARTI000049059481",
+    "numero": "L432-12",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi au 1° de L432-3 et les protections et conditions de délivrance de l'autorisation provisoire."
+  },
+  {
+    "id": "LEGIARTI000049059476",
+    "numero": "L432-13",
+    "critere": "importance",
+    "motif": "Lire les références exactes des cartes soumises à consultation obligatoire."
+  },
+  {
+    "id": "LEGIARTI000049059476",
+    "numero": "L432-13",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de titres et de décisions relevant de la commission."
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "critere": "importance",
+    "motif": "Vérifier le nota du Conseil d'État sur la cessation d'applicabilité du deuxième alinéa."
+  },
+  {
+    "id": "LEGIARTI000049052354",
+    "numero": "L433-4",
+    "critere": "importance",
+    "motif": "Vérifier les cinq conditions précises et la distinction entre première délivrance et renouvellement."
+  },
+  {
+    "id": "LEGIARTI000049052354",
+    "numero": "L433-4",
+    "critere": "danger",
+    "motif": "Lire la portée de l'exception d'assiduité, de la dispense linguistique et du seuil d'examen."
+  },
+  {
+    "id": "LEGIARTI000042776346",
+    "numero": "L433-7",
+    "critere": "importance",
+    "motif": "Identifier les fondements de cartes de résident omis de la liste condensée."
+  },
+  {
+    "id": "LEGIARTI000042776324",
+    "numero": "L434-8",
+    "critere": "importance",
+    "motif": "Identifier les exclusions exactes de ressources et les dispenses."
+  },
+  {
+    "id": "LEGIARTI000042776324",
+    "numero": "L434-8",
+    "critere": "danger",
+    "motif": "Vérifier le plafond de seuil et les conditions cumulatives des dispenses."
+  },
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "critere": "importance",
+    "motif": "Vérifier la durée d'application et la portée du pouvoir discrétionnaire."
+  },
+  {
+    "id": "LEGIARTI000049044146",
+    "numero": "L435-4",
+    "critere": "danger",
+    "motif": "Lire les exclusions de périodes et l'interdiction liée au bulletin n° 2."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "importance",
+    "motif": "Consulter les nombreuses adaptations précises de titres, droits et procédures."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "danger",
+    "motif": "Lire les suppressions de garanties et les restrictions familiales et d'admission exceptionnelle non détaillées."
+  },
+  {
+    "id": "LEGIARTI000052092121",
+    "numero": "L441-7",
+    "critere": "frequence",
+    "motif": "Identifier l'ensemble des démarches courantes modifiées localement."
+  },
+  {
+    "id": "LEGIARTI000042776256",
+    "numero": "L441-8",
+    "critere": "importance",
+    "motif": "Identifier les titres et proches dispensés de la limitation ou du visa."
+  },
+  {
+    "id": "LEGIARTI000042776256",
+    "numero": "L441-8",
+    "critere": "danger",
+    "motif": "Vérifier les conditions du visa spécial et les critères de maintien irrégulier ou d'ordre public."
+  },
+  {
+    "id": "LEGIARTI000042776179",
+    "numero": "L511-6",
+    "critere": "importance",
+    "motif": "Vérifier si les clauses de la convention sont détaillées ou seulement référencées."
+  },
+  {
+    "id": "LEGIARTI000042776175",
+    "numero": "L511-8",
+    "critere": "danger",
+    "motif": "Vérifier les conditions exactes de cessation et les cas de fin du statut à tout moment."
+  },
+  {
+    "id": "LEGIARTI000042776141",
+    "numero": "L520-2",
+    "critere": "danger",
+    "motif": "Vérifier si la portée des exclusions de procédure est exposée au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042776127",
+    "numero": "L521-5",
+    "critere": "danger",
+    "motif": "Vérifier si les conséquences du renvoi au titre VII sont détaillées dans le texte."
+  },
+  {
+    "id": "LEGIARTI000042776123",
+    "numero": "L521-7",
+    "critere": "danger",
+    "motif": "Vérifier la formulation des refus et exclusions de délivrance de l'attestation."
+  },
+  {
+    "id": "LEGIARTI000052086370",
+    "numero": "L523-1",
+    "critere": "danger",
+    "motif": "Vérifier les conditions précises distinguant assignation et rétention et le champ par type de document."
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "critere": "importance",
+    "motif": "Identifier les critères complets du risque de fuite et les circonstances cumulatives."
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "critere": "danger",
+    "motif": "Vérifier les conditions Schengen et la formulation cumulative du défaut de coopération."
+  },
+  {
+    "id": "LEGIARTI000049046697",
+    "numero": "L523-3",
+    "critere": "danger",
+    "motif": "Vérifier le délai de maintien et les exclusions du régime de rétention."
+  },
+  {
+    "id": "LEGIARTI000052086366",
+    "numero": "L523-6",
+    "critere": "danger",
+    "motif": "Identifier les règles distinctes selon clôture, rejet ou irrecevabilité et le plafond de poursuite."
+  },
+  {
+    "id": "LEGIARTI000042776013",
+    "numero": "L531-27",
+    "critere": "danger",
+    "motif": "Lire les six motifs exacts et les conditions du délai de 90 jours."
+  },
+  {
+    "id": "LEGIARTI000042776006",
+    "numero": "L531-30",
+    "critere": "importance",
+    "motif": "Vérifier la délimitation exacte des exceptions à la protection procédurale des mineurs isolés."
+  },
+  {
+    "id": "LEGIARTI000049051265",
+    "numero": "L531-38",
+    "critere": "danger",
+    "motif": "Lire les quatre motifs exacts et les conditions de clôture."
+  },
+  {
+    "id": "LEGIARTI000049051259",
+    "numero": "L531-39",
+    "critere": "danger",
+    "motif": "Identifier les deux cas de notification réputée acquise et vérifier leur articulation avec L531-38."
+  },
+  {
+    "id": "LEGIARTI000054215129",
+    "numero": "L532-1",
+    "critere": "importance",
+    "motif": "Vérifier la liste de décisions et la note d'applicabilité aux demandes introduites dès le 12 juin 2026."
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "critere": "importance",
+    "motif": "Lire les références exactes et les exceptions à la fin anticipée du maintien."
+  },
+  {
+    "id": "LEGIARTI000042775920",
+    "numero": "L542-2",
+    "critere": "danger",
+    "motif": "Vérifier chacune des causes immédiates de fin du maintien et les garanties conventionnelles."
+  },
+  {
+    "id": "LEGIARTI000042775864",
+    "numero": "L551-14",
+    "critere": "importance",
+    "motif": "Identifier les événements et les dates exactes de fin d'accueil selon les recours."
+  },
+  {
+    "id": "LEGIARTI000042775864",
+    "numero": "L551-14",
+    "critere": "danger",
+    "motif": "Vérifier les échéances et la possibilité d'adaptation ou remplacement de l'allocation."
+  },
+  {
+    "id": "LEGIARTI000049051282",
+    "numero": "L551-16",
+    "critere": "danger",
+    "motif": "Lire les six motifs et les trois cas ouverts au rétablissement avec les garanties d'observations."
+  },
+  {
+    "id": "LEGIARTI000042775830",
+    "numero": "L552-11",
+    "critere": "danger",
+    "motif": "Vérifier la portée exacte des exclusions et la réserve à l'exclusion d'hébergement."
+  },
+  {
+    "id": "LEGIARTI000042775818",
+    "numero": "L552-15",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions et la portée de l'exécution immédiate après mise en demeure."
+  },
+  {
+    "id": "LEGIARTI000042775806",
+    "numero": "L554-1",
+    "critere": "importance",
+    "motif": "Vérifier l'annulation partielle par le Conseil d'État concernant les demandeurs sous transfert."
+  },
+  {
+    "id": "LEGIARTI000042775786",
+    "numero": "L561-2",
+    "critere": "importance",
+    "motif": "Vérifier les catégories familiales exactes et la date d'appréciation de l'âge."
+  },
+  {
+    "id": "LEGIARTI000042775772",
+    "numero": "L561-8",
+    "critere": "danger",
+    "motif": "Lire les conditions de l'examen obligatoire et les garanties de maintien de protection."
+  },
+  {
+    "id": "LEGIARTI000042775726",
+    "numero": "L572-2",
+    "critere": "danger",
+    "motif": "Lire les références exactes des mesures déclenchant la réduction du délai à 48 heures."
+  },
+  {
+    "id": "LEGIARTI000042775683",
+    "numero": "L581-3",
+    "critere": "danger",
+    "motif": "Vérifier la durée de protection et les conditions exactes du refus lié à la protection dans un autre État."
+  },
+  {
+    "id": "LEGIARTI000042775660",
+    "numero": "L582-1",
+    "critere": "importance",
+    "motif": "Vérifier si la définition conventionnelle de l'apatridie figure dans l'article ou reste un renvoi."
+  },
+  {
+    "id": "LEGIARTI000042775646",
+    "numero": "L582-6",
+    "critere": "importance",
+    "motif": "Vérifier si les garanties de représentation et recherche familiale sont explicitées ou seulement référencées."
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations locales précises occultées par la synthèse."
+  },
+  {
+    "id": "LEGIARTI000051908683",
+    "numero": "L592-2",
+    "critere": "danger",
+    "motif": "Vérifier les suppressions de réserves et les adaptations d'emploi et logement."
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations locales précises de procédure et d'accueil."
+  },
+  {
+    "id": "LEGIARTI000051908677",
+    "numero": "L593-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions à la procédure et les règles locales d'accès aux droits."
+  },
+  {
+    "id": "LEGIARTI000049056388",
+    "numero": "L610-1",
+    "critere": "danger",
+    "motif": "Vérifier si le texte expose les conséquences des dispositions applicables ou seulement leurs références."
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "critere": "importance",
+    "motif": "Lire les six fondements et conditions exactes de l'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042775578",
+    "numero": "L611-1",
+    "critere": "danger",
+    "motif": "Vérifier les réserves, notamment le titre valide, le droit au maintien et la durée du séjour régulier."
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "critere": "importance",
+    "motif": "Identifier les huit situations complètes caractérisant le risque de fuite."
+  },
+  {
+    "id": "LEGIARTI000042775564",
+    "numero": "L612-3",
+    "critere": "danger",
+    "motif": "Lire les conditions relatives aux documents, empreintes et garanties de représentation."
+  },
+  {
+    "id": "LEGIARTI000042775550",
+    "numero": "L612-9",
+    "critere": "danger",
+    "motif": "Vérifier les titres protégés et les exceptions à cette protection."
+  },
+  {
+    "id": "LEGIARTI000042775427",
+    "numero": "L621-6",
+    "critere": "danger",
+    "motif": "Lire les six motifs précis de remise, notamment l'opposition et le rejet selon la durée de mobilité."
+  },
+  {
+    "id": "LEGIARTI000049050678",
+    "numero": "L631-2",
+    "critere": "importance",
+    "motif": "Identifier les quatre catégories protégées et les conditions et dérogations précises."
+  },
+  {
+    "id": "LEGIARTI000049050678",
+    "numero": "L631-2",
+    "critere": "danger",
+    "motif": "Lire les dérogations de condamnation, polygamie, proches, fonctions protégées et irrégularité."
+  },
+  {
+    "id": "LEGIARTI000049050672",
+    "numero": "L631-3",
+    "critere": "importance",
+    "motif": "Vérifier les cinq protections renforcées et les exceptions exactes."
+  },
+  {
+    "id": "LEGIARTI000049050672",
+    "numero": "L631-3",
+    "critere": "danger",
+    "motif": "Lire les seuils pénaux, les faits et les cas d'irrégularité permettant de déroger aux protections."
+  },
+  {
+    "id": "LEGIARTI000042775407",
+    "numero": "L630-1",
+    "critere": "danger",
+    "motif": "Vérifier si les règles de fond de l’expulsion du livre II sont exposées au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042775377",
+    "numero": "L632-7",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives, la limite temporelle et l'accord des proches."
+  },
+  {
+    "id": "LEGIARTI000042775365",
+    "numero": "L641-3",
+    "critere": "danger",
+    "motif": "Vérifier la limite aux peines anciennes et les conditions du visa après relèvement ou exécution."
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "critere": "importance",
+    "motif": "Identifier les adaptations précises judiciaires et les motifs locaux d'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042775305",
+    "numero": "L654-2",
+    "critere": "danger",
+    "motif": "Vérifier la rédaction des motifs supplémentaires et la limitation territoriale."
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "critere": "importance",
+    "motif": "Lire les adaptations judiciaires et les exclusions précises."
+  },
+  {
+    "id": "LEGIARTI000042775299",
+    "numero": "L655-2",
+    "critere": "danger",
+    "motif": "Vérifier les motifs supplémentaires et la portée territoriale de l'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "critere": "importance",
+    "motif": "Identifier les adaptations précises de procédure, aide juridictionnelle et motifs locaux."
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "critere": "danger",
+    "motif": "Lire les motifs locaux supplémentaires et vérifier les limites territoriales."
+  },
+  {
+    "id": "LEGIARTI000042775273",
+    "numero": "L711-2",
+    "critere": "danger",
+    "motif": "Vérifier la liste des pays écartés et l'exception de garde effective du mineur."
+  },
+  {
+    "id": "LEGIARTI000049056446",
+    "numero": "L721-5",
+    "critere": "importance",
+    "motif": "Vérifier les voies de recours spécifiques et la possibilité de recours distinct après notification ultérieure."
+  },
+  {
+    "id": "LEGIARTI000042775230",
+    "numero": "L722-2",
+    "critere": "danger",
+    "motif": "Vérifier si le texte expose les effets de la procédure L733-8 au-delà de son renvoi et des deux dispenses."
+  },
+  {
+    "id": "LEGIARTI000042775212",
+    "numero": "L722-7",
+    "critere": "danger",
+    "motif": "Vérifier les délais et la réserve explicite concernant les mesures de contrainte."
+  },
+  {
+    "id": "LEGIARTI000042775188",
+    "numero": "L730-2",
+    "critere": "danger",
+    "motif": "Vérifier si les restrictions applicables aux étrangers du livre II sont détaillées au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "importance",
+    "motif": "Identifier les huit fondements et les conditions de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049056441",
+    "numero": "L731-1",
+    "critere": "danger",
+    "motif": "Vérifier les conditions exactes de perspective raisonnable et de réassignation."
+  },
+  {
+    "id": "LEGIARTI000049050426",
+    "numero": "L732-4",
+    "critere": "danger",
+    "motif": "Vérifier les plafonds, restrictions de renouvellement et réserve constitutionnelle."
+  },
+  {
+    "id": "LEGIARTI000049050422",
+    "numero": "L732-5",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions au plafond, la motivation après cinq ans et la réserve constitutionnelle."
+  },
+  {
+    "id": "LEGIARTI000048446937",
+    "numero": "L733-7",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de l'obstruction, les finalités de la visite et la recherche documentaire."
+  },
+  {
+    "id": "LEGIARTI000048446933",
+    "numero": "L733-8",
+    "critere": "danger",
+    "motif": "Vérifier le contrôle judiciaire, les finalités de la visite et les mesures de contrainte possibles."
+  },
+  {
+    "id": "LEGIARTI000042775090",
+    "numero": "L733-17",
+    "critere": "danger",
+    "motif": "Vérifier si les sanctions sont détaillées ou uniquement désignées par renvoi."
+  },
+  {
+    "id": "LEGIARTI000052086299",
+    "numero": "L741-6",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives de recours à la contrainte et les garanties de procès-verbal."
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "importance",
+    "motif": "Vérifier le mécanisme de nouveau placement et les plafonds cumulés."
+  },
+  {
+    "id": "LEGIARTI000054527414",
+    "numero": "L741-7",
+    "critere": "danger",
+    "motif": "Lire les conditions de réitération, délais, maxima et contrôle judiciaire."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "importance",
+    "motif": "Lire la liste des infractions et les critères cumulatifs de prolongation exceptionnelle."
+  },
+  {
+    "id": "LEGIARTI000054527403",
+    "numero": "L742-6",
+    "critere": "danger",
+    "motif": "Vérifier le seuil pénal, la menace particulière et la durée maximale applicable."
+  },
+  {
+    "id": "LEGIARTI000054527398",
+    "numero": "L742-7",
+    "critere": "danger",
+    "motif": "Confirmer le plafond total exceptionnel et les cas auxquels renvoie la prolongation."
+  },
+  {
+    "id": "LEGIARTI000049051380",
+    "numero": "L743-22",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de l'effet suspensif et ses cas automatiques."
+  },
+  {
+    "id": "LEGIARTI000042774883",
+    "numero": "L751-2",
+    "critere": "danger",
+    "motif": "Vérifier les exceptions à la fin immédiate et la possibilité de réitération de l'assignation."
+  },
+  {
+    "id": "LEGIARTI000048447014",
+    "numero": "L751-5",
+    "critere": "danger",
+    "motif": "Lire les conditions de conduite et de visite, la nullité et la rétention éventuelle."
+  },
+  {
+    "id": "LEGIARTI000052086421",
+    "numero": "L751-9",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives et les cas de cessation ou poursuite de la rétention."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "importance",
+    "motif": "Identifier les douze critères exacts de risque de fuite."
+  },
+  {
+    "id": "LEGIARTI000049050953",
+    "numero": "L751-10",
+    "critere": "danger",
+    "motif": "Vérifier les conditions cumulatives d'hébergement et coopération et la réserve concernant les documents."
+  },
+  {
+    "id": "LEGIARTI000042774861",
+    "numero": "L751-11",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions applicables figurent dans le texte au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042774839",
+    "numero": "L752-4",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions générales de rétention sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042774802",
+    "numero": "L753-1",
+    "critere": "danger",
+    "motif": "Vérifier le lien temporel avec la demande d'asile et les conditions de poursuite de la contrainte."
+  },
+  {
+    "id": "LEGIARTI000042774794",
+    "numero": "L753-4",
+    "critere": "danger",
+    "motif": "Vérifier si les effets des dispositions générales de rétention sont détaillés dans le texte."
+  },
+  {
+    "id": "LEGIARTI000042774768",
+    "numero": "L754-1",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai, l'exception des faits postérieurs et le cas d'éloignement imminent."
+  },
+  {
+    "id": "LEGIARTI000042774652",
+    "numero": "L812-2",
+    "critere": "danger",
+    "motif": "Vérifier la distinction des contrôles avec ou sans contrôle d'identité et les limites temporelles et géographiques."
+  },
+  {
+    "id": "LEGIARTI000042774628",
+    "numero": "L813-6",
+    "critere": "danger",
+    "motif": "Lire les exceptions exactes à l'attente de l'avocat et les modalités d'accès aux pièces."
+  },
+  {
+    "id": "LEGIARTI000042774586",
+    "numero": "L821-1",
+    "critere": "danger",
+    "motif": "Lire les conditions Schengen visées, les dérogations et la condition de constatation."
+  },
+  {
+    "id": "LEGIARTI000042774582",
+    "numero": "L821-2",
+    "critere": "danger",
+    "motif": "Vérifier le champ du contrôle frontalier et les conditions du refus de prélèvements sanctionné."
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "critere": "danger",
+    "motif": "Lire les cinq circonstances aggravantes et les conditions du passage à quinze ans."
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "critere": "importance",
+    "motif": "Identifier les proches exemptés et l'étendue précise de la protection humanitaire."
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "critere": "danger",
+    "motif": "Vérifier le champ limité à la circulation et au séjour, les réserves et les exceptions familiales."
+  },
+  {
+    "id": "LEGIARTI000042774465",
+    "numero": "L824-1",
+    "critere": "danger",
+    "motif": "Vérifier le libellé de la peine d'emprisonnement dépourvu d'unité et l'interdiction complémentaire."
+  },
+  {
+    "id": "LEGIARTI000043911515",
+    "numero": "L824-9",
+    "critere": "danger",
+    "motif": "Lire la réserve constitutionnelle sur les tests de dépistage et l'intention de soustraction."
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "importance",
+    "motif": "Vérifier le renvoi aux délais réglementaires et la note transitoire concernant les demandes d'asile."
+  },
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "critere": "danger",
+    "motif": "Lire les délais de jugement lors d'une contrainte en cours d'instance et le terme de demande d'aide juridictionnelle."
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "critere": "danger",
+    "motif": "Vérifier que le délai de recours est désormais fixé par décret et non chiffré dans l'article."
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "critere": "danger",
+    "motif": "Vérifier si les règles bilatérales sont exposées dans l'article au-delà du renvoi à l'annexe."
+  },
+  {
+    "id": "LEGIARTI000043407476",
+    "numero": "R*122-3",
+    "critere": "importance",
+    "motif": "Identifier les compétences précises et les autorités administratives des trois aéroports."
+  },
+  {
+    "id": "LEGIARTI000042808066",
+    "numero": "R233-1",
+    "critere": "danger",
+    "motif": "Lire les références de couverture maladie, le plafond de ressources et les critères de charge sociale."
+  },
+  {
+    "id": "LEGIARTI000042808048",
+    "numero": "R233-9",
+    "critere": "importance",
+    "motif": "Lire les exceptions de divorce, garde, violences et droit de visite."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "importance",
+    "motif": "Vérifier les délais, pièces, assurances et absences préservant la validité."
+  },
+  {
+    "id": "LEGIARTI000042808034",
+    "numero": "R233-15",
+    "critere": "danger",
+    "motif": "Lire les conditions de preuve, les vérifications non systématiques et les obligations de renouvellement."
+  },
+  {
+    "id": "LEGIARTI000042808018",
+    "numero": "R234-4",
+    "critere": "importance",
+    "motif": "Identifier les cinq voies, l'assimilation des périodes d'activité et les dispenses liées au conjoint."
+  },
+  {
+    "id": "LEGIARTI000042807998",
+    "numero": "R240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les contenus des exceptions sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000042807984",
+    "numero": "R251-3",
+    "critere": "danger",
+    "motif": "Vérifier si le texte précise les délais et règles contentieuses au-delà du renvoi."
+  },
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "critere": "importance",
+    "motif": "Vérifier la répartition des autorités et le renvoi aux conditions d'application du décret."
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "critere": "danger",
+    "motif": "Lire le point de départ du délai et vérifier la nota d'application."
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "critere": "danger",
+    "motif": "Identifier les règles contentieuses et les dispositions expressément exclues."
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "critere": "danger",
+    "motif": "Vérifier le délai, l'irrecevabilité et le renvoi aux conditions d'application."
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes du rejet implicite et la nota d'application."
+  },
+  {
+    "id": "LEGIARTI000042807808",
+    "numero": "R313-14",
+    "critere": "importance",
+    "motif": "Identifier les onze catégories exactes et les documents dont elles sont dispensées."
+  },
+  {
+    "id": "LEGIARTI000049774280",
+    "numero": "R342-10",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai d'appel en cas d'absence et les règles de prorogation."
+  },
+  {
+    "id": "LEGIARTI000054212024",
+    "numero": "R343-11-1",
+    "critere": "importance",
+    "motif": "Vérifier le périmètre des visites et la note transitoire relative au 12 juin 2026."
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "importance",
+    "motif": "Vérifier le champ, les dispenses et le contrat exact visé par la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "danger",
+    "motif": "Lire les conditions de signature au renouvellement et les exceptions."
+  },
+  {
+    "id": "LEGIARTI000049998841",
+    "numero": "R413-4",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de résiliation, la présentation d'observations et le nota relatif au contrat d'engagement."
+  },
+  {
+    "id": "LEGIARTI000051908031",
+    "numero": "R413-15",
+    "critere": "danger",
+    "motif": "Lire les justificatifs B1, les aménagements ou dispenses pour handicap et la dispense d'examen des plus de 65 ans."
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "importance",
+    "motif": "Identifier les conditions de protection chômage, la prolongation liée aux infractions et le nouvel employeur."
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "danger",
+    "motif": "Lire les durées exactes de protection contre le retrait et les cas de prolongation."
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "critere": "importance",
+    "motif": "Vérifier la liste des cartes et les conditions de délivrance de l'autorisation provisoire."
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "critere": "importance",
+    "motif": "Identifier les catégories précises de cartes talent soumises à la justification d'exercice réglementé."
+  },
+  {
+    "id": "LEGIARTI000055025230",
+    "numero": "R421-24 A",
+    "critere": "danger",
+    "motif": "Lire le point de départ du délai de six mois, les motifs liés à l'employeur et la prolongation liée aux droits d'assurance."
+  },
+  {
+    "id": "LEGIARTI000055027004",
+    "numero": "R421-37-7",
+    "critere": "danger",
+    "motif": "Lire les délais propres aux demandes conjointes, séparées et aux mobilités et leurs effets sur le rejet implicite."
+  },
+  {
+    "id": "LEGIARTI000042807244",
+    "numero": "R421-50",
+    "critere": "importance",
+    "motif": "Vérifier la mention mobile ICT famille, le renvoi à L421-28 et les conditions du visa."
+  },
+  {
+    "id": "LEGIARTI000042807236",
+    "numero": "R*421-52",
+    "critere": "danger",
+    "motif": "Lire la distinction entre silence sur la convention initiale et sur l'avenant de prolongation."
+  },
+  {
+    "id": "LEGIARTI000054301706",
+    "numero": "R422-2",
+    "critere": "danger",
+    "motif": "Lire le seuil basé sur le SMIC brut au jour du dépôt et le champ temporel de la nouvelle rédaction."
+  },
+  {
+    "id": "LEGIARTI000049998825",
+    "numero": "R423-5",
+    "critere": "danger",
+    "motif": "Lire les quatre catégories de justificatifs et la note relative au contrat d'engagement."
+  },
+  {
+    "id": "LEGIARTI000042807148",
+    "numero": "R424-4",
+    "critere": "danger",
+    "motif": "Vérifier la formulation du retrait et le point de départ des quatre mois pour un autre titre."
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "importance",
+    "motif": "Identifier les exigences du certificat, les délais de complément et les garanties d'assistance."
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de non-délivrance du récépissé de première demande."
+  },
+  {
+    "id": "LEGIARTI000043292792",
+    "numero": "R426-6",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai pour le conjoint et l'enfant entré mineur."
+  },
+  {
+    "id": "LEGIARTI000046877495",
+    "numero": "R426-16",
+    "critere": "importance",
+    "motif": "Identifier les trois types de stage et leurs conditions précises."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "importance",
+    "motif": "Vérifier les conditions exactes du bénéfice de l'accompagnement et de la solution de substitution."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives de l'impossibilité de téléservice et de l'accès à l'accueil physique."
+  },
+  {
+    "id": "LEGIARTI000055026958",
+    "numero": "R432-2",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation entre prolongation de la décision expresse et naissance du rejet implicite ainsi que leurs exceptions distinctes."
+  },
+  {
+    "id": "LEGIARTI000055027516",
+    "numero": "R444-3",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions et suppressions concrètes concernant les titres et les récépissés omises du résumé des nombreuses adaptations."
+  },
+  {
+    "id": "LEGIARTI000055027494",
+    "numero": "R445-3",
+    "critere": "danger",
+    "motif": "Identifier les exclusions de catégories de titres et des droits au travail sous récépissé parmi les adaptations."
+  },
+  {
+    "id": "LEGIARTI000055027471",
+    "numero": "R446-3",
+    "critere": "danger",
+    "motif": "Préciser les suppressions affectant l'admission exceptionnelle et les récépissés dans les 66 points."
+  },
+  {
+    "id": "LEGIARTI000053220931",
+    "numero": "R523-12",
+    "critere": "danger",
+    "motif": "Vérifier le mécanisme de prolongation sous contrôle judiciaire et les exclusions du régime général de rétention."
+  },
+  {
+    "id": "LEGIARTI000042806274",
+    "numero": "R532-69",
+    "critere": "danger",
+    "motif": "Vérifier si le délai et les modalités de saisine sont chiffrés dans le texte ; ils restent définis par renvoi."
+  },
+  {
+    "id": "LEGIARTI000054748553",
+    "numero": "D551-17",
+    "critere": "danger",
+    "motif": "Préciser les différentes prestations pouvant être refusées et l'effet immédiat à la signature."
+  },
+  {
+    "id": "LEGIARTI000054748562",
+    "numero": "D551-18",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre retrait total et limitation de l'allocation ainsi que les conditions de cessation de l'hébergement."
+  },
+  {
+    "id": "LEGIARTI000054748571",
+    "numero": "D551-20",
+    "critere": "danger",
+    "motif": "Vérifier le caractère obligatoire du refus et les conditions du motif de tardiveté."
+  },
+  {
+    "id": "LEGIARTI000054215358",
+    "numero": "R552-11",
+    "critere": "danger",
+    "motif": "Confirmer la sortie immédiate, le risque imminent et le renvoi atypique à R521-23."
+  },
+  {
+    "id": "LEGIARTI000042806152",
+    "numero": "R552-15",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de mise en demeure et la condition de rejet définitif formulée pour la saisine du juge."
+  },
+  {
+    "id": "LEGIARTI000042806144",
+    "numero": "D553-1",
+    "critere": "danger",
+    "motif": "Vérifier la dérogation au maintien de l'attestation exigée et les renvois déterminant la fin du versement."
+  },
+  {
+    "id": "LEGIARTI000042806094",
+    "numero": "D553-24",
+    "critere": "danger",
+    "motif": "Vérifier les trois événements mettant fin au versement et si le texte chiffre lui-même les délais auxquels il renvoie."
+  },
+  {
+    "id": "LEGIARTI000042806028",
+    "numero": "R562-2",
+    "critere": "danger",
+    "motif": "Confirmer que le délai court de la constatation des faits d'exclusion ou de fraude et que les cas restent définis par renvoi."
+  },
+  {
+    "id": "LEGIARTI000042805956",
+    "numero": "R581-19",
+    "critere": "importance",
+    "motif": "Vérifier le règlement ancien cité et le dessaisissement de l'office en cas de transfert."
+  },
+  {
+    "id": "LEGIARTI000049998809",
+    "numero": "R611-3",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ du délai de quinze jours et la distinction entre délai administratif et délai de recours."
+  },
+  {
+    "id": "LEGIARTI000054213294",
+    "numero": "R614-1",
+    "critere": "importance",
+    "motif": "Vérifier les voies de recours distinctes pour assignation, détention et rétention et la possibilité de contestation incidente."
+  },
+  {
+    "id": "LEGIARTI000054212523",
+    "numero": "R614-3",
+    "critere": "danger",
+    "motif": "Rechercher la durée des recours et la portée du cas dérogatoire lié à l'asile ; le texte conserve les renvois sans les expliciter."
+  },
+  {
+    "id": "LEGIARTI000049990925",
+    "numero": "R632-9-1",
+    "critere": "importance",
+    "motif": "Identifier les mentions obligatoires de la convocation et la référence exacte du mécanisme de renvoi."
+  },
+  {
+    "id": "LEGIARTI000042805446",
+    "numero": "R733-17",
+    "critere": "danger",
+    "motif": "Vérifier la nature des obligations de surveillance et la référence aux sanctions, dont le quantum n'est pas donné."
+  },
+  {
+    "id": "LEGIARTI000049774259",
+    "numero": "R741-3",
+    "critere": "danger",
+    "motif": "Vérifier si l'échéance de contestation du placement est explicitement chiffrée ; le texte renvoie à L741-10."
+  },
+  {
+    "id": "LEGIARTI000053221137",
+    "numero": "R742-1",
+    "critere": "danger",
+    "motif": "Confirmer la durée initiale de quatre-vingt-seize heures et le moment de saisine avant prolongation."
+  },
+  {
+    "id": "LEGIARTI000049774228",
+    "numero": "R743-10",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ du délai d'appel en cas d'absence et les modalités propres au ministère public."
+  },
+  {
+    "id": "LEGIARTI000042805190",
+    "numero": "R751-6",
+    "critere": "danger",
+    "motif": "Vérifier les articles rendus applicables ; R733-1 déjà lu dans ce lot établit les restrictions concrètes de circulation et de pointage."
+  },
+  {
+    "id": "LEGIARTI000042805166",
+    "numero": "R752-5",
+    "critere": "importance",
+    "motif": "Confirmer les acteurs chargés de l'évaluation et le renvoi atypique au transfert vers l'État responsable dans cette section relative à l'OQTF."
+  },
+  {
+    "id": "LEGIARTI000042805158",
+    "numero": "R753-2",
+    "critere": "danger",
+    "motif": "Confirmer le renvoi à R733-1 et R733-2 déjà lus dans le lot et déterminant les restrictions de circulation et de pointage."
+  },
+  {
+    "id": "LEGIARTI000042805154",
+    "numero": "R753-4",
+    "critere": "importance",
+    "motif": "Confirmer la portée des avis sur la vulnérabilité et le renvoi atypique aux soins durant le transfert dans ce contexte d'expulsion."
+  },
+  {
+    "id": "LEGIARTI000049988218",
+    "numero": "R753-5",
+    "critere": "danger",
+    "motif": "Rechercher les délais et conditions de contestation ; le texte renvoie uniquement au titre II du livre IX."
+  },
+  {
+    "id": "LEGIARTI000042805146",
+    "numero": "R754-1",
+    "critere": "danger",
+    "motif": "Confirmer le champ exact de l'exclusion des règles d'asile en rétention pour les personnes relevant d'un transfert."
+  },
+  {
+    "id": "LEGIARTI000049988215",
+    "numero": "R754-8",
+    "critere": "danger",
+    "motif": "Rechercher les délais et modalités restrictives du recours en annulation ; le texte ne les explicite pas."
+  },
+  {
+    "id": "LEGIARTI000042805116",
+    "numero": "R754-13",
+    "critere": "danger",
+    "motif": "Rechercher la durée du délai accéléré en rétention ; le texte conserve le renvoi au deuxième alinéa de R531-23."
+  },
+  {
+    "id": "LEGIARTI000054215389",
+    "numero": "R814-4",
+    "critere": "importance",
+    "motif": "Vérifier la distinction entre la retenue en séjour irrégulier et les compétences et garanties prévues à la frontière extérieure."
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "critere": "danger",
+    "motif": "Confirmer la portée du délai de recours d'un mois, la non-prorogation et la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000054214372",
+    "numero": "R921-1",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ des nouveaux délais en cas d'assignation ou de rétention et la condition d'absence de recours préalable."
+  },
+  {
+    "id": "LEGIARTI000054213234",
+    "numero": "R921-2-1",
+    "critere": "danger",
+    "motif": "Vérifier les délais de quarante-huit heures, cinq et sept jours, leurs points de départ distincts et les notes transitoires."
+  },
+  {
+    "id": "LEGIARTI000049975626",
+    "numero": "R921-4",
+    "critere": "danger",
+    "motif": "Distinguer le délai de jugement et son point de départ du délai de recours lui-même."
+  },
+  {
+    "id": "LEGIARTI000049975645",
+    "numero": "R922-6",
+    "critere": "importance",
+    "motif": "Identifier les centres précisément visés à Metz et au Mesnil-Amelot pour orienter le recours."
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "critere": "importance",
+    "motif": "Identifier la portée de l'inventaire et les références aux conventions bilatérales de séjour, de travail et de mobilité."
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "critere": "danger",
+    "motif": "Vérifier si l'annexe contient des clauses restrictives concrètes ou seulement les références à des accords non reproduits."
+  },
+  {
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre refus de souscription et agissements délibérés portant gravement atteinte à un principe et constituant un trouble à l'ordre public."
+  }
+]

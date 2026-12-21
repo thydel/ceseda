@@ -1,0 +1,618 @@
+{
+  "articles": 1136,
+  "criteres": 3408,
+  "hors_perimetre": 1362,
+  "distributions": {
+    "importance": {
+      "0": 0,
+      "1": 0,
+      "2": 1,
+      "3": 28,
+      "4": 292,
+      "5": 815,
+      "null": 0
+    },
+    "frequence": {
+      "0": 0,
+      "1": 34,
+      "2": 293,
+      "3": 366,
+      "4": 332,
+      "5": 110,
+      "null": 1
+    },
+    "danger": {
+      "0": 335,
+      "1": 6,
+      "2": 31,
+      "3": 136,
+      "4": 335,
+      "5": 274,
+      "null": 19
+    }
+  },
+  "par_territorialite": {
+    "a_verifier": {
+      "articles": 9,
+      "distributions": {
+        "importance": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 1,
+          "5": 8,
+          "null": 0
+        },
+        "frequence": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 6,
+          "5": 1,
+          "null": 0
+        },
+        "danger": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 1,
+          "4": 2,
+          "5": 5,
+          "null": 0
+        }
+      }
+    },
+    "general": {
+      "articles": 1102,
+      "distributions": {
+        "importance": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 27,
+          "4": 282,
+          "5": 792,
+          "null": 0
+        },
+        "frequence": {
+          "0": 0,
+          "1": 34,
+          "2": 280,
+          "3": 358,
+          "4": 321,
+          "5": 108,
+          "null": 1
+        },
+        "danger": {
+          "0": 329,
+          "1": 6,
+          "2": 29,
+          "3": 134,
+          "4": 323,
+          "5": 263,
+          "null": 18
+        }
+      }
+    },
+    "metropole": {
+      "articles": 7,
+      "distributions": {
+        "importance": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 1,
+          "5": 5,
+          "null": 0
+        },
+        "frequence": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 4,
+          "4": 1,
+          "5": 1,
+          "null": 0
+        },
+        "danger": {
+          "0": 2,
+          "1": 0,
+          "2": 1,
+          "3": 0,
+          "4": 1,
+          "5": 3,
+          "null": 0
+        }
+      }
+    },
+    "mixte": {
+      "articles": 18,
+      "distributions": {
+        "importance": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 0,
+          "4": 8,
+          "5": 10,
+          "null": 0
+        },
+        "frequence": {
+          "0": 0,
+          "1": 0,
+          "2": 11,
+          "3": 3,
+          "4": 4,
+          "5": 0,
+          "null": 0
+        },
+        "danger": {
+          "0": 4,
+          "1": 0,
+          "2": 0,
+          "3": 1,
+          "4": 9,
+          "5": 3,
+          "null": 1
+        }
+      }
+    }
+  },
+  "retours": {
+    "traces": 239,
+    "articles": 193,
+    "par_critere": {
+      "danger": 152,
+      "importance": 80,
+      "frequence": 7
+    }
+  },
+  "combinaisons": [
+    {
+      "importance": 2,
+      "frequence": 3,
+      "danger": 0,
+      "articles": 1
+    },
+    {
+      "importance": 3,
+      "frequence": 2,
+      "danger": 0,
+      "articles": 4
+    },
+    {
+      "importance": 3,
+      "frequence": 2,
+      "danger": 1,
+      "articles": 1
+    },
+    {
+      "importance": 3,
+      "frequence": 2,
+      "danger": 2,
+      "articles": 2
+    },
+    {
+      "importance": 3,
+      "frequence": 2,
+      "danger": 3,
+      "articles": 2
+    },
+    {
+      "importance": 3,
+      "frequence": 3,
+      "danger": 0,
+      "articles": 3
+    },
+    {
+      "importance": 3,
+      "frequence": 3,
+      "danger": 1,
+      "articles": 2
+    },
+    {
+      "importance": 3,
+      "frequence": 3,
+      "danger": 2,
+      "articles": 1
+    },
+    {
+      "importance": 3,
+      "frequence": 3,
+      "danger": 3,
+      "articles": 1
+    },
+    {
+      "importance": 3,
+      "frequence": 4,
+      "danger": 0,
+      "articles": 4
+    },
+    {
+      "importance": 3,
+      "frequence": 4,
+      "danger": 1,
+      "articles": 3
+    },
+    {
+      "importance": 3,
+      "frequence": 4,
+      "danger": 2,
+      "articles": 3
+    },
+    {
+      "importance": 3,
+      "frequence": 5,
+      "danger": 2,
+      "articles": 2
+    },
+    {
+      "importance": 4,
+      "frequence": null,
+      "danger": 0,
+      "articles": 1
+    },
+    {
+      "importance": 4,
+      "frequence": 1,
+      "danger": 0,
+      "articles": 5
+    },
+    {
+      "importance": 4,
+      "frequence": 1,
+      "danger": 3,
+      "articles": 1
+    },
+    {
+      "importance": 4,
+      "frequence": 1,
+      "danger": 4,
+      "articles": 4
+    },
+    {
+      "importance": 4,
+      "frequence": 1,
+      "danger": 5,
+      "articles": 2
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": null,
+      "articles": 6
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": 0,
+      "articles": 31
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": 2,
+      "articles": 4
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": 3,
+      "articles": 31
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": 4,
+      "articles": 25
+    },
+    {
+      "importance": 4,
+      "frequence": 2,
+      "danger": 5,
+      "articles": 2
+    },
+    {
+      "importance": 4,
+      "frequence": 3,
+      "danger": null,
+      "articles": 6
+    },
+    {
+      "importance": 4,
+      "frequence": 3,
+      "danger": 0,
+      "articles": 40
+    },
+    {
+      "importance": 4,
+      "frequence": 3,
+      "danger": 2,
+      "articles": 3
+    },
+    {
+      "importance": 4,
+      "frequence": 3,
+      "danger": 3,
+      "articles": 28
+    },
+    {
+      "importance": 4,
+      "frequence": 3,
+      "danger": 4,
+      "articles": 19
+    },
+    {
+      "importance": 4,
+      "frequence": 4,
+      "danger": 0,
+      "articles": 33
+    },
+    {
+      "importance": 4,
+      "frequence": 4,
+      "danger": 2,
+      "articles": 7
+    },
+    {
+      "importance": 4,
+      "frequence": 4,
+      "danger": 3,
+      "articles": 18
+    },
+    {
+      "importance": 4,
+      "frequence": 4,
+      "danger": 4,
+      "articles": 8
+    },
+    {
+      "importance": 4,
+      "frequence": 5,
+      "danger": 0,
+      "articles": 9
+    },
+    {
+      "importance": 4,
+      "frequence": 5,
+      "danger": 2,
+      "articles": 5
+    },
+    {
+      "importance": 4,
+      "frequence": 5,
+      "danger": 4,
+      "articles": 4
+    },
+    {
+      "importance": 5,
+      "frequence": 1,
+      "danger": 0,
+      "articles": 2
+    },
+    {
+      "importance": 5,
+      "frequence": 1,
+      "danger": 3,
+      "articles": 4
+    },
+    {
+      "importance": 5,
+      "frequence": 1,
+      "danger": 4,
+      "articles": 6
+    },
+    {
+      "importance": 5,
+      "frequence": 1,
+      "danger": 5,
+      "articles": 10
+    },
+    {
+      "importance": 5,
+      "frequence": 2,
+      "danger": null,
+      "articles": 1
+    },
+    {
+      "importance": 5,
+      "frequence": 2,
+      "danger": 0,
+      "articles": 34
+    },
+    {
+      "importance": 5,
+      "frequence": 2,
+      "danger": 3,
+      "articles": 10
+    },
+    {
+      "importance": 5,
+      "frequence": 2,
+      "danger": 4,
+      "articles": 56
+    },
+    {
+      "importance": 5,
+      "frequence": 2,
+      "danger": 5,
+      "articles": 84
+    },
+    {
+      "importance": 5,
+      "frequence": 3,
+      "danger": null,
+      "articles": 3
+    },
+    {
+      "importance": 5,
+      "frequence": 3,
+      "danger": 0,
+      "articles": 69
+    },
+    {
+      "importance": 5,
+      "frequence": 3,
+      "danger": 3,
+      "articles": 13
+    },
+    {
+      "importance": 5,
+      "frequence": 3,
+      "danger": 4,
+      "articles": 81
+    },
+    {
+      "importance": 5,
+      "frequence": 3,
+      "danger": 5,
+      "articles": 96
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": null,
+      "articles": 3
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": 0,
+      "articles": 72
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": 2,
+      "articles": 4
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": 3,
+      "articles": 20
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": 4,
+      "articles": 90
+    },
+    {
+      "importance": 5,
+      "frequence": 4,
+      "danger": 5,
+      "articles": 67
+    },
+    {
+      "importance": 5,
+      "frequence": 5,
+      "danger": 0,
+      "articles": 27
+    },
+    {
+      "importance": 5,
+      "frequence": 5,
+      "danger": 3,
+      "articles": 8
+    },
+    {
+      "importance": 5,
+      "frequence": 5,
+      "danger": 4,
+      "articles": 42
+    },
+    {
+      "importance": 5,
+      "frequence": 5,
+      "danger": 5,
+      "articles": 13
+    }
+  ],
+  "historique": {
+    "importance": {
+      "communs": 134,
+      "paires_numeriques": 134,
+      "accord_exact": 103,
+      "accord_a_un_point": 133,
+      "ecarts_ge_2": 1
+    },
+    "frequence": {
+      "communs": 134,
+      "paires_numeriques": 134,
+      "accord_exact": 52,
+      "accord_a_un_point": 133,
+      "ecarts_ge_2": 1
+    },
+    "danger": {
+      "communs": 134,
+      "paires_numeriques": 133,
+      "accord_exact": 95,
+      "accord_a_un_point": 120,
+      "ecarts_ge_2": 13
+    }
+  },
+  "provenance": {
+    "sources": {
+      "out/ceseda-text+local.json": "e21300f83912bea2ff5a211f778bb3f8b7ce531f",
+      "src/ceseda-prompt.yaml": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155",
+      "src/ceseda-p2-prompt.yaml": "780c9cba61f1e39ad8afdc56baf3510dc7122f15"
+    },
+    "lots": [
+      {
+        "first": 1,
+        "last": 100,
+        "dir": "codex/2026-12-21-scores-p2-001",
+        "scores": "17aaeaf8b789c533d58aff16ee99e703bd1e2ab7",
+        "retours": "94ed76e16590da83c0d0535a0888dd997e59d0a8"
+      },
+      {
+        "first": 101,
+        "last": 300,
+        "dir": "codex/2026-12-21-scores-p2-002",
+        "scores": "0557ce04df5f116bf298821ca6089e1dae1078ab",
+        "retours": "e58fcea5cbf2ecf6857c3d3889fa586dafe625a6"
+      },
+      {
+        "first": 301,
+        "last": 500,
+        "dir": "codex/2026-12-21-scores-p2-003",
+        "scores": "3ee010350976970ef88d5ab2cb0162adb046bc94",
+        "retours": "c5a01e1de6f24c4e23df764181d883cfc13b9d37"
+      },
+      {
+        "first": 501,
+        "last": 700,
+        "dir": "codex/2026-12-21-scores-p2-004",
+        "scores": "98fd167b7f4bfcf0e8408551219c296b0b83f846",
+        "retours": "b32053af5712f1de697fdb88559a05e8d587b9d2"
+      },
+      {
+        "first": 701,
+        "last": 900,
+        "dir": "codex/2026-12-21-scores-p2-005",
+        "scores": "23916f892651c72f3a7786f62f0dd46ad1801d68",
+        "retours": "c7171514995ea9fd1d853e747dbe03f3f8b934d9"
+      },
+      {
+        "first": 901,
+        "last": 1100,
+        "dir": "codex/2026-12-21-scores-p2-006",
+        "scores": "7331a5c10233e7cb7301b12b92b53f92b5827c0b",
+        "retours": "aaf9a6380ef7465489c3ce543ade0c5980a52f4e"
+      },
+      {
+        "first": 1101,
+        "last": 1136,
+        "dir": "codex/2026-12-21-scores-p2-007",
+        "scores": "e533411fd7a494786a81291fd6c36a9e74c5e5c1",
+        "retours": "1dfebd0153a9b854f4ea1f610a162a523a76bb66"
+      }
+    ],
+    "projection": "e1f968c1ab70a040b6e89000b5d6f7539937abba",
+    "manifest": "328121b51ab9370d39a9196a6dc58f8abaa39138"
+  }
+}
