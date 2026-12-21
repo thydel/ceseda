@@ -156,3 +156,16 @@ Le [registre](tasks.md) permet de lancer chaque lot séparément, selon
 les quotas disponibles. Toutes les bornes et volumes de résumé sont
 calculés à partir de la projection et du manifeste déjà validés.
 La fusion finale reste à préparer après couverture complète.
+
+## Idempotence des tâches — 21 décembre 2026
+
+Une relance accidentelle de [scores-p2-001](tasks/scores-p2-001.md)
+après son achèvement a vérifié les 100 articles, les 300 notes, les dix
+checkpoints, les 19 traces de retour, les empreintes des sources et les
+564 liens locaux en 30 secondes. Codex a signalé un résultat déjà valide,
+sans nouvelle évaluation, modification de fichier ni lancement du lot
+suivant. Thierry généralise cette propriété, initialement souhaitée pour
+Make, à toutes les tâches autant que possible. La règle est inscrite dans
+[AGENTS.md](AGENTS.md) : vérifier avant de produire, reprendre seulement
+le travail manquant, préserver les résultats existants et signaler les
+incompatibilités plutôt que recalculer silencieusement.

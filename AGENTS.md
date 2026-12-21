@@ -47,6 +47,18 @@ dupliquer le code ou les données. Les checkpoints et résultats propres
 
 ## Lots et reprise
 
+Les tâches doivent être autant que possible idempotentes, à entrées et
+consignes identiques. Avant toute inférence ou écriture, vérifier l'état
+existant : si la tâche est déjà achevée et ses résultats valides, effectuer
+seulement les contrôles déterministes utiles, annoncer qu'elle est déjà
+terminée et s'arrêter. Ne pas régénérer les résultats, réécrire les
+fichiers identiques, ajouter un bilan redondant ou lancer la tâche suivante.
+Si la tâche est partielle, reprendre depuis le dernier checkpoint validé.
+Si les entrées, consignes ou résultats ne concordent plus, signaler le
+blocage et préserver les artefacts ; ne pas relancer silencieusement le
+traitement. Privilégier les dépendances Make et les contrôles réutilisables
+lorsque c'est possible. L'idempotence vise aussi à économiser le quota.
+
 - Vérifier une fois au démarrage les versions du corpus et du YAML, les
   identifiants et les éventuels résultats de reprise du critère demandé.
 - Projeter uniquement les champs d'entrée requis par le YAML. Traiter les
