@@ -1,0 +1,336 @@
+{
+  "corpus": "394b6764479dbef9fe9db095e82d73ea4ed82aea",
+  "yaml": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155",
+  "lots": [
+    {
+      "tache": "resume-001",
+      "debut": 1,
+      "fin": 100,
+      "premier": "L110-1",
+      "dernier": "L251-5",
+      "effectif": 100,
+      "caracteres_entree": 79011,
+      "checkpoints": 7,
+      "fichier": "codex/2026-12-20-resume-001/resume.json",
+      "git_blob": "17b3c9c0116f946df34e7bf87857bfcfb6aaea86",
+      "sha256": "1863d1079428fa4411ed7eac7cff49f23b680fa3144794adbd0af8ffff69e3a0"
+    },
+    {
+      "tache": "resume-002",
+      "debut": 101,
+      "fin": 200,
+      "premier": "L251-6",
+      "dernier": "L343-4",
+      "effectif": 100,
+      "caracteres_entree": 67743,
+      "checkpoints": 6,
+      "fichier": "codex/2026-12-20-resume-002/resume.json",
+      "git_blob": "831fdea6bd11766857b61e08cdb25dfc3bc6f2a7",
+      "sha256": "f20fd1f9cb47a7f354f14044c1a56d2a41c80c8488b277d8eb41ee8f179a4aff"
+    },
+    {
+      "tache": "resume-003",
+      "debut": 201,
+      "fin": 300,
+      "premier": "L343-5",
+      "dernier": "L421-23",
+      "effectif": 100,
+      "caracteres_entree": 122979,
+      "checkpoints": 9,
+      "fichier": "codex/2026-12-20-resume-003/resume.json",
+      "git_blob": "dd8149c72fcf93b905b3d64fdab6f7f91a139166",
+      "sha256": "9889a227facd2bd76440af2ed802e6b5f04370f196bc8739c2b5945a06ef363f"
+    },
+    {
+      "tache": "resume-004",
+      "debut": 301,
+      "fin": 400,
+      "premier": "L421-24",
+      "dernier": "L426-18",
+      "effectif": 100,
+      "caracteres_entree": 76753,
+      "checkpoints": 7,
+      "fichier": "codex/2026-12-20-resume-004/resume.json",
+      "git_blob": "e015175f76fb999cb8db882bbb3e48e1ae666891",
+      "sha256": "a4c11d7142a9ad27966cba6a8dc1831bfec1b336c64b9cc48355689ef8b45e30"
+    },
+    {
+      "tache": "resume-005",
+      "debut": 401,
+      "fin": 500,
+      "premier": "L426-19",
+      "dernier": "L510-1",
+      "effectif": 100,
+      "caracteres_entree": 169431,
+      "checkpoints": 11,
+      "fichier": "codex/2026-12-20-resume-005/resume.json",
+      "git_blob": "5e4e9ae938702d95b0c10e7b64db016384654753",
+      "sha256": "d09a5dce8257301bdba0b77d347c3f7001d07952a96098a774b2132e9b4638fb"
+    },
+    {
+      "tache": "resume-006",
+      "debut": 501,
+      "fin": 1000,
+      "premier": "L511-1",
+      "dernier": "L765-3",
+      "effectif": 500,
+      "caracteres_entree": 411727,
+      "checkpoints": 28,
+      "fichier": "codex/2026-12-21-resume-006/resume.json",
+      "git_blob": "25aa7aadc0f88a0caa448618e0ce12c2cb67a7b4",
+      "sha256": "1253b0b2f7c4a61b408ceae9e2a61411c38f33c34af10f5d8a9c436a63923afc"
+    },
+    {
+      "tache": "resume-007",
+      "debut": 1001,
+      "fin": 1400,
+      "premier": "L766-1",
+      "dernier": "R313-17",
+      "effectif": 400,
+      "caracteres_entree": 357181,
+      "checkpoints": 23,
+      "fichier": "codex/2026-12-21-resume-007/resume.json",
+      "git_blob": "a2af8238f24a27fd305991bdcb405f0b2274b150",
+      "sha256": "ffb74d0c5456e529b3fc7a9e70ba632b868a3f41ebce90817408070a68110771"
+    },
+    {
+      "tache": "resume-008",
+      "debut": 1401,
+      "fin": 1800,
+      "premier": "R313-18",
+      "dernier": "R445-4",
+      "effectif": 400,
+      "caracteres_entree": 343824,
+      "checkpoints": 30,
+      "fichier": "codex/2026-12-21-resume-008/resume.json",
+      "git_blob": "c2a8b7206ed06e55e0418f71bc663ff7da4c21b4",
+      "sha256": "d30a320f385a2f574df7433e61a99fc7443a01b04192fecf323419c9ac70edc1"
+    },
+    {
+      "tache": "resume-009",
+      "debut": 1801,
+      "fin": 2200,
+      "premier": "D445-5",
+      "dernier": "R655-2",
+      "effectif": 400,
+      "caracteres_entree": 281782,
+      "checkpoints": 19,
+      "fichier": "codex/2026-12-21-resume-009/resume.json",
+      "git_blob": "4656ae722d468824febd41521740d3dee6615fbd",
+      "sha256": "273539bbe149448a83decc15ca91ead6e34b49eb8272a24b5f677637f3a632c2"
+    },
+    {
+      "tache": "resume-010",
+      "debut": 2201,
+      "fin": 2495,
+      "premier": "R655-3",
+      "dernier": "Annexe 9",
+      "effectif": 295,
+      "caracteres_entree": 259779,
+      "checkpoints": 22,
+      "fichier": "codex/2026-12-21-resume-010/resume.json",
+      "git_blob": "4300413658fdb168ccf4f2a6e733d60cae8b3f3f",
+      "sha256": "a79b8b647065f4047da3b02f61dc72c02387cf19282761745017a4d33d707d62"
+    },
+    {
+      "tache": "resume-011",
+      "debut": 2496,
+      "fin": 2496,
+      "premier": "Annexe 10",
+      "dernier": "Annexe 10",
+      "effectif": 1,
+      "caracteres_entree": 252132,
+      "checkpoints": 1,
+      "fichier": "codex/2026-12-21-resume-011/resume.json",
+      "git_blob": "39fab5e3ba29cc4d087daa8ee201c04ed89aa911",
+      "sha256": "fb916cbcdf92dda08c4bbb0285d41dceee6761a26659131e4ef52124580182b2"
+    },
+    {
+      "tache": "resume-012",
+      "debut": 2497,
+      "fin": 2498,
+      "premier": "Annexe 11",
+      "dernier": "Annexe 12",
+      "effectif": 2,
+      "caracteres_entree": 15017,
+      "checkpoints": 2,
+      "fichier": "codex/2026-12-21-resume-012/resume.json",
+      "git_blob": "153ebb263c84a732fa11878c665216837855cd0c",
+      "sha256": "9fe9fb7a509e220e54076c848e5459ed06f90d49ff9f7f576dd89709955d065a"
+    }
+  ],
+  "provenance_enrichissements": {
+    "type": {
+      "commit": "d78ce45",
+      "yaml": "1b1e646c12b7b693537acd4fcba43d9ab6205fe6",
+      "fichier": "out/type.json",
+      "git_blob": "69f8b28d2c7a55de5d34e578fdeae381b8f23716",
+      "sha256": "2dc669c82c5b064bc0c7d2ee73598dfb653ad517538a2ac4f254103d41a7d26b"
+    },
+    "territorialite": {
+      "commit": "7ba496d",
+      "yaml": "8931a38541a6603a4407ce6d1102c9b0dbcdffce",
+      "fichier": "out/territorialite.json",
+      "git_blob": "bf852d31c1e3f1da708eb084ccdc965e195c641d",
+      "sha256": "3a3253675679fa5b73f84dfb644b9a4977bc7b84559bee9284bfd42de618c716"
+    },
+    "priorite": {
+      "commit": "3b8f949",
+      "yaml": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155",
+      "fichier": "out/priorite.json",
+      "git_blob": "f933188433450a71efa0fce9b46849816d3ef535",
+      "sha256": "5fb71e99f4c8ce3b1800b310f53bec934246f640f9eb51f2a171114e70ae354c"
+    }
+  },
+  "entrees": {
+    "out/ceseda-text.json": {
+      "git_blob": "394b6764479dbef9fe9db095e82d73ea4ed82aea",
+      "sha256": "9df0b13d85166e8e372126bc88b6f37f05b5351b837bbdcf290c9f53def683e5"
+    },
+    "src/ceseda-prompt.yaml": {
+      "git_blob": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155",
+      "sha256": "f171dbcd9367fcf895665c3a3d792c12a2b59ea8c60d99f02bc9c2cc40f87461"
+    },
+    "codex/2026-12-20-resume-001/resume.json": {
+      "git_blob": "17b3c9c0116f946df34e7bf87857bfcfb6aaea86",
+      "sha256": "1863d1079428fa4411ed7eac7cff49f23b680fa3144794adbd0af8ffff69e3a0"
+    },
+    "codex/2026-12-20-resume-002/resume.json": {
+      "git_blob": "831fdea6bd11766857b61e08cdb25dfc3bc6f2a7",
+      "sha256": "f20fd1f9cb47a7f354f14044c1a56d2a41c80c8488b277d8eb41ee8f179a4aff"
+    },
+    "codex/2026-12-20-resume-003/resume.json": {
+      "git_blob": "dd8149c72fcf93b905b3d64fdab6f7f91a139166",
+      "sha256": "9889a227facd2bd76440af2ed802e6b5f04370f196bc8739c2b5945a06ef363f"
+    },
+    "codex/2026-12-20-resume-004/resume.json": {
+      "git_blob": "e015175f76fb999cb8db882bbb3e48e1ae666891",
+      "sha256": "a4c11d7142a9ad27966cba6a8dc1831bfec1b336c64b9cc48355689ef8b45e30"
+    },
+    "codex/2026-12-20-resume-005/resume.json": {
+      "git_blob": "5e4e9ae938702d95b0c10e7b64db016384654753",
+      "sha256": "d09a5dce8257301bdba0b77d347c3f7001d07952a96098a774b2132e9b4638fb"
+    },
+    "codex/2026-12-21-resume-006/resume.json": {
+      "git_blob": "25aa7aadc0f88a0caa448618e0ce12c2cb67a7b4",
+      "sha256": "1253b0b2f7c4a61b408ceae9e2a61411c38f33c34af10f5d8a9c436a63923afc"
+    },
+    "codex/2026-12-21-resume-007/resume.json": {
+      "git_blob": "a2af8238f24a27fd305991bdcb405f0b2274b150",
+      "sha256": "ffb74d0c5456e529b3fc7a9e70ba632b868a3f41ebce90817408070a68110771"
+    },
+    "codex/2026-12-21-resume-008/resume.json": {
+      "git_blob": "c2a8b7206ed06e55e0418f71bc663ff7da4c21b4",
+      "sha256": "d30a320f385a2f574df7433e61a99fc7443a01b04192fecf323419c9ac70edc1"
+    },
+    "codex/2026-12-21-resume-009/resume.json": {
+      "git_blob": "4656ae722d468824febd41521740d3dee6615fbd",
+      "sha256": "273539bbe149448a83decc15ca91ead6e34b49eb8272a24b5f677637f3a632c2"
+    },
+    "codex/2026-12-21-resume-010/resume.json": {
+      "git_blob": "4300413658fdb168ccf4f2a6e733d60cae8b3f3f",
+      "sha256": "a79b8b647065f4047da3b02f61dc72c02387cf19282761745017a4d33d707d62"
+    },
+    "codex/2026-12-21-resume-011/resume.json": {
+      "git_blob": "39fab5e3ba29cc4d087daa8ee201c04ed89aa911",
+      "sha256": "fb916cbcdf92dda08c4bbb0285d41dceee6761a26659131e4ef52124580182b2"
+    },
+    "codex/2026-12-21-resume-012/resume.json": {
+      "git_blob": "153ebb263c84a732fa11878c665216837855cd0c",
+      "sha256": "9fe9fb7a509e220e54076c848e5459ed06f90d49ff9f7f576dd89709955d065a"
+    },
+    "out/type.json": {
+      "git_blob": "69f8b28d2c7a55de5d34e578fdeae381b8f23716",
+      "sha256": "2dc669c82c5b064bc0c7d2ee73598dfb653ad517538a2ac4f254103d41a7d26b"
+    },
+    "out/territorialite.json": {
+      "git_blob": "bf852d31c1e3f1da708eb084ccdc965e195c641d",
+      "sha256": "3a3253675679fa5b73f84dfb644b9a4977bc7b84559bee9284bfd42de618c716"
+    },
+    "out/priorite.json": {
+      "git_blob": "f933188433450a71efa0fce9b46849816d3ef535",
+      "sha256": "5fb71e99f4c8ce3b1800b310f53bec934246f640f9eb51f2a171114e70ae354c"
+    },
+    "out/priorite-reprise.json": {
+      "git_blob": "f933188433450a71efa0fce9b46849816d3ef535",
+      "sha256": "5fb71e99f4c8ce3b1800b310f53bec934246f640f9eb51f2a171114e70ae354c"
+    },
+    "out/resume-partiel.json": {
+      "git_blob": "9a80776e4882173917ddb9300717c174d43260fc",
+      "sha256": "0d2f346e094d7cb9ff0a3ddc7573df0e691659d71314266555dba4169b89daf8"
+    },
+    "out/importance-partiel.json": {
+      "git_blob": "333e372d4894ca4e7c317621a55a6264385d6b68",
+      "sha256": "1bdc4e9dbc22b4368e0b44d814f3023e26ec930f4b863b7755e6ce84fb9b6a53"
+    },
+    "out/frequence-partiel.json": {
+      "git_blob": "33f41a41fd3f704f02e073cbc2f546e53df29ef2",
+      "sha256": "5700cf632d6da745b74bb513fbbab0973e986203e90f221810942b1554913ace"
+    },
+    "out/danger-partiel.json": {
+      "git_blob": "24d6a91039034fbb8bc915f2ede0eecf1542e669",
+      "sha256": "0e205ccd76aee5adef63d03867a8bbf600929e6f64830c5786ed975a351329a6"
+    }
+  },
+  "effectif": 2498,
+  "null": 0,
+  "caracteres_entree": 2437359,
+  "mots": {
+    "min": 6,
+    "mediane": 36.0,
+    "moyenne": 41.37,
+    "max": 117,
+    "total": 103349,
+    "distribution": {
+      "101–119": 44,
+      "1–20": 389,
+      "21–40": 1056,
+      "41–60": 582,
+      "61–80": 292,
+      "81–100": 135
+    }
+  },
+  "identiques_historiques": 0,
+  "comparaisons_historiques": 158,
+  "priorite": {
+    "1": 886,
+    "2": 1287,
+    "0": 325
+  },
+  "type": {
+    "L": 1131,
+    "D": 113,
+    "R": 1172,
+    "R*": 65,
+    "D*": 4,
+    "annexe": 13
+  },
+  "territorialite": {
+    "general": 2042,
+    "outre_mer": 402,
+    "metropole": 11,
+    "mixte": 34,
+    "a_verifier": 9
+  },
+  "p2_territorialite": {
+    "general": 1102,
+    "outre_mer": 151,
+    "metropole": 7,
+    "mixte": 18,
+    "a_verifier": 9
+  },
+  "sorties": {
+    "out/resume.json": {
+      "git_blob": "1d8e6183cbf3d9cfa7bc4b0fab393ee9d14305bd",
+      "sha256": "d42595b0eeb29d20eafebc7c34afb366154f80b3d3633744fc781652365255b5"
+    },
+    "out/ceseda-text+local.json": {
+      "git_blob": "e21300f83912bea2ff5a211f778bb3f8b7ce531f",
+      "sha256": "905ecc897d3449b54c1dc4863d386cf63c1b19cb3b72aa5bf23b1c577e4dd700"
+    },
+    "tmp/ceseda-p2-resume.json": {
+      "git_blob": "aab4c16ea8c7d6a031acabaac4a1e21a7e9e0f6e",
+      "sha256": "abedd8fa0aa81d3b29ba165cb031f9bfea8e2b903d1a7cbd02417f221c6b7acb"
+    }
+  }
+}

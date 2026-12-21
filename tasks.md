@@ -22,7 +22,7 @@ peuvent être ajustées avant leur lancement.
 
 ## Assemblage et premier deck
 
-- [ ] Consolidation des résumés et fusion — [merge-001](tasks/merge-001.md)
+- [x] Consolidation des résumés et fusion — [merge-001](tasks/merge-001.md)
 - [ ] Comparaison texte intégral / résumé : importance — [eval-importance-001](tasks/eval-importance-001.md)
 - [ ] Comparaison texte intégral / résumé : fréquence — [eval-frequence-001](tasks/eval-frequence-001.md)
 - [ ] Comparaison texte intégral / résumé : danger — [eval-danger-001](tasks/eval-danger-001.md)

@@ -5,7 +5,7 @@
 - Estimation ChatGPT : 2 à 5 points de quota (contrôles et rapport, sans LLM
   appliqué aux articles). Temps machine attendu : quelques secondes à
   quelques dizaines de secondes selon le disque.
-- Mesure Thierry, quota avant/après, reset, modèle, durée, crédits : à relever.
+- Mesure Thierry, quota avant/après, reset, modèle, durée, crédits : 10%
 
 Toutes les tâches resume-001 à resume-012 doivent être validées, ou leurs
 successeures explicitement enregistrées si les bornes ont changé.
@@ -69,3 +69,19 @@ P2 projection. No LLM enrichment, no historical overwrite, no new task.
 Stop if any required resume task is incomplete. Do not run git add,
 commit or push.
 ```
+
+
+## Exécution du 21 décembre 2026 — Codex
+
+[Dossier de travail et provenance](../codex/2026-12-21-merge-001/provenance.md).
+[Manifeste](../codex/2026-12-20-resume/manifest.mk) des douze lots finaux.
+[Résumés complets](../out/resume.json), [corpus fusionné](../out/ceseda-text+local.json)
+et projection `tmp/ceseda-p2-resume.json` validés. 2 498 résumés, 165
+checkpoints, 1 287 P2 sans filtre territorial. Quatre tests réussis ;
+Make à jour à la seconde invocation. Entrées historiques préservées,
+couverture, schéma, valeurs et identité structurelle contrôlés.
+[Bilan complet et limites](../md/resume.md). Aucun blocage.
+
+GPT-6.2-Sol, de 16 h 22 min 11 s à 16 h 23 min 51 s, heure de Paris,
+soit 1 min 40 s jusqu'au contrôle des sorties et de la réexécution.
+Quota, réinitialisation et crédits non observés par Codex.

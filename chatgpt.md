@@ -21,6 +21,7 @@
 - [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
 - [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
 - [Resume-012 du 21 décembre 2026 — Codex](#resume-012-du-21-décembre-2026--codex)
+- [Merge-001 du 21 décembre 2026 — Codex](#merge-001-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -667,3 +668,16 @@ Deux checkpoints, deux résumés validés, 15 017 caractères en entrée.
 Du premier relevé au contrôle final, 19 s. Quota final et crédits
 non observables. Le [bilan](md/resume.md) documente les contrôles.
 Arrêt à 2 498 sur 2 498, fin des tâches de production des résumés.
+
+
+## Merge-001 du 21 décembre 2026 — Codex
+
+Les douze lots et 165 checkpoints sont validés et assemblés dans
+[resume.json](out/resume.json). Le [corpus fusionné](out/ceseda-text+local.json)
+contient les 2 498 articles, avec les quatre champs ajoutés et les données
+source préservées. La projection P2 contient les 1 287 articles attendus.
+Les tests et contrôles indépendants passent, la réexécution de Make
+ne rejoue aucune recette. Les quatre fichiers historiques sont intacts.
+[Provenance](codex/2026-12-21-merge-001/provenance.md) et
+[bilan complet](md/resume.md). Du relevé initial au contrôle des sorties
+et de la réexécution, 1 min 40 s. Quota et crédits non observés.

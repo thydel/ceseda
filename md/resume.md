@@ -1,7 +1,8 @@
-# Enrichissement — résumé (partiel)
+# Enrichissement — résumé (complet)
 
 **Sommaire**
 
+- [Consolidation du 21 décembre 2026 — Codex](#consolidation-du-21-décembre-2026--codex)
 - [Méthode et périmètre](#méthode-et-périmètre)
 - [Résultats du lot](#résultats-du-lot)
 - [Pilote resume-001 du 20 décembre 2026 — Codex](#pilote-resume-001-du-20-décembre-2026--codex)
@@ -17,9 +18,15 @@
 - [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
 - [Resume-012 du 21 décembre 2026 — Codex](#resume-012-du-21-décembre-2026--codex)
 
-19 décembre 2026 — ChatGPT.
+**État au 21 décembre 2026 : complet, 2 498 articles sur 2 498.**
 
-**État : partiel, 158 articles sur 2498 (6,3 %).** Il ne s'agit pas d'un résultat complet.
+[Résumés consolidés](../out/resume.json) et
+[corpus enrichi](../out/ceseda-text+local.json), validés par merge-001.
+Les sections datées ci-dessous conservent l'historique de production.
+
+19 décembre 2026 — ChatGPT, état historique du premier lot.
+
+158 articles sur 2 498 (6,3 %).
 
 Entrée : [ceseda-text.json](../out/ceseda-text.json), blob Git
 `394b6764479dbef9fe9db095e82d73ea4ed82aea`.
@@ -27,7 +34,7 @@ Consigne : [ceseda-prompt.yaml](../src/ceseda-prompt.yaml), blob Git
 `1b1e646c12b7b693537acd4fcba43d9ab6205fe6`.
 
 Sortie intermédiaire : [resume-partiel.json](../out/resume-partiel.json).
-Le chemin définitif `out/resume.json` reste réservé au résultat complet.
+Le fichier historique reste conservé. La sortie complète est indiquée ci-dessus.
 
 ## Méthode et périmètre
 
@@ -52,9 +59,10 @@ de la distribution dans l'ensemble du code :
 - L611 à L614 : OQTF, décisions accessoires, procédure.
 - R/D431, R435, R613 et R614 : dispositions réglementaires correspondantes.
 
-Les 2340 autres articles restent à examiner. Aucun n'est assimilé à une
-note nulle ou à zéro : leurs identifiants sont absents de la sortie partielle.
-L'entrée reste intacte ; la jointure sur `id` n'a pas été effectuée.
+À cette date, les 2 340 autres articles restaient à examiner. Aucun
+n'était assimilé à une note nulle ou à zéro : leurs identifiants étaient
+absents de la sortie partielle. L'entrée était intacte et la jointure
+restait à effectuer.
 
 ## Résultats du lot
 
@@ -72,8 +80,8 @@ au 4° de R431-5 ; le texte extrait de ce dernier présente trois points
 numérotés et un alinéa non numéroté sur la perte de nationalité française.
 Le renvoi est conservé tel quel, sans correction supposée.
 
-La priorité de sélection du deck ne doit pas être calculée comme si le
-corpus avait été entièrement enrichi.
+Ce premier lot était partiel ; la sélection du deck exigeait une
+validation des enrichissements sur le périmètre approprié.
 
 ## Pilote resume-001 du 20 décembre 2026 — Codex
 
@@ -517,3 +525,74 @@ aucun recoupement avec les 158 résumés historiques.
 Arrêt à 2 498 sur 2 498, fin du corpus. Les douze tâches de production
 des lots de résumés sont achevées. La consolidation globale et sa
 validation relèvent de la tâche de fusion prévue au registre.
+
+
+## Consolidation du 21 décembre 2026 — Codex
+
+La tâche [merge-001](../tasks/merge-001.md) assemble les douze lots
+produits les 20 et 21 décembre 2026 sur un corpus et une consigne
+identiques. Les 165 checkpoints concordent avec leurs douze résultats
+finaux. Le [rapport de provenance](../codex/2026-12-21-merge-001/provenance.md)
+identifie les sources, les chemins et les empreintes des fichiers.
+Le modèle a rédigé les résumés article par article à partir de la
+projection YAML. Les lots consignent les modèles utilisés et les
+notes temporelles. L'assemblage est déterministe, sans nouvelle
+inférence sur les articles.
+
+Le [résultat](../out/resume.json) comporte 2 498 chaînes de texte brut
+distinctes, 2 498 couples id/numero uniques et ordonnés, aucun null,
+sur 2 437 359 caractères de texte et notes en entrée. Le nombre de
+mots (séparation sur espaces) est de 103 349 au total, de 6 à 117
+par article, médiane 36 et moyenne 41,37.
+
+| Longueur (mots) | Résumés |
+| --- | ---: |
+| 1–20 | 389 |
+| 21–40 | 1 056 |
+| 41–60 | 582 |
+| 61–80 | 292 |
+| 81–100 | 135 |
+| 101–119 | 44 |
+| Total | 2 498 |
+
+Le [corpus fusionné](../out/ceseda-text+local.json) conserve exactement
+l'ordre et toutes les données d'origine. Le retrait des quatre nouveaux
+champs restitue le JSON source à l'identique structurelle ; les valeurs
+ajoutées correspondent exactement aux sorties type, priorite,
+territorialite et resume. Les quatre tests du script passent ; une
+deuxième exécution des trois cibles Make ne rejoue aucune recette.
+
+La projection P2 dans `tmp/ceseda-p2-resume.json` comporte uniquement
+id, numero, chemin et local.resume et couvre les 1 287 articles de
+priorité 2 dans l'ordre, dont 151 outre_mer, 18 mixte, 7 metropole,
+1 102 general et 9 a_verifier. Le filtre territorial interviendra
+seulement à la sélection du deck selon le plan autorisé.
+
+Les 158 résumés historiques ont tous une formulation révisée dans le
+résultat complet. Les six lots concernés documentent leur comparaison
+sémantique (37, 35, 4, 42, 30 et 10 articles). Le fichier
+[comparaison-historique.json](../codex/2026-12-21-merge-001/comparaison-historique.json)
+présente les deux formulations par id/numero pour chaque article.
+Les quatre fichiers partiels sont intacts, empreintes vérifiées.
+
+Exemples : L421-1 précise les conditions d'obtention et de prolongation
+du titre salarié en cas de perte involontaire d'emploi ; R532-10
+distingue les délais de recours CNDA et l'application temporelle.
+R921-2-1 distingue le délai ordinaire de 48 heures et les exceptions
+de cinq et sept jours. L'annexe 10 présente les 69 rubriques de pièces
+justificatives, avec conditions de traduction et renvoi à l'arrêté
+du 4 mai 2022. L'annexe 12 distingue le refus de délivrance et les
+conséquences possibles d'un manquement grave au contrat.
+
+Les limites et références atypiques relevées lors de la production
+sont décrites dans les bilans précédents. Les résumés des tableaux,
+annexes et adaptations ultramarines aident à repérer les sujets et
+les renvois ; leur détail doit être lu dans les textes. Les anciennes
+références d'annexe 10, les délais de R742-1 cités dans les adaptations
+ultramarines et les renvois de R431-6/R431-15-1 nécessitent une
+vérification juridique dans les sources pertinentes. La validation
+est structurelle et documentaire ; les synthèses ne valent pas
+validation juridique indépendante.
+
+La consolidation de resume est terminée. Les critères comparatifs
+et le deck restent soumis aux tâches prévues au registre.
