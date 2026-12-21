@@ -145,3 +145,14 @@ distributions, les réserves et les contrôles. Du relevé initial à
 la validation assemblée, 4 min 44 s ; quotas et crédits non observés.
 Le [bilan de série](md/scores-p2.md) fixe le point de reprise à L412-5
 (rang 101). Arrêt au périmètre autorisé.
+
+## Découpage des lots restants — 21 décembre 2026
+
+Thierry relève 22 % de quota cinq heures et 25 % de quota hebdomadaire
+restants. La consommation exacte du lot 001 n'a pas été isolée ; les
+prévisions restent incertaines. Pour limiter les coûts fixes par tâche,
+les 1 036 rangs restants sont répartis en cinq lots de 200 et un de 36.
+Le [registre](tasks.md) permet de lancer chaque lot séparément, selon
+les quotas disponibles. Toutes les bornes et volumes de résumé sont
+calculés à partir de la projection et du manifeste déjà validés.
+La fusion finale reste à préparer après couverture complète.

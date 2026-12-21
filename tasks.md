@@ -32,9 +32,14 @@ Pilotes différés (non exécutés, non validés) :
 
 - [x] Trois critères, rangs filtrés 1 à 100 — [scores-p2-001](tasks/scores-p2-001.md)
 
-Les rangs 101 à 1 136 seront répartis en tâches scores-p2-002 et suivantes
-après mesure du premier lot de production. Une passe par article pour
-importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).
+- [ ] Trois critères, rangs filtrés 101 à 300 — [scores-p2-002](tasks/scores-p2-002.md)
+- [ ] Trois critères, rangs filtrés 301 à 500 — [scores-p2-003](tasks/scores-p2-003.md)
+- [ ] Trois critères, rangs filtrés 501 à 700 — [scores-p2-004](tasks/scores-p2-004.md)
+- [ ] Trois critères, rangs filtrés 701 à 900 — [scores-p2-005](tasks/scores-p2-005.md)
+- [ ] Trois critères, rangs filtrés 901 à 1100 — [scores-p2-006](tasks/scores-p2-006.md)
+- [ ] Trois critères, rangs filtrés 1101 à 1136 — [scores-p2-007](tasks/scores-p2-007.md)
+
+Une passe par article pour importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).
 Une tâche distincte de fusion sera définie après couverture complète.
 Ne pas lancer les autres priorités, les P2 exclusivement ultramarins
 ni générer le deck avant validation.
