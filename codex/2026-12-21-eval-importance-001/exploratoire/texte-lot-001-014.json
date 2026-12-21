@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La définition du citoyen de l’UE et son droit de circulation et de séjour libre déterminent le régime de droits à examiner dès l’orientation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions alternatives du séjour supérieur à trois mois et l’annulation partielle concernant l’enfant à charge de l’étudiant déterminent directement l’existence du droit familial au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le défaut de justification du droit au séjour peut entraîner refus, retrait et éloignement, ce qui commande de vérifier le fondement de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de refuser l’entrée à une personne sous interdiction administrative du territoire oriente directement la préparation ou la contestation de son voyage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Les obligations de réacheminement et la compétence exclusive des autorités pour contraindre en cas de résistance permettent de comprendre les suites concrètes d’un refus d’entrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086416",
+    "numero": "L342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les plafonds de maintien en zone d’attente, la prorogation liée à la demande d’asile et la compétence du juge déterminent la durée possible de privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le recours déposé dans les quatre derniers jours déclenche une prorogation de 96 heures à laquelle le magistrat peut mettre fin, enjeu majeur pour accompagner la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776926",
+    "numero": "L367-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai d’au moins un mois pour demander l’accord et sa réduction possible en urgence orientent la démarche préalable à l’arrivée sur ce territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’exclusion du droit au travail pour les titres énumérés, notamment pendant la première année pour certains membres de famille, permet d’éviter une erreur déterminante sur l’autorisation d’activité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052693",
+    "numero": "L421-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La carte talent de représentant légal ouvre un droit au séjour et à l’activité commerciale sous conditions de lien de groupe et de rémunération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776707",
+    "numero": "L421-31",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La distinction entre mission ICT de 90 jours au plus et séjour plus long sous carte spécifique, avec plafond et restriction d’activité salariée, détermine les formalités et droits professionnels."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052661",
+    "numero": "L422-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La délivrance de la carte talent famille pour la durée restante du titre recherche d’emploi du conjoint ou parent permet de préserver le séjour des proches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776578",
+    "numero": "L424-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit de travailler dans l’attente de la carte de résident permet au réfugié de faire valoir immédiatement son accès à l’emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776552",
+    "numero": "L424-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’inclusion de la période d’asile dans les cinq ans requis et l’accès possible de la famille à la carte de résident longue durée déterminent l’éligibilité à un droit durable au séjour."
+      }
+    }
+  }
+]

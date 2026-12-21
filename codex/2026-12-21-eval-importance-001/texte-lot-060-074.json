@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La retenue du passeport d'un étranger en situation irrégulière doit s'accompagner d'un récépissé prouvant son identité et précisant les modalités de restitution du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les circonstances aggravantes telles que les conditions de vie indignes ou la mise en danger de mort permettent de reconnaître la gravité pénale des faits révélés par les personnes accompagnées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774374",
+    "numero": "L833-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "À Saint-Martin le propriétaire ou la personne mise en cause peut former sous quarante-huit heures un recours suspensif contre la destruction d'un véhicule ou d'une embarcation ordonnée par le procureur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le membre de famille ressortissant d'un pays tiers peut bénéficier d'une dispense de visa avec sa carte familiale européenne ou d'un visa gratuit en procédure accélérée sur preuve de son lien familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807922",
+    "numero": "R283-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "À Saint-Martin les adaptations relatives au travail des personnes relevant du régime des citoyens de l'Union imposent de vérifier les règles locales d'autorisation avant d'orienter vers un emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le parquet dispose de dix heures pour former un appel dont il demande le caractère suspensif et la personne maintenue n'a que deux heures pour adresser ses observations en réponse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La personne dont le maintien en zone d'attente est soumis au juge peut choisir son avocat ou obtenir sa désignation d'office sur demande dès la requête en prolongation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les représentants associatifs agréés peuvent s'entretenir confidentiellement avec les personnes maintenues en zone d'attente et doivent respecter les conditions d'accès prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053198004",
+    "numero": "R364-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "À Wallis et Futuna les justificatifs d'entrée, leurs dispenses, le délai d'appel de quatre jours en zone d'attente et l'obligation de motiver cet appel déterminent des démarches essentielles et leur recevabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve de ressources correspondant au moins au SMIC brut annuel à temps plein est une condition décisive de délivrance de la carte talent au titre de la renommée nationale ou internationale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le conjoint et les enfants du titulaire visé à l'article L. 421-12 relèvent également du dispositif talent famille dont la durée est alignée sur celle du titre principal restant à courir."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les sanctions ou manquements de l'entreprise d'accueil en matière de travail ou de protection sociale peuvent justifier le refus d'une carte ICT même si l'étranger remplit les conditions personnelles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation de la communauté de vie dans les quatre ans suivant le mariage peut entraîner le retrait de la carte de résident du conjoint de Français sous réserve des exceptions légales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Pour les victimes concernées la carte ouvre l'accès au travail et à la formation ainsi qu'à plusieurs dispositifs de protection sociale, de soutien et de sécurité déterminants pour leur autonomie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Lorsqu'une victime de traite ou de proxénétisme est mineure, l'information du procureur par la police ou la gendarmerie doit permettre la détermination de mesures de protection adaptées."
+      }
+    }
+  }
+]

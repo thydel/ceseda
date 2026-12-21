@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil du SMIC brut annuel à temps plein est une condition décisive à vérifier pour la demande de carte talent fondée sur la renommée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’extension du régime talent famille aux proches du résident concerné et la durée liée à son titre permettent de déterminer leur propre démarche de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les manquements et condamnations de l’employeur ou de l’entreprise d’accueil peuvent justifier le refus des cartes ICT y compris familiales, condition importante à contrôler."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de retrait de la carte de résident en cas de rupture de vie commune dans les quatre ans du mariage, sous réserve d’exceptions, est déterminant pour préserver le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le titre des victimes ouvre travail, formation et accès aux aides et protections citées, notamment une protection policière en cas de danger pendant la procédure pénale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’information obligatoire du procureur lorsque la victime est mineure permet de déclencher les mesures appropriées de protection de l’enfant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 90 jours à compter du dossier complet et le rejet implicite à son expiration permettent de repérer le moment où agir contre le silence."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La durée minimale d’un mois du récépissé renouvelable permet d’éviter une rupture de justification du séjour pendant l’instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des récépissés de première demande ouvrant le travail et les conditions propres à certaines catégories déterminent la possibilité de reprendre ou commencer une activité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "La désignation du préfet selon la domiciliation ou à défaut la résidence permet d’identifier la préfecture compétente pour délivrer le titre demandé selon L. 431-2."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’obligation de signaler immédiatement un changement d’adresse stable à l’OFII et la présomption de notification à l’ancienne adresse permettent d’éviter la perte d’un recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’autorité ayant ordonné la rétention avant enregistrement est compétente pour enregistrer l’asile, ce qui permet d’orienter efficacement la demande depuis la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L’application des régimes d’assignation et de rétention après rejet, irrecevabilité ou clôture assortie d’éloignement et le maintien de la compétence préfectorale orientent le suivi procédural."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d’une adresse distincte auprès de l’OFPRA et la notification réputée à la dernière adresse connue rendent essentiel de signaler tout changement pour préserver les délais."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de quatre jours pour compléter une demande ultérieure incomplète constitue une échéance déterminante pour son examen."
+      }
+    }
+  }
+]

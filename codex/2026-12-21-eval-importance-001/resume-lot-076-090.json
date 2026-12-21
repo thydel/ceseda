@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "La durée minimale d’un mois du récépissé et sa possibilité de renouvellement permettent de vérifier et maintenir la validité du document provisoire pendant l’instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’autorisation de travail attachée à certains récépissés de première demande détermine directement la possibilité d’exercer légalement un emploi avant la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "La compétence territoriale du préfet du lieu de domiciliation ou de résidence permet d’adresser la demande au bon service."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le changement d’adresse stable doit être signalé à l’OFII sans délai afin d’éviter qu’un courrier réputé notifié à l’ancienne adresse ne compromette une démarche ou un recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L’autorité ayant placé le demandeur en rétention avant son enregistrement est compétente pour enregistrer son asile, ce qui permet d’identifier l’interlocuteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Le renvoi vers les règles d’assignation et de rétention après rejet et le maintien de la compétence du préfet initial permettent d’orienter l’accompagnement en cas de transfert."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de choisir une adresse de courrier distincte et l’obligation de signaler les changements sans délai à l’OFPRA préviennent la perte de chances résultant d’une notification à une adresse périmée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de quatre jours pour compléter une demande ultérieure signalée incomplète commande une intervention immédiate afin de préserver son examen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La notification au moins quinze jours avant clôture de l’instruction permet de préparer à temps les pièces et observations nécessaires au recours d’asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit de répondre oralement à l’audience aux éléments reçus tardivement permet de préserver le contradictoire malgré la clôture écrite de l’instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de demander sous un mois la rectification d’une erreur matérielle ayant pu influer sur le jugement permet d’identifier une voie de correction de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L’information que doit transmettre l’OFII sur la région et le lieu d’accueil permet de vérifier l’orientation et l’organisme auprès duquel se présenter."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La limitation à une allocation par foyer, même lorsque plusieurs demandes d’asile sont déposées, permet d’anticiper les ressources du ménage et d’expliquer son droit à prestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le consentement familial, les capacités d’accueil et la prise en compte de l’urgence permettent de préparer la demande de rapprochement en France de proches protégés dans un autre État membre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’exigence d’une notification préalable du retrait du titre français conditionne l’exécution en France de la décision étrangère d’éloignement et permet de défendre le séjour du titulaire."
+      }
+    }
+  }
+]

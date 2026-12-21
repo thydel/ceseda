@@ -62,3 +62,19 @@ Le renvoi est conservé tel quel, sans correction supposée.
 
 La priorité de sélection du deck ne doit pas être calculée comme si le
 corpus avait été entièrement enrichi.
+
+
+## Pilote comparatif du 21 décembre 2026
+
+Le [pilote eval-importance-001](../tasks/eval-importance-001.md) est achevé.
+Les [100 articles P2](../codex/2026-12-21-eval-p2/manifest.json) ont été
+évalués à partir du texte et du résumé par deux agents isolés sur la même
+configuration. Les 200 résultats sont validés structurellement. Les 73
+accords exacts et les 99 accords à un point près portent sur 99 paires
+numériques ; un résumé a conduit à une valeur null. Le [rapport complet](../codex/2026-12-21-eval-importance-001/rapport.md)
+documente le biais de notation vers le bas, les justifications, les
+conditions omises, les deux cas de stress, les dix recoupements historiques
+et les durées. Le passage exploratoire additionnel est exclu du calcul.
+L'entrée résumé reste à valider pédagogiquement par Thierry, avec un
+mécanisme de retour au texte. Le corpus entier demeure en attente pour
+ce critère et la sortie historique est conservée.

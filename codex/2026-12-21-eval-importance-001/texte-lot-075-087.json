@@ -1,0 +1,132 @@
+[
+  {
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le silence du préfet durant quatre-vingt-dix jours à compter du dépôt complet de la demande de carte stagiaire constitue un rejet implicite, ce qui commande le suivi du dossier et des recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le récépissé de demande hors téléservice doit être valable au moins un mois et peut être renouvelé, règle à mobiliser pour maintenir un justificatif de séjour durant l'instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'énumération des récépissés de première demande autorisant l'activité professionnelle et des conditions attachées à certains titres détermine directement le droit de travailler pendant l'instruction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Le titre demandé selon l'article L. 431-2 relève du préfet du lieu de domiciliation puis, à défaut, du lieu de résidence, ce qui permet d'identifier le bon interlocuteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le demandeur d'asile domicilié à une adresse stable doit avertir sans délai l'OFII de son changement d'adresse faute de quoi les courriers envoyés à l'ancienne adresse sont réputés notifiés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le demandeur d'asile placé en rétention avant son enregistrement doit être orienté vers l'autorité ayant ordonné ce placement pour accomplir cette démarche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Après rejet, irrecevabilité ou clôture de la demande d'asile, l'exécution de l'éloignement relève des régimes d'assignation ou de rétention et demeure de la compétence du préfet ayant initialement ordonné le placement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La correspondance de l'OFPRA adressée à l'adresse choisie auprès de l'office est réputée notifiée à cette adresse tant qu'un changement ne lui a pas été signalé, ce qui peut engager des délais décisifs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une demande ultérieure incomplète doit être complétée dans les quatre jours après information par l'OFPRA, délai très court à surveiller pour préserver l'examen du dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La clôture de l'instruction écrite devant la CNDA peut être fixée par une ordonnance notifiée au moins quinze jours auparavant et impose de transmettre à temps les éléments utiles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Lorsque des pièces ou informations ont été communiquées moins de sept jours francs avant la clôture de l'instruction, les observations en réponse peuvent encore être présentées oralement à l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une erreur matérielle ayant pu influer sur le jugement de la CNDA peut faire l'objet d'un recours en rectification dans le délai d'un mois suivant sa notification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L'information par l'OFII sur la région et le lieu d'hébergement ou sur l'organisme conventionné en l'absence de place permet de repérer la prise en charge concrète du demandeur d'asile."
+      }
+    }
+  }
+]

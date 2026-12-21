@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La définition du citoyen de l’Union et son principe de libre séjour permettent d’identifier le régime juridique applicable à ses démarches en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de travail, de ressources, d’assurance et les droits des membres de famille déterminent directement la possibilité de rester en France au-delà de trois mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’absence de justification du droit au séjour peut entraîner à la fois un refus ou retrait de carte et une mesure d’éloignement dont il faut anticiper les conséquences."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’interdiction administrative du territoire peut être opposée directement à la frontière, ce qui commande de vérifier sa situation avant le voyage."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le retour sans délai après refus d’entrée et le monopole de la contrainte par les autorités permettent de repérer l’urgence et de défendre l’étranger pendant son réacheminement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086416",
+    "numero": "L342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La limite de huit jours du renouvellement exceptionnel après douze jours et la prorogation liée à la demande d’asile permettent de contrôler la légalité de la privation de liberté et de saisir le magistrat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La prolongation automatique de 96 heures liée au dépôt tardif du recours permet de calculer la durée du maintien et de solliciter l’intervention judiciaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776926",
+    "numero": "L367-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai minimal d’un mois pour solliciter l’accord préalable conditionne la préparation d’un séjour dans les Terres australes et antarctiques françaises."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exclusions précises du droit au travail évitent d’orienter le titulaire de ces cartes vers un emploi dépourvu de l’autorisation requise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052693",
+    "numero": "L421-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le statut de représentant légal intragroupe et le seuil de rémunération ouvrent l’accès à une carte talent permettant l’exercice de l’activité commerciale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776707",
+    "numero": "L421-31",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La limite de 90 jours, la notification préalable et les conditions du titre mobile permettent d’organiser légalement la mobilité du stagiaire et d’éviter un dépassement de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052661",
+    "numero": "L422-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le passage du chercheur au titre de recherche d’emploi ou création d’entreprise maintient un fondement de séjour pour ses proches sous la carte talent famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776578",
+    "numero": "L424-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit d’exercer la profession de son choix dès le dépôt de la demande de carte de résident permet de défendre l’accès à l’emploi pendant l’attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776552",
+    "numero": "L424-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La prise en compte du temps de procédure d’asile dans les cinq ans requis permet d’anticiper l’accès du protégé subsidiaire à la carte de résident de longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Le titre délivré à la victime ouvre une possibilité d’allocation qui peut être recherchée selon son âge et ses ressources."
+      }
+    }
+  }
+]

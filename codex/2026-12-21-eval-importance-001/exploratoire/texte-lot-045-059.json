@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les critères individuels de fixation et de prolongation de l’interdiction de retour offrent des arguments déterminants pour en contester le principe ou la durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance d’une protection ou de l’apatridie oblige à abroger l’OQTF antérieure et à délivrer le titre correspondant, ce qui sécurise directement le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La remise à un autre État constitue une voie distincte d’éloignement et les garanties de décision motivée, observations et contact d’un conseil sont essentielles à sa contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La faculté d’abroger une décision d’expulsion à tout moment ouvre une voie essentielle pour la personne frappée de cette mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs supplémentaires d’OQTF et la limitation à la Nouvelle-Calédonie lorsque le séjour est autorisé ailleurs en France déterminent les possibilités de contester l’éloignement local."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les destinations autorisées, les exceptions liées à l’asile et l’interdiction de renvoi en cas de risque pour la vie, la liberté ou de traitements prohibés sont des garanties centrales contre l’éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le recours non suspensif contre l’ordonnance de visite du domicile et le jugement sous 48 heures orientent l’action urgente et ses limites."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité pour le juge judiciaire d’ordonner la libération à tout moment, sauf compétence réservée au juge administratif, est déterminante pour mettre fin à la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 48 heures imposé au juge selon le point de départ applicable permet de repérer une échéance majeure du contrôle de la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les sanctions du non-respect de l’assignation alternative à la rétention et la saisine rapide du procureur justifient d’informer précisément l’intéressé de ses obligations."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de suspendre l’exécution d’une OQTF devenue définitive après décision OFPRA, avec délais déclenchés par assignation ou rétention, constitue une voie de recours déterminante."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’interdiction de l’éloignement pendant le délai de saisine ou jusqu’au jugement de la suspension protège l’effectivité du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’examen accéléré de l’asile présenté en rétention modifie substantiellement le déroulement de la demande et impose une préparation rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774738",
+    "numero": "L761-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Les exclusions expressément énumérées en Martinique permettent de repérer les dispositions d’exécution et de transfert qui doivent être écartées avant d’orienter la démarche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’exigence d’accord du conducteur ou d’instructions du procureur, le plafond de quatre heures et la remise du procès-verbal déterminent les garanties opposables lors de la visite du véhicule."
+      }
+    }
+  }
+]

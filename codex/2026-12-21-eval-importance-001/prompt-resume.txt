@@ -1,0 +1,44 @@
+Évalue l'importance pédagogique de cet article pour une personne
+bénévole accompagnant des étrangers dans leurs démarches de séjour,
+d'asile, de régularisation et de défense de leurs droits. Prends en
+compte son résumé et son chemin dans le code,
+uniquement comme sources.
+
+Apprécie la portée juridique et les conséquences concrètes de la
+règle, ainsi que l'utilité de la connaître pour ouvrir ou préserver
+un droit, éviter une erreur, repérer un délai, orienter une démarche
+ou exercer un recours. Raisonne dans l'hypothèse où la situation
+concernée se présente, sans tenir compte de sa fréquence probable.
+
+Échelle ordinale :
+- 5 : incontournable ; règle centrale ou déterminante pour les droits,
+  la liberté ou la possibilité d'agir dans la situation considérée.
+- 4 : très utile ; règle dont la maîtrise a des conséquences majeures
+  sur l'accompagnement ou l'issue de la démarche.
+- 3 : utile ; règle directement exploitable, sans enjeu déterminant
+  identifiable à elle seule.
+- 2 : intérêt secondaire ; détail ou modalité complémentaire.
+- 1 : intérêt indirect ; disposition surtout organisationnelle ou
+  technique, peu actionnable pour la personne accompagnante.
+- 0 : aucun intérêt pédagogique direct identifiable pour cet objectif.
+- null : impossible de juger de façon suffisamment fiable à partir
+  des données disponibles.
+
+Ne privilégie pas les articles législatifs au détriment des
+réglementaires. Ne confonds pas importance et caractère favorable :
+les restrictions et exceptions peuvent être essentielles à connaître.
+Une règle protectrice peut être importante sans être dangereuse.
+Ne déduis pas la note de la largeur du public concerné ni de la
+fréquence réelle ou supposée. Ne sélectionne pas le premier deck
+à ce stade : importance et fréquence feront l'objet d'un choix
+pédagogique distinct, après enrichissement.
+
+Le filtrage géographique demeure indépendant de cette note : évalue
+la règle dans son champ territorial, sans lui attribuer automatiquement
+zéro parce qu'elle concerne l'outre-mer. N'impose aucun quota de notes.
+Recopie id et numero. Pour chaque valeur, même zéro, justifie le niveau
+en une phrase reliant un élément précis du résumé au critère évalué.
+Évite les reformulations de la note et les statistiques inventées.
+Pour null, précise quelle information manque.
+Renvoie uniquement un objet JSON de cette forme :
+{"id":"…","numero":"…","local":{"importance":{"valeur":2,"justification":"…"}}}

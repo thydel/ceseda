@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les circonstances aggravantes, notamment la mise en danger et l’exploitation indigne, exposent à de lourdes peines et doivent être identifiées dans les situations d’aide au séjour irrégulier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774374",
+    "numero": "L833-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours suspensif dans les 48 heures contre la destruction d’un moyen de transport à Saint-Martin permet de préserver les biens de l’intéressé face à une mesure irréversible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La dispense de visa pour le titulaire d’une carte de membre de famille et la procédure gratuite et accélérée dans les autres cas permettent d’assurer l’accès au territoire avec les justificatifs adéquats."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807922",
+    "numero": "R283-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’adaptation des règles relatives au travail salarié à Saint-Martin et la suppression de la dispense d’autorisation de travail évitent de supposer un droit au travail qui doit être vérifié localement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de deux heures pour répondre à la demande d’appel suspensif du parquet impose une intervention immédiate pour défendre la libération de l’étranger."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit de choisir un avocat ou d’en demander un d’office dès la requête de prolongation garantit une défense lors du contrôle du maintien en zone d’attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit des associations agréées de s’entretenir confidentiellement avec les personnes maintenues permet d’organiser un accompagnement effectif en zone d’attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053198004",
+    "numero": "R364-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai d’appel de quatre jours, les modalités d’accès associatif et les dérogations médicales sont directement exploitables pour accompagner une personne à Wallis et Futuna."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier une condition de ressources déterminante pour la carte talent fondée sur la renommée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’extension du régime talent famille aux proches de l’étranger visé et l’alignement de leur durée de séjour permettent de déterminer le titre auquel ils peuvent prétendre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les manquements et sanctions imputés à la structure d’emploi peuvent faire obstacle à la délivrance des titres ICT du travailleur et de sa famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de retrait de la carte de résident après rupture de communauté de vie dans les quatre ans du mariage et les exceptions prévues sont déterminants pour préserver le séjour du conjoint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les droits au travail, aux soins, à l’allocation, à l’accompagnement et à la protection policière permettent de mobiliser les protections essentielles pour une victime de traite ou de proxénétisme."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La saisine du procureur pour déterminer les mesures de protection d’une victime mineure permet d’identifier la voie institutionnelle de mise à l’abri."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le rejet implicite à l’issue des 90 jours suivant un dossier complet permet d’identifier le moment où une contestation du refus de carte stagiaire devient possible."
+      }
+    }
+  }
+]

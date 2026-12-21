@@ -1,0 +1,32 @@
+{
+  "blobs": {
+    "out/ceseda-text.json": "394b6764479dbef9fe9db095e82d73ea4ed82aea",
+    "out/priorite.json": "f933188433450a71efa0fce9b46849816d3ef535",
+    "out/resume.json": "1d8e6183cbf3d9cfa7bc4b0fab393ee9d14305bd",
+    "out/ceseda-text+local.json": "e21300f83912bea2ff5a211f778bb3f8b7ce531f",
+    "src/ceseda-prompt.yaml": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155"
+  },
+  "population": 1287,
+  "effectif": 100,
+  "texte_nota_caracteres": 133499,
+  "resume_caracteres": 31265,
+  "stress": [
+    {
+      "rang": 29,
+      "id": "LEGIARTI000051918758",
+      "numero": "L446-2",
+      "caracteres": 23325
+    },
+    {
+      "rang": 99,
+      "id": "LEGIARTI000042906438",
+      "numero": "Annexe 1",
+      "caracteres": 17185
+    }
+  ],
+  "projections": {
+    "manifest.json": "18cce8ef21356be73c5c381d93571ff657974f94",
+    "texte.json": "4f0b90b04fa66a3414b5511f98dc0f9968308442",
+    "resume.json": "5d88d2b1be79a511ec815f0eb3bf0c542b37c0e0"
+  }
+}

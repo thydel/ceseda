@@ -1,0 +1,112 @@
+[
+  {
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Une seule allocation peut être versée à un foyer même lorsque plusieurs de ses membres demandent l'asile, règle essentielle pour évaluer ses ressources et ses droits matériels."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La personne sous protection temporaire en France peut demander le transfert d'un proche protégé dans un autre État membre avec des conditions distinctes selon le lien familial, les capacités d'accueil et le consentement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La mise en œuvre en France d'une décision d'éloignement étrangère à l'égard d'un titulaire d'un titre français exige au préalable la notification du retrait de ce titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les cachets de sortie prévus par le texte permettent d'établir la date d'exécution de l'OQTF, information importante à conserver en vue des démarches ultérieures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Si l'éloignement d'office fondé sur la décision d'un autre État suppose la notification préalable du retrait du titre, une assignation ou une rétention peut intervenir avant ce retrait."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La personne retenue qui demande la fin de sa rétention peut saisir le magistrat par une simple requête adressée par tout moyen au greffe compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Une ordonnance de fin de rétention dont le parquet accepte la mise à exécution doit entraîner la cessation immédiate du maintien à disposition de la justice."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La déclaration d'appel en matière de rétention doit impérativement être motivée sous peine d'irrecevabilité et transmise au greffe de la cour d'appel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La personne retenue qui ne comprend pas le français bénéficie d'un interprète fourni par l'administration pour l'éloignement et l'asile, avec remise d'un procès-verbal en cas d'interprétation à distance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'entretien d'asile en rétention peut exceptionnellement ne pas être enregistré et la procédure de commentaires sur sa transcription permet de faire consigner les motifs d'un désaccord."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Lorsqu'elle est applicable, la procédure collégiale spéciale prévoit un mois pour saisir le tribunal et un recours administratif n'allonge pas ce délai contentieux, règle décisive pour préserver le recours."
+      }
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance des persécutions provenant d’acteurs privés en l’absence de protection des autorités peut rendre recevable au fond une demande d’asile que l’on aurait écartée à tort."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’absence d’exigence de domiciliation préalable et le délai d’enregistrement de trois jours ouvrés permettent de défendre immédiatement l’accès à la procédure d’asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les situations caractérisant un risque de fuite, dont le délai de 90 jours et les garanties insuffisantes, permettent d’apprécier et de contester une assignation à résidence ou un placement en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le bénéfice pour les enfants de la protection la plus étendue accordée à un parent et l’exception de représentation non autorisée déterminent leur propre accès à la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Une contestation fondée sur l’enregistrement doit identifier précisément avant l’expiration du délai de recours une erreur de traduction susceptible d’affecter la décision de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La fin du maintien peut faire perdre l’attestation de demande d’asile, ce qui commande de vérifier le fondement de la décision de refus ou de retrait."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de solliciter une suspension de l’éloignement après la fin du maintien au titre de l’asile permet de repérer une voie de défense essentielle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’obligation de résider dans la région d’orientation pendant l’instruction de la demande d’asile conditionne l’organisation du séjour et de l’accompagnement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus total ou partiel de l’accueil matériel ainsi que l’exigence de motivation et de prise en compte de la vulnérabilité permettent de défendre l’accès aux moyens de subsistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’autorisation de travail acquise en l’absence de notification sous deux mois permet de faire valoir l’accès à l’emploi pendant le droit au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’usage de preuves alternatives aux actes d’état civil et leur force probante permettent de constituer et défendre un dossier de visa pour la réunification familiale malgré l’absence de documents fiables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’évaluation des vulnérabilités des demandeurs dont l’asile relève d’un autre État permet de réclamer une prise en compte de leurs besoins particuliers d’accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le maintien de l’hébergement jusqu’au transfert effectif permet de défendre la continuité d’un droit d’accueil essentiel pendant la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908690",
+    "numero": "L595-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’absence de détermination européenne de l’État responsable et les adaptations des règles d’asile en Polynésie française modifient l’orientation procédurale de la personne accompagnée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée de présence, les liens en France, les antécédents et l’ordre public constituent des éléments à documenter pour contester le prononcé, la durée ou la prolongation d’une interdiction de retour."
+      }
+    }
+  }
+]

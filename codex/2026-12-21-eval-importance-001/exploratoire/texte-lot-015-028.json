@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit éventuel à l’allocation de demandeur d’asile sous conditions d’âge et de ressources permet d’orienter la victime de traite ou de proxénétisme vers un soutien matériel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit à la carte de séjour pour une personne protégée contre un mariage forcé constitue une voie de protection et de régularisation déterminante."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776482",
+    "numero": "L426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rente française et l’incapacité permanente d’au moins 20 % ouvrent une carte de résident de dix ans sous condition de séjour régulier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776474",
+    "numero": "L426-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le conjoint ayant résidé régulièrement en France avec le retraité bénéficie des mêmes droits au séjour, ce qui détermine la démarche familiale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776460",
+    "numero": "L426-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trois mois après la majorité, les conditions de résidence antérieure et de ressources et le report du droit au travail sont essentiels pour préserver le séjour du jeune majeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La règle des cinq années régulières, le seuil de ressources, les exclusions et la dispense pour les allocataires AAH ou ASI déterminent l’accès au statut de résident de longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776442",
+    "numero": "L426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de ressources, l’assurance maladie et l’interdiction du travail déterminent l’éligibilité et les limites de la carte visiteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776428",
+    "numero": "L426-23",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La convention de stage et les ressources conditionnent le titre, avec possibilité de dispense de visa de long séjour et absence de droit au travail salarié."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059485",
+    "numero": "L432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre menace simple et menace grave pour retirer respectivement un titre temporaire ou une carte de résident et l’exigence de motivation sont déterminantes pour défendre le séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776388",
+    "numero": "L432-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le retrait possible du titre en cas d’emploi irrégulier ou d’activité non salariée non autorisée constitue une conséquence majeure à prévenir."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve du séjour par le titre expiré pendant trois mois préserve droits sociaux et travail, avec une réserve décisive de la note sur la cessation d’applicabilité du deuxième alinéa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de changer de motif sans nouvelle condition de visa de long séjour, sous réserve de conditions et exceptions spécifiques, est déterminante pour orienter le changement de statut."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les ressources, le logement normal et les principes essentiels de vie familiale constituent les conditions centrales du regroupement familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776268",
+    "numero": "L441-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’étendue territoriale de validité des titres délivrés dans les collectivités énumérées est déterminante pour vérifier le droit au séjour lors d’un déplacement vers un autre territoire français."
+      }
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée de présence, les liens avec la France, les précédentes mesures d'éloignement et l'ordre public sont les critères à mobiliser pour défendre la situation personnelle face à une interdiction de retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance ultérieure d'une protection ou du statut d'apatride impose l'abrogation de l'OQTF antérieure et la délivrance du titre correspondant au statut obtenu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La remise à un autre État exige une décision écrite motivée et permet à l'étranger de présenter ses observations et de contacter un conseil ou une personne de son choix avant l'exécution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité d'abroger à tout moment une décision d'expulsion permet d'orienter vers une démarche de levée de la mesure sans attendre une échéance périodique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cas spécifiques d'OQTF en Nouvelle-Calédonie et sa limitation à ce territoire si l'étranger est admis au séjour ailleurs en France conditionnent directement la défense du droit de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de renvoyer une personne vers un pays où sa vie ou sa liberté sont menacées ou où elle risque des traitements prohibés constitue un moyen essentiel de contester le pays de destination."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'appel contre l'autorisation de visite domiciliaire en assignation à résidence est ouvert sans forme et jugé en quarante-huit heures mais il ne suspend pas l'exécution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le magistrat judiciaire peut ordonner à tout moment une mise en liberté justifiée par les circonstances sous réserve de la compétence administrative exclusive relative au maintien en rétention du demandeur d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de quarante-huit heures imposé au juge à compter des points de départ prévus permet de vérifier la régularité temporelle du contrôle juridictionnel de la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le non-respect des prescriptions de l'assignation à résidence alternative à la rétention expose à des sanctions et à une saisine rapide du procureur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le placement en rétention ou l'assignation après la décision de l'OFPRA ouvre sous les conditions prévues une possibilité de suspendre même une OQTF définitive et déclenche un nouveau délai de saisine."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai laissé pour saisir le tribunal et l'attente de sa décision en cas de recours font obstacle à l'éloignement effectif dans la procédure de suspension prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La demande d'asile présentée en rétention est examinée en procédure accélérée, ce qui commande d'organiser rapidement la préparation et la présentation du dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774738",
+    "numero": "L761-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L'énumération des articles relatifs à l'exécution de l'éloignement écartés en Martinique permet de vérifier l'applicabilité locale du régime avant d'invoquer une disposition."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exigence de l'accord du conducteur ou d'instructions du procureur, la limite de quatre heures d'immobilisation et la remise du procès-verbal permettent de vérifier et défendre la régularité du contrôle."
+      }
+    }
+  }
+]

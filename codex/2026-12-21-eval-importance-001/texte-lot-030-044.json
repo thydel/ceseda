@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois catégories d'atteintes graves définissent le besoin de protection subsidiaire et permettent d'orienter le récit et les preuves vers le risque pertinent en cas de retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les persécutions ou atteintes commises par des acteurs non étatiques peuvent fonder une demande de protection si les autorités refusent ou sont incapables de protéger la personne."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'enregistrement dans les trois jours ouvrés, exceptionnellement dix, sans domiciliation préalable donne les repères essentiels pour défendre l'accès effectif à la procédure d'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les situations de risque de fuite présumé, notamment les demandes tardives sous conditions et les absences injustifiées aux convocations, sont déterminantes pour anticiper ou contester une assignation ou une rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection la plus étendue reconnue à l'un des parents bénéficie également aux enfants sous les réserves prévues, ce qui détermine directement leur statut."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Une erreur de traduction ou un contresens déterminant doit être précisément identifié et invoqué dans le délai de recours pour que l'enregistrement de l'entretien puisse être utilement mobilisé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La fin du droit au maintien permet le retrait ou le refus de l'attestation de demande d'asile, ce qui oblige à vérifier le fondement de la perte de ce document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de demander une suspension de l'éloignement dans certaines hypothèses de fin du droit au maintien est essentielle pour préserver la présence sur le territoire pendant le contentieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'orientation vers une autre région peut imposer au demandeur d'asile d'y résider pendant l'instruction, renseignement déterminant pour organiser son accompagnement et ses déplacements."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le refus d'hébergement ou d'orientation, le réexamen ou la demande tardive peuvent conduire au refus des conditions matérielles d'accueil et la décision doit tenir compte de la vulnérabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le silence de l'administration pendant deux mois vaut autorisation de travail du demandeur d'asile pour la durée de son droit au maintien, sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de visa de réunification familiale peut être étayée par la possession d'état ou des documents de l'OFPRA si les actes d'état civil sont absents ou douteux, ce qui protège l'accès effectif à la réunification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'évaluation de la vulnérabilité des demandeurs dont un autre État est susceptible d'examiner la demande permet de faire reconnaître leurs besoins particuliers d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le maintien de l'accueil en hébergement jusqu'au transfert effectif permet de défendre la continuité de la prise en charge du demandeur relevant d'un autre État européen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908690",
+    "numero": "L595-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les adaptations territoriales de l'asile en Polynésie française écartent notamment la détermination de l'État responsable selon le règlement Dublin et modifient l'accompagnement des bénéficiaires de la protection, avec des conséquences directes sur l'orientation des démarches."
+      }
+    }
+  }
+]

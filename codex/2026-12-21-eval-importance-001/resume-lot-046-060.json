@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance d’une protection internationale ou de l’apatridie oblige à abroger l’OQTF et à délivrer le titre approprié, ce qui permet de réclamer la régularisation de la situation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’obligation de motivation écrite et la possibilité de présenter des observations et de contacter un conseil permettent de défendre les droits de l’étranger avant sa remise à un autre État."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité d’abroger une décision d’expulsion à tout moment permet d’envisager une démarche de levée de cette mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs locaux d’éloignement et la limitation à la Nouvelle-Calédonie lorsque le séjour est admis ailleurs en France déterminent la portée de la décision à contester."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’interdiction du renvoi en cas de menace pour la vie, la liberté ou de risque de mauvais traitements permet de contester directement la destination de l’éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’appel non suspensif contre l’ordonnance de visite et la décision sous 48 heures imposent une intervention rapide pour défendre les droits de la personne assignée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d’une libération à tout moment par le magistrat et la compétence administrative exclusive pour le maintien du demandeur d’asile permettent d’orienter la défense de la liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 48 heures pour la décision judiciaire permet de vérifier rapidement la régularité temporelle du contrôle de la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les manquements aux prescriptions de l’assignation exposent la personne à une sanction et à une saisine du procureur qu’un accompagnement doit permettre d’éviter."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une assignation ou une rétention après rejet de l’asile peut ouvrir un nouveau recours en suspension d’une OQTF devenue définitive, avec un délai courant dès la notification."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection contre l’éloignement pendant le délai de demande de suspension et jusqu’à la décision rend effective la voie de recours contre l’exécution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La procédure accélérée applicable à l’asile demandé en rétention impose d’organiser sans tarder la préparation de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774738",
+    "numero": "L761-6",
+    "local": {
+      "importance": {
+        "valeur": null,
+        "justification": "Le résumé énumère les articles inapplicables en Martinique sans préciser leur contenu, ce qui empêche d’apprécier les conséquences de ces exclusions sur la défense des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’accord du conducteur ou les instructions du procureur, la limite de quatre heures et la remise du procès-verbal permettent de contrôler la légalité d’une visite frontalière du véhicule."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La remise obligatoire d’un récépissé en cas de retenue des documents permet de préserver la preuve de l’identité et de connaître la procédure de restitution."
+      }
+    }
+  }
+]

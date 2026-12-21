@@ -1,0 +1,162 @@
+[
+  {
+    "id": "LEGIARTI000042776578",
+    "numero": "L424-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le dépôt de la demande de carte de résident permet au réfugié d'exercer une profession dès l'attente de la délivrance de la carte, ce qui protège son accès au travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776552",
+    "numero": "L424-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le temps écoulé depuis le dépôt de la demande d'asile jusqu'à la délivrance du titre compte dans les cinq années de résidence requises pour la carte de résident de longue durée-UE du bénéficiaire de la protection subsidiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La victime titulaire du titre prévu à l'article L. 425-1 peut obtenir une allocation sous conditions d'âge et de ressources, ce qui permet d'orienter son accompagnement matériel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une ordonnance de protection pour menace de mariage forcé ouvre l'accès à une carte de séjour dans les conditions fixées pour les autres situations de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776482",
+    "numero": "L426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Une rente française d'accident du travail ou de maladie professionnelle associée à une incapacité permanente d'au moins 20 % permet d'ouvrir en séjour régulier le droit à une carte de résident de dix ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776474",
+    "numero": "L426-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le conjoint du titulaire de la carte retraité dispose d'un droit à un titre conférant les mêmes droits s'il a régulièrement résidé en France avec lui."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776460",
+    "numero": "L426-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le jeune entré mineur peut obtenir un titre au titre de sa famille résidente de longue durée-UE mais doit notamment surveiller le délai de trois mois suivant ses dix-huit ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq ans de séjour régulier continu, l'assurance maladie et les ressources au moins égales au SMIC ainsi que les dispenses liées à certaines allocations déterminent l'accès à la carte de résident de longue durée-UE."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776442",
+    "numero": "L426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les ressources autonomes au moins égales au SMIC net annuel, la couverture maladie et l'interdiction d'activité professionnelle déterminent l'accès au titre visiteur et ses limites."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776428",
+    "numero": "L426-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La convention de stage visée et les moyens d'existence ouvrent l'accès au titre stagiaire, avec une dispense possible de condition d'entrée prévue par renvoi et une interdiction d'activité salariée à respecter."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059485",
+    "numero": "L432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du titre pour menace à l'ordre public doit être motivé et exige une menace grave s'il s'agit d'une carte de résident, distinction essentielle pour défendre le maintien du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776388",
+    "numero": "L432-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La méconnaissance des règles d'emploi ou l'exercice non autorisé d'une activité indépendante peuvent conduire au retrait d'une carte de séjour temporaire ou pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Dans les situations encore couvertes malgré la limite signalée en note, une carte expirée en cours de renouvellement peut prouver la régularité du séjour durant trois mois et préserver intégralement les droits sociaux et professionnels."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le changement de motif de séjour permet d'obtenir la nouvelle carte lorsque ses conditions sont remplies sans opposabilité de la condition prévue à l'article L. 412-1, sous réserve des exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les ressources, le logement adapté et le respect des principes essentiels de la vie familiale fixent les conditions déterminantes pour obtenir le regroupement familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776268",
+    "numero": "L441-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les titres délivrés dans les territoires énumérés ouvrent aussi le séjour à Mayotte et dans les autres territoires cités, ce qui permet d'orienter un déplacement sans erreur sur sa validité territoriale."
+      }
+    }
+  }
+]

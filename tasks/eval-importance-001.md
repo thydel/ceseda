@@ -3,8 +3,7 @@
 ## Budget et prérequis
 
 - Estimation ChatGPT : 12 à 20 points de quota cinq heures (très provisoire).
-- Mesure Thierry, quota avant/après, reset, modèle, durée et crédits :
-  à renseigner.
+- Mesure Thierry, quota avant/après, reset, modèle, durée et crédits : 64 % / 40 %
 
 100 articles, deux passages indépendants. Le texte + nota du pilote
 représente 133 499 caractères, soit environ 12 points au tarif observé
@@ -58,3 +57,32 @@ Keep full-text and summary evaluations independent, document any lack
 of independence and produce the comparison report. Do not start
 production or another criterion. Do not run git add, commit or push.
 ```
+
+
+## Bilan du 21 décembre 2026
+
+Pilote achevé et validé structurellement : 100 évaluations par passage.
+Dossier commun [eval-p2](../codex/2026-12-21-eval-p2/provenance.json),
+manifeste [100 couples](../codex/2026-12-21-eval-p2/manifest.json).
+Dossier individuel `codex/2026-12-21-eval-importance-001/` :
+[rapport](../codex/2026-12-21-eval-importance-001/rapport.md),
+[texte](../codex/2026-12-21-eval-importance-001/texte.json),
+[résumé](../codex/2026-12-21-eval-importance-001/resume.json),
+[comparaison](../codex/2026-12-21-eval-importance-001/comparaison.json),
+[statistiques](../codex/2026-12-21-eval-importance-001/statistiques.json).
+
+Passages indépendants effectués par deux agents de contextes vides, même
+configuration de modèle et d'effort héritée, après autorisation de Thierry.
+Dix checkpoints texte et sept résumé ; 133 499 et 31 265 caractères.
+Le passage texte exploratoire antérieur (100 articles) est conservé à part
+et exclu de la comparaison. Durée texte isolé 2 min 19 s ; durée résumé
+1 min 37 s du premier checkpoint à sa validation finale. Durée totale
+jusqu’au contrôle final des données : 10 min 46 s. Configuration
+exacte, consommation et crédits à renseigner si observables.
+
+73 accords exacts sur 99 notes numériques, 99 à un point près, 21 baisses,
+cinq hausses, aucun écart de deux points, un null justifié. Les cas de
+stress et les omissions de conditions ou exceptions sont documentés dans
+le rapport. Proposition d'utilisation du résumé avec retour au texte
+intégral dans les cas identifiés. Arrêt après le pilote ; décision de
+Thierry requise avant production. Aucun changement du YAML canonique.

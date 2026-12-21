@@ -1,0 +1,102 @@
+[
+  {
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La date du cachet frontalier établissant l’exécution de l’OQTF permet de conserver la preuve du départ et d’apprécier les effets ultérieurs de la mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’obligation de notifier le retrait du titre avant l’éloignement effectif, malgré une éventuelle rétention préalable, permet de vérifier et défendre les droits dans la procédure d’exécution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La saisine du magistrat par simple requête transmise par tout moyen permet à l’étranger retenu de demander directement la fin de sa privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "En l’absence de demande d’effet suspensif par le parquet, la cessation immédiate du maintien à disposition de la justice permet d’exiger l’exécution de la libération."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation obligatoire de la déclaration d’appel à peine d’irrecevabilité conditionne l’accès au recours judiciaire contre une décision de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La mise à disposition d’un interprète pour les procédures d’éloignement et d’asile en rétention permet d’assurer leur compréhension et l’exercice effectif des droits de la personne."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité de commenter la transcription d’un entretien non enregistré et de faire consigner les motifs d’un refus de confirmation permet de défendre la fidélité des déclarations du demandeur retenu."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai contentieux d’un mois qui n’est pas prolongé par un recours administratif impose de saisir le tribunal à temps pour préserver la contestation de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les références aux accords particuliers selon la nationalité permettent de chercher les règles dérogatoires d’entrée et de séjour pertinentes avant de conseiller une démarche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La signature du contrat d’engagement et les conséquences de manquements graves sur le renouvellement ou le retrait du titre sont essentielles pour comprendre les obligations susceptibles d’affecter le droit au séjour."
+      }
+    }
+  }
+]

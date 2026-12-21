@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La clôture de l’instruction sur notification au moins quinze jours auparavant, non contestable mais éventuellement rouverte, impose de respecter une échéance déterminante pour déposer les pièces."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit de répondre oralement à une communication reçue moins de sept jours francs avant la clôture permet de préserver le contradictoire malgré la tardiveté des éléments."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le recours en rectification sous un mois contre une erreur matérielle ayant pu influencer le jugement offre une voie d’action précise après décision CNDA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "L’information de l’OFII sur la région, le lieu assigné ou l’organisme conventionné en l’absence de place permet d’identifier la structure à rejoindre et de préparer la démarche."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La limitation à une seule allocation par foyer même en cas de demandes multiples et sa date d’application modifient directement le calcul des ressources familiales."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le transfert familial au titre de la protection temporaire dépend des capacités d’accueil, du consentement et éventuellement de la nécessité ou urgence, conditions utiles pour préserver la vie familiale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du titre français doit être notifié avant que l’administration puisse mettre en œuvre certaines décisions étrangères d’éloignement, garantie déterminante du droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les cachets exigés pour dater l’exécution de l’OQTF selon la frontière de sortie permettent d’établir une preuve importante du départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’exécution d’office d’une décision étrangère exige la notification préalable du retrait du titre, malgré la possibilité d’assignation ou rétention auparavant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La simple requête par tout moyen au greffe pour demander la fin de la rétention ouvre une voie essentielle de contrôle de la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’absence d’opposition du procureur à l’exécution d’une ordonnance de libération doit entraîner immédiatement la fin du maintien à disposition de la justice."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation obligatoire de la déclaration d’appel à peine d’irrecevabilité et son enregistrement horodaté sont déterminants pour préserver le recours en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La mise à disposition d’un interprète pour l’éloignement ou l’asile et la remise du procès-verbal en interprétariat distant garantissent la compréhension de procédures majeures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’absence possible d’enregistrement de l’entretien en rétention et le droit de commenter la transcription et consigner un désaccord permettent de préserver les éléments utiles à la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d’un mois pour saisir le tribunal et l’absence de prorogation par recours administratif sont essentiels à la préservation du recours, avec réserve temporelle pour les OQTF liées à l’asile."
+      }
+    }
+  }
+]

@@ -22,6 +22,7 @@
 - [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
 - [Resume-012 du 21 décembre 2026 — Codex](#resume-012-du-21-décembre-2026--codex)
 - [Merge-001 du 21 décembre 2026 — Codex](#merge-001-du-21-décembre-2026--codex)
+- [Eval-importance-001 du 21 décembre 2026 — Codex](#eval-importance-001-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -681,3 +682,19 @@ ne rejoue aucune recette. Les quatre fichiers historiques sont intacts.
 [Provenance](codex/2026-12-21-merge-001/provenance.md) et
 [bilan complet](md/resume.md). Du relevé initial au contrôle des sorties
 et de la réexécution, 1 min 40 s. Quota et crédits non observés.
+
+
+## Eval-importance-001 du 21 décembre 2026 — Codex
+
+Le [manifeste P2 partagé](codex/2026-12-21-eval-p2/manifest.json) fixe les
+100 articles prévus par le plan. Deux agents isolés et de configuration
+identique ont évalué l'importance sur [texte](codex/2026-12-21-eval-importance-001/texte.json)
+et [résumé](codex/2026-12-21-eval-importance-001/resume.json), 200 résultats
+validés. Un passage texte exploratoire préalable de 100 articles est
+conservé séparément, exclu de la comparaison. Accord exact : 73/99 ; à un
+point près : 99/99 ; un null. Le [rapport](codex/2026-12-21-eval-importance-001/rapport.md)
+documente les écarts, omissions, stress et révisions historiques, ainsi que
+les durées (texte isolé 2 min 19 s, résumé 1 min 37 s entre premier
+checkpoint et validation finale). Du relevé initial au contrôle final
+des données, 10 min 46 s. Quota final et crédits non observés.
+Arrêt après le pilote, sans production, en attente de la décision de Thierry.

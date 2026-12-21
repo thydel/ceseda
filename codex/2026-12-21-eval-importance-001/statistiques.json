@@ -1,0 +1,343 @@
+{
+  "ensemble": {
+    "effectif": 100,
+    "numeriques": 99,
+    "distribution_texte": {
+      "4": 37,
+      "5": 60,
+      "3": 3
+    },
+    "distribution_resume": {
+      "5": 48,
+      "4": 45,
+      "3": 6,
+      "null": 1
+    },
+    "null_texte": 0,
+    "null_resume": 1,
+    "null_deux": 0,
+    "accord_exact": 73,
+    "accord_a_un_point": 99,
+    "ecarts_signes": {
+      "1": 5,
+      "0": 73,
+      "-1": 21
+    },
+    "ecarts_absolus": {
+      "1": 26,
+      "0": 73
+    },
+    "moyenne_signee": -0.16161616161616163,
+    "moyenne_absolue": 0.26262626262626265,
+    "ecarts_ge_2": [],
+    "eleves_sous_estimes": [
+      "L421-19",
+      "L421-31",
+      "L422-13",
+      "L424-2",
+      "L424-14",
+      "L425-2",
+      "L426-9",
+      "L426-23",
+      "L432-7",
+      "L446-2",
+      "L554-3",
+      "L595-2",
+      "R364-4",
+      "R421-37-4",
+      "R421-37-6",
+      "R426-17",
+      "R431-13",
+      "R523-11",
+      "R523-13",
+      "R532-68",
+      "R581-8"
+    ],
+    "paires": {
+      "0": {},
+      "1": {},
+      "2": {},
+      "3": {
+        "null": 1,
+        "3": 2
+      },
+      "4": {
+        "5": 5,
+        "4": 28,
+        "3": 4
+      },
+      "5": {
+        "5": 43,
+        "4": 17
+      }
+    }
+  },
+  "hors_stress": {
+    "effectif": 98,
+    "numeriques": 97,
+    "distribution_texte": {
+      "4": 36,
+      "5": 59,
+      "3": 3
+    },
+    "distribution_resume": {
+      "5": 48,
+      "4": 43,
+      "3": 6,
+      "null": 1
+    },
+    "null_texte": 0,
+    "null_resume": 1,
+    "null_deux": 0,
+    "accord_exact": 72,
+    "accord_a_un_point": 97,
+    "ecarts_signes": {
+      "1": 5,
+      "0": 72,
+      "-1": 20
+    },
+    "ecarts_absolus": {
+      "1": 25,
+      "0": 72
+    },
+    "moyenne_signee": -0.15463917525773196,
+    "moyenne_absolue": 0.25773195876288657,
+    "ecarts_ge_2": [],
+    "eleves_sous_estimes": [
+      "L421-19",
+      "L421-31",
+      "L422-13",
+      "L424-2",
+      "L424-14",
+      "L425-2",
+      "L426-9",
+      "L426-23",
+      "L432-7",
+      "L554-3",
+      "L595-2",
+      "R364-4",
+      "R421-37-4",
+      "R421-37-6",
+      "R426-17",
+      "R431-13",
+      "R523-11",
+      "R523-13",
+      "R532-68",
+      "R581-8"
+    ],
+    "paires": {
+      "0": {},
+      "1": {},
+      "2": {},
+      "3": {
+        "null": 1,
+        "3": 2
+      },
+      "4": {
+        "5": 5,
+        "4": 27,
+        "3": 4
+      },
+      "5": {
+        "5": 43,
+        "4": 16
+      }
+    }
+  },
+  "stress": [
+    {
+      "rang": 29,
+      "id": "LEGIARTI000051918758",
+      "numero": "L446-2",
+      "stress": true,
+      "texte": {
+        "valeur": 5,
+        "justification": "Les adaptations du séjour en Nouvelle-Calédonie déterminent des conditions essentielles telles que la résidence habituelle exigée pour certains titres, les autorisations locales de travail et les modalités distinctes du séjour pour soins et de l'admission exceptionnelle."
+      },
+      "resume": {
+        "valeur": 4,
+        "justification": "Les adaptations locales de la résidence habituelle, de l’activité salariée accessoire et de l’examen civique peuvent modifier les conditions de maintien ou d’obtention du séjour en Nouvelle-Calédonie."
+      },
+      "ecart": -1,
+      "historique": null
+    },
+    {
+      "rang": 99,
+      "id": "LEGIARTI000042906438",
+      "numero": "Annexe 1",
+      "stress": true,
+      "texte": {
+        "valeur": 4,
+        "justification": "La liste des accords bilatéraux, par exemple l'accord franco-algérien du 27 décembre 1968 relatif au séjour et à l'emploi, permet d'identifier les textes particuliers à consulter avant de conseiller une démarche selon la nationalité."
+      },
+      "resume": {
+        "valeur": 4,
+        "justification": "Les références aux accords particuliers selon la nationalité permettent de chercher les règles dérogatoires d’entrée et de séjour pertinentes avant de conseiller une démarche."
+      },
+      "ecart": 0,
+      "historique": null
+    }
+  ],
+  "historique": [
+    {
+      "rang": 9,
+      "id": "LEGIARTI000042776817",
+      "numero": "L414-11",
+      "stress": false,
+      "texte": {
+        "valeur": 4,
+        "justification": "La liste des titres écartant l'application de la règle générale relative à l'activité professionnelle permet d'éviter une erreur sur les droits attachés à ces cartes."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "Les exclusions précises du droit au travail évitent d’orienter le titulaire de ces cartes vers un emploi dépourvu de l’autorisation requise."
+      },
+      "ecart": 1,
+      "historique": 5
+    },
+    {
+      "rang": 15,
+      "id": "LEGIARTI000042776528",
+      "numero": "L425-2",
+      "stress": false,
+      "texte": {
+        "valeur": 4,
+        "justification": "La victime titulaire du titre prévu à l'article L. 425-1 peut obtenir une allocation sous conditions d'âge et de ressources, ce qui permet d'orienter son accompagnement matériel."
+      },
+      "resume": {
+        "valeur": 3,
+        "justification": "Le titre délivré à la victime ouvre une possibilité d’allocation qui peut être recherchée selon son âge et ses ressources."
+      },
+      "ecart": -1,
+      "historique": 3
+    },
+    {
+      "rang": 16,
+      "id": "LEGIARTI000042776516",
+      "numero": "L425-7",
+      "stress": false,
+      "texte": {
+        "valeur": 5,
+        "justification": "Une ordonnance de protection pour menace de mariage forcé ouvre l'accès à une carte de séjour dans les conditions fixées pour les autres situations de protection."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "L’ordonnance de protection pour menace de mariage forcé donne accès au titre de séjour prévu pour les personnes protégées et permet d’orienter immédiatement la victime."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 36,
+      "id": "LEGIARTI000042775918",
+      "numero": "L542-3",
+      "stress": false,
+      "texte": {
+        "valeur": 4,
+        "justification": "La fin du droit au maintien permet le retrait ou le refus de l'attestation de demande d'asile, ce qui oblige à vérifier le fondement de la perte de ce document."
+      },
+      "resume": {
+        "valeur": 4,
+        "justification": "La fin du maintien peut faire perdre l’attestation de demande d’asile, ce qui commande de vérifier le fondement de la décision de refus ou de retrait."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 37,
+      "id": "LEGIARTI000042775912",
+      "numero": "L542-6",
+      "stress": false,
+      "texte": {
+        "valeur": 5,
+        "justification": "La possibilité de demander une suspension de l'éloignement dans certaines hypothèses de fin du droit au maintien est essentielle pour préserver la présence sur le territoire pendant le contentieux."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "La possibilité de solliciter une suspension de l’éloignement après la fin du maintien au titre de l’asile permet de repérer une voie de défense essentielle."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 45,
+      "id": "LEGIARTI000042775548",
+      "numero": "L612-10",
+      "stress": false,
+      "texte": {
+        "valeur": 5,
+        "justification": "La durée de présence, les liens avec la France, les précédentes mesures d'éloignement et l'ordre public sont les critères à mobiliser pour défendre la situation personnelle face à une interdiction de retour."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "La durée de présence, les liens en France, les antécédents et l’ordre public constituent des éléments à documenter pour contester le prononcé, la durée ou la prolongation d’une interdiction de retour."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 46,
+      "id": "LEGIARTI000042775521",
+      "numero": "L613-6",
+      "stress": false,
+      "texte": {
+        "valeur": 5,
+        "justification": "La reconnaissance ultérieure d'une protection ou du statut d'apatride impose l'abrogation de l'OQTF antérieure et la délivrance du titre correspondant au statut obtenu."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "La reconnaissance d’une protection internationale ou de l’apatridie oblige à abroger l’OQTF et à délivrer le titre approprié, ce qui permet de réclamer la régularisation de la situation."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 76,
+      "id": "LEGIARTI000042806978",
+      "numero": "R431-13",
+      "stress": false,
+      "texte": {
+        "valeur": 4,
+        "justification": "Le récépissé de demande hors téléservice doit être valable au moins un mois et peut être renouvelé, règle à mobiliser pour maintenir un justificatif de séjour durant l'instruction."
+      },
+      "resume": {
+        "valeur": 3,
+        "justification": "La durée minimale d’un mois du récépissé et sa possibilité de renouvellement permettent de vérifier et maintenir la validité du document provisoire pendant l’instruction."
+      },
+      "ecart": -1,
+      "historique": 4
+    },
+    {
+      "rang": 77,
+      "id": "LEGIARTI000051747520",
+      "numero": "R431-14",
+      "stress": false,
+      "texte": {
+        "valeur": 5,
+        "justification": "L'énumération des récépissés de première demande autorisant l'activité professionnelle et des conditions attachées à certains titres détermine directement le droit de travailler pendant l'instruction."
+      },
+      "resume": {
+        "valeur": 5,
+        "justification": "L’autorisation de travail attachée à certains récépissés de première demande détermine directement la possibilité d’exercer légalement un emploi avant la délivrance de la carte."
+      },
+      "ecart": 0,
+      "historique": 5
+    },
+    {
+      "rang": 78,
+      "id": "LEGIARTI000042806958",
+      "numero": "R431-21",
+      "stress": false,
+      "texte": {
+        "valeur": 3,
+        "justification": "Le titre demandé selon l'article L. 431-2 relève du préfet du lieu de domiciliation puis, à défaut, du lieu de résidence, ce qui permet d'identifier le bon interlocuteur."
+      },
+      "resume": {
+        "valeur": 3,
+        "justification": "La compétence territoriale du préfet du lieu de domiciliation ou de résidence permet d’adresser la demande au bon service."
+      },
+      "ecart": 0,
+      "historique": 4
+    }
+  ]
+}

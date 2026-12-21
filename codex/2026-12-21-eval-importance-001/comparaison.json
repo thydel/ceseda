@@ -1,0 +1,1602 @@
+[
+  {
+    "rang": 1,
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La nationalité d'un État membre ouvre un droit de circulation et de séjour qui oblige à orienter l'accompagnement vers le régime propre aux citoyens de l'Union."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La définition du citoyen de l’Union et son principe de libre séjour permettent d’identifier le régime juridique applicable à ses démarches en France."
+    },
+    "ecart": 1,
+    "historique": null
+  },
+  {
+    "rang": 2,
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les conditions alternatives d'activité, de ressources, d'études et de rattachement familial déterminent le droit de séjour au-delà de trois mois, compte tenu de l'annulation partielle signalée en note."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les conditions de travail, de ressources, d’assurance et les droits des membres de famille déterminent directement la possibilité de rester en France au-delà de trois mois."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 3,
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'impossibilité de justifier du droit au séjour peut entraîner à la fois un refus ou retrait de carte et une mesure d'éloignement, ce qui commande de vérifier rapidement ce droit."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’absence de justification du droit au séjour peut entraîner à la fois un refus ou retrait de carte et une mesure d’éloignement dont il faut anticiper les conséquences."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 4,
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Une interdiction administrative du territoire peut être exécutée par un refus d'entrée à la frontière, dont il faut anticiper les conséquences pour l'intéressé."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’interdiction administrative du territoire peut être opposée directement à la frontière, ce qui commande de vérifier sa situation avant le voyage."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 5,
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le réacheminement sans délai après un refus d'entrée et les limites relatives à sa destination et à la contrainte permettent d'anticiper l'urgence et de vérifier les conditions de l'exécution."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le retour sans délai après refus d’entrée et le monopole de la contrainte par les autorités permettent de repérer l’urgence et de défendre l’étranger pendant son réacheminement."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 6,
+    "id": "LEGIARTI000052086416",
+    "numero": "L342-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le renouvellement exceptionnel de huit jours après douze jours et la prorogation de cent quarante-quatre heures liée à une demande d'asile déterminent la durée possible de privation de liberté et le rôle du juge."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La limite de huit jours du renouvellement exceptionnel après douze jours et la prorogation liée à la demande d’asile permettent de contrôler la légalité de la privation de liberté et de saisir le magistrat."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 7,
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le recours déposé dans les quatre derniers jours de maintien en zone d'attente entraîne une prorogation de quatre-vingt-seize heures à laquelle le magistrat peut mettre fin."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La prolongation automatique de 96 heures liée au dépôt tardif du recours permet de calculer la durée du maintien et de solliciter l’intervention judiciaire."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 8,
+    "id": "LEGIARTI000042776926",
+    "numero": "L367-2",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La demande d'accord au moins un mois avant l'arrivée et la possibilité de réduction du délai en urgence déterminent la préparation d'un séjour dans les Terres australes et antarctiques françaises."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le délai minimal d’un mois pour solliciter l’accord préalable conditionne la préparation d’un séjour dans les Terres australes et antarctiques françaises."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 9,
+    "id": "LEGIARTI000042776817",
+    "numero": "L414-11",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La liste des titres écartant l'application de la règle générale relative à l'activité professionnelle permet d'éviter une erreur sur les droits attachés à ces cartes."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les exclusions précises du droit au travail évitent d’orienter le titulaire de ces cartes vers un emploi dépourvu de l’autorisation requise."
+    },
+    "ecart": 1,
+    "historique": 5
+  },
+  {
+    "rang": 10,
+    "id": "LEGIARTI000049052693",
+    "numero": "L421-19",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La qualité de représentant légal au sein d'un groupe et le seuil de rémunération ouvrent l'accès à une carte talent permettant l'activité commerciale pour une durée maximale de quatre ans."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le statut de représentant légal intragroupe et le seuil de rémunération ouvrent l’accès à une carte talent permettant l’exercice de l’activité commerciale."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 11,
+    "id": "LEGIARTI000042776707",
+    "numero": "L421-31",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le seuil de quatre-vingt-dix jours distingue la mobilité sous couvert du titre ICT étranger de la mission nécessitant une carte française et des conditions propres de séjour et de travail."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La limite de 90 jours, la notification préalable et les conditions du titre mobile permettent d’organiser légalement la mobilité du stagiaire et d’éviter un dépassement de séjour."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 12,
+    "id": "LEGIARTI000049052661",
+    "numero": "L422-13",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les proches d'un ancien titulaire talent-chercheur passé au titre recherche d'emploi ou création d'entreprise peuvent maintenir leur séjour grâce à une carte talent famille calée sur la validité restante du titre principal."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le passage du chercheur au titre de recherche d’emploi ou création d’entreprise maintient un fondement de séjour pour ses proches sous la carte talent famille."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 13,
+    "id": "LEGIARTI000042776578",
+    "numero": "L424-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le dépôt de la demande de carte de résident permet au réfugié d'exercer une profession dès l'attente de la délivrance de la carte, ce qui protège son accès au travail."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le droit d’exercer la profession de son choix dès le dépôt de la demande de carte de résident permet de défendre l’accès à l’emploi pendant l’attente."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 14,
+    "id": "LEGIARTI000042776552",
+    "numero": "L424-14",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le temps écoulé depuis le dépôt de la demande d'asile jusqu'à la délivrance du titre compte dans les cinq années de résidence requises pour la carte de résident de longue durée-UE du bénéficiaire de la protection subsidiaire."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La prise en compte du temps de procédure d’asile dans les cinq ans requis permet d’anticiper l’accès du protégé subsidiaire à la carte de résident de longue durée."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 15,
+    "id": "LEGIARTI000042776528",
+    "numero": "L425-2",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La victime titulaire du titre prévu à l'article L. 425-1 peut obtenir une allocation sous conditions d'âge et de ressources, ce qui permet d'orienter son accompagnement matériel."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "Le titre délivré à la victime ouvre une possibilité d’allocation qui peut être recherchée selon son âge et ses ressources."
+    },
+    "ecart": -1,
+    "historique": 3
+  },
+  {
+    "rang": 16,
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Une ordonnance de protection pour menace de mariage forcé ouvre l'accès à une carte de séjour dans les conditions fixées pour les autres situations de protection."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’ordonnance de protection pour menace de mariage forcé donne accès au titre de séjour prévu pour les personnes protégées et permet d’orienter immédiatement la victime."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 17,
+    "id": "LEGIARTI000042776482",
+    "numero": "L426-6",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Une rente française d'accident du travail ou de maladie professionnelle associée à une incapacité permanente d'au moins 20 % permet d'ouvrir en séjour régulier le droit à une carte de résident de dix ans."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La rente française pour accident du travail ou maladie professionnelle avec incapacité permanente d’au moins 20 % ouvre directement un droit à la carte de résident de dix ans en séjour régulier."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 18,
+    "id": "LEGIARTI000042776474",
+    "numero": "L426-9",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le conjoint du titulaire de la carte retraité dispose d'un droit à un titre conférant les mêmes droits s'il a régulièrement résidé en France avec lui."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La résidence régulière antérieure avec le titulaire d’une carte retraité ouvre au conjoint un titre propre offrant les mêmes droits."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 19,
+    "id": "LEGIARTI000042776460",
+    "numero": "L426-13",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le jeune entré mineur peut obtenir un titre au titre de sa famille résidente de longue durée-UE mais doit notamment surveiller le délai de trois mois suivant ses dix-huit ans."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le dépôt dans les trois mois suivant la majorité et les conditions propres à l’enfant permettent de préserver son accès au séjour et d’identifier la date à partir de laquelle il peut travailler."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 20,
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les cinq ans de séjour régulier continu, l'assurance maladie et les ressources au moins égales au SMIC ainsi que les dispenses liées à certaines allocations déterminent l'accès à la carte de résident de longue durée-UE."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La durée de séjour, les conditions de ressources et les dispenses applicables déterminent l’accès à une carte de résident de dix ans et permettent de constituer le dossier."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 21,
+    "id": "LEGIARTI000042776442",
+    "numero": "L426-20",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les ressources autonomes au moins égales au SMIC net annuel, la couverture maladie et l'interdiction d'activité professionnelle déterminent l'accès au titre visiteur et ses limites."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le seuil de ressources, l’assurance maladie et l’interdiction d’exercer une profession sont des conditions déterminantes pour obtenir et utiliser légalement le titre visiteur."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 22,
+    "id": "LEGIARTI000042776428",
+    "numero": "L426-23",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La convention de stage visée et les moyens d'existence ouvrent l'accès au titre stagiaire, avec une dispense possible de condition d'entrée prévue par renvoi et une interdiction d'activité salariée à respecter."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La convention de stage et les ressources permettent de demander le titre stagiaire, dont l’interdiction du travail salarié limite les usages."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 23,
+    "id": "LEGIARTI000049059485",
+    "numero": "L432-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le retrait du titre pour menace à l'ordre public doit être motivé et exige une menace grave s'il s'agit d'une carte de résident, distinction essentielle pour défendre le maintien du séjour."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’exigence d’une menace grave pour retirer une carte de résident et celle d’une décision motivée permettent de contester une perte du droit au séjour."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 24,
+    "id": "LEGIARTI000042776388",
+    "numero": "L432-7",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La méconnaissance des règles d'emploi ou l'exercice non autorisé d'une activité indépendante peuvent conduire au retrait d'une carte de séjour temporaire ou pluriannuelle."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’exercice d’une activité indépendante non autorisée ou les infractions visées en matière d’emploi peuvent faire perdre un titre de séjour, ce qui doit être anticipé."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 25,
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Dans les situations encore couvertes malgré la limite signalée en note, une carte expirée en cours de renouvellement peut prouver la régularité du séjour durant trois mois et préserver intégralement les droits sociaux et professionnels."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La présentation de certains titres expirés durant trois mois après leur expiration permet de préserver la preuve du séjour régulier, les droits sociaux et l’emploi pendant le renouvellement."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 26,
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le changement de motif de séjour permet d'obtenir la nouvelle carte lorsque ses conditions sont remplies sans opposabilité de la condition prévue à l'article L. 412-1, sous réserve des exceptions prévues."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le changement de motif peut donner droit à un nouveau titre sans opposer la condition de L412-1, sous réserve des exceptions et conditions prévues."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 27,
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les ressources, le logement adapté et le respect des principes essentiels de la vie familiale fixent les conditions déterminantes pour obtenir le regroupement familial."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les ressources, le logement approprié et le respect des principes de la vie familiale constituent des conditions déterminantes de l’acceptation d’une demande de regroupement familial."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 28,
+    "id": "LEGIARTI000042776268",
+    "numero": "L441-3",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Les titres délivrés dans les territoires énumérés ouvrent aussi le séjour à Mayotte et dans les autres territoires cités, ce qui permet d'orienter un déplacement sans erreur sur sa validité territoriale."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La validité des titres délivrés dans les territoires indiqués y compris à Mayotte permet de vérifier si un déplacement préserve le droit au séjour."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 29,
+    "id": "LEGIARTI000051918758",
+    "numero": "L446-2",
+    "stress": true,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les adaptations du séjour en Nouvelle-Calédonie déterminent des conditions essentielles telles que la résidence habituelle exigée pour certains titres, les autorisations locales de travail et les modalités distinctes du séjour pour soins et de l'admission exceptionnelle."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Les adaptations locales de la résidence habituelle, de l’activité salariée accessoire et de l’examen civique peuvent modifier les conditions de maintien ou d’obtention du séjour en Nouvelle-Calédonie."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 30,
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les trois catégories d'atteintes graves définissent le besoin de protection subsidiaire et permettent d'orienter le récit et les preuves vers le risque pertinent en cas de retour."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les risques réels de peine de mort, de torture ou de violence indiscriminée définissent les situations ouvrant la protection subsidiaire lorsqu’un statut de réfugié ne peut être reconnu."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 31,
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les persécutions ou atteintes commises par des acteurs non étatiques peuvent fonder une demande de protection si les autorités refusent ou sont incapables de protéger la personne."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La reconnaissance des persécutions provenant d’acteurs privés en l’absence de protection des autorités peut rendre recevable au fond une demande d’asile que l’on aurait écartée à tort."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 32,
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "L'enregistrement dans les trois jours ouvrés, exceptionnellement dix, sans domiciliation préalable donne les repères essentiels pour défendre l'accès effectif à la procédure d'asile."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’absence d’exigence de domiciliation préalable et le délai d’enregistrement de trois jours ouvrés permettent de défendre immédiatement l’accès à la procédure d’asile."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 33,
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les situations de risque de fuite présumé, notamment les demandes tardives sous conditions et les absences injustifiées aux convocations, sont déterminantes pour anticiper ou contester une assignation ou une rétention."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les situations caractérisant un risque de fuite, dont le délai de 90 jours et les garanties insuffisantes, permettent d’apprécier et de contester une assignation à résidence ou un placement en rétention."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 34,
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La protection la plus étendue reconnue à l'un des parents bénéficie également aux enfants sous les réserves prévues, ce qui détermine directement leur statut."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le bénéfice pour les enfants de la protection la plus étendue accordée à un parent et l’exception de représentation non autorisée déterminent leur propre accès à la protection."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 35,
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Une erreur de traduction ou un contresens déterminant doit être précisément identifié et invoqué dans le délai de recours pour que l'enregistrement de l'entretien puisse être utilement mobilisé."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Une contestation fondée sur l’enregistrement doit identifier précisément avant l’expiration du délai de recours une erreur de traduction susceptible d’affecter la décision de protection."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 36,
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La fin du droit au maintien permet le retrait ou le refus de l'attestation de demande d'asile, ce qui oblige à vérifier le fondement de la perte de ce document."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La fin du maintien peut faire perdre l’attestation de demande d’asile, ce qui commande de vérifier le fondement de la décision de refus ou de retrait."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 37,
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La possibilité de demander une suspension de l'éloignement dans certaines hypothèses de fin du droit au maintien est essentielle pour préserver la présence sur le territoire pendant le contentieux."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La possibilité de solliciter une suspension de l’éloignement après la fin du maintien au titre de l’asile permet de repérer une voie de défense essentielle."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 38,
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'orientation vers une autre région peut imposer au demandeur d'asile d'y résider pendant l'instruction, renseignement déterminant pour organiser son accompagnement et ses déplacements."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’obligation de résider dans la région d’orientation pendant l’instruction de la demande d’asile conditionne l’organisation du séjour et de l’accompagnement."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 39,
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le refus d'hébergement ou d'orientation, le réexamen ou la demande tardive peuvent conduire au refus des conditions matérielles d'accueil et la décision doit tenir compte de la vulnérabilité."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les motifs de refus total ou partiel de l’accueil matériel ainsi que l’exigence de motivation et de prise en compte de la vulnérabilité permettent de défendre l’accès aux moyens de subsistance."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 40,
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le silence de l'administration pendant deux mois vaut autorisation de travail du demandeur d'asile pour la durée de son droit au maintien, sous les conditions prévues."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’autorisation de travail acquise en l’absence de notification sous deux mois permet de faire valoir l’accès à l’emploi pendant le droit au maintien."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 41,
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La demande de visa de réunification familiale peut être étayée par la possession d'état ou des documents de l'OFPRA si les actes d'état civil sont absents ou douteux, ce qui protège l'accès effectif à la réunification."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’usage de preuves alternatives aux actes d’état civil et leur force probante permettent de constituer et défendre un dossier de visa pour la réunification familiale malgré l’absence de documents fiables."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 42,
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'évaluation de la vulnérabilité des demandeurs dont un autre État est susceptible d'examiner la demande permet de faire reconnaître leurs besoins particuliers d'accueil."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’évaluation des vulnérabilités des demandeurs dont l’asile relève d’un autre État permet de réclamer une prise en compte de leurs besoins particuliers d’accueil."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 43,
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le maintien de l'accueil en hébergement jusqu'au transfert effectif permet de défendre la continuité de la prise en charge du demandeur relevant d'un autre État européen."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le maintien de l’hébergement jusqu’au transfert effectif permet de défendre la continuité d’un droit d’accueil essentiel pendant la procédure."
+    },
+    "ecart": 1,
+    "historique": null
+  },
+  {
+    "rang": 44,
+    "id": "LEGIARTI000051908690",
+    "numero": "L595-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les adaptations territoriales de l'asile en Polynésie française écartent notamment la détermination de l'État responsable selon le règlement Dublin et modifient l'accompagnement des bénéficiaires de la protection, avec des conséquences directes sur l'orientation des démarches."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’absence de détermination européenne de l’État responsable et les adaptations des règles d’asile en Polynésie française modifient l’orientation procédurale de la personne accompagnée."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 45,
+    "id": "LEGIARTI000042775548",
+    "numero": "L612-10",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La durée de présence, les liens avec la France, les précédentes mesures d'éloignement et l'ordre public sont les critères à mobiliser pour défendre la situation personnelle face à une interdiction de retour."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La durée de présence, les liens en France, les antécédents et l’ordre public constituent des éléments à documenter pour contester le prononcé, la durée ou la prolongation d’une interdiction de retour."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 46,
+    "id": "LEGIARTI000042775521",
+    "numero": "L613-6",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La reconnaissance ultérieure d'une protection ou du statut d'apatride impose l'abrogation de l'OQTF antérieure et la délivrance du titre correspondant au statut obtenu."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La reconnaissance d’une protection internationale ou de l’apatridie oblige à abroger l’OQTF et à délivrer le titre approprié, ce qui permet de réclamer la régularisation de la situation."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 47,
+    "id": "LEGIARTI000042775441",
+    "numero": "L621-1",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La remise à un autre État exige une décision écrite motivée et permet à l'étranger de présenter ses observations et de contacter un conseil ou une personne de son choix avant l'exécution."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’obligation de motivation écrite et la possibilité de présenter des observations et de contacter un conseil permettent de défendre les droits de l’étranger avant sa remise à un autre État."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 48,
+    "id": "LEGIARTI000042775385",
+    "numero": "L632-3",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La possibilité d'abroger à tout moment une décision d'expulsion permet d'orienter vers une démarche de levée de la mesure sans attendre une échéance périodique."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La possibilité d’abroger une décision d’expulsion à tout moment permet d’envisager une démarche de levée de cette mesure."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 49,
+    "id": "LEGIARTI000042775293",
+    "numero": "L656-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Les cas spécifiques d'OQTF en Nouvelle-Calédonie et sa limitation à ce territoire si l'étranger est admis au séjour ailleurs en France conditionnent directement la défense du droit de séjour."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les motifs locaux d’éloignement et la limitation à la Nouvelle-Calédonie lorsque le séjour est admis ailleurs en France déterminent la portée de la décision à contester."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 50,
+    "id": "LEGIARTI000042775250",
+    "numero": "L721-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "L'interdiction de renvoyer une personne vers un pays où sa vie ou sa liberté sont menacées ou où elle risque des traitements prohibés constitue un moyen essentiel de contester le pays de destination."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’interdiction du renvoi en cas de menace pour la vie, la liberté ou de risque de mauvais traitements permet de contester directement la destination de l’éloignement."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 51,
+    "id": "LEGIARTI000042775106",
+    "numero": "L733-12",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'appel contre l'autorisation de visite domiciliaire en assignation à résidence est ouvert sans forme et jugé en quarante-huit heures mais il ne suspend pas l'exécution."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’appel non suspensif contre l’ordonnance de visite et la décision sous 48 heures imposent une intervention rapide pour défendre les droits de la personne assignée."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 52,
+    "id": "LEGIARTI000048446989",
+    "numero": "L743-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le magistrat judiciaire peut ordonner à tout moment une mise en liberté justifiée par les circonstances sous réserve de la compétence administrative exclusive relative au maintien en rétention du demandeur d'asile."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La possibilité d’une libération à tout moment par le magistrat et la compétence administrative exclusive pour le maintien du demandeur d’asile permettent d’orienter la défense de la liberté."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 53,
+    "id": "LEGIARTI000048446986",
+    "numero": "L743-4",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le délai de quarante-huit heures imposé au juge à compter des points de départ prévus permet de vérifier la régularité temporelle du contrôle juridictionnel de la rétention."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le délai de 48 heures pour la décision judiciaire permet de vérifier rapidement la régularité temporelle du contrôle de la rétention."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 54,
+    "id": "LEGIARTI000042774971",
+    "numero": "L743-17",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le non-respect des prescriptions de l'assignation à résidence alternative à la rétention expose à des sanctions et à une saisine rapide du procureur."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Les manquements aux prescriptions de l’assignation exposent la personne à une sanction et à une saisine du procureur qu’un accompagnement doit permettre d’éviter."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 55,
+    "id": "LEGIARTI000049056431",
+    "numero": "L752-7",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le placement en rétention ou l'assignation après la décision de l'OFPRA ouvre sous les conditions prévues une possibilité de suspendre même une OQTF définitive et déclenche un nouveau délai de saisine."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Une assignation ou une rétention après rejet de l’asile peut ouvrir un nouveau recours en suspension d’une OQTF devenue définitive, avec un délai courant dès la notification."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 56,
+    "id": "LEGIARTI000049056427",
+    "numero": "L752-8",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le délai laissé pour saisir le tribunal et l'attente de sa décision en cas de recours font obstacle à l'éloignement effectif dans la procédure de suspension prévue."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La protection contre l’éloignement pendant le délai de demande de suspension et jusqu’à la décision rend effective la voie de recours contre l’exécution."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 57,
+    "id": "LEGIARTI000042774758",
+    "numero": "L754-6",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La demande d'asile présentée en rétention est examinée en procédure accélérée, ce qui commande d'organiser rapidement la préparation et la présentation du dossier."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La procédure accélérée applicable à l’asile demandé en rétention impose d’organiser sans tarder la préparation de la demande."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 58,
+    "id": "LEGIARTI000042774738",
+    "numero": "L761-6",
+    "stress": false,
+    "texte": {
+      "valeur": 3,
+      "justification": "L'énumération des articles relatifs à l'exécution de l'éloignement écartés en Martinique permet de vérifier l'applicabilité locale du régime avant d'invoquer une disposition."
+    },
+    "resume": {
+      "valeur": null,
+      "justification": "Le résumé énumère les articles inapplicables en Martinique sans préciser leur contenu, ce qui empêche d’apprécier les conséquences de ces exclusions sur la défense des droits."
+    },
+    "ecart": null,
+    "historique": null
+  },
+  {
+    "rang": 59,
+    "id": "LEGIARTI000042774646",
+    "numero": "L812-4",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'exigence de l'accord du conducteur ou d'instructions du procureur, la limite de quatre heures d'immobilisation et la remise du procès-verbal permettent de vérifier et défendre la régularité du contrôle."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’accord du conducteur ou les instructions du procureur, la limite de quatre heures et la remise du procès-verbal permettent de contrôler la légalité d’une visite frontalière du véhicule."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 60,
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La retenue du passeport d'un étranger en situation irrégulière doit s'accompagner d'un récépissé prouvant son identité et précisant les modalités de restitution du document."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La remise obligatoire d’un récépissé en cas de retenue des documents permet de préserver la preuve de l’identité et de connaître la procédure de restitution."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 61,
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Les circonstances aggravantes telles que les conditions de vie indignes ou la mise en danger de mort permettent de reconnaître la gravité pénale des faits révélés par les personnes accompagnées."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Les circonstances aggravantes, notamment la mise en danger et l’exploitation indigne, exposent à de lourdes peines et doivent être identifiées dans les situations d’aide au séjour irrégulier."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 62,
+    "id": "LEGIARTI000042774374",
+    "numero": "L833-4",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "À Saint-Martin le propriétaire ou la personne mise en cause peut former sous quarante-huit heures un recours suspensif contre la destruction d'un véhicule ou d'une embarcation ordonnée par le procureur."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le recours suspensif dans les 48 heures contre la destruction d’un moyen de transport à Saint-Martin permet de préserver les biens de l’intéressé face à une mesure irréversible."
+    },
+    "ecart": 1,
+    "historique": null
+  },
+  {
+    "rang": 63,
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le membre de famille ressortissant d'un pays tiers peut bénéficier d'une dispense de visa avec sa carte familiale européenne ou d'un visa gratuit en procédure accélérée sur preuve de son lien familial."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La dispense de visa pour le titulaire d’une carte de membre de famille et la procédure gratuite et accélérée dans les autres cas permettent d’assurer l’accès au territoire avec les justificatifs adéquats."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 64,
+    "id": "LEGIARTI000042807922",
+    "numero": "R283-2",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "À Saint-Martin les adaptations relatives au travail des personnes relevant du régime des citoyens de l'Union imposent de vérifier les règles locales d'autorisation avant d'orienter vers un emploi."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’adaptation des règles relatives au travail salarié à Saint-Martin et la suppression de la dispense d’autorisation de travail évitent de supposer un droit au travail qui doit être vérifié localement."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 65,
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le parquet dispose de dix heures pour former un appel dont il demande le caractère suspensif et la personne maintenue n'a que deux heures pour adresser ses observations en réponse."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le délai de deux heures pour répondre à la demande d’appel suspensif du parquet impose une intervention immédiate pour défendre la libération de l’étranger."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 66,
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La personne dont le maintien en zone d'attente est soumis au juge peut choisir son avocat ou obtenir sa désignation d'office sur demande dès la requête en prolongation."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le droit de choisir un avocat ou d’en demander un d’office dès la requête de prolongation garantit une défense lors du contrôle du maintien en zone d’attente."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 67,
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Les représentants associatifs agréés peuvent s'entretenir confidentiellement avec les personnes maintenues en zone d'attente et doivent respecter les conditions d'accès prévues."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le droit des associations agréées de s’entretenir confidentiellement avec les personnes maintenues permet d’organiser un accompagnement effectif en zone d’attente."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 68,
+    "id": "LEGIARTI000053198004",
+    "numero": "R364-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "À Wallis et Futuna les justificatifs d'entrée, leurs dispenses, le délai d'appel de quatre jours en zone d'attente et l'obligation de motiver cet appel déterminent des démarches essentielles et leur recevabilité."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le délai d’appel de quatre jours, les modalités d’accès associatif et les dérogations médicales sont directement exploitables pour accompagner une personne à Wallis et Futuna."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 69,
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La preuve de ressources correspondant au moins au SMIC brut annuel à temps plein est une condition décisive de délivrance de la carte talent au titre de la renommée nationale ou internationale."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier une condition de ressources déterminante pour la carte talent fondée sur la renommée."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 70,
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le conjoint et les enfants du titulaire visé à l'article L. 421-12 relèvent également du dispositif talent famille dont la durée est alignée sur celle du titre principal restant à courir."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "L’extension du régime talent famille aux proches de l’étranger visé et l’alignement de leur durée de séjour permettent de déterminer le titre auquel ils peuvent prétendre."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 71,
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Les sanctions ou manquements de l'entreprise d'accueil en matière de travail ou de protection sociale peuvent justifier le refus d'une carte ICT même si l'étranger remplit les conditions personnelles."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Les manquements et sanctions imputés à la structure d’emploi peuvent faire obstacle à la délivrance des titres ICT du travailleur et de sa famille."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 72,
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La cessation de la communauté de vie dans les quatre ans suivant le mariage peut entraîner le retrait de la carte de résident du conjoint de Français sous réserve des exceptions légales."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le risque de retrait de la carte de résident après rupture de communauté de vie dans les quatre ans du mariage et les exceptions prévues sont déterminants pour préserver le séjour du conjoint."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 73,
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Pour les victimes concernées la carte ouvre l'accès au travail et à la formation ainsi qu'à plusieurs dispositifs de protection sociale, de soutien et de sécurité déterminants pour leur autonomie."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Les droits au travail, aux soins, à l’allocation, à l’accompagnement et à la protection policière permettent de mobiliser les protections essentielles pour une victime de traite ou de proxénétisme."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 74,
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Lorsqu'une victime de traite ou de proxénétisme est mineure, l'information du procureur par la police ou la gendarmerie doit permettre la détermination de mesures de protection adaptées."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La saisine du procureur pour déterminer les mesures de protection d’une victime mineure permet d’identifier la voie institutionnelle de mise à l’abri."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 75,
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le silence du préfet durant quatre-vingt-dix jours à compter du dépôt complet de la demande de carte stagiaire constitue un rejet implicite, ce qui commande le suivi du dossier et des recours."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le rejet implicite à l’issue des 90 jours suivant un dossier complet permet d’identifier le moment où une contestation du refus de carte stagiaire devient possible."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 76,
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le récépissé de demande hors téléservice doit être valable au moins un mois et peut être renouvelé, règle à mobiliser pour maintenir un justificatif de séjour durant l'instruction."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "La durée minimale d’un mois du récépissé et sa possibilité de renouvellement permettent de vérifier et maintenir la validité du document provisoire pendant l’instruction."
+    },
+    "ecart": -1,
+    "historique": 4
+  },
+  {
+    "rang": 77,
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "L'énumération des récépissés de première demande autorisant l'activité professionnelle et des conditions attachées à certains titres détermine directement le droit de travailler pendant l'instruction."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’autorisation de travail attachée à certains récépissés de première demande détermine directement la possibilité d’exercer légalement un emploi avant la délivrance de la carte."
+    },
+    "ecart": 0,
+    "historique": 5
+  },
+  {
+    "rang": 78,
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "stress": false,
+    "texte": {
+      "valeur": 3,
+      "justification": "Le titre demandé selon l'article L. 431-2 relève du préfet du lieu de domiciliation puis, à défaut, du lieu de résidence, ce qui permet d'identifier le bon interlocuteur."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "La compétence territoriale du préfet du lieu de domiciliation ou de résidence permet d’adresser la demande au bon service."
+    },
+    "ecart": 0,
+    "historique": 4
+  },
+  {
+    "rang": 79,
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le demandeur d'asile domicilié à une adresse stable doit avertir sans délai l'OFII de son changement d'adresse faute de quoi les courriers envoyés à l'ancienne adresse sont réputés notifiés."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le changement d’adresse stable doit être signalé à l’OFII sans délai afin d’éviter qu’un courrier réputé notifié à l’ancienne adresse ne compromette une démarche ou un recours."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 80,
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Le demandeur d'asile placé en rétention avant son enregistrement doit être orienté vers l'autorité ayant ordonné ce placement pour accomplir cette démarche."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "L’autorité ayant placé le demandeur en rétention avant son enregistrement est compétente pour enregistrer son asile, ce qui permet d’identifier l’interlocuteur."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 81,
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Après rejet, irrecevabilité ou clôture de la demande d'asile, l'exécution de l'éloignement relève des régimes d'assignation ou de rétention et demeure de la compétence du préfet ayant initialement ordonné le placement."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "Le renvoi vers les règles d’assignation et de rétention après rejet et le maintien de la compétence du préfet initial permettent d’orienter l’accompagnement en cas de transfert."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 82,
+    "id": "LEGIARTI000042806543",
+    "numero": "R531-9",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La correspondance de l'OFPRA adressée à l'adresse choisie auprès de l'office est réputée notifiée à cette adresse tant qu'un changement ne lui a pas été signalé, ce qui peut engager des délais décisifs."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La possibilité de choisir une adresse de courrier distincte et l’obligation de signaler les changements sans délai à l’OFPRA préviennent la perte de chances résultant d’une notification à une adresse périmée."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 83,
+    "id": "LEGIARTI000042806456",
+    "numero": "R531-37",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Une demande ultérieure incomplète doit être complétée dans les quatre jours après information par l'OFPRA, délai très court à surveiller pour préserver l'examen du dossier."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le délai de quatre jours pour compléter une demande ultérieure signalée incomplète commande une intervention immédiate afin de préserver son examen."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 84,
+    "id": "LEGIARTI000042806396",
+    "numero": "R532-21",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "La clôture de l'instruction écrite devant la CNDA peut être fixée par une ordonnance notifiée au moins quinze jours auparavant et impose de transmettre à temps les éléments utiles."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La notification au moins quinze jours avant clôture de l’instruction permet de préparer à temps les pièces et observations nécessaires au recours d’asile."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 85,
+    "id": "LEGIARTI000042806340",
+    "numero": "R532-43",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Lorsque des pièces ou informations ont été communiquées moins de sept jours francs avant la clôture de l'instruction, les observations en réponse peuvent encore être présentées oralement à l'audience."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le droit de répondre oralement à l’audience aux éléments reçus tardivement permet de préserver le contradictoire malgré la clôture écrite de l’instruction."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 86,
+    "id": "LEGIARTI000042806278",
+    "numero": "R532-68",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Une erreur matérielle ayant pu influer sur le jugement de la CNDA peut faire l'objet d'un recours en rectification dans le délai d'un mois suivant sa notification."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La possibilité de demander sous un mois la rectification d’une erreur matérielle ayant pu influer sur le jugement permet d’identifier une voie de correction de la décision."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 87,
+    "id": "LEGIARTI000054215348",
+    "numero": "R551-2",
+    "stress": false,
+    "texte": {
+      "valeur": 3,
+      "justification": "L'information par l'OFII sur la région et le lieu d'hébergement ou sur l'organisme conventionné en l'absence de place permet de repérer la prise en charge concrète du demandeur d'asile."
+    },
+    "resume": {
+      "valeur": 3,
+      "justification": "L’information que doit transmettre l’OFII sur la région et le lieu d’accueil permet de vérifier l’orientation et l’organisme auprès duquel se présenter."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 88,
+    "id": "LEGIARTI000054227104",
+    "numero": "D553-7",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Une seule allocation peut être versée à un foyer même lorsque plusieurs de ses membres demandent l'asile, règle essentielle pour évaluer ses ressources et ses droits matériels."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La limitation à une allocation par foyer, même lorsque plusieurs demandes d’asile sont déposées, permet d’anticiper les ressources du ménage et d’expliquer son droit à prestation."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 89,
+    "id": "LEGIARTI000042805984",
+    "numero": "R581-8",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La personne sous protection temporaire en France peut demander le transfert d'un proche protégé dans un autre État membre avec des conditions distinctes selon le lien familial, les capacités d'accueil et le consentement."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Le consentement familial, les capacités d’accueil et la prise en compte de l’urgence permettent de préparer la demande de rapprochement en France de proches protégés dans un autre État membre."
+    },
+    "ecart": -1,
+    "historique": null
+  },
+  {
+    "rang": 90,
+    "id": "LEGIARTI000042805770",
+    "numero": "R615-4",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La mise en œuvre en France d'une décision d'éloignement étrangère à l'égard d'un titulaire d'un titre français exige au préalable la notification du retrait de ce titre."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’exigence d’une notification préalable du retrait du titre français conditionne l’exécution en France de la décision étrangère d’éloignement et permet de défendre le séjour du titulaire."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 91,
+    "id": "LEGIARTI000042805582",
+    "numero": "R711-1",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Les cachets de sortie prévus par le texte permettent d'établir la date d'exécution de l'OQTF, information importante à conserver en vue des démarches ultérieures."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La date du cachet frontalier établissant l’exécution de l’OQTF permet de conserver la preuve du départ et d’apprécier les effets ultérieurs de la mesure."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 92,
+    "id": "LEGIARTI000042805532",
+    "numero": "R722-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Si l'éloignement d'office fondé sur la décision d'un autre État suppose la notification préalable du retrait du titre, une assignation ou une rétention peut intervenir avant ce retrait."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "L’obligation de notifier le retrait du titre avant l’éloignement effectif, malgré une éventuelle rétention préalable, permet de vérifier et défendre les droits dans la procédure d’exécution."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 93,
+    "id": "LEGIARTI000049774248",
+    "numero": "R742-2",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La personne retenue qui demande la fin de sa rétention peut saisir le magistrat par une simple requête adressée par tout moyen au greffe compétent."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La saisine du magistrat par simple requête transmise par tout moyen permet à l’étranger retenu de demander directement la fin de sa privation de liberté."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 94,
+    "id": "LEGIARTI000042805392",
+    "numero": "R743-8",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "Une ordonnance de fin de rétention dont le parquet accepte la mise à exécution doit entraîner la cessation immédiate du maintien à disposition de la justice."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "En l’absence de demande d’effet suspensif par le parquet, la cessation immédiate du maintien à disposition de la justice permet d’exiger l’exécution de la libération."
+    },
+    "ecart": 1,
+    "historique": null
+  },
+  {
+    "rang": 95,
+    "id": "LEGIARTI000042805378",
+    "numero": "R743-11",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La déclaration d'appel en matière de rétention doit impérativement être motivée sous peine d'irrecevabilité et transmise au greffe de la cour d'appel."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La motivation obligatoire de la déclaration d’appel à peine d’irrecevabilité conditionne l’accès au recours judiciaire contre une décision de rétention."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 96,
+    "id": "LEGIARTI000042805298",
+    "numero": "R744-17",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "La personne retenue qui ne comprend pas le français bénéficie d'un interprète fourni par l'administration pour l'éloignement et l'asile, avec remise d'un procès-verbal en cas d'interprétation à distance."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La mise à disposition d’un interprète pour les procédures d’éloignement et d’asile en rétention permet d’assurer leur compréhension et l’exercice effectif des droits de la personne."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 97,
+    "id": "LEGIARTI000042805120",
+    "numero": "R754-11",
+    "stress": false,
+    "texte": {
+      "valeur": 4,
+      "justification": "L'entretien d'asile en rétention peut exceptionnellement ne pas être enregistré et la procédure de commentaires sur sa transcription permet de faire consigner les motifs d'un désaccord."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "La possibilité de commenter la transcription d’un entretien non enregistré et de faire consigner les motifs d’un refus de confirmation permet de défendre la fidélité des déclarations du demandeur retenu."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 98,
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Lorsqu'elle est applicable, la procédure collégiale spéciale prévoit un mois pour saisir le tribunal et un recours administratif n'allonge pas ce délai contentieux, règle décisive pour préserver le recours."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "Le délai contentieux d’un mois qui n’est pas prolongé par un recours administratif impose de saisir le tribunal à temps pour préserver la contestation de la décision."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 99,
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "stress": true,
+    "texte": {
+      "valeur": 4,
+      "justification": "La liste des accords bilatéraux, par exemple l'accord franco-algérien du 27 décembre 1968 relatif au séjour et à l'emploi, permet d'identifier les textes particuliers à consulter avant de conseiller une démarche selon la nationalité."
+    },
+    "resume": {
+      "valeur": 4,
+      "justification": "Les références aux accords particuliers selon la nationalité permettent de chercher les règles dérogatoires d’entrée et de séjour pertinentes avant de conseiller une démarche."
+    },
+    "ecart": 0,
+    "historique": null
+  },
+  {
+    "rang": 100,
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "stress": false,
+    "texte": {
+      "valeur": 5,
+      "justification": "Le contrat d'engagement énonce les obligations dont la non-souscription entraîne un refus de délivrance et dont la méconnaissance grave et délibérée troublant l'ordre public peut entraîner le refus de renouvellement ou le retrait du titre."
+    },
+    "resume": {
+      "valeur": 5,
+      "justification": "La signature du contrat d’engagement et les conséquences de manquements graves sur le renouvellement ou le retrait du titre sont essentielles pour comprendre les obligations susceptibles d’affecter le droit au séjour."
+    },
+    "ecart": 0,
+    "historique": null
+  }
+]

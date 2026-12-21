@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois atteintes graves caractérisant un risque réel lorsque le statut de réfugié ne peut être reconnu déterminent l’octroi de la protection subsidiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776157",
+    "numero": "L513-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La reconnaissance d’un risque causé par des acteurs non étatiques lorsque les autorités refusent ou ne peuvent protéger est déterminante pour qualifier un besoin de protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776129",
+    "numero": "L521-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’enregistrement sous trois jours ouvrés, exceptionnellement dix, sans domiciliation préalable constitue une garantie centrale d’accès à la procédure d’asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086368",
+    "numero": "L523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les circonstances permettant de retenir un risque de fuite, avec exception individuelle et prise en compte des garanties de représentation, déterminent le risque d’assignation ou rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776025",
+    "numero": "L531-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’extension de la protection parentale la plus étendue aux enfants, avec exception en cas de demande non autorisée, détermine directement leur protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775950",
+    "numero": "L532-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les conditions strictes d’utilisation de l’enregistrement de l’entretien, dans le délai de recours et pour une erreur déterminante précisément identifiée, orientent la contestation de l’appréciation de l’asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775918",
+    "numero": "L542-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le refus, retrait ou non-renouvellement possible de l’attestation après fin du droit au maintien modifie la preuve administrative du séjour du demandeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775912",
+    "numero": "L542-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de demander la suspension de l’éloignement après perte du droit au maintien dans les cas énumérés préserve une voie d’action déterminante."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775892",
+    "numero": "L551-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’orientation possible vers une autre région et l’obligation d’y résider durant l’examen de l’asile ont des conséquences majeures pour organiser l’accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051289",
+    "numero": "L551-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus total ou partiel de l’accueil et l’exigence d’une décision motivée tenant compte de la vulnérabilité déterminent l’accès aux moyens de subsistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775802",
+    "numero": "L554-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de deux mois et l’acquisition tacite de l’autorisation de travail du demandeur d’asile permettent de faire valoir effectivement ce droit tant que le maintien subsiste."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775780",
+    "numero": "L561-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le visa de réunification et les preuves alternatives d’identité et de liens familiaux en l’absence d’actes fiables déterminent la possibilité de réunir la famille protégée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775736",
+    "numero": "L571-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’évaluation des vulnérabilités des demandeurs relevant d’un autre État permet de faire reconnaître des besoins particuliers d’accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042775699",
+    "numero": "L573-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La poursuite de l’hébergement du demandeur jusqu’au transfert effectif dans l’État responsable préserve un droit matériel essentiel pendant l’attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908690",
+    "numero": "L595-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exclusions et adaptations polynésiennes sur la détermination de l’État responsable, la vulnérabilité et l’accompagnement après protection modifient de façon majeure les démarches et garanties utilisables."
+      }
+    }
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LEGIARTI000042776516",
+    "numero": "L425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’ordonnance de protection pour menace de mariage forcé donne accès au titre de séjour prévu pour les personnes protégées et permet d’orienter immédiatement la victime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776482",
+    "numero": "L426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La rente française pour accident du travail ou maladie professionnelle avec incapacité permanente d’au moins 20 % ouvre directement un droit à la carte de résident de dix ans en séjour régulier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776474",
+    "numero": "L426-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La résidence régulière antérieure avec le titulaire d’une carte retraité ouvre au conjoint un titre propre offrant les mêmes droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776460",
+    "numero": "L426-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le dépôt dans les trois mois suivant la majorité et les conditions propres à l’enfant permettent de préserver son accès au séjour et d’identifier la date à partir de laquelle il peut travailler."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776450",
+    "numero": "L426-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée de séjour, les conditions de ressources et les dispenses applicables déterminent l’accès à une carte de résident de dix ans et permettent de constituer le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776442",
+    "numero": "L426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de ressources, l’assurance maladie et l’interdiction d’exercer une profession sont des conditions déterminantes pour obtenir et utiliser légalement le titre visiteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776428",
+    "numero": "L426-23",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La convention de stage et les ressources permettent de demander le titre stagiaire, dont l’interdiction du travail salarié limite les usages."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059485",
+    "numero": "L432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L’exigence d’une menace grave pour retirer une carte de résident et celle d’une décision motivée permettent de contester une perte du droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776388",
+    "numero": "L432-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L’exercice d’une activité indépendante non autorisée ou les infractions visées en matière d’emploi peuvent faire perdre un titre de séjour, ce qui doit être anticipé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776360",
+    "numero": "L433-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation de certains titres expirés durant trois mois après leur expiration permet de préserver la preuve du séjour régulier, les droits sociaux et l’emploi pendant le renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052357",
+    "numero": "L433-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le changement de motif peut donner droit à un nouveau titre sans opposer la condition de L412-1, sous réserve des exceptions et conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776326",
+    "numero": "L434-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les ressources, le logement approprié et le respect des principes de la vie familiale constituent des conditions déterminantes de l’acceptation d’une demande de regroupement familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776268",
+    "numero": "L441-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La validité des titres délivrés dans les territoires indiqués y compris à Mayotte permet de vérifier si un déplacement préserve le droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051918758",
+    "numero": "L446-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les adaptations locales de la résidence habituelle, de l’activité salariée accessoire et de l’examen civique peuvent modifier les conditions de maintien ou d’obtention du séjour en Nouvelle-Calédonie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776169",
+    "numero": "L512-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les risques réels de peine de mort, de torture ou de violence indiscriminée définissent les situations ouvrant la protection subsidiaire lorsqu’un statut de réfugié ne peut être reconnu."
+      }
+    }
+  }
+]

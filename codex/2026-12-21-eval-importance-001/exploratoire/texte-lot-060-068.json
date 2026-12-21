@@ -1,0 +1,92 @@
+[
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La retenue du passeport et le droit au récépissé valant preuve d’identité avec modalités de restitution constituent des garanties directement nécessaires en cas de contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les circonstances aggravantes et les peines très lourdes en cas d’aide irrégulière liée notamment à l’exploitation, à la mise en danger ou à l’éloignement des mineurs justifient une orientation pénale attentive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042774374",
+    "numero": "L833-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La destruction ou immobilisation des biens à Saint-Martin et le recours suspensif sous 48 heures contre la destruction permettent de préserver les droits des personnes concernées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042808094",
+    "numero": "R221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit à un visa gratuit et accéléré, la dispense liée à la carte européenne familiale et les justificatifs nécessaires déterminent l’admission des proches de citoyens européens."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807922",
+    "numero": "R283-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les adaptations à Saint-Martin de l’accès au travail et des renvois sur le séjour et l’éloignement modifient les conditions applicables aux citoyens européens et à leur famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures du parquet et les deux heures pour répondre à la demande d’appel suspensif constituent des échéances déterminantes pour défendre la liberté en zone d’attente."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit de choisir un avocat ou d’en obtenir un d’office lors de la procédure de prolongation garantit une défense effective."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité pour les associations agréées d’avoir des entretiens confidentiels en zone d’attente et les limites de leur accès déterminent les possibilités concrètes d’assistance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053198004",
+    "numero": "R364-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les pièces d’entrée et dispenses, la compétence locale et le délai d’appel de quatre jours à Wallis-et-Futuna déterminent l’admission et la préservation des recours en zone d’attente."
+      }
+    }
+  }
+]
