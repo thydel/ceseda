@@ -20,6 +20,7 @@
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
 - [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
 - [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
+- [Resume-012 du 21 décembre 2026 — Codex](#resume-012-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -657,3 +658,12 @@ Du premier relevé au contrôle final, 1 min. Quota final et crédits
 non observables. Le [bilan](md/resume.md) documente la méthode de lecture,
 les contrôles et les limites de la synthèse documentaire.
 Arrêt à 2 496 sur 2 498.
+
+
+## Resume-012 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-012/resume.json) des annexes 11 et 12.
+Deux checkpoints, deux résumés validés, 15 017 caractères en entrée.
+Du premier relevé au contrôle final, 19 s. Quota final et crédits
+non observables. Le [bilan](md/resume.md) documente les contrôles.
+Arrêt à 2 498 sur 2 498, fin des tâches de production des résumés.

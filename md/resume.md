@@ -15,6 +15,7 @@
 - [Resume-009 du 21 décembre 2026 — Codex](#resume-009-du-21-décembre-2026--codex)
 - [Resume-010 du 21 décembre 2026 — Codex](#resume-010-du-21-décembre-2026--codex)
 - [Resume-011 du 21 décembre 2026 — Codex](#resume-011-du-21-décembre-2026--codex)
+- [Resume-012 du 21 décembre 2026 — Codex](#resume-012-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -486,3 +487,33 @@ null et aucun identifiant commun aux 158 résumés historiques.
 Les contrôles structurels ne valent pas validation juridique indépendante.
 
 Arrêt à 2 496 sur 2 498 avant Annexe 11, `LEGIARTI000049991119`.
+
+
+## Resume-012 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-012/resume.json) des annexes 11
+et 12, articles 2497 et 2498, 15 017 caractères de texte et notes.
+Versions vérifiées par le script commun : corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea`, YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155`.
+
+Lecture intégrale séparée des deux annexes et validation de chaque
+checkpoint. L'annexe 11 présente les cinq rubriques du traitement
+France-Visas, notamment les données d'identification, la demande,
+les consultations et les décisions. L'annexe 12 décrit les sept
+engagements du contrat de respect des principes de la République,
+avec distinction du refus de délivrance en cas de non-souscription
+et des conséquences possibles d'agissements délibérés, graves et
+constitutifs d'un trouble à l'ordre public. Aucune note particulière
+ni anomalie de structure relevée pour ces deux textes.
+
+Les deux checkpoints et leur assemblage sont validés par le script
+partagé. Le contrôle jq indépendant confirme les deux couples
+id/numero, leur ordre et leur unicité ; cmp confirme l'identité
+avec les checkpoints concaténés. Résumés en texte brut non vides,
+sans balises, inférieurs à 120 mots (maximum 109). Aucun null et
+aucun recoupement avec les 158 résumés historiques.
+
+Arrêt à 2 498 sur 2 498, fin du corpus. Les douze tâches de production
+des lots de résumés sont achevées. La consolidation globale et sa
+validation relèvent de la tâche de fusion prévue au registre.
