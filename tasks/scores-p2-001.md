@@ -9,8 +9,9 @@ comparatif. Les volumes, justifications et contextes ne sont pas identiques.
 Relever quotas 5 h et hebdomadaire avant/après, reset, modèle, durée,
 crédits éventuels. Ne pas engager de crédits supplémentaires.
 
-- 5-hour limit 20% left
-- Weekly limit 28% left
+- 5-hour limit 20% left / 0% left
+- Weekly limit 28% left / 28% left
+- 5 unités de crédit comsomé
 
 ## Sources et projection
 
