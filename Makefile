@@ -29,3 +29,12 @@ out/ceseda-text.json: $(LEGI_WORK)/out/ceseda-text.json | out
 .PHONY: check-links
 check-links:
 	python3 src/check-links.py
+
+# Projection légère, à partir de la fusion P2 déjà produite.
+p2_manifest := codex/2026-12-21-scores-p2/manifest.json
+.PHONY: p2-light
+p2-light: out/ceseda-p2.json
+
+out/ceseda-p2.json: out/ceseda-text+local-p2.json src/p2-light.jq $(p2_manifest) Makefile
+	jq -e --slurpfile manifest $(p2_manifest) -f src/p2-light.jq $< > $@.tmp
+	mv $@.tmp $@

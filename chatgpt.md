@@ -291,3 +291,24 @@ valeurs invalides et refus d'écrasement testés. Les sept fichiers de
 scores réels et leurs traces concordent avec les empreintes et le
 manifeste : 239 traces, 193 articles distincts. La fusion réelle et la
 réexécution de Make restent à vérifier localement.
+
+## Projection légère et lien Légifrance — 21 décembre 2026
+
+**TL;DR :** La fusion est produite. make p2-light extrait les 1 136 articles
+évalués, conserve les résumés, notes de classement et justifications, retire
+le texte/HTML et nota bruts, et ajoute l'URL officielle de chaque version.
+
+La [projection jq](src/p2-light.jq) contrôle les triplets et l'identité des
+couples du manifeste, y compris les valeurs null évaluées. La cible du
+[Makefile](Makefile) produit out/ceseda-p2.json sans nouvelle inférence.
+Le champ local.legifrance_url est déduit de l'id de version LEGIARTI,
+selon la forme https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI…
+(observée notamment pour R531-8 et Annexe 12 sur Légifrance). Les résultats
+de recherche confirment aussi des URL datées pour L110-3 et L412-5, mais
+l'ouverture directe sans date de ces deux exemples n'a pas pu être
+confirmée par l'outil web. Aucune interrogation massive du site : les URL
+sont des références à vérifier au besoin, non une garantie de disponibilité
+ni d'actualité juridique. Les métadonnées date_debut/date_fin sont gardées.
+Le format LEGIARTI est conforme pour les 1 136 identifiants du manifeste.
+Test synthétique de la cible : projection conforme, null préservé,
+seconde exécution Make sans recette. Test réel à effectuer localement.
