@@ -273,3 +273,21 @@ validation assemblée, 1 min 53 s. Quotas finaux et crédits non observés.
 Le [bilan de série](md/scores-p2.md) constate la couverture complète :
 1 136 articles sur 1 136, 3 408 critères validés dans les sept lots
 séparés. La fusion reste à autoriser.
+
+## Fusion finale P2 et mesure de compression — 21 décembre 2026
+
+**TL;DR :** Les sept lots sont terminés. La fusion et les statistiques sont
+préparées en code déterministe ; lancer make -f src/p2.mk. La mesure des
+résumés presque aussi longs que leur source est ajoutée (80 %, 90 % et
+100 %). Aucune nouvelle inférence, aucune sélection du deck.
+
+La [tâche merge-p2-001](tasks/merge-p2-001.md) décrit les sorties et les
+commandes de consultation. Le quota restant annoncé est 11 % (5 h et
+hebdomadaire). Les résultats de fusion restent à produire sur le poste
+local ; conserver le corpus enrichi précédent et les historiques.
+Contrôles de préparation : projection synthétique de 2 498 articles,
+1 136 triplets et 1 362 articles inchangés ; seuil 80 %, doublons,
+valeurs invalides et refus d'écrasement testés. Les sept fichiers de
+scores réels et leurs traces concordent avec les empreintes et le
+manifeste : 239 traces, 193 articles distincts. La fusion réelle et la
+réexécution de Make restent à vérifier localement.

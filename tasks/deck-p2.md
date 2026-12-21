@@ -42,12 +42,12 @@ les empreintes, les outils et rapports communs ; utiliser la date du
 premier lancement. Les dossiers individuels contiennent les checkpoints,
 les résultats, le suivi des retours au texte et les rapports de lot.
 
-À la fin, une tâche de fusion distincte devra assembler exactement les
-1 136 triplets dans l'ordre et vérifier les 3 408 notes. L'outil existant
-merge-local.py --priority 2 sélectionne encore 1 287 P2 ; il devra être
-adapté pour le périmètre filtré avant fusion. Conserver le corpus enrichi
-initial et produire un instantané complet explicitement partiel
-(out/ceseda-text+local-p2.json) seulement après autorisation.
+La [tâche de fusion distincte](merge-p2-001.md) assemble exactement les
+1 136 triplets dans l'ordre et vérifie les 3 408 notes, à partir de la
+projection filtrée. Elle utilise un outil déterministe dédié plutôt que
+merge-local.py --priority 2 (qui sélectionne 1 287 P2). Conserver le
+corpus enrichi initial et produire un instantané complet explicitement
+partiel (out/ceseda-text+local-p2.json) après autorisation.
 Les 1 362 articles hors périmètre doivent rester strictement inchangés.
 Absence signifie non évalué ; null signifie évalué mais indéterminable.
 Les sorties canoniques complètes et les anciens partiels sont préservés.

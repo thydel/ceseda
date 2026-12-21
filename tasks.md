@@ -40,7 +40,7 @@ Pilotes différés (non exécutés, non validés) :
 - [x] Trois critères, rangs filtrés 1101 à 1136 — [scores-p2-007](tasks/scores-p2-007.md)
 
 Une passe par article pour importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).
-Une tâche distincte de fusion sera définie après couverture complète.
+- [ ] Fusion des scores et statistiques — [merge-p2-001](tasks/merge-p2-001.md) (Make, sans LLM).
 Ne pas lancer les autres priorités, les P2 exclusivement ultramarins
 ni générer le deck avant validation.
 

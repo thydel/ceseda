@@ -1,0 +1,53 @@
+{
+  "lots": [
+    {
+      "first": 1,
+      "last": 100,
+      "dir": "codex/2026-12-21-scores-p2-001",
+      "scores": "17aaeaf8b789c533d58aff16ee99e703bd1e2ab7",
+      "retours": "94ed76e16590da83c0d0535a0888dd997e59d0a8"
+    },
+    {
+      "first": 101,
+      "last": 300,
+      "dir": "codex/2026-12-21-scores-p2-002",
+      "scores": "0557ce04df5f116bf298821ca6089e1dae1078ab",
+      "retours": "e58fcea5cbf2ecf6857c3d3889fa586dafe625a6"
+    },
+    {
+      "first": 301,
+      "last": 500,
+      "dir": "codex/2026-12-21-scores-p2-003",
+      "scores": "3ee010350976970ef88d5ab2cb0162adb046bc94",
+      "retours": "c5a01e1de6f24c4e23df764181d883cfc13b9d37"
+    },
+    {
+      "first": 501,
+      "last": 700,
+      "dir": "codex/2026-12-21-scores-p2-004",
+      "scores": "98fd167b7f4bfcf0e8408551219c296b0b83f846",
+      "retours": "b32053af5712f1de697fdb88559a05e8d587b9d2"
+    },
+    {
+      "first": 701,
+      "last": 900,
+      "dir": "codex/2026-12-21-scores-p2-005",
+      "scores": "23916f892651c72f3a7786f62f0dd46ad1801d68",
+      "retours": "c7171514995ea9fd1d853e747dbe03f3f8b934d9"
+    },
+    {
+      "first": 901,
+      "last": 1100,
+      "dir": "codex/2026-12-21-scores-p2-006",
+      "scores": "7331a5c10233e7cb7301b12b92b53f92b5827c0b",
+      "retours": "aaf9a6380ef7465489c3ce543ade0c5980a52f4e"
+    },
+    {
+      "first": 1101,
+      "last": 1136,
+      "dir": "codex/2026-12-21-scores-p2-007",
+      "scores": "e533411fd7a494786a81291fd6c36a9e74c5e5c1",
+      "retours": "1dfebd0153a9b854f4ea1f610a162a523a76bb66"
+    }
+  ]
+}
