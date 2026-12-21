@@ -10,6 +10,9 @@ L'opérateur décide du lancement selon les quotas disponibles.
 Relever quotas 5 h et hebdomadaire avant/après, reset, modèle, durée et
 crédits éventuels. Ne pas engager de crédits supplémentaires.
 
+- 5-hour limit 17% left / 13% left
+- Weekly limit 12% left / 11% left
+
 ## Périmètre
 
 Prérequis : [scores-p2-006](scores-p2-006.md) validée.
@@ -73,3 +76,25 @@ Use the existing shared P2 projection and tools. Process only ranks
 Validate checkpoints, resume without repeating completed articles,
 and stop after 36 validated articles. No other task, merge or git write.
 ```
+
+## Bilan du 21 décembre 2026
+
+**TL;DR** — Tâche achevée, 36 / 36 articles validés, 108 valeurs,
+quatre checkpoints. Dix traces de retour sur neuf articles, deux null
+motivés en danger (R754-13 et Annexe 1). Durée jusqu'à validation
+assemblée de 1 min 53 s. Quotas finaux non observés. Production des
+1 136 articles terminée ; fusion à autoriser séparément.
+
+Dossier de travail [codex/2026-12-21-scores-p2-007](../codex/2026-12-21-scores-p2-007/)
+et dossier commun indiqués ci-dessus. Livrables :
+[scores.json](../codex/2026-12-21-scores-p2-007/scores.json),
+[retours.json](../codex/2026-12-21-scores-p2-007/retours.json),
+[rapport](../codex/2026-12-21-scores-p2-007/rapport.md).
+
+Les empreintes des sources et la couverture exacte de la projection
+1101 à 1136 sont validées, en continuité avec les six lots précédents.
+12 915 caractères de résumé et 29 359 de texte et nota ciblés.
+Le rapport détaille les distributions, les renvois insuffisamment
+explicités et les limites des annexes. Les mesures initiales de
+quota restent inscrites dans la section Budget et arrêt.
+Arrêt à la borne prescrite.

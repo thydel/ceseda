@@ -257,3 +257,19 @@ distributions, réserves et contrôles. Du relevé initial à la validation
 assemblée, 7 min 01 s. Quotas finaux et crédits non observés. Le
 [bilan de série](md/scores-p2.md) fixe la reprise au rang 1101, R754-13.
 Arrêt à 1 100 articles sur 1 136, sans fusion.
+
+
+## Scores-p2-007 du 21 décembre 2026 — Codex
+
+Le [lot 007](tasks/scores-p2-007.md) couvre les rangs 1101 à 1136 de la
+projection partagée, de R754-13 à Annexe 12. Les quatre checkpoints et
+les [108 valeurs](codex/2026-12-21-scores-p2-007/scores.json) sont
+validés ; dix retours au texte par critère pour neuf articles, deux
+null motivés en danger (R754-13 et Annexe 1). 12 915 caractères de résumé
+et 29 359 de texte et nota ciblés. Le
+[rapport](codex/2026-12-21-scores-p2-007/rapport.md) précise les
+distributions, les réserves et les contrôles. Du relevé initial à la
+validation assemblée, 1 min 53 s. Quotas finaux et crédits non observés.
+Le [bilan de série](md/scores-p2.md) constate la couverture complète :
+1 136 articles sur 1 136, 3 408 critères validés dans les sept lots
+séparés. La fusion reste à autoriser.

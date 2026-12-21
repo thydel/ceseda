@@ -1,0 +1,110 @@
+[
+  {
+    "id": "LEGIARTI000049975716",
+    "numero": "R922-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les effets du jugement annulant uniquement le refus de délai de départ volontaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers obtenant une annulation partielle de la décision relative au départ volontaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de quitter la France reste applicable malgré l'annulation du seul refus de délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975718",
+    "numero": "R922-25",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la communication rapide du dispositif exécutoire et la date de prononcé en rétention ou zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les jugements administratifs rendus concernant des personnes retenues ou maintenues en zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une communication rapide aux parties avec accusé de réception immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975726",
+    "numero": "R922-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les contentieux de transfert et d'assignation jugés en premier et dernier ressort."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile contestant une décision de transfert ou l'assignation visée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Supprime la voie ordinaire d'appel contre les jugements relatifs à ces deux catégories de décisions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975720",
+    "numero": "R922-27",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais d'appel des jugements rendus en procédure à juge unique et l'exception concernant l'asile à la frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties souhaitant contester les jugements susceptibles d'appel dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours doit être exercé dans le mois ou dans le délai réduit de quinze jours pour le refus d'entrée au titre de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fournit les références des accords qui déterminent les régimes particuliers d'entrée, d'emploi ou de séjour selon la nationalité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les démarches de ressortissants de nombreux États pour lesquels une convention particulière peut régir l'entrée ou le séjour."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "La liste référence les conventions bilatérales sans reproduire leurs conditions favorables ou restrictives concrètes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les engagements du contrat à respecter lors des demandes de séjour qui y sont soumises et les effets de leur méconnaissance."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les étrangers sollicitant la délivrance ou le renouvellement des documents de séjour assujettis à ce contrat."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de souscription entraîne un refus de délivrance et certains agissements graves constitutifs d'un trouble à l'ordre public peuvent entraîner retrait et éloignement."
+      }
+    }
+  }
+]

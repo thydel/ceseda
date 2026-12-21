@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000054214372",
+    "numero": "R921-1",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ des nouveaux délais en cas d'assignation ou de rétention et la condition d'absence de recours préalable."
+  },
+  {
+    "id": "LEGIARTI000054213234",
+    "numero": "R921-2-1",
+    "critere": "danger",
+    "motif": "Vérifier les délais de quarante-huit heures, cinq et sept jours, leurs points de départ distincts et les notes transitoires."
+  },
+  {
+    "id": "LEGIARTI000049975626",
+    "numero": "R921-4",
+    "critere": "danger",
+    "motif": "Distinguer le délai de jugement et son point de départ du délai de recours lui-même."
+  }
+]

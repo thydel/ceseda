@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049975645",
+    "numero": "R922-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie les exceptions de compétence territoriale pour les lieux précis de rétention et de détention désignés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers retenus ou détenus dans les centres de Metz ou au centre numéro trois du Mesnil-Amelot."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de saisir les tribunaux spécifiquement désignés pour ces lieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975661",
+    "numero": "R922-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Permet d'enrichir les moyens du recours après expiration du délai et de contester les décisions simultanément notifiées jusqu'à clôture."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours introduits rapidement contre des décisions administratives éventuellement accompagnées d'autres mesures."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de compléter la contestation dans les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975670",
+    "numero": "R922-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les modes de dépôt du recours et la preuve de son dépôt en rétention ou en détention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers introduisant leur recours selon la procédure à juge unique, notamment depuis un lieu de contrainte."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité du dépôt auprès du responsable du lieu et la remise d'un récépissé horodaté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975682",
+    "numero": "R922-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les pièces et renseignements que l'administration doit produire au juge lors du recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants contestant une décision relevant de la procédure à juge unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la production des décisions contestées et des preuves de notification dans les contentieux visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975687",
+    "numero": "R922-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité de demander un avocat commis d'office jusqu'au début de l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants souhaitant être représentés dans les contentieux administratifs à juge unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information et la désignation rapide d'un avocat à la demande de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975698",
+    "numero": "R922-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le moment où les communications et convocations électroniques sont réputées reçues."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties utilisant l'application juridictionnelle ou le téléservice dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La réception est présumée dès la mise à disposition dans l'application même avant consultation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975700",
+    "numero": "R922-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le moment de clôture de l'instruction en procédure à juge unique."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties produisant leurs observations jusqu'à l'audience."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En cas d'absence et de défaut de représentation des parties, l'instruction se clôt dès l'appel de l'affaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975702",
+    "numero": "R922-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les pouvoirs du juge unique, notamment le rejet par ordonnance des requêtes manifestement irrecevables."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers engagés dans un recours relevant de la procédure à juge unique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise un rejet par ordonnance pour irrecevabilité manifeste insusceptible de régularisation en cours d'instance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975706",
+    "numero": "R922-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit les observations orales, la production de documents et le débat contradictoire à l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requérants comparaissant devant le juge administratif unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de présenter des documents et d'y répondre pendant l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975708",
+    "numero": "R922-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les modalités de demande et de désignation d'un interprète assermenté pour l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers qui ne maîtrisent pas suffisamment le français pour participer au contentieux."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La désignation d'un interprète suppose une demande de l'intéressé, avec rappel de cette possibilité lorsque nécessaire."
+      }
+    }
+  }
+]

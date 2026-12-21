@@ -104,3 +104,20 @@ Empreintes des sources et projection vérifiées, vingt checkpoints validés.
 **État de la série : 1 100 / 1 136 articles, 3 300 / 3 408 critères.**
 Prochain article : R754-13 (LEGIARTI000042805116), rang 1101. Aucun
 assemblage global.
+
+
+## Lot 007 du 21 décembre 2026
+
+[Lot 007](../tasks/scores-p2-007.md) complet : 36 articles, 108 critères,
+dix traces par critère sur neuf articles. [Scores](../codex/2026-12-21-scores-p2-007/scores.json),
+[retours](../codex/2026-12-21-scores-p2-007/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-007/rapport.md).
+Rangs 1101 à 1136, R754-13 à Annexe 12, aucun recouvrement ni lacune
+avec les six lots précédents. Deux null motivés en danger
+(R754-13 et Annexe 1). Empreintes des sources et projection vérifiées,
+quatre checkpoints validés.
+
+**État de la série : 1 136 / 1 136 articles, 3 408 / 3 408 critères.**
+Les sept lots séparés couvrent exactement la projection et sont
+validés. La production des lots est achevée ; la fusion, le bilan
+global et la sélection du deck relèvent de tâches distinctes.

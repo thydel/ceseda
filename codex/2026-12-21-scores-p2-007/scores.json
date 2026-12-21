@@ -1,0 +1,650 @@
+[
+  {
+    "id": "LEGIARTI000042805116",
+    "numero": "R754-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le calendrier de décision de l'OFPRA en rétention et la notification confidentielle du rejet au demandeur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers maintenus en rétention pendant l'examen accéléré de leur demande d'asile."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le délai d'examen accéléré déterminant pour apprécier la contrainte procédurale est renvoyé à R531-23 sans durée précisée dans cet article."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805114",
+    "numero": "R754-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Impose la fin immédiate de la rétention après l'octroi d'une protection au titre de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile ayant obtenu une protection durant leur placement en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la transmission de la décision favorable et la libération immédiate du bénéficiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805102",
+    "numero": "R754-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise le signalement de la vulnérabilité du demandeur retenu et l'adaptation des conditions de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile en rétention présentant des besoins particuliers ou signalant une vulnérabilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des adaptations et subordonne la transmission des informations à l'OFPRA à l'accord du demandeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805100",
+    "numero": "R754-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit l'accès de l'accompagnant habilité à l'entretien d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus qui souhaitent être accompagnés lors de l'entretien avec l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet à l'avocat ou au représentant associatif désigné d'assister à l'entretien dans le lieu de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805014",
+    "numero": "R811-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la durée maximale de suspension d'une demande de visa long séjour pour vérifier un acte d'état civil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs de visa présentant un acte dont l'authenticité est sérieusement mise en doute."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise une suspension de l'instruction pouvant atteindre huit mois sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215389",
+    "numero": "R814-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les autorités habilitées à retenir les documents de voyage et les garanties de restitution à la frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers en séjour irrégulier ou confrontés à un refus ou une non-autorisation d'entrée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet la rétention du passeport ou du document de voyage qui peut entraver les démarches et déplacements."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042804934",
+    "numero": "R822-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la sanction de l'impossibilité de présenter la garantie de rapatriement requise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers tenus de justifier une garantie de rapatriement dont le justificatif n'est plus disponible."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Une contravention de cinquième classe est encourue en cas de défaut de présentation du justificatif requis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de recours et de jugement applicables dans la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant les décisions administratives relevant de cette procédure."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours doit être introduit dans le mois suivant notification sans prolongation par un recours administratif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975609",
+    "numero": "R911-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le délai d'envoi d'un mémoire complémentaire annoncé et la conséquence juridique d'un retard."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants ayant annoncé un mémoire complémentaire dans une requête sommaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de mémoire dans les quinze jours vaut désistement irréversible par remise tardive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975612",
+    "numero": "R911-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de la méconnaissance des délais d'observations dans la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties ayant reçu un délai de production d'observations dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'instruction peut se poursuivre sans mise en demeure de la partie qui n'a pas respecté le délai imparti."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975614",
+    "numero": "R911-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai pour contester en appel un jugement rendu selon la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers et autres parties souhaitant contester l'issue de ce contentieux administratif."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours en appel doit être introduit dans le mois suivant la notification du jugement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975616",
+    "numero": "R911-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la poursuite du contentieux selon la procédure à juge unique après assignation, rétention ou détention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants dont la situation change après leur saisine ou demande d'aide juridictionnelle."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le changement de régime procédural implique notamment de tenir compte du nouvel avis d'audience lorsqu'il remplace le précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214372",
+    "numero": "R921-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la modification du délai de recours lors d'une assignation ou d'un placement en rétention avant son expiration."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers dont le recours est encore possible au moment où intervient une mesure de contrainte."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Interrompt le délai ordinaire restant et impose un nouveau délai de sept jours en assignation ou le délai spécial applicable en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214365",
+    "numero": "R921-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le nouveau délai pour agir au contentieux après le placement en détention pendant le délai ordinaire de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers qui entrent en détention avant d'avoir exercé leur recours administratif juridictionnel."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai restant est remplacé par sept jours à compter de l'information délivrée par le greffe pénitentiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213234",
+    "numero": "R921-2-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les délais de saisine du tribunal administratif en rétention et les dérogations liées à certaines procédures d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers retenus devant contester une décision relevant de L921-2."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le bref délai de quarante-huit heures ou les délais dérogatoires de cinq ou sept jours conditionnent l'exercice du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214383",
+    "numero": "R921-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le caractère non prorogeable des délais de recours à juge unique visés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant les décisions soumises aux délais spéciaux de L921-1 et R921-2-1."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Interdit toute prorogation des délais de recours concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975626",
+    "numero": "R921-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le changement des délais de jugement lorsque l'étranger est assigné, retenu ou détenu en cours d'instance."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants dont les conditions de liberté changent pendant le contentieux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le jugement peut intervenir selon des délais ramenés à quinze jours ou cent quarante-quatre heures, réduisant le temps disponible pour organiser la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975628",
+    "numero": "R922-1",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le tribunal administratif territorialement compétent selon le siège de l'autorité auteur de la décision."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers préparant un recours devant le juge unique administratif."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La saisine doit tenir compte de la compétence territoriale et de ses exceptions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975638",
+    "numero": "R922-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent pour contester le refus d'entrée au titre de l'asile hors Île-de-France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile placés ou maintenus en zone d'attente hors de cette région."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La compétence territoriale dépend de la zone d'attente où se trouve l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975641",
+    "numero": "R922-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent en cas d'assignation, de rétention ou de détention et le transfert du dossier en cours d'instance."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers sous mesure de contrainte contestant une décision administrative."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le changement de lieu ou de situation peut modifier la juridiction compétente en cours de procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975645",
+    "numero": "R922-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie les exceptions de compétence territoriale pour les lieux précis de rétention et de détention désignés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers retenus ou détenus dans les centres de Metz ou au centre numéro trois du Mesnil-Amelot."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de saisir les tribunaux spécifiquement désignés pour ces lieux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975661",
+    "numero": "R922-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Permet d'enrichir les moyens du recours après expiration du délai et de contester les décisions simultanément notifiées jusqu'à clôture."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les recours introduits rapidement contre des décisions administratives éventuellement accompagnées d'autres mesures."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de compléter la contestation dans les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975670",
+    "numero": "R922-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les modes de dépôt du recours et la preuve de son dépôt en rétention ou en détention."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers introduisant leur recours selon la procédure à juge unique, notamment depuis un lieu de contrainte."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la possibilité du dépôt auprès du responsable du lieu et la remise d'un récépissé horodaté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975682",
+    "numero": "R922-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les pièces et renseignements que l'administration doit produire au juge lors du recours."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants contestant une décision relevant de la procédure à juge unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la production des décisions contestées et des preuves de notification dans les contentieux visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975687",
+    "numero": "R922-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit la possibilité de demander un avocat commis d'office jusqu'au début de l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les requérants souhaitant être représentés dans les contentieux administratifs à juge unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise l'information et la désignation rapide d'un avocat à la demande de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975698",
+    "numero": "R922-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le moment où les communications et convocations électroniques sont réputées reçues."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties utilisant l'application juridictionnelle ou le téléservice dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La réception est présumée dès la mise à disposition dans l'application même avant consultation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975700",
+    "numero": "R922-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le moment de clôture de l'instruction en procédure à juge unique."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties produisant leurs observations jusqu'à l'audience."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "En cas d'absence et de défaut de représentation des parties, l'instruction se clôt dès l'appel de l'affaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975702",
+    "numero": "R922-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les pouvoirs du juge unique, notamment le rejet par ordonnance des requêtes manifestement irrecevables."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers engagés dans un recours relevant de la procédure à juge unique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise un rejet par ordonnance pour irrecevabilité manifeste insusceptible de régularisation en cours d'instance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975706",
+    "numero": "R922-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit les observations orales, la production de documents et le débat contradictoire à l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les requérants comparaissant devant le juge administratif unique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité de présenter des documents et d'y répondre pendant l'audience."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975708",
+    "numero": "R922-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les modalités de demande et de désignation d'un interprète assermenté pour l'audience."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers qui ne maîtrisent pas suffisamment le français pour participer au contentieux."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La désignation d'un interprète suppose une demande de l'intéressé, avec rappel de cette possibilité lorsque nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975716",
+    "numero": "R922-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise les effets du jugement annulant uniquement le refus de délai de départ volontaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers obtenant une annulation partielle de la décision relative au départ volontaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'obligation de quitter la France reste applicable malgré l'annulation du seul refus de délai."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975718",
+    "numero": "R922-25",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la communication rapide du dispositif exécutoire et la date de prononcé en rétention ou zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les jugements administratifs rendus concernant des personnes retenues ou maintenues en zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose une communication rapide aux parties avec accusé de réception immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975726",
+    "numero": "R922-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les contentieux de transfert et d'assignation jugés en premier et dernier ressort."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile contestant une décision de transfert ou l'assignation visée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Supprime la voie ordinaire d'appel contre les jugements relatifs à ces deux catégories de décisions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975720",
+    "numero": "R922-27",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais d'appel des jugements rendus en procédure à juge unique et l'exception concernant l'asile à la frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties souhaitant contester les jugements susceptibles d'appel dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours doit être exercé dans le mois ou dans le délai réduit de quinze jours pour le refus d'entrée au titre de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fournit les références des accords qui déterminent les régimes particuliers d'entrée, d'emploi ou de séjour selon la nationalité."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les démarches de ressortissants de nombreux États pour lesquels une convention particulière peut régir l'entrée ou le séjour."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "La liste référence les conventions bilatérales sans reproduire leurs conditions favorables ou restrictives concrètes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les engagements du contrat à respecter lors des demandes de séjour qui y sont soumises et les effets de leur méconnaissance."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les étrangers sollicitant la délivrance ou le renouvellement des documents de séjour assujettis à ce contrat."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de souscription entraîne un refus de délivrance et certains agissements graves constitutifs d'un trouble à l'ordre public peuvent entraîner retrait et éloignement."
+      }
+    }
+  }
+]

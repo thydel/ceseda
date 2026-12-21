@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042805116",
+    "numero": "R754-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le calendrier de décision de l'OFPRA en rétention et la notification confidentielle du rejet au demandeur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers maintenus en rétention pendant l'examen accéléré de leur demande d'asile."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "Le délai d'examen accéléré déterminant pour apprécier la contrainte procédurale est renvoyé à R531-23 sans durée précisée dans cet article."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805114",
+    "numero": "R754-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Impose la fin immédiate de la rétention après l'octroi d'une protection au titre de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile ayant obtenu une protection durant leur placement en rétention."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit la transmission de la décision favorable et la libération immédiate du bénéficiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805102",
+    "numero": "R754-19",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Organise le signalement de la vulnérabilité du demandeur retenu et l'adaptation des conditions de rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs d'asile en rétention présentant des besoins particuliers ou signalant une vulnérabilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des adaptations et subordonne la transmission des informations à l'OFPRA à l'accord du demandeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805100",
+    "numero": "R754-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit l'accès de l'accompagnant habilité à l'entretien d'asile en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs retenus qui souhaitent être accompagnés lors de l'entretien avec l'OFPRA."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet à l'avocat ou au représentant associatif désigné d'assister à l'entretien dans le lieu de rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042805014",
+    "numero": "R811-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la durée maximale de suspension d'une demande de visa long séjour pour vérifier un acte d'état civil."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs de visa présentant un acte dont l'authenticité est sérieusement mise en doute."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Autorise une suspension de l'instruction pouvant atteindre huit mois sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215389",
+    "numero": "R814-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Identifie les autorités habilitées à retenir les documents de voyage et les garanties de restitution à la frontière."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers en séjour irrégulier ou confrontés à un refus ou une non-autorisation d'entrée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet la rétention du passeport ou du document de voyage qui peut entraver les démarches et déplacements."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042804934",
+    "numero": "R822-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie la sanction de l'impossibilité de présenter la garantie de rapatriement requise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers tenus de justifier une garantie de rapatriement dont le justificatif n'est plus disponible."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Une contravention de cinquième classe est encourue en cas de défaut de présentation du justificatif requis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais de recours et de jugement applicables dans la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant les décisions administratives relevant de cette procédure."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le recours doit être introduit dans le mois suivant notification sans prolongation par un recours administratif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975609",
+    "numero": "R911-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le délai d'envoi d'un mémoire complémentaire annoncé et la conséquence juridique d'un retard."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants ayant annoncé un mémoire complémentaire dans une requête sommaire."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de mémoire dans les quinze jours vaut désistement irréversible par remise tardive."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975612",
+    "numero": "R911-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les conséquences de la méconnaissance des délais d'observations dans la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les parties ayant reçu un délai de production d'observations dans ces contentieux."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'instruction peut se poursuivre sans mise en demeure de la partie qui n'a pas respecté le délai imparti."
+      }
+    }
+  }
+]

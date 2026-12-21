@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049975614",
+    "numero": "R911-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai pour contester en appel un jugement rendu selon la procédure collégiale spéciale."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers et autres parties souhaitant contester l'issue de ce contentieux administratif."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le recours en appel doit être introduit dans le mois suivant la notification du jugement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975616",
+    "numero": "R911-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine la poursuite du contentieux selon la procédure à juge unique après assignation, rétention ou détention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants dont la situation change après leur saisine ou demande d'aide juridictionnelle."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le changement de régime procédural implique notamment de tenir compte du nouvel avis d'audience lorsqu'il remplace le précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214372",
+    "numero": "R921-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine la modification du délai de recours lors d'une assignation ou d'un placement en rétention avant son expiration."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers dont le recours est encore possible au moment où intervient une mesure de contrainte."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Interrompt le délai ordinaire restant et impose un nouveau délai de sept jours en assignation ou le délai spécial applicable en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214365",
+    "numero": "R921-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le nouveau délai pour agir au contentieux après le placement en détention pendant le délai ordinaire de recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers qui entrent en détention avant d'avoir exercé leur recours administratif juridictionnel."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le délai restant est remplacé par sept jours à compter de l'information délivrée par le greffe pénitentiaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054213234",
+    "numero": "R921-2-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les délais de saisine du tribunal administratif en rétention et les dérogations liées à certaines procédures d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers retenus devant contester une décision relevant de L921-2."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le bref délai de quarante-huit heures ou les délais dérogatoires de cinq ou sept jours conditionnent l'exercice du recours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054214383",
+    "numero": "R921-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Précise le caractère non prorogeable des délais de recours à juge unique visés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers contestant les décisions soumises aux délais spéciaux de L921-1 et R921-2-1."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Interdit toute prorogation des délais de recours concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975626",
+    "numero": "R921-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le changement des délais de jugement lorsque l'étranger est assigné, retenu ou détenu en cours d'instance."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les requérants dont les conditions de liberté changent pendant le contentieux."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le jugement peut intervenir selon des délais ramenés à quinze jours ou cent quarante-quatre heures, réduisant le temps disponible pour organiser la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975628",
+    "numero": "R922-1",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le tribunal administratif territorialement compétent selon le siège de l'autorité auteur de la décision."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers préparant un recours devant le juge unique administratif."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La saisine doit tenir compte de la compétence territoriale et de ses exceptions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975638",
+    "numero": "R922-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent pour contester le refus d'entrée au titre de l'asile hors Île-de-France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile placés ou maintenus en zone d'attente hors de cette région."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La compétence territoriale dépend de la zone d'attente où se trouve l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049975641",
+    "numero": "R922-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le tribunal compétent en cas d'assignation, de rétention ou de détention et le transfert du dossier en cours d'instance."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers sous mesure de contrainte contestant une décision administrative."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le changement de lieu ou de situation peut modifier la juridiction compétente en cours de procédure."
+      }
+    }
+  }
+]

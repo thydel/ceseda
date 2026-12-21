@@ -1,0 +1,62 @@
+[
+  {
+    "id": "LEGIARTI000042805116",
+    "numero": "R754-13",
+    "critere": "danger",
+    "motif": "Rechercher la durée du délai accéléré en rétention ; le texte conserve le renvoi au deuxième alinéa de R531-23."
+  },
+  {
+    "id": "LEGIARTI000054215389",
+    "numero": "R814-4",
+    "critere": "importance",
+    "motif": "Vérifier la distinction entre la retenue en séjour irrégulier et les compétences et garanties prévues à la frontière extérieure."
+  },
+  {
+    "id": "LEGIARTI000054213317",
+    "numero": "R911-1",
+    "critere": "danger",
+    "motif": "Confirmer la portée du délai de recours d'un mois, la non-prorogation et la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000054214372",
+    "numero": "R921-1",
+    "critere": "danger",
+    "motif": "Confirmer le point de départ des nouveaux délais en cas d'assignation ou de rétention et la condition d'absence de recours préalable."
+  },
+  {
+    "id": "LEGIARTI000054213234",
+    "numero": "R921-2-1",
+    "critere": "danger",
+    "motif": "Vérifier les délais de quarante-huit heures, cinq et sept jours, leurs points de départ distincts et les notes transitoires."
+  },
+  {
+    "id": "LEGIARTI000049975626",
+    "numero": "R921-4",
+    "critere": "danger",
+    "motif": "Distinguer le délai de jugement et son point de départ du délai de recours lui-même."
+  },
+  {
+    "id": "LEGIARTI000049975645",
+    "numero": "R922-6",
+    "critere": "importance",
+    "motif": "Identifier les centres précisément visés à Metz et au Mesnil-Amelot pour orienter le recours."
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "critere": "importance",
+    "motif": "Identifier la portée de l'inventaire et les références aux conventions bilatérales de séjour, de travail et de mobilité."
+  },
+  {
+    "id": "LEGIARTI000042906438",
+    "numero": "Annexe 1",
+    "critere": "danger",
+    "motif": "Vérifier si l'annexe contient des clauses restrictives concrètes ou seulement les références à des accords non reproduits."
+  },
+  {
+    "id": "LEGIARTI000049995927",
+    "numero": "Annexe 12",
+    "critere": "danger",
+    "motif": "Vérifier la distinction entre refus de souscription et agissements délibérés portant gravement atteinte à un principe et constituant un trouble à l'ordre public."
+  }
+]
