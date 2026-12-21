@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807102",
+    "numero": "R425-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rapport médical, l'avis national du collège OFII et l'accès effectif au traitement au pays permettent de préparer la demande pour soins."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'instruction médicale des titres pour soins constitue une démarche ordinaire d'accompagnement humanitaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un avis appréciant défavorablement la situation médicale ou l'accès aux soins peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de transmission, l'assistance médicale et les conditions du récépissé permettent de sécuriser la procédure de titre pour soins."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La transmission du certificat, les convocations et compléments concernent ordinairement les demandeurs de titre pour soins."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence à une convocation ou le défaut d'examens complémentaires peut priver le premier demandeur du récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807096",
+    "numero": "R425-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation provisoire renouvelable pendant le traitement permet de rechercher un droit au séjour malgré l'absence de résidence habituelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les soins nécessaires à une personne ne résidant pas habituellement en France constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une autorisation de séjour dérogatoire au critère de résidence habituelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807090",
+    "numero": "R426-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du certificat de bonne conduite doit être repéré pour défendre le titre de résident du légionnaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de certificat de bonne conduite d'un légionnaire titulaire d'une carte de résident constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La disparition du certificat peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292800",
+    "numero": "R426-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le dépôt consulaire depuis le pays de résidence permet d'orienter correctement la demande ou le renouvellement de carte retraité."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de titres de retraités établis hors de France constituent une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet de déposer depuis l'étranger et organise la transmission au préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292796",
+    "numero": "R426-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trois mois suivant l'entrée détermine le calendrier de demande du résident longue durée-UE d'un autre État."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'installation en France des résidents longue durée d'un autre État membre constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai de trois mois peut compromettre la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292792",
+    "numero": "R426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai réglementaire de trois mois après entrée pour les demandes familiales citées impose de vérifier le calendrier applicable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de carte des conjoints et enfants de résidents longue durée mobiles concernent un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La présentation tardive peut faire obstacle à la délivrance du titre familial demandé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807068",
+    "numero": "R426-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement permet de défendre la continuité du titre pendant l'instruction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La transition des cartes temporaires ou pluriannuelles vers le résident longue durée constitue une démarche ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile la demande à un renouvellement du titre précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807060",
+    "numero": "R426-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les missions d'intérêt général admissibles et les mentions du contrat permettent de vérifier le champ de l'autorisation de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les volontariats sociaux ou humanitaires répondant aux critères précis constituent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Une mission ou un contrat hors conditions prévues peut empêcher le bénéfice de cette autorisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807058",
+    "numero": "R426-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un mois après l'entrée permet de préparer le dépôt de la demande d'autorisation de volontariat à temps."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'autorisation provisoire pour volontariat constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai d'un mois peut compromettre l'obtention de l'autorisation."
+      }
+    }
+  }
+]

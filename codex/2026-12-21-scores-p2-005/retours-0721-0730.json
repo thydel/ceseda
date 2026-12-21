@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "importance",
+    "motif": "Vérifier le champ, les dispenses et le contrat exact visé par la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "danger",
+    "motif": "Lire les conditions de signature au renouvellement et les exceptions."
+  },
+  {
+    "id": "LEGIARTI000049998841",
+    "numero": "R413-4",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de résiliation, la présentation d'observations et le nota relatif au contrat d'engagement."
+  },
+  {
+    "id": "LEGIARTI000051908031",
+    "numero": "R413-15",
+    "critere": "danger",
+    "motif": "Lire les justificatifs B1, les aménagements ou dispenses pour handicap et la dispense d'examen des plus de 65 ans."
+  }
+]

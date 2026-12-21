@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049774280",
+    "numero": "R342-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'appel de 24 heures et son point de départ différent en cas d'absence à l'audience déterminent le recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel d'une ordonnance relative au maintien en zone d'attente concerne une phase spécifique de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La brièveté du délai et son calcul peuvent faire perdre l'accès à l'appel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807718",
+    "numero": "R342-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation obligatoire et l'envoi horodaté par tout moyen permettent de préserver la recevabilité de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La déclaration d'appel en matière de maintien en zone d'attente constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une déclaration non motivée est irrecevable et peut priver l'étranger du recours contre le maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures du parquet et les deux heures pour répondre imposent une intervention immédiate de la défense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'effet suspensif contre une ordonnance favorable constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'effet suspensif et le très bref délai d'observations peuvent prolonger la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807708",
+    "numero": "R342-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de recueillir les observations avant rejet pour irrecevabilité permet de défendre la recevabilité de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les appels tardifs ou insuffisamment motivés constituent une situation spécifique de contentieux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel peut être rejeté sans audience pour tardiveté ou absence de motivation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807694",
+    "numero": "R342-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'absence d'opposition et la possibilité de pourvoi en cassation permettent d'orienter vers la voie de recours restante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La contestation de l'ordonnance d'appel par pourvoi constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exclusion de l'opposition limite les voies de contestation ouvertes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur le choix de l'avocat et la désignation d'office sur demande garantissent l'assistance lors du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'assistance judiciaire en zone d'attente concernent les personnes soumises à une requête de prolongation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la possibilité de choisir ou de demander un avocat d'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807684",
+    "numero": "R342-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation immédiate de la mise à disposition lorsque le parquet ne demande pas la suspension permet d'exiger la libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La fin du maintien après ordonnance sans demande d'effet suspensif concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la fin immédiate du maintien dans ce cas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807676",
+    "numero": "R343-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La mise à disposition d'un interprète et la traçabilité de l'interprétation à distance permettent de défendre la compréhension des procédures."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les besoins linguistiques des personnes maintenues en zone d'attente sont une situation courante de ce public."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les prestations d'interprétation hors procédures de non-admission restent à la charge de l'étranger."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807654",
+    "numero": "R343-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La désignation provisoire d'un administrateur ad hoc même en l'absence de liste disponible permet d'organiser la représentation du mineur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'indisponibilité des personnes inscrites pour représenter un mineur maintenu constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet une représentation provisoire malgré l'absence de personne disponible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054212024",
+    "numero": "R343-11-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit de visite des membres de famille dans le régime visé et la date d'application permettent de défendre le contact familial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les visites des proches d'une personne sous le régime de zone d'attente référencé constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre un droit de visite dans les conditions de la directive citée."
+      }
+    }
+  }
+]

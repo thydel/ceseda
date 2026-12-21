@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807056",
+    "numero": "R426-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La durée maximale liée au contrat permet de vérifier la validité de l'autorisation provisoire de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le suivi des autorisations de séjour de volontaires concerne une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La fin du contrat limite la durée du séjour sous cette autorisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026987",
+    "numero": "R426-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 90 jours avec rejet implicite permet de surveiller l'instruction et le recours du jeune au pair."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de carte jeune au pair constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence sur le dossier complet pendant 90 jours fait naître un rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807046",
+    "numero": "R426-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renouvellement correspondant à la nouvelle convention avec plafond total de deux ans permet d'anticiper la fin du séjour au pair."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le renouvellement du titre jeune au pair constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le plafond de deux ans empêche de poursuivre le séjour sous ce motif au-delà de la durée prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877495",
+    "numero": "R426-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois catégories de stage et les conditions du cursus ou de la convention permettent de vérifier l'éligibilité au titre stagiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les stages de formation, salariés en formation et stages hospitaliers concernent plusieurs situations spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un stage ne relevant pas des catégories prévues peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 90 jours et le rejet implicite permettent d'identifier le moment de contester une demande de carte stagiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte stagiaire constitue une démarche professionnelle ou de formation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence du préfet après 90 jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807032",
+    "numero": "R426-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les maxima de six, dix-huit ou 24 mois selon le type de stage permettent de planifier le séjour et sa prolongation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La gestion de la durée du stage concerne les demandeurs et titulaires de cette carte spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du plafond de stage applicable peut empêcher la poursuite du séjour sous ce motif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877490",
+    "numero": "R426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais d'envoi et de visa de la convention et les motifs de refus permettent de sécuriser la préparation du stage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le visa préalable des conventions de stage constitue une démarche spécifique de séjour pour formation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de convention conforme ou le silence au terme du délai peut empêcher le visa de la convention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877484",
+    "numero": "R426-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'avenant envoyé quinze jours avant le terme et l'acceptation implicite permettent de préserver la prolongation du stage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation des stages relevant des deux catégories visées constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un avenant tardif peut compromettre la prolongation du stage autorisé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de téléservice, le droit à accompagnement et la solution physique de substitution permettent de défendre l'accès au dépôt."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt dématérialisé concerne un grand nombre de demandes et de renouvellements de titres de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de démarches préalables et d'impossibilité constatée peut entraver l'enregistrement physique si le téléservice est inutilisable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292784",
+    "numero": "R431-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence territoriale et la possibilité de dépôt postal permettent d'orienter les demandes hors téléservice."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt auprès d'une préfecture ou selon ses modalités concerne de nombreuses catégories de demandes de titre."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les modalités territoriales ou postales imposées peuvent retarder une demande mal adressée."
+      }
+    }
+  }
+]

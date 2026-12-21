@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806654",
+    "numero": "R*521-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le préfet compétent pour enregistrer la demande d'asile d'une personne placée en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sollicitant l'asile au cours de leur rétention."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Le défaut d'orientation vers le préfet compétent peut compliquer l'accès à la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215297",
+    "numero": "R521-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'accès des personnes étrangères détenues à l'autorité chargée de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne spécifiquement les démarches d'asile depuis le milieu pénitentiaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose à l'administration pénitentiaire d'informer et d'orienter le demandeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215311",
+    "numero": "R521-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le contenu et l'actualisation de l'attestation établissant notamment les droits du demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne l'ensemble des demandeurs d'asile enregistrés sous le régime applicable."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'attestation ne permet pas la libre circulation dans les autres États membres de l'Union."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806634",
+    "numero": "R*521-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'effet du silence administratif sur les demandes relevant de R521-8."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les démarches relatives à l'attestation d'asile lorsqu'une demande demeure sans réponse."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence fait naître un rejet susceptible d'affecter la preuve du droit au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'adresse de notification des actes et l'obligation de signaler son changement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne la correspondance administrative courante des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une omission de déclaration peut rendre opposable une notification envoyée à une ancienne adresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000050014798",
+    "numero": "R521-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le choix de la langue dans laquelle se déroulera l'entretien avec l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes préparant leur entretien d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le choix linguistique doit s'effectuer parmi les langues de la liste établie par l'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215323",
+    "numero": "R521-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la transmission intelligible des informations procédurales et prévoit un accompagnement d'accès numérique."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les formalités d'information des demandeurs d'asile enregistrés sous le nouveau régime."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des adaptations pour les demandeurs rencontrant des obstacles linguistiques ou numériques."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806616",
+    "numero": "R521-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Assure l'enregistrement initial et son complément avec le représentant légal pour les mineurs isolés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne le parcours procédural spécifique des mineurs non accompagnés demandant l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité d'enregistrer la demande même en l'absence initiale de représentant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215334",
+    "numero": "R522-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai et la méthode d'évaluation des vulnérabilités des demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les évaluations OFII des besoins particuliers dans le parcours d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise une évaluation destinée à identifier les besoins liés à la vulnérabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221020",
+    "numero": "R523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les exigences d'individualisation de la décision d'assigner à résidence un demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs visés par une mesure d'assignation en lien avec l'ordre public."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Encadre une mesure importante de restriction de la liberté d'aller et venir."
+      }
+    }
+  }
+]

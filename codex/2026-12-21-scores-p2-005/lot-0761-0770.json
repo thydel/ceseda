@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000051738970",
+    "numero": "R421-37-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les contrats totalisant trois mois sur douze avec des établissements admissibles permettent de préparer le dossier d'artiste salarié."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le titre talent des artistes salariés engagés sous plusieurs contrats concerne un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de durée contractuelle ou de structure employeuse admissible peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier les ressources requises pour le titre talent fondé sur la renommée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Les personnes sollicitant un titre talent sur le fondement de leur renommée ou contribution sont un public très particulier."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources au seuil prévu peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738978",
+    "numero": "R421-37-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du titre investisseur entraîne celui des titres familiaux et impose d'anticiper leurs conséquences conjointes."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait d'une carte investisseur avec conjoint ou enfants titulaires relève d'une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte principale peut entraîner la perte du titre du conjoint et des enfants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'extension du régime talent famille au conjoint et aux enfants du titulaire visé et l'alignement de la durée permettent de garantir leur séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes des proches du titulaire de carte de L421-12 constituent un domaine familial spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à la carte familiale pour la durée restante du titre principal."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027004",
+    "numero": "R421-37-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de 90 ou 30 jours et le rejet implicite permettent de suivre les demandes de titres des familles de titulaires de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes talent famille associées à la carte bleue constituent une procédure professionnelle et familiale spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence à l'échéance applicable entraîne un rejet et impose de surveiller la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025233",
+    "numero": "R421-38 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le salaire brut moyen annuel de référence détermine une condition financière des cartes de salarié détaché ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres de salariés détachés ICT concernent des mobilités professionnelles spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au minimum fixé peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807272",
+    "numero": "R421-38",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus obligatoire ICT, notamment condamnation de l'employeur et durée maximale, doivent être vérifiés avant une demande."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus de titres ICT aux salariés détachés et à leurs proches constituent une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La carte est refusée pour les motifs énumérés même lorsque les conditions personnelles sont remplies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements et condamnations de l'employeur permettent de repérer des obstacles à la demande du salarié détaché et de sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes ICT affectées par des manquements de l'employeur constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des manquements imputables à l'employeur ou à l'accueil peuvent entraîner le refus du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807268",
+    "numero": "R421-40",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux motifs de retrait obligatoire liés à la structure d'emploi doivent être repérés pour défendre le séjour du salarié et de sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de titres ICT pour création frauduleuse ou condamnation de l'employeur est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs liés à l'entreprise peuvent entraîner le retrait obligatoire des titres professionnels et familiaux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807266",
+    "numero": "R421-41",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions et manquements de la structure d'emploi permettent d'identifier le risque de retrait du titre ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les retraits de titres ICT pour manquements de l'employeur concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits imputables à l'employeur peuvent entraîner la perte du titre du salarié et de sa famille."
+      }
+    }
+  }
+]

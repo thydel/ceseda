@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entretien confidentiel avec les personnes maintenues permet aux associations agréées d'organiser un accompagnement effectif en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'intervention associative auprès des personnes en zone d'attente concerne un public spécifique de défense."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation à une association par zone et par jour peut restreindre les interventions disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La délimitation des titres soumis au contrat d'engagement et les dispenses ou reports permettent de vérifier l'obligation de signer."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le contrat d'engagement concerne un ensemble étendu de demandes et renouvellements de documents de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'inobservation des obligations de signature dans les cas prévus peut compromettre la délivrance ou le renouvellement du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998845",
+    "numero": "R413-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La signature du contrat d'intégration et l'engagement de suivre les formations permettent de préparer le parcours exigé."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le contrat d'intégration concerne transversalement les premières admissions durables des personnes visées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut d'assiduité ou de sérieux peut compromettre le respect des engagements d'intégration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998841",
+    "numero": "R413-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée, la prolongation et le délai d'observations avant résiliation permettent de défendre l'accès à la carte pluriannuelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le suivi des formations et la clôture du contrat sont des démarches ordinaires de l'intégration."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résiliation pour manquement injustifié peut faire obstacle à la première carte pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807458",
+    "numero": "R413-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La signature tardive du contrat permet à une personne encore en séjour régulier de reprendre son parcours d'intégration."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'omission de signature lors de la première admission constitue une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de signature ultérieure sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807456",
+    "numero": "R413-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des titres exclus de la signature ultérieure permet de vérifier si cette démarche est accessible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les exclusions concernent divers titulaires de cartes d'études, de travail temporaire ou de séjour particulier."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les titulaires des titres énumérés ne peuvent utiliser cette procédure de signature ultérieure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051902680",
+    "numero": "R413-12-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contenu de l'examen civique et l'équivalence de réussite permettent de préparer la condition d'intégration des titres longs."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'examen civique concerne de nombreuses premières cartes pluriannuelles et cartes de résident."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'échec à l'examen approprié peut faire obstacle au titre lorsque sa réussite est exigée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908031",
+    "numero": "R413-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le niveau B1, l'examen civique et les dispenses ou aménagements permettent de défendre une première carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les preuves linguistiques et civiques sont des démarches ordinaires d'accès à la carte de résident."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance du niveau B1 ou l'absence de réussite à l'examen peut bloquer la délivrance hors dispense applicable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807412",
+    "numero": "D414-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La caducité du document de circulation à certains événements permet d'éviter l'utilisation d'un document devenu invalide."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La majorité, le premier titre ou l'acquisition de nationalité concernent des situations spécifiques de transition des mineurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La caducité fait perdre la possibilité de se prévaloir du document de circulation et impose sa restitution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807392",
+    "numero": "R421-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'autorisation d'exercer une activité professionnelle selon les règles citées permet de vérifier les droits du titulaire de la carte salarié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'accès au travail des titulaires du titre salarié est une question ordinaire de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition confère un droit d'exercice professionnel sous les règles applicables."
+      }
+    }
+  }
+]

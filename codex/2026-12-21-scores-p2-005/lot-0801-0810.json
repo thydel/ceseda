@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807124",
+    "numero": "R425-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur le séjour, le travail, le délai de réflexion et les aides permet d'orienter et protéger la victime étrangère."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement des victimes de traite ou de proxénétisme susceptibles de témoigner constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit une information confidentielle et compréhensible sur les protections et droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807122",
+    "numero": "R425-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé de trente jours, la protection contre l'OQTF et les exceptions à celle-ci permettent de défendre la période de réflexion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le délai de réflexion des victimes identifiées de traite ou proxénétisme concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le préfet peut interrompre cette protection et retirer le récépissé dans les circonstances prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807120",
+    "numero": "R425-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le récépissé autorisant le travail pendant la réflexion permet de défendre l'insertion professionnelle de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de délai de réflexion d'une victime signalée aux autorités concerne un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la possibilité d'un récépissé autorisant l'activité professionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807118",
+    "numero": "R425-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès au travail, à la formation, aux soins, à l'allocation et à la protection policière permet de mobiliser les aides de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'accompagnement pendant le délai de réflexion des victimes identifiées constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre des droits matériels et des protections pendant le délai de réflexion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807116",
+    "numero": "R425-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé de plainte ou la référence du témoignage permettent de préparer le titre de la victime, éventuellement dès seize ans."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de titre des personnes victimes ayant engagé une démarche pénale concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de preuve de plainte ou de témoignage peut compromettre la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807114",
+    "numero": "R425-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de retrait, notamment le contact volontaire avec les auteurs, doivent être vérifiés pour défendre le titre de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les procédures de retrait du titre de victimes de traite ou proxénétisme constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La reprise volontaire de contact, la plainte jugée non fondée ou une menace peuvent entraîner le retrait de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les droits au travail, aux soins, à la formation et à la protection policière permettent d'organiser l'accompagnement de la victime titulaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accès aux aides des titulaires du titre de victime constitue une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre des droits professionnels, matériels et protecteurs au titulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807110",
+    "numero": "R425-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dispositifs d'hébergement et l'orientation vers une structure nationale spécialisée permettent de protéger une victime en danger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accès au logement et à la mise en sécurité des victimes titulaires d'un titre constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à l'hébergement et prévoit une orientation protectrice si nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807108",
+    "numero": "R425-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'aide au retour financée par l'OFII permet d'orienter la victime titulaire qui souhaite partir volontairement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retour volontaire de victimes titulaires d'un titre spécialisé constitue une configuration particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle ouvre la possibilité de bénéficier d'une aide au retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information du procureur lorsque la victime est mineure permet de rechercher immédiatement les mesures protectrices adaptées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'identification de victimes mineures de traite ou proxénétisme constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose aux enquêteurs d'informer le procureur en vue de la protection."
+      }
+    }
+  }
+]

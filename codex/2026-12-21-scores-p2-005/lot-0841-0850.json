@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806974",
+    "numero": "R431-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Assure la continuité du droit au travail pendant le renouvellement des cartes qui l'autorisent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les titulaires de cartes professionnelles ou permettant le travail."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Maintient explicitement l'autorisation de travailler par le récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288895",
+    "numero": "R431-15-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Distingue les attestations électroniques et fixe les conditions de preuve de régularité pendant l'instruction."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne largement les démarches de séjour par téléservice."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La seule attestation de dépôt ne prouve pas le séjour et la prolongation suppose notamment une demande complète et ponctuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747524",
+    "numero": "R431-15-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine dans quels cas l'attestation de prolongation autorise une activité professionnelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs de titres par téléservice souhaitant travailler pendant l'instruction."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint le droit au travail lors de certaines premières demandes selon les catégories et conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288901",
+    "numero": "R431-15-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit au réfugié un justificatif provisoire de séjour et de droit au travail après demande de carte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux personnes venant d'obtenir la reconnaissance du statut de réfugié."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure une couverture provisoire renouvelable pendant la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288903",
+    "numero": "R431-15-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit au bénéficiaire de la protection subsidiaire une attestation provisoire autorisant le séjour et le travail."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique lors de la première demande de carte après octroi de cette protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Sécurise le séjour et l'activité professionnelle par une attestation renouvelable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747516",
+    "numero": "R431-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Délimite les catégories pouvant séjourner sans demander de carte grâce à leur situation ou visa."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne de nombreuses entrées sous visa permettant un séjour sans carte immédiate."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Établit des dispenses de demande de carte de séjour au bénéfice des catégories définies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806968",
+    "numero": "R431-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la formalité de validation des visas permettant le séjour prolongé sans carte."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les entrants munis des visas de long séjour visés par la disposition."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La déclaration en ligne sous trois mois conditionne la possibilité de rester au-delà de cette durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747510",
+    "numero": "R431-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Encadre le passage du visa dispensant de carte à une carte de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse régulièrement les titulaires de visas de long séjour souhaitant rester en France."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Subordonne la demande aux formalités de validation et, sauf dispense, à la justification des conditions sanitaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806964",
+    "numero": "D431-19",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Fixe le délai de décision et la signification du silence sur le visa de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne une catégorie particulière de demandeurs de visa pour volontariat."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le silence au terme de quatre-vingt-dix jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292812",
+    "numero": "R431-20",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité compétente pour délivrer le titre et organise l'information lors de sa remise."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "S'applique de façon transversale à la délivrance des titres de séjour."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose la signature de l'information relative aux conditions du titre et aux obligations de contrôle."
+      }
+    }
+  }
+]

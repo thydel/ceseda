@@ -1,0 +1,26 @@
+[
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "importance",
+    "motif": "Identifier les conditions de protection chômage, la prolongation liée aux infractions et le nouvel employeur."
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "danger",
+    "motif": "Lire les durées exactes de protection contre le retrait et les cas de prolongation."
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "critere": "importance",
+    "motif": "Vérifier la liste des cartes et les conditions de délivrance de l'autorisation provisoire."
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "critere": "importance",
+    "motif": "Identifier les catégories précises de cartes talent soumises à la justification d'exercice réglementé."
+  }
+]

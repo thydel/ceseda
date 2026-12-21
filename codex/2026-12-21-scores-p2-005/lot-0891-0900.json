@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000053221013",
+    "numero": "R523-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la remise d'une information traduite sur les droits et obligations de la personne assignée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne spécifiquement les notifications d'assignation aux demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le formulaire expose les obligations de convocation et les sanctions encourues en cas de manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221008",
+    "numero": "R523-4",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Organise la convocation pour enregistrer l'asile lorsqu'une assignation précède cet enregistrement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs assignés avant l'accomplissement de la formalité d'enregistrement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve l'accès à l'enregistrement malgré l'assignation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220992",
+    "numero": "R523-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les circonstances imposant la levée immédiate de l'assignation liée à la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs assignés bénéficiant d'une évolution favorable des conditions d'examen ou de la protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la fin de la restriction de liberté dans les situations prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220978",
+    "numero": "R523-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les exigences d'évaluation individuelle et de gravité de la menace justifiant le placement en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile visés par une mesure de rétention pour menace à l'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Encadre le recours à une privation de liberté fondée sur une menace grave et actuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Désigne l'autorité responsable de l'enregistrement de l'asile en cas de rétention initiale."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes placées en rétention avant l'enregistrement de leur demande."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une difficulté de saisine de l'autorité désignée peut retarder la démarche d'enregistrement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220931",
+    "numero": "R523-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le régime procédural de la rétention des demandeurs d'asile et le délai de saisine judiciaire pour prolongation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les placements effectués sur le fondement particulier de L523-1."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la prolongation d'une privation de liberté sous contrôle judiciaire avec saisine avant quarante-huit heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le régime applicable après décision négative ou clôture de l'asile suivie d'une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs retenus faisant ensuite l'objet d'une mesure d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la poursuite de l'exécution de l'éloignement sous la compétence du préfet ayant décidé la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220921",
+    "numero": "R523-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le régime applicable aux demandeurs retenus relevant d'une prise ou reprise en charge par un autre État."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne le cas particulier des demandes soumises au mécanisme européen de responsabilité pendant la rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Soumet le demandeur au régime particulier de prise ou reprise en charge lié à sa rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221049",
+    "numero": "R531-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais d'introduction de la demande d'asile auprès de l'OFPRA selon le mode de prise en charge."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne l'étape ordinaire d'introduction de l'asile ainsi que les modalités dérogatoires."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépôt complet doit intervenir sous vingt et un jours ou dans un délai particulièrement bref de cinq jours en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806564",
+    "numero": "R531-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai accordé pour compléter une demande d'asile incomplète auprès de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les dossiers d'asile nécessitant la production d'éléments manquants."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de huit jours peut compromettre la poursuite de l'instruction si les éléments requis ne sont pas transmis."
+      }
+    }
+  }
+]

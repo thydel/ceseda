@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806814",
+    "numero": "R434-27",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise le contrôle du titre renouvelé lors d'une demande de regroupement déposée sous récépissé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs engagés simultanément dans le renouvellement de leur carte et le regroupement familial."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La décision de regroupement dépend de la vérification de la délivrance du titre renouvelé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806796",
+    "numero": "R434-34",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les conditions d'entrée de la famille et la durée de validité effective de l'autorisation de regroupement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la phase d'introduction des proches ayant obtenu leur visa."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'autorisation devient caduque si la famille ne rejoint pas la France dans les trois mois suivant la délivrance du visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806790",
+    "numero": "R434-36",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le document médical nécessaire et le titre remis aux membres admis par regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux familles lors de leur admission au séjour par regroupement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Conditionne l'admission des mineurs et la délivrance des titres au certificat médical."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806784",
+    "numero": "R435-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le choix des mentions de carte lors de l'admission exceptionnelle visée par L435-2."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sollicitant cette forme particulière de régularisation."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le type de titre délivré dépend de l'appréciation préfectorale des circonstances."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806754",
+    "numero": "R441-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les conditions et le circuit de demande du visa de déplacement depuis Mayotte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les titulaires de titres locaux souhaitant rejoindre temporairement un autre territoire français."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Impose notamment des ressources et garanties de retour et limite normalement la durée du séjour à trois mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027516",
+    "numero": "R444-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Adapte les régimes du travail, du séjour médical, des titres et du regroupement familial à Wallis et Futuna."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les démarches de séjour et de famille relevant du régime territorial de Wallis et Futuna."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Supprime notamment des possibilités de séjour professionnel et des références ouvrant le travail sous récépissé prévues dans le régime général."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027494",
+    "numero": "R445-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les adaptations polynésiennes touchant les titres professionnels, le séjour pour soins et le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers dont les démarches relèvent du régime de séjour polynésien."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Écarte notamment certaines catégories de titres talent et restreint les cas de droit au travail sous récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027471",
+    "numero": "R446-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les adaptations calédoniennes des régimes de séjour, du travail et des démarches familiales."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers engagés dans les procédures de séjour propres à la Nouvelle-Calédonie."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Supprime notamment les mentions professionnelles de l'admission exceptionnelle prévue par R435-2 et restreint les catégories de récépissés autorisant le travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054212374",
+    "numero": "R521-1 A",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les organismes habilités à recevoir la demande d'asile dans le cadre procédural applicable depuis juin 2026."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes souhaitant présenter une demande d'asile sous le nouveau régime."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Élargit les interlocuteurs habilités à recevoir la demande et organise sa transmission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806656",
+    "numero": "R521-1",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité chargée de l'enregistrement de la demande d'asile en France."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique à la démarche ordinaire d'enregistrement de l'asile sur le territoire."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une erreur d'orientation vers l'autorité compétente peut retarder l'enregistrement."
+      }
+    }
+  }
+]

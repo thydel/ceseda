@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806884",
+    "numero": "R434-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les documents permettant de comptabiliser l'ancienneté de séjour nécessaire au regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les candidats au regroupement ayant connu plusieurs situations de séjour régulier."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de comptabiliser une diversité de documents dans l'ancienneté requise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806878",
+    "numero": "R434-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la date d'appréciation de l'âge des membres de famille pour le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne l'examen de l'éligibilité des conjoints et enfants dans les dossiers de regroupement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Stabilise l'appréciation de l'âge à la date de dépôt de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806876",
+    "numero": "R434-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les seuils de ressources exigés selon la taille de la famille et la période de référence."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intervient couramment dans l'examen des demandes de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources au regard du seuil correspondant peut faire obstacle au regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806874",
+    "numero": "R434-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les normes d'habitabilité et de surface du logement exigé pour la venue de la famille."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs devant établir l'adéquation de leur logement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des dimensions insuffisantes ou le défaut d'équipements requis peuvent empêcher le regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806872",
+    "numero": "R434-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions particulières du regroupement familial de membres déjà présents en France."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les couples résidant régulièrement en France et leurs enfants mineurs dans la situation prévue."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint le regroupement sur place aux conditions de séjour et de mariage énoncées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806868",
+    "numero": "R434-7",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le service auprès duquel introduire la demande de regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux démarches ordinaires de regroupement familial auprès de l'OFII."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une saisine inappropriée peut retarder le dépôt auprès du service compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806854",
+    "numero": "R434-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Établit le document déclenchant le délai de décision sur le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne l'enregistrement de chaque dossier complet de regroupement familial."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le délai de décision dépend de la réception d'un dossier complet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806836",
+    "numero": "R434-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le contrôle physique du logement et précise l'effet du refus de visite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la vérification des logements dans les démarches de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le refus de visite par l'occupant entraîne une présomption de non-respect des conditions de logement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806830",
+    "numero": "R434-22",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Permet l'examen des conditions de logement sur pièces lorsque le logement n'est pas encore disponible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les familles préparant leur regroupement dans un logement futur."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Exige des documents signés établissant la disponibilité et les caractéristiques du futur logement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806816",
+    "numero": "R434-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de décision préfectorale et l'effet du silence sur le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandes complètes d'entrée pour regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de décision au terme de six mois constitue un rejet de la demande."
+      }
+    }
+  }
+]

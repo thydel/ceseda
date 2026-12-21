@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807306",
+    "numero": "R421-29",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus de mobilité permettent de vérifier les justificatifs et les obstacles à la poursuite des recherches en France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de chercheurs déjà admis dans un autre État membre constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de documents, ressources ou convention ou les autres motifs visés peuvent empêcher la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807302",
+    "numero": "R421-31",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de retrait de mobilité permettent de défendre la continuité du séjour et de la recherche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait d'une mobilité de chercheur constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut d'une condition ou une menace visée peut entraîner le retrait de l'autorisation de mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738729",
+    "numero": "R421-33-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier les ressources pour le titre talent création d'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte talent pour création d'entreprise est spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des ressources inférieures au seuil peuvent empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738731",
+    "numero": "R421-33-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le financement minimal de 30 000 euros constitue une condition déterminante du projet de création d'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les créations d'entreprises financées sous le régime talent porteur de projet constituent des dossiers spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de financement minimal peut bloquer l'accès à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738759",
+    "numero": "R421-34-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil de ressources au SMIC brut annuel à temps plein permet de préparer le dossier talent innovant."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les projets économiques innovants relevant de ce titre constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources peut empêcher la délivrance du titre talent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747340",
+    "numero": "R421-35",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de création d'emplois, de participation et d'investissement de 300 000 euros déterminent l'éligibilité de l'investisseur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'investissement économique direct répondant aux seuils élevés et critères d'emploi constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'investissement ou d'engagement d'emploi conforme peut empêcher la reconnaissance ouvrant le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747314",
+    "numero": "R421-36",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le début d'exécution dans la première année et la licéité des fonds déterminent la conservation de la carte investisseur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le retrait d'une carte investisseur pour projet inexécuté ou fonds illicites constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le texte impose le retrait de la carte lorsque les motifs précisés sont établis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747307",
+    "numero": "R421-37",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le minimum de trois fois le SMIC annuel permet de vérifier une condition salariale du titre talent mandataire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mandataires sociaux répondant aux critères d'une carte talent constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil peut faire obstacle à la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738992",
+    "numero": "R421-37-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve de plus de trois mois comme salarié ou mandataire dans le groupe permet de préparer la demande talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mobilités de mandataires ou salariés intragroupe vers le titre visé concernent des dossiers spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une ancienneté insuffisante dans le groupe peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738968",
+    "numero": "R421-37-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La part de ressources artistiques de 51 % et le seuil de 70 % du SMIC permettent de préparer la demande talent artistique."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres talent d'artistes et auteurs constituent un domaine professionnel spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération insuffisante ou une part artistique trop faible peut faire obstacle à la carte."
+      }
+    }
+  }
+]

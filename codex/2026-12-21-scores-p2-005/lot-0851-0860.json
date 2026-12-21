@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le préfet compétent pour les demandes de séjour introduites dans le cadre prévu pour les demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne ceux qui sollicitent un titre sur un autre fondement pendant leur parcours d'asile."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une erreur de compétence territoriale peut compliquer l'orientation de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806946",
+    "numero": "R*432-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Établit le principe du rejet implicite des demandes de titre de séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne transversalement les demandeurs confrontés au silence de l'administration."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence administratif peut faire naître une décision défavorable sans notification expresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026958",
+    "numero": "R432-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les échéances de décision expresse et de naissance du rejet implicite sur dossier complet."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Encadre le traitement de nombreuses demandes de cartes de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le rejet implicite naît normalement après quatre-vingt-dix jours même lorsque le délai de décision expresse peut être prolongé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747501",
+    "numero": "R432-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les motifs imposant le retrait du titre selon sa nature et les circonstances du titulaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les situations de changement des conditions de séjour ou d'absence prolongée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Prévoit la perte du document de séjour dans les situations obligatoires énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806938",
+    "numero": "R432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les situations permettant à l'administration de retirer un titre de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intervient dans divers contentieux de maintien du séjour touchant la famille, le travail ou les contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise le retrait du titre pour des motifs nombreux, dont la menace à l'ordre public."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806936",
+    "numero": "R432-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le passage de la carte de résident à une carte temporaire pour certains étrangers protégés contre l'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne des résidents protégés répondant à des conditions pénales ou d'ordre public spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de perdre le statut de résident durable malgré une protection contre l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292821",
+    "numero": "R432-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la continuité documentaire et éventuellement professionnelle lors de la saisine de la commission du titre de séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Intéresse les demandeurs dont le refus envisagé nécessite l'intervention de la commission."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure un document renouvelable jusqu'à la décision et maintient le droit au travail antérieur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806916",
+    "numero": "R432-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Permet au demandeur de présenter ses motifs devant la commission et d'obtenir communication de son avis motivé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux procédures de refus soumises à la commission du titre de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des garanties d'audition et d'information de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908034",
+    "numero": "R433-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les exigences d'intégration et de validation linguistique et civique de la carte pluriannuelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers accédant à une carte pluriannuelle sans changement de motif."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des justificatifs linguistiques ou civiques requis peut empêcher l'accès à la carte pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806886",
+    "numero": "R434-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Délimite les documents de séjour permettant de présenter une demande de regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les étrangers souhaitant faire venir leur famille par cette procédure."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'accès au regroupement est conditionné à la détention de l'un des documents énumérés."
+      }
+    }
+  }
+]

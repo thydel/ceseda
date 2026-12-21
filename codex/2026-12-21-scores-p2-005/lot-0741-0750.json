@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000051738360",
+    "numero": "R421-16 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil salarial annuel brut de référence permet de vérifier une condition déterminante du titre talent salarié qualifié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La vérification du seuil salarial concerne les demandes spécifiques de carte talent salarié qualifié."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil applicable peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747302",
+    "numero": "D421-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les trois critères de reconnaissance d'une entreprise innovante permettent de vérifier l'éligibilité du recrutement au titre talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recrutement dans une entreprise répondant aux critères d'innovation constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de soutien, investissement ou accompagnement admissible peut empêcher l'accès à cette voie de délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747320",
+    "numero": "D421-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les diplômes de niveau I labellisés permettent de déterminer l'éligibilité du diplômé à la carte talent concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte talent après une formation supérieure labellisée constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie les diplômes supplémentaires admissibles au régime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738426",
+    "numero": "R421-21 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le multiplicateur de 1,5 et la dispense de nouvelle preuve de qualifications vérifiées permettent de préparer la demande de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition ou demande de carte bleue européenne avec emploi hautement qualifié constitue un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le salaire inférieur au seuil de 1,5 fois la référence peut empêcher l'obtention de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027026",
+    "numero": "R421-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 90 jours ou les délais raccourcis en mobilité et le silence valant rejet permettent de surveiller l'instruction et le recours."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les délais de délivrance de carte bleue européenne concernent une catégorie spécialisée de demandes professionnelles."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence à l'échéance applicable fait naître un rejet et impose d'anticiper sa contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025230",
+    "numero": "R421-24 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information préalable, le délai de recherche d'emploi et le droit provisoire au travail permettent de défendre le séjour du titulaire de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait ou non-renouvellement d'une carte bleue européenne pour manquement de l'employeur constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien temporaire consécutif à la décision est limité au délai de recherche d'emploi et aux droits acquis prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747356",
+    "numero": "R421-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée valant renouvellement du titre précédent permet d'assurer la continuité de la démarche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition du titulaire de carte bleue ou de sa famille vers le résident longue durée est spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'effet de renouvellement de la demande de carte longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738656",
+    "numero": "R421-25-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le deuxième échelon de la grille des praticiens associés fournit le seuil de rémunération à vérifier pour ce titre talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres des professions médicales et pharmaceutiques concernent un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil prévu peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027059",
+    "numero": "R421-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 60 jours depuis le dossier complet et le rejet implicite permettent d'identifier le moment de contester une demande chercheur."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de cartes talent chercheur ou mobilité constituent un public professionnel spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence de 60 jours fait naître une décision de rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738699",
+    "numero": "R421-27-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le financement minimal des doctorants permet de vérifier l'éligibilité à la convention d'accueil de recherche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le passage d'une convention de séjour de recherche à la convention d'accueil requise concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un financement inférieur au minimum prévu peut empêcher la conclusion de cette convention."
+      }
+    }
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807388",
+    "numero": "R421-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de retirer la carte salarié pour perte involontaire d'emploi permet de défendre le séjour du titulaire licencié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La perte d'emploi indépendante de la volonté du salarié constitue une situation ordinaire de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition protège le titulaire salarié contre le retrait fondé sur la perte involontaire de son emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection de trois mois cumulés, son extension pour les victimes et le maintien durant la nouvelle autorisation permettent de défendre le séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions involontaires d'emploi des travailleurs temporaires concernent des situations ordinaires de suivi du titre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement de la période protégée peut rendre le titre susceptible de retrait en raison de la perte d'emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807378",
+    "numero": "D421-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La licence professionnelle et les diplômes labellisés permettent d'identifier les diplômés bénéficiant de la disposition de L421-4."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition professionnelle des diplômés des formations précisément listées constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition inclut des diplômes ouvrant le bénéfice du régime visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046074305",
+    "numero": "R421-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'immatriculation correspondant à l'activité indépendante permet de vérifier le champ de la carte entrepreneur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les créations d'activité indépendante soumises à immatriculation constituent une démarche spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'activité doit relever des immatriculations visées pour invoquer ce fondement de titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807372",
+    "numero": "R421-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La distinction entre demande consulaire et demande préfectorale permet d'adresser la demande d'activité indépendante au service compétent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de carte pour activité indépendante constituent une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le choix de l'autorité dépend de la situation de séjour et une saisine inadéquate peut retarder le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747295",
+    "numero": "R421-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'avis préalable sur la viabilité économique permet de préparer la demande de titre entrepreneur avant son dépôt."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'évaluation du projet d'activité indépendante concerne les demandeurs de la carte correspondante."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de solliciter un avis préalable peut compromettre la démarche si elle est omise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807368",
+    "numero": "R421-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les critères de sécurité, salubrité, tranquillité et interdiction commerciale permettent d'anticiper l'examen du projet par le préfet."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les délivrances et renouvellements des cartes pour activité indépendante constituent un ensemble spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une activité incompatible avec les exigences citées peut empêcher la délivrance ou le renouvellement du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La compétence consulaire ou préfectorale et l'autorisation provisoire de séjour et travail dans l'attente de la carte talent permettent d'orienter le dossier."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes initiales et la remise des différentes cartes talent concernent un domaine professionnel spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La présentation du passeport avec visa requis conditionne la remise de la carte dans le parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747371",
+    "numero": "R421-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de retrait pour perte involontaire d'emploi protège les titulaires des catégories talent précisément visées."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La perte involontaire d'emploi de titulaires de cartes talent constitue une situation professionnelle spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle interdit le retrait pour cette cause des titres énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve des conditions d'exercice d'une profession réglementée est une pièce déterminante pour instruire les titres talent concernés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de cartes talent pour professions réglementées constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve du droit d'exercice réglementé peut faire obstacle à la délivrance."
+      }
+    }
+  }
+]

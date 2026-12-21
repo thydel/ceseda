@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000046877495",
+    "numero": "R426-16",
+    "critere": "importance",
+    "motif": "Identifier les trois types de stage et leurs conditions précises."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "importance",
+    "motif": "Vérifier les conditions exactes du bénéfice de l'accompagnement et de la solution de substitution."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives de l'impossibilité de téléservice et de l'accès à l'accueil physique."
+  }
+]

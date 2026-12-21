@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807826",
+    "numero": "R313-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les titres admissibles de l'hébergeant étranger permettent de préparer correctement l'attestation d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'attestation d'accueil par un résident étranger est une démarche ordinaire de visite familiale ou privée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de titre admissible de l'hébergeant peut empêcher la validation de l'attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807818",
+    "numero": "R313-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite après un mois permet d'identifier le moment où contester le refus d'attestation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les absences de réponse des autorités à une attestation ou à son recours constituent une situation spécifique de démarche d'entrée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence pendant plus d'un mois vaut rejet et impose de surveiller la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807816",
+    "numero": "R313-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours préalable au préfet dans les deux mois conditionne la recevabilité du recours juridictionnel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'un refus d'attestation d'accueil constitue une démarche spécifique de visite."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'omission du préalable ou le dépassement du délai peut rendre le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807808",
+    "numero": "R313-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste précise des dispenses de documents d'entrée permet d'éviter d'exiger des justificatifs indus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les dispenses couvrent plusieurs catégories de voyageurs et titulaires de visas familiaux ou spécifiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition dispense les catégories visées de la production des documents énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807804",
+    "numero": "R313-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dispense d'attestation pour les personnes visées à L313-8 permet de rechercher une admission malgré l'absence de justificatif d'accueil."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de dispense d'attestation dans les cas particuliers visés constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend les possibilités de dispense de l'attestation d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807800",
+    "numero": "R313-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les conditions d'urgence ou de maladie grave et la transmission médicale confidentielle permettent de constituer une demande de dispense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La dispense pour urgence médicale ou visite d'un proche gravement malade constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le rapport médical et l'appréciation consulaire conditionnent la dispense d'attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774286",
+    "numero": "R342-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence territoriale du magistrat et la saisine par requête permettent de vérifier le cadre de la prolongation en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande judiciaire de maintien en zone d'attente constitue une procédure spécifique de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition désigne le juge et le mode de saisine sans restriction propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807738",
+    "numero": "R342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La consultation de la requête et des pièces avant les débats avec interprète permet de préparer une défense effective."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La consultation des pièces lors d'une demande de maintien en zone d'attente concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'accès au dossier de l'étranger et de son conseil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774283",
+    "numero": "R342-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de jugement de 24 ou 48 heures et les mentions de notification permettent de surveiller la procédure et préparer l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification des ordonnances de maintien en zone d'attente concerne une phase spécifique de la procédure."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'allongement possible du délai à 48 heures peut prolonger le maintien avant décision judiciaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807728",
+    "numero": "R342-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation immédiate de la mise à disposition en l'absence d'appel suspensif permet d'exiger l'exécution de la libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La libération après ordonnance de fin de maintien sans demande de suspension du parquet constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la cessation immédiate du maintien à disposition de la justice."
+      }
+    }
+  }
+]

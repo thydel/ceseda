@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807262",
+    "numero": "R421-42",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence consulaire ou préfectorale et le visa ICT requis pour la remise permettent d'orienter la demande du détaché."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La première délivrance de carte de salarié détaché ICT constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de passeport revêtu du visa requis peut compromettre la remise de la carte dans le parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807246",
+    "numero": "R421-49",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'expiration du titre ICT du premier État pendant l'instruction impose de suivre son calendrier pour préserver la mobilité."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expiration du titre ICT étranger durant une demande mobile ICT concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration du titre initial peut entraîner un refus de la carte française."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807244",
+    "numero": "R421-50",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La distinction entre consulat et préfet pour la demande familiale permet d'identifier le parcours de délivrance selon la situation de séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte familiale de salarié détaché mobile ICT constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence du visa ICT famille exigé peut compromettre la remise de la carte lors du parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025236",
+    "numero": "R421-51 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil salarial annuel brut de référence permet de vérifier une condition des cartes stagiaire et stagiaire mobile ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres de stagiaires intragroupe constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération insuffisante au regard du seuil prévu peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807236",
+    "numero": "R*421-52",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre rejet implicite de convention initiale et acceptation implicite de l'avenant permet d'orienter le recours ou la poursuite du stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le visa ou la prolongation de convention de stage ICT constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence sur la première demande de visa de convention vaut rejet et peut bloquer le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807228",
+    "numero": "R421-55",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de refus obligatoire du titre stagiaire ICT permettent de vérifier l'éligibilité avant la demande."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus liés à une structure d'accueil ou à la durée maximale de stage ICT sont des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titre est refusé pour les motifs visés, notamment lorsque le plafond de séjour est atteint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807226",
+    "numero": "R421-56",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions et manquements de la structure d'accueil permettent de repérer des obstacles au titre stagiaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titre stagiaire ICT affectées par un manquement de l'employeur constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des faits imputables à l'employeur peuvent entraîner le refus de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807224",
+    "numero": "R421-57",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La validité du titre du premier État durant l'instruction permet de prévenir un refus de mobilité de stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expiration du titre ICT étranger pendant l'examen du dossier de stage mobile concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration du titre initial peut entraîner le refus du titre stagiaire mobile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807222",
+    "numero": "R421-58",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de retrait obligatoire des titres de stage ICT permettent de défendre la situation du stagiaire affecté par les faits de l'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait pour création frauduleuse ou condamnation de la structure d'accueil constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits visés liés à la structure d'emploi entraînent le retrait du titre de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027021",
+    "numero": "R421-60",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le rejet implicite après 90 jours permet au travailleur saisonnier d'identifier le moment de contester une absence de réponse."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de titre de travailleur saisonnier constituent un domaine professionnel spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence administratif de 90 jours fait naître une décision de rejet."
+      }
+    }
+  }
+]

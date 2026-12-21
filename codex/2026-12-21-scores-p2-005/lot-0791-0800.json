@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de retrait de la carte de résident après rupture dans les quatre ans et les exceptions légales doivent être identifiés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture de vie commune dans les premières années du mariage concerne une partie spécifique des dossiers de conjoint de Français."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rupture dans les quatre ans peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807168",
+    "numero": "R423-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte de résident valant renouvellement après trois ans sous les titres visés permet de préserver la continuité du séjour du parent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage à la carte de résident des bénéficiaires de titres familiaux constitue une démarche ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande de carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807164",
+    "numero": "R423-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois années de résidence régulière continue permettent de faire valoir l'effet de renouvellement lors de la demande de carte de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le passage au résident des personnes admises au regroupement familial constitue une procédure spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la continuité de la démarche en assimilant la demande au renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998825",
+    "numero": "R423-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les preuves des attaches, conditions d'existence et insertion permettent de structurer la demande de titre fondée sur la vie privée et familiale."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La constitution des preuves de liens personnels et familiaux concerne de nombreux dossiers de séjour ou régularisation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un dossier insuffisant sur les liens ou l'insertion peut compromettre l'obtention du titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807148",
+    "numero": "R424-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de quatre mois après retrait du titre pour rechercher un autre droit au séjour permet de surveiller la procédure après perte du statut."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La perte définitive ou la renonciation au statut de réfugié suivie d'un retrait de titre constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin du statut peut conduire au retrait du document et à la perte de son fondement de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807146",
+    "numero": "R424-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait possible du résident longue durée-UE après perte du statut dans les cas référencés permet de repérer le risque sur le titre."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte du statut dans les cas spécifiques de L424-8 chez un titulaire longue durée est une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte longue durée-UE peut priver la personne de son titre après perte du statut."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807144",
+    "numero": "R424-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement permet de défendre la continuité du titre lors de la transition du réfugié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition des réfugiés vers la carte longue durée-UE constitue une démarche spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807134",
+    "numero": "R424-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement protège la continuité documentaire du bénéficiaire de la protection subsidiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition vers une carte longue durée-UE des bénéficiaires de protection subsidiaire est une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile la demande au renouvellement du titre précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807132",
+    "numero": "R424-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre mois suivant notification du retrait permettent de vérifier l'examen obligatoire d'un autre droit au séjour après perte de protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La cessation définitive ou renonciation à la protection subsidiaire avec retrait de titre constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin de protection peut entraîner la perte du titre malgré l'examen d'un autre motif de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807130",
+    "numero": "R424-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de retirer la carte longue durée-UE dans les cas de perte de protection subsidiaire visés doit être identifiée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte de protection dans les cas de L424-17 chez un titulaire de carte longue durée-UE est très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte peut priver la personne de son droit de séjour acquis."
+      }
+    }
+  }
+]

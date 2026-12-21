@@ -72,3 +72,19 @@ vingt checkpoints validés.
 **État de la série : 700 / 1 136 articles, 2 100 / 3 408 critères.**
 Prochain article : R313-8 (LEGIARTI000042807826), rang 701. Aucun
 assemblage global.
+
+
+## Lot 005 du 21 décembre 2026
+
+[Lot 005](../tasks/scores-p2-005.md) complet : 200 articles, 600 critères,
+29 traces par critère sur 25 articles. [Scores](../codex/2026-12-21-scores-p2-005/scores.json),
+[retours](../codex/2026-12-21-scores-p2-005/retours.json) et
+[rapport](../codex/2026-12-21-scores-p2-005/rapport.md).
+Rangs 701 à 900, R313-8 à R531-4, aucun recouvrement ni lacune avec
+les quatre lots précédents. Aucun null. Empreintes des sources et
+projection vérifiées, vingt checkpoints validés. Les adaptations
+territoriales volumineuses ont nécessité des retours en danger.
+
+**État de la série : 900 / 1 136 articles, 2 700 / 3 408 critères.**
+Prochain article : R531-8 (LEGIARTI000042806548), rang 901. Aucun
+assemblage global.

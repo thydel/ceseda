@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000054301706",
+    "numero": "R422-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le montant mensuel de 47 % du SMIC brut en vigueur au dépôt et l'application au 1er août 2026 déterminent les justificatifs étudiants."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La preuve de moyens d'existence concerne les demandes ordinaires de séjour étudiant et de mobilité étudiante."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des moyens d'existence inférieurs au seuil applicable peuvent empêcher l'admission au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027011",
+    "numero": "R422-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 90 jours après dossier complet et le rejet implicite permettent de surveiller l'instruction et préparer un recours étudiant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes des cartes étudiant et étudiant mobilité constituent un domaine ordinaire de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence du préfet au terme de 90 jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807196",
+    "numero": "R422-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 60 % de travail annuel doit être respecté pour préserver le titre étudiant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'activité salariée accessoire concerne de nombreuses situations de séjour étudiant."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du plafond de travail peut entraîner le retrait de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807190",
+    "numero": "R422-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires, de ressources et d'inscription permettent de vérifier les motifs de refus de mobilité étudiante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité d'un étudiant admis dans un autre État membre constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de condition ou les autres motifs énumérés peuvent entraîner le refus de mobilité en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807186",
+    "numero": "R422-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de retrait, notamment le dépassement du plafond de travail, permettent de défendre la continuité d'une mobilité étudiante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de mobilité étudiante constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement aux conditions de séjour ou d'activité peut entraîner le retrait de la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026993",
+    "numero": "R422-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite au bout de 90 jours après dossier complet permet d'anticiper la contestation de la carte de transition professionnelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte recherche d'emploi ou création d'entreprise concerne une situation spécifique après les études."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence de 90 jours peut faire naître une décision de rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747455",
+    "numero": "D422-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des diplômes labellisés et la licence professionnelle permettent de vérifier l'éligibilité au titre recherche d'emploi."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les diplômés demandant à prolonger ou reprendre leur séjour pour travailler constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie des diplômes ouvrant la voie de séjour visée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051739544",
+    "numero": "R422-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le diplôme français de niveau admissible obtenu dans les douze derniers mois conditionne la demande de carte de transition."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le changement de titre après les études vers la recherche d'emploi concerne une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai de douze mois après diplôme ou un diplôme non admissible peut empêcher la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051739541",
+    "numero": "R422-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La carte étudiant accessible au chercheur en formation dont le financement est inférieur au seuil talent permet d'orienter vers un autre titre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les chercheurs en formation sous convention et financement inférieur au seuil constituent une catégorie spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre une carte étudiant aux personnes remplissant les conditions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807174",
+    "numero": "R423-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte de résident du conjoint de Français marié depuis trois ans vaut renouvellement du titre précédent et protège sa démarche."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage à la carte de résident des conjoints de Français constitue une procédure ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande de carte de résident."
+      }
+    }
+  }
+]

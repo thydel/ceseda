@@ -1,0 +1,3602 @@
+[
+  {
+    "id": "LEGIARTI000042807826",
+    "numero": "R313-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les titres admissibles de l'hébergeant étranger permettent de préparer correctement l'attestation d'accueil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'attestation d'accueil par un résident étranger est une démarche ordinaire de visite familiale ou privée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de titre admissible de l'hébergeant peut empêcher la validation de l'attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807818",
+    "numero": "R313-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite après un mois permet d'identifier le moment où contester le refus d'attestation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les absences de réponse des autorités à une attestation ou à son recours constituent une situation spécifique de démarche d'entrée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence pendant plus d'un mois vaut rejet et impose de surveiller la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807816",
+    "numero": "R313-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours préalable au préfet dans les deux mois conditionne la recevabilité du recours juridictionnel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'un refus d'attestation d'accueil constitue une démarche spécifique de visite."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'omission du préalable ou le dépassement du délai peut rendre le recours juridictionnel irrecevable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807808",
+    "numero": "R313-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste précise des dispenses de documents d'entrée permet d'éviter d'exiger des justificatifs indus."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les dispenses couvrent plusieurs catégories de voyageurs et titulaires de visas familiaux ou spécifiques."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition dispense les catégories visées de la production des documents énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807804",
+    "numero": "R313-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dispense d'attestation pour les personnes visées à L313-8 permet de rechercher une admission malgré l'absence de justificatif d'accueil."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de dispense d'attestation dans les cas particuliers visés constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte étend les possibilités de dispense de l'attestation d'accueil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807800",
+    "numero": "R313-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les conditions d'urgence ou de maladie grave et la transmission médicale confidentielle permettent de constituer une demande de dispense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La dispense pour urgence médicale ou visite d'un proche gravement malade constitue une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le rapport médical et l'appréciation consulaire conditionnent la dispense d'attestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774286",
+    "numero": "R342-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence territoriale du magistrat et la saisine par requête permettent de vérifier le cadre de la prolongation en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande judiciaire de maintien en zone d'attente constitue une procédure spécifique de défense."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition désigne le juge et le mode de saisine sans restriction propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807738",
+    "numero": "R342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La consultation de la requête et des pièces avant les débats avec interprète permet de préparer une défense effective."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La consultation des pièces lors d'une demande de maintien en zone d'attente concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'accès au dossier de l'étranger et de son conseil."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774283",
+    "numero": "R342-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de jugement de 24 ou 48 heures et les mentions de notification permettent de surveiller la procédure et préparer l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification des ordonnances de maintien en zone d'attente concerne une phase spécifique de la procédure."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'allongement possible du délai à 48 heures peut prolonger le maintien avant décision judiciaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807728",
+    "numero": "R342-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation immédiate de la mise à disposition en l'absence d'appel suspensif permet d'exiger l'exécution de la libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La libération après ordonnance de fin de maintien sans demande de suspension du parquet constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la cessation immédiate du maintien à disposition de la justice."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049774280",
+    "numero": "R342-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'appel de 24 heures et son point de départ différent en cas d'absence à l'audience déterminent le recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel d'une ordonnance relative au maintien en zone d'attente concerne une phase spécifique de défense."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La brièveté du délai et son calcul peuvent faire perdre l'accès à l'appel."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807718",
+    "numero": "R342-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation obligatoire et l'envoi horodaté par tout moyen permettent de préserver la recevabilité de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La déclaration d'appel en matière de maintien en zone d'attente constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une déclaration non motivée est irrecevable et peut priver l'étranger du recours contre le maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807714",
+    "numero": "R342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures du parquet et les deux heures pour répondre imposent une intervention immédiate de la défense."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'effet suspensif contre une ordonnance favorable constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'effet suspensif et le très bref délai d'observations peuvent prolonger la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807708",
+    "numero": "R342-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de recueillir les observations avant rejet pour irrecevabilité permet de défendre la recevabilité de l'appel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les appels tardifs ou insuffisamment motivés constituent une situation spécifique de contentieux."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel peut être rejeté sans audience pour tardiveté ou absence de motivation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807694",
+    "numero": "R342-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'absence d'opposition et la possibilité de pourvoi en cassation permettent d'orienter vers la voie de recours restante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La contestation de l'ordonnance d'appel par pourvoi constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exclusion de l'opposition limite les voies de contestation ouvertes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807690",
+    "numero": "R342-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur le choix de l'avocat et la désignation d'office sur demande garantissent l'assistance lors du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes d'assistance judiciaire en zone d'attente concernent les personnes soumises à une requête de prolongation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la possibilité de choisir ou de demander un avocat d'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807684",
+    "numero": "R342-22",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La cessation immédiate de la mise à disposition lorsque le parquet ne demande pas la suspension permet d'exiger la libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La fin du maintien après ordonnance sans demande d'effet suspensif concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose la fin immédiate du maintien dans ce cas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807676",
+    "numero": "R343-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La mise à disposition d'un interprète et la traçabilité de l'interprétation à distance permettent de défendre la compréhension des procédures."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les besoins linguistiques des personnes maintenues en zone d'attente sont une situation courante de ce public."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les prestations d'interprétation hors procédures de non-admission restent à la charge de l'étranger."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807654",
+    "numero": "R343-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La désignation provisoire d'un administrateur ad hoc même en l'absence de liste disponible permet d'organiser la représentation du mineur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'indisponibilité des personnes inscrites pour représenter un mineur maintenu constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet une représentation provisoire malgré l'absence de personne disponible."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054212024",
+    "numero": "R343-11-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le droit de visite des membres de famille dans le régime visé et la date d'application permettent de défendre le contact familial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les visites des proches d'une personne sous le régime de zone d'attente référencé constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre un droit de visite dans les conditions de la directive citée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807624",
+    "numero": "R343-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'entretien confidentiel avec les personnes maintenues permet aux associations agréées d'organiser un accompagnement effectif en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'intervention associative auprès des personnes en zone d'attente concerne un public spécifique de défense."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation à une association par zone et par jour peut restreindre les interventions disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La délimitation des titres soumis au contrat d'engagement et les dispenses ou reports permettent de vérifier l'obligation de signer."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le contrat d'engagement concerne un ensemble étendu de demandes et renouvellements de documents de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'inobservation des obligations de signature dans les cas prévus peut compromettre la délivrance ou le renouvellement du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998845",
+    "numero": "R413-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La signature du contrat d'intégration et l'engagement de suivre les formations permettent de préparer le parcours exigé."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le contrat d'intégration concerne transversalement les premières admissions durables des personnes visées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut d'assiduité ou de sérieux peut compromettre le respect des engagements d'intégration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998841",
+    "numero": "R413-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La durée, la prolongation et le délai d'observations avant résiliation permettent de défendre l'accès à la carte pluriannuelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le suivi des formations et la clôture du contrat sont des démarches ordinaires de l'intégration."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La résiliation pour manquement injustifié peut faire obstacle à la première carte pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807458",
+    "numero": "R413-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La signature tardive du contrat permet à une personne encore en séjour régulier de reprendre son parcours d'intégration."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'omission de signature lors de la première admission constitue une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une possibilité de signature ultérieure sous les conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807456",
+    "numero": "R413-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des titres exclus de la signature ultérieure permet de vérifier si cette démarche est accessible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les exclusions concernent divers titulaires de cartes d'études, de travail temporaire ou de séjour particulier."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les titulaires des titres énumérés ne peuvent utiliser cette procédure de signature ultérieure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051902680",
+    "numero": "R413-12-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contenu de l'examen civique et l'équivalence de réussite permettent de préparer la condition d'intégration des titres longs."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'examen civique concerne de nombreuses premières cartes pluriannuelles et cartes de résident."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'échec à l'examen approprié peut faire obstacle au titre lorsque sa réussite est exigée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908031",
+    "numero": "R413-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le niveau B1, l'examen civique et les dispenses ou aménagements permettent de défendre une première carte de résident."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les preuves linguistiques et civiques sont des démarches ordinaires d'accès à la carte de résident."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance du niveau B1 ou l'absence de réussite à l'examen peut bloquer la délivrance hors dispense applicable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807412",
+    "numero": "D414-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La caducité du document de circulation à certains événements permet d'éviter l'utilisation d'un document devenu invalide."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La majorité, le premier titre ou l'acquisition de nationalité concernent des situations spécifiques de transition des mineurs."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La caducité fait perdre la possibilité de se prévaloir du document de circulation et impose sa restitution."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807392",
+    "numero": "R421-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'autorisation d'exercer une activité professionnelle selon les règles citées permet de vérifier les droits du titulaire de la carte salarié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'accès au travail des titulaires du titre salarié est une question ordinaire de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition confère un droit d'exercice professionnel sous les règles applicables."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807388",
+    "numero": "R421-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de retirer la carte salarié pour perte involontaire d'emploi permet de défendre le séjour du titulaire licencié."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La perte d'emploi indépendante de la volonté du salarié constitue une situation ordinaire de séjour professionnel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition protège le titulaire salarié contre le retrait fondé sur la perte involontaire de son emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection de trois mois cumulés, son extension pour les victimes et le maintien durant la nouvelle autorisation permettent de défendre le séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les interruptions involontaires d'emploi des travailleurs temporaires concernent des situations ordinaires de suivi du titre."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement de la période protégée peut rendre le titre susceptible de retrait en raison de la perte d'emploi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807378",
+    "numero": "D421-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La licence professionnelle et les diplômes labellisés permettent d'identifier les diplômés bénéficiant de la disposition de L421-4."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition professionnelle des diplômés des formations précisément listées constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition inclut des diplômes ouvrant le bénéfice du régime visé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046074305",
+    "numero": "R421-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'immatriculation correspondant à l'activité indépendante permet de vérifier le champ de la carte entrepreneur."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les créations d'activité indépendante soumises à immatriculation constituent une démarche spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'activité doit relever des immatriculations visées pour invoquer ce fondement de titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807372",
+    "numero": "R421-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La distinction entre demande consulaire et demande préfectorale permet d'adresser la demande d'activité indépendante au service compétent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de carte pour activité indépendante constituent une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le choix de l'autorité dépend de la situation de séjour et une saisine inadéquate peut retarder le dossier."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747295",
+    "numero": "R421-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'avis préalable sur la viabilité économique permet de préparer la demande de titre entrepreneur avant son dépôt."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'évaluation du projet d'activité indépendante concerne les demandeurs de la carte correspondante."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'obligation de solliciter un avis préalable peut compromettre la démarche si elle est omise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807368",
+    "numero": "R421-10",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les critères de sécurité, salubrité, tranquillité et interdiction commerciale permettent d'anticiper l'examen du projet par le préfet."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les délivrances et renouvellements des cartes pour activité indépendante constituent un ensemble spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une activité incompatible avec les exigences citées peut empêcher la délivrance ou le renouvellement du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La compétence consulaire ou préfectorale et l'autorisation provisoire de séjour et travail dans l'attente de la carte talent permettent d'orienter le dossier."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes initiales et la remise des différentes cartes talent concernent un domaine professionnel spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La présentation du passeport avec visa requis conditionne la remise de la carte dans le parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747371",
+    "numero": "R421-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'interdiction de retrait pour perte involontaire d'emploi protège les titulaires des catégories talent précisément visées."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La perte involontaire d'emploi de titulaires de cartes talent constitue une situation professionnelle spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle interdit le retrait pour cette cause des titres énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve des conditions d'exercice d'une profession réglementée est une pièce déterminante pour instruire les titres talent concernés."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de cartes talent pour professions réglementées constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de preuve du droit d'exercice réglementé peut faire obstacle à la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738360",
+    "numero": "R421-16 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil salarial annuel brut de référence permet de vérifier une condition déterminante du titre talent salarié qualifié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La vérification du seuil salarial concerne les demandes spécifiques de carte talent salarié qualifié."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil applicable peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747302",
+    "numero": "D421-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les trois critères de reconnaissance d'une entreprise innovante permettent de vérifier l'éligibilité du recrutement au titre talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recrutement dans une entreprise répondant aux critères d'innovation constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de soutien, investissement ou accompagnement admissible peut empêcher l'accès à cette voie de délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747320",
+    "numero": "D421-20",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les diplômes de niveau I labellisés permettent de déterminer l'éligibilité du diplômé à la carte talent concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte talent après une formation supérieure labellisée constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie les diplômes supplémentaires admissibles au régime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738426",
+    "numero": "R421-21 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le multiplicateur de 1,5 et la dispense de nouvelle preuve de qualifications vérifiées permettent de préparer la demande de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition ou demande de carte bleue européenne avec emploi hautement qualifié constitue un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le salaire inférieur au seuil de 1,5 fois la référence peut empêcher l'obtention de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027026",
+    "numero": "R421-23",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 90 jours ou les délais raccourcis en mobilité et le silence valant rejet permettent de surveiller l'instruction et le recours."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les délais de délivrance de carte bleue européenne concernent une catégorie spécialisée de demandes professionnelles."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence à l'échéance applicable fait naître un rejet et impose d'anticiper sa contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025230",
+    "numero": "R421-24 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information préalable, le délai de recherche d'emploi et le droit provisoire au travail permettent de défendre le séjour du titulaire de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait ou non-renouvellement d'une carte bleue européenne pour manquement de l'employeur constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le maintien temporaire consécutif à la décision est limité au délai de recherche d'emploi et aux droits acquis prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747356",
+    "numero": "R421-24",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée valant renouvellement du titre précédent permet d'assurer la continuité de la démarche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La transition du titulaire de carte bleue ou de sa famille vers le résident longue durée est spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit l'effet de renouvellement de la demande de carte longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738656",
+    "numero": "R421-25-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le deuxième échelon de la grille des praticiens associés fournit le seuil de rémunération à vérifier pour ce titre talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres des professions médicales et pharmaceutiques concernent un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil prévu peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027059",
+    "numero": "R421-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 60 jours depuis le dossier complet et le rejet implicite permettent d'identifier le moment de contester une demande chercheur."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de cartes talent chercheur ou mobilité constituent un public professionnel spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence de 60 jours fait naître une décision de rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738699",
+    "numero": "R421-27-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le financement minimal des doctorants permet de vérifier l'éligibilité à la convention d'accueil de recherche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le passage d'une convention de séjour de recherche à la convention d'accueil requise concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un financement inférieur au minimum prévu peut empêcher la conclusion de cette convention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807306",
+    "numero": "R421-29",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus de mobilité permettent de vérifier les justificatifs et les obstacles à la poursuite des recherches en France."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité de chercheurs déjà admis dans un autre État membre constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de documents, ressources ou convention ou les autres motifs visés peuvent empêcher la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807302",
+    "numero": "R421-31",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de retrait de mobilité permettent de défendre la continuité du séjour et de la recherche."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait d'une mobilité de chercheur constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut d'une condition ou une menace visée peut entraîner le retrait de l'autorisation de mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738729",
+    "numero": "R421-33-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier les ressources pour le titre talent création d'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte talent pour création d'entreprise est spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des ressources inférieures au seuil peuvent empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738731",
+    "numero": "R421-33-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le financement minimal de 30 000 euros constitue une condition déterminante du projet de création d'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les créations d'entreprises financées sous le régime talent porteur de projet constituent des dossiers spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de financement minimal peut bloquer l'accès à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738759",
+    "numero": "R421-34-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le seuil de ressources au SMIC brut annuel à temps plein permet de préparer le dossier talent innovant."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les projets économiques innovants relevant de ce titre constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources peut empêcher la délivrance du titre talent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747340",
+    "numero": "R421-35",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de création d'emplois, de participation et d'investissement de 300 000 euros déterminent l'éligibilité de l'investisseur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'investissement économique direct répondant aux seuils élevés et critères d'emploi constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut d'investissement ou d'engagement d'emploi conforme peut empêcher la reconnaissance ouvrant le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747314",
+    "numero": "R421-36",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le début d'exécution dans la première année et la licéité des fonds déterminent la conservation de la carte investisseur."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le retrait d'une carte investisseur pour projet inexécuté ou fonds illicites constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le texte impose le retrait de la carte lorsque les motifs précisés sont établis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747307",
+    "numero": "R421-37",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le minimum de trois fois le SMIC annuel permet de vérifier une condition salariale du titre talent mandataire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mandataires sociaux répondant aux critères d'une carte talent constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au seuil peut faire obstacle à la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738992",
+    "numero": "R421-37-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La preuve de plus de trois mois comme salarié ou mandataire dans le groupe permet de préparer la demande talent."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les mobilités de mandataires ou salariés intragroupe vers le titre visé concernent des dossiers spécialisés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une ancienneté insuffisante dans le groupe peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738968",
+    "numero": "R421-37-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La part de ressources artistiques de 51 % et le seuil de 70 % du SMIC permettent de préparer la demande talent artistique."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres talent d'artistes et auteurs constituent un domaine professionnel spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération insuffisante ou une part artistique trop faible peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738970",
+    "numero": "R421-37-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les contrats totalisant trois mois sur douze avec des établissements admissibles permettent de préparer le dossier d'artiste salarié."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le titre talent des artistes salariés engagés sous plusieurs contrats concerne un domaine spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de durée contractuelle ou de structure employeuse admissible peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738974",
+    "numero": "R421-37-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil du SMIC brut annuel à temps plein permet de vérifier les ressources requises pour le titre talent fondé sur la renommée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Les personnes sollicitant un titre talent sur le fondement de leur renommée ou contribution sont un public très particulier."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources au seuil prévu peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738978",
+    "numero": "R421-37-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du titre investisseur entraîne celui des titres familiaux et impose d'anticiper leurs conséquences conjointes."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait d'une carte investisseur avec conjoint ou enfants titulaires relève d'une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte principale peut entraîner la perte du titre du conjoint et des enfants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051738980",
+    "numero": "R421-37-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'extension du régime talent famille au conjoint et aux enfants du titulaire visé et l'alignement de la durée permettent de garantir leur séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes des proches du titulaire de carte de L421-12 constituent un domaine familial spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à la carte familiale pour la durée restante du titre principal."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027004",
+    "numero": "R421-37-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de 90 ou 30 jours et le rejet implicite permettent de suivre les demandes de titres des familles de titulaires de carte bleue."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes talent famille associées à la carte bleue constituent une procédure professionnelle et familiale spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence à l'échéance applicable entraîne un rejet et impose de surveiller la contestation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025233",
+    "numero": "R421-38 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le salaire brut moyen annuel de référence détermine une condition financière des cartes de salarié détaché ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres de salariés détachés ICT concernent des mobilités professionnelles spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération inférieure au minimum fixé peut empêcher la délivrance du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807272",
+    "numero": "R421-38",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de refus obligatoire ICT, notamment condamnation de l'employeur et durée maximale, doivent être vérifiés avant une demande."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus de titres ICT aux salariés détachés et à leurs proches constituent une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La carte est refusée pour les motifs énumérés même lorsque les conditions personnelles sont remplies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807270",
+    "numero": "R421-39",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les manquements et condamnations de l'employeur permettent de repérer des obstacles à la demande du salarié détaché et de sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes ICT affectées par des manquements de l'employeur constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des manquements imputables à l'employeur ou à l'accueil peuvent entraîner le refus du titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807268",
+    "numero": "R421-40",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les deux motifs de retrait obligatoire liés à la structure d'emploi doivent être repérés pour défendre le séjour du salarié et de sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de titres ICT pour création frauduleuse ou condamnation de l'employeur est une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les motifs liés à l'entreprise peuvent entraîner le retrait obligatoire des titres professionnels et familiaux."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807266",
+    "numero": "R421-41",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions et manquements de la structure d'emploi permettent d'identifier le risque de retrait du titre ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les retraits de titres ICT pour manquements de l'employeur concernent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits imputables à l'employeur peuvent entraîner la perte du titre du salarié et de sa famille."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807262",
+    "numero": "R421-42",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence consulaire ou préfectorale et le visa ICT requis pour la remise permettent d'orienter la demande du détaché."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La première délivrance de carte de salarié détaché ICT constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence de passeport revêtu du visa requis peut compromettre la remise de la carte dans le parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807246",
+    "numero": "R421-49",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'expiration du titre ICT du premier État pendant l'instruction impose de suivre son calendrier pour préserver la mobilité."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expiration du titre ICT étranger durant une demande mobile ICT concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration du titre initial peut entraîner un refus de la carte française."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807244",
+    "numero": "R421-50",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La distinction entre consulat et préfet pour la demande familiale permet d'identifier le parcours de délivrance selon la situation de séjour."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de carte familiale de salarié détaché mobile ICT constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence du visa ICT famille exigé peut compromettre la remise de la carte lors du parcours consulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055025236",
+    "numero": "R421-51 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil salarial annuel brut de référence permet de vérifier une condition des cartes stagiaire et stagiaire mobile ICT."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titres de stagiaires intragroupe constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une rémunération insuffisante au regard du seuil prévu peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807236",
+    "numero": "R*421-52",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La distinction entre rejet implicite de convention initiale et acceptation implicite de l'avenant permet d'orienter le recours ou la poursuite du stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le visa ou la prolongation de convention de stage ICT constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence sur la première demande de visa de convention vaut rejet et peut bloquer le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807228",
+    "numero": "R421-55",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de refus obligatoire du titre stagiaire ICT permettent de vérifier l'éligibilité avant la demande."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus liés à une structure d'accueil ou à la durée maximale de stage ICT sont des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le titre est refusé pour les motifs visés, notamment lorsque le plafond de séjour est atteint."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807226",
+    "numero": "R421-56",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les sanctions et manquements de la structure d'accueil permettent de repérer des obstacles au titre stagiaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de titre stagiaire ICT affectées par un manquement de l'employeur constituent une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des faits imputables à l'employeur peuvent entraîner le refus de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807224",
+    "numero": "R421-57",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La validité du titre du premier État durant l'instruction permet de prévenir un refus de mobilité de stage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'expiration du titre ICT étranger pendant l'examen du dossier de stage mobile concerne une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'expiration du titre initial peut entraîner le refus du titre stagiaire mobile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807222",
+    "numero": "R421-58",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions de retrait obligatoire des titres de stage ICT permettent de défendre la situation du stagiaire affecté par les faits de l'entreprise."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait pour création frauduleuse ou condamnation de la structure d'accueil constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les faits visés liés à la structure d'emploi entraînent le retrait du titre de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027021",
+    "numero": "R421-60",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le rejet implicite après 90 jours permet au travailleur saisonnier d'identifier le moment de contester une absence de réponse."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de titre de travailleur saisonnier constituent un domaine professionnel spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence administratif de 90 jours fait naître une décision de rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054301706",
+    "numero": "R422-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le montant mensuel de 47 % du SMIC brut en vigueur au dépôt et l'application au 1er août 2026 déterminent les justificatifs étudiants."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La preuve de moyens d'existence concerne les demandes ordinaires de séjour étudiant et de mobilité étudiante."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des moyens d'existence inférieurs au seuil applicable peuvent empêcher l'admission au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027011",
+    "numero": "R422-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de 90 jours après dossier complet et le rejet implicite permettent de surveiller l'instruction et préparer un recours étudiant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes des cartes étudiant et étudiant mobilité constituent un domaine ordinaire de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence du préfet au terme de 90 jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807196",
+    "numero": "R422-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 60 % de travail annuel doit être respecté pour préserver le titre étudiant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'activité salariée accessoire concerne de nombreuses situations de séjour étudiant."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement du plafond de travail peut entraîner le retrait de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807190",
+    "numero": "R422-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires, de ressources et d'inscription permettent de vérifier les motifs de refus de mobilité étudiante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La mobilité d'un étudiant admis dans un autre État membre constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de condition ou les autres motifs énumérés peuvent entraîner le refus de mobilité en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807186",
+    "numero": "R422-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les motifs de retrait, notamment le dépassement du plafond de travail, permettent de défendre la continuité d'une mobilité étudiante."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de mobilité étudiante constitue une procédure spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le manquement aux conditions de séjour ou d'activité peut entraîner le retrait de la mobilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026993",
+    "numero": "R422-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rejet implicite au bout de 90 jours après dossier complet permet d'anticiper la contestation de la carte de transition professionnelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte recherche d'emploi ou création d'entreprise concerne une situation spécifique après les études."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence de 90 jours peut faire naître une décision de rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747455",
+    "numero": "D422-13",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La liste des diplômes labellisés et la licence professionnelle permettent de vérifier l'éligibilité au titre recherche d'emploi."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les diplômés demandant à prolonger ou reprendre leur séjour pour travailler constituent un public spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition identifie des diplômes ouvrant la voie de séjour visée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051739544",
+    "numero": "R422-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le diplôme français de niveau admissible obtenu dans les douze derniers mois conditionne la demande de carte de transition."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le changement de titre après les études vers la recherche d'emploi concerne une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai de douze mois après diplôme ou un diplôme non admissible peut empêcher la délivrance."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051739541",
+    "numero": "R422-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La carte étudiant accessible au chercheur en formation dont le financement est inférieur au seuil talent permet d'orienter vers un autre titre."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les chercheurs en formation sous convention et financement inférieur au seuil constituent une catégorie spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre une carte étudiant aux personnes remplissant les conditions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807174",
+    "numero": "R423-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte de résident du conjoint de Français marié depuis trois ans vaut renouvellement du titre précédent et protège sa démarche."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage à la carte de résident des conjoints de Français constitue une procédure ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande de carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807172",
+    "numero": "R423-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le risque de retrait de la carte de résident après rupture dans les quatre ans et les exceptions légales doivent être identifiés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rupture de vie commune dans les premières années du mariage concerne une partie spécifique des dossiers de conjoint de Français."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La rupture dans les quatre ans peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807168",
+    "numero": "R423-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte de résident valant renouvellement après trois ans sous les titres visés permet de préserver la continuité du séjour du parent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le passage à la carte de résident des bénéficiaires de titres familiaux constitue une démarche ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande de carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807164",
+    "numero": "R423-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois années de résidence régulière continue permettent de faire valoir l'effet de renouvellement lors de la demande de carte de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le passage au résident des personnes admises au regroupement familial constitue une procédure spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte garantit la continuité de la démarche en assimilant la demande au renouvellement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049998825",
+    "numero": "R423-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les preuves des attaches, conditions d'existence et insertion permettent de structurer la demande de titre fondée sur la vie privée et familiale."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La constitution des preuves de liens personnels et familiaux concerne de nombreux dossiers de séjour ou régularisation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un dossier insuffisant sur les liens ou l'insertion peut compromettre l'obtention du titre familial."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807148",
+    "numero": "R424-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de quatre mois après retrait du titre pour rechercher un autre droit au séjour permet de surveiller la procédure après perte du statut."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La perte définitive ou la renonciation au statut de réfugié suivie d'un retrait de titre constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin du statut peut conduire au retrait du document et à la perte de son fondement de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807146",
+    "numero": "R424-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait possible du résident longue durée-UE après perte du statut dans les cas référencés permet de repérer le risque sur le titre."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte du statut dans les cas spécifiques de L424-8 chez un titulaire longue durée est une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte longue durée-UE peut priver la personne de son titre après perte du statut."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807144",
+    "numero": "R424-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement permet de défendre la continuité du titre lors de la transition du réfugié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition des réfugiés vers la carte longue durée-UE constitue une démarche spécifique de stabilisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition reconnaît l'effet de renouvellement de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807134",
+    "numero": "R424-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement protège la continuité documentaire du bénéficiaire de la protection subsidiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La transition vers une carte longue durée-UE des bénéficiaires de protection subsidiaire est une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile la demande au renouvellement du titre précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807132",
+    "numero": "R424-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les quatre mois suivant notification du retrait permettent de vérifier l'examen obligatoire d'un autre droit au séjour après perte de protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La cessation définitive ou renonciation à la protection subsidiaire avec retrait de titre constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La fin de protection peut entraîner la perte du titre malgré l'examen d'un autre motif de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807130",
+    "numero": "R424-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de retirer la carte longue durée-UE dans les cas de perte de protection subsidiaire visés doit être identifiée."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "La perte de protection dans les cas de L424-17 chez un titulaire de carte longue durée-UE est très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retrait de la carte peut priver la personne de son droit de séjour acquis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807124",
+    "numero": "R425-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information sur le séjour, le travail, le délai de réflexion et les aides permet d'orienter et protéger la victime étrangère."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement des victimes de traite ou de proxénétisme susceptibles de témoigner constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit une information confidentielle et compréhensible sur les protections et droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807122",
+    "numero": "R425-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé de trente jours, la protection contre l'OQTF et les exceptions à celle-ci permettent de défendre la période de réflexion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le délai de réflexion des victimes identifiées de traite ou proxénétisme concerne une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le préfet peut interrompre cette protection et retirer le récépissé dans les circonstances prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807120",
+    "numero": "R425-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le récépissé autorisant le travail pendant la réflexion permet de défendre l'insertion professionnelle de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de délai de réflexion d'une victime signalée aux autorités concerne un public spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre la possibilité d'un récépissé autorisant l'activité professionnelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807118",
+    "numero": "R425-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès au travail, à la formation, aux soins, à l'allocation et à la protection policière permet de mobiliser les aides de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'accompagnement pendant le délai de réflexion des victimes identifiées constitue une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Le texte ouvre des droits matériels et des protections pendant le délai de réflexion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807116",
+    "numero": "R425-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le récépissé de plainte ou la référence du témoignage permettent de préparer le titre de la victime, éventuellement dès seize ans."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de titre des personnes victimes ayant engagé une démarche pénale concerne un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de preuve de plainte ou de témoignage peut compromettre la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807114",
+    "numero": "R425-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs de retrait, notamment le contact volontaire avec les auteurs, doivent être vérifiés pour défendre le titre de la victime."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les procédures de retrait du titre de victimes de traite ou proxénétisme constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La reprise volontaire de contact, la plainte jugée non fondée ou une menace peuvent entraîner le retrait de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807112",
+    "numero": "R425-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les droits au travail, aux soins, à la formation et à la protection policière permettent d'organiser l'accompagnement de la victime titulaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accès aux aides des titulaires du titre de victime constitue une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre des droits professionnels, matériels et protecteurs au titulaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807110",
+    "numero": "R425-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les dispositifs d'hébergement et l'orientation vers une structure nationale spécialisée permettent de protéger une victime en danger."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accès au logement et à la mise en sécurité des victimes titulaires d'un titre constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à l'hébergement et prévoit une orientation protectrice si nécessaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807108",
+    "numero": "R425-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'aide au retour financée par l'OFII permet d'orienter la victime titulaire qui souhaite partir volontairement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retour volontaire de victimes titulaires d'un titre spécialisé constitue une configuration particulière."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle ouvre la possibilité de bénéficier d'une aide au retour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807106",
+    "numero": "R425-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'information du procureur lorsque la victime est mineure permet de rechercher immédiatement les mesures protectrices adaptées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'identification de victimes mineures de traite ou proxénétisme constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose aux enquêteurs d'informer le procureur en vue de la protection."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807102",
+    "numero": "R425-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rapport médical, l'avis national du collège OFII et l'accès effectif au traitement au pays permettent de préparer la demande pour soins."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'instruction médicale des titres pour soins constitue une démarche ordinaire d'accompagnement humanitaire."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un avis appréciant défavorablement la situation médicale ou l'accès aux soins peut faire obstacle à la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de transmission, l'assistance médicale et les conditions du récépissé permettent de sécuriser la procédure de titre pour soins."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La transmission du certificat, les convocations et compléments concernent ordinairement les demandeurs de titre pour soins."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence à une convocation ou le défaut d'examens complémentaires peut priver le premier demandeur du récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807096",
+    "numero": "R425-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'autorisation provisoire renouvelable pendant le traitement permet de rechercher un droit au séjour malgré l'absence de résidence habituelle."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les soins nécessaires à une personne ne résidant pas habituellement en France constituent une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une autorisation de séjour dérogatoire au critère de résidence habituelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807090",
+    "numero": "R426-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le retrait du certificat de bonne conduite doit être repéré pour défendre le titre de résident du légionnaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le retrait de certificat de bonne conduite d'un légionnaire titulaire d'une carte de résident constitue une situation spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La disparition du certificat peut entraîner le retrait de la carte de résident."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292800",
+    "numero": "R426-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le dépôt consulaire depuis le pays de résidence permet d'orienter correctement la demande ou le renouvellement de carte retraité."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de titres de retraités établis hors de France constituent une procédure spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition permet de déposer depuis l'étranger et organise la transmission au préfet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292796",
+    "numero": "R426-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de trois mois suivant l'entrée détermine le calendrier de demande du résident longue durée-UE d'un autre État."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'installation en France des résidents longue durée d'un autre État membre constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai de trois mois peut compromettre la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292792",
+    "numero": "R426-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai réglementaire de trois mois après entrée pour les demandes familiales citées impose de vérifier le calendrier applicable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les demandes de carte des conjoints et enfants de résidents longue durée mobiles concernent un public spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La présentation tardive peut faire obstacle à la délivrance du titre familial demandé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807068",
+    "numero": "R426-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La demande de carte longue durée-UE valant renouvellement permet de défendre la continuité du titre pendant l'instruction."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La transition des cartes temporaires ou pluriannuelles vers le résident longue durée constitue une démarche ordinaire de séjour durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La règle assimile la demande à un renouvellement du titre précédent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807060",
+    "numero": "R426-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les missions d'intérêt général admissibles et les mentions du contrat permettent de vérifier le champ de l'autorisation de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les volontariats sociaux ou humanitaires répondant aux critères précis constituent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Une mission ou un contrat hors conditions prévues peut empêcher le bénéfice de cette autorisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807058",
+    "numero": "R426-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un mois après l'entrée permet de préparer le dépôt de la demande d'autorisation de volontariat à temps."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes d'autorisation provisoire pour volontariat constituent une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du délai d'un mois peut compromettre l'obtention de l'autorisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807056",
+    "numero": "R426-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La durée maximale liée au contrat permet de vérifier la validité de l'autorisation provisoire de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le suivi des autorisations de séjour de volontaires concerne une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La fin du contrat limite la durée du séjour sous cette autorisation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026987",
+    "numero": "R426-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 90 jours avec rejet implicite permet de surveiller l'instruction et le recours du jeune au pair."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de carte jeune au pair constituent un public spécialisé."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence sur le dossier complet pendant 90 jours fait naître un rejet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807046",
+    "numero": "R426-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le renouvellement correspondant à la nouvelle convention avec plafond total de deux ans permet d'anticiper la fin du séjour au pair."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le renouvellement du titre jeune au pair constitue une démarche spécialisée."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le plafond de deux ans empêche de poursuivre le séjour sous ce motif au-delà de la durée prévue."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877495",
+    "numero": "R426-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois catégories de stage et les conditions du cursus ou de la convention permettent de vérifier l'éligibilité au titre stagiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les stages de formation, salariés en formation et stages hospitaliers concernent plusieurs situations spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un stage ne relevant pas des catégories prévues peut empêcher la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026981",
+    "numero": "R426-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Le délai de 90 jours et le rejet implicite permettent d'identifier le moment de contester une demande de carte stagiaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de carte stagiaire constitue une démarche professionnelle ou de formation spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence du préfet après 90 jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042807032",
+    "numero": "R426-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les maxima de six, dix-huit ou 24 mois selon le type de stage permettent de planifier le séjour et sa prolongation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La gestion de la durée du stage concerne les demandeurs et titulaires de cette carte spécifique."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépassement du plafond de stage applicable peut empêcher la poursuite du séjour sous ce motif."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877490",
+    "numero": "R426-20",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais d'envoi et de visa de la convention et les motifs de refus permettent de sécuriser la préparation du stage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le visa préalable des conventions de stage constitue une démarche spécifique de séjour pour formation."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de convention conforme ou le silence au terme du délai peut empêcher le visa de la convention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000046877484",
+    "numero": "R426-21",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'avenant envoyé quinze jours avant le terme et l'acceptation implicite permettent de préserver la prolongation du stage."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation des stages relevant des deux catégories visées constitue une démarche spécifique."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Un avenant tardif peut compromettre la prolongation du stage autorisé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de téléservice, le droit à accompagnement et la solution physique de substitution permettent de défendre l'accès au dépôt."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt dématérialisé concerne un grand nombre de demandes et de renouvellements de titres de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de démarches préalables et d'impossibilité constatée peut entraver l'enregistrement physique si le téléservice est inutilisable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292784",
+    "numero": "R431-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence territoriale et la possibilité de dépôt postal permettent d'orienter les demandes hors téléservice."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le dépôt auprès d'une préfecture ou selon ses modalités concerne de nombreuses catégories de demandes de titre."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Les modalités territoriales ou postales imposées peuvent retarder une demande mal adressée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292780",
+    "numero": "R431-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai ordinaire de dépôt après l'entrée sur le territoire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne de nombreuses premières demandes de titre soumises au délai commun."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un dépôt après deux mois expose le demandeur aux difficultés liées à la tardiveté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292776",
+    "numero": "R431-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les échéances de renouvellement et celles applicables aux jeunes majeurs et aux personnes ayant perdu la nationalité française."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Encadre le calendrier habituel des renouvellements de titres."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le non-respect des fenêtres de dépôt peut compromettre la continuité du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747479",
+    "numero": "R431-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Permet d'anticiper l'accès à une carte de résident dès acquisition de l'ancienneté exigée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux titulaires de cartes pluriannuelles remplissant les conditions de résidence durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre une faculté de dépôt anticipé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806994",
+    "numero": "D431-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai pour déposer une demande de titre sur un autre fondement pendant la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les demandeurs d'asile susceptibles de solliciter une admission au séjour parallèle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de deux ou trois mois limitent fortement la possibilité de saisir l'administration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292772",
+    "numero": "R431-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions de reprise d'une démarche après une longue expiration du document de séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers reprenant leurs formalités après six mois sans demande."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Peut imposer à nouveau de prouver les conditions d'entrée initiale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806986",
+    "numero": "R431-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les justificatifs d'identité et de nationalité conditionnant l'instruction et le récépissé initial."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "S'applique transversalement aux demandes et renouvellements de titres."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de pièces peut empêcher la délivrance du récépissé et la décision sur le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747527",
+    "numero": "R431-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la production des pièces justificatives et l'obligation de demander les compléments au dossier."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne couramment les dossiers de séjour incomplets ou nécessitant des justificatifs."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de transmettre les éléments complémentaires dans un délai raisonnable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806980",
+    "numero": "R431-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit un document autorisant la présence pendant l'instruction des demandes admises hors téléservice."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les procédures de dépôt non dématérialisé de titres de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition sécurise le séjour provisoire du demandeur admis au dépôt."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise la durée minimale du récépissé et sa possibilité de renouvellement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les titulaires de récépissés dont le dossier reste en cours d'instruction."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit une durée minimale et permet la prolongation du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les premières demandes pour lesquelles le récépissé ouvre le droit au travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse de nombreux primo-demandeurs souhaitant exercer une activité pendant l'instruction."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Limite l'autorisation de travailler aux catégories et conditions énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806974",
+    "numero": "R431-15",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Assure la continuité du droit au travail pendant le renouvellement des cartes qui l'autorisent."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les titulaires de cartes professionnelles ou permettant le travail."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Maintient explicitement l'autorisation de travailler par le récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288895",
+    "numero": "R431-15-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Distingue les attestations électroniques et fixe les conditions de preuve de régularité pendant l'instruction."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne largement les démarches de séjour par téléservice."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La seule attestation de dépôt ne prouve pas le séjour et la prolongation suppose notamment une demande complète et ponctuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747524",
+    "numero": "R431-15-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine dans quels cas l'attestation de prolongation autorise une activité professionnelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs de titres par téléservice souhaitant travailler pendant l'instruction."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint le droit au travail lors de certaines premières demandes selon les catégories et conditions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288901",
+    "numero": "R431-15-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit au réfugié un justificatif provisoire de séjour et de droit au travail après demande de carte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux personnes venant d'obtenir la reconnaissance du statut de réfugié."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure une couverture provisoire renouvelable pendant la délivrance de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043288903",
+    "numero": "R431-15-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit au bénéficiaire de la protection subsidiaire une attestation provisoire autorisant le séjour et le travail."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique lors de la première demande de carte après octroi de cette protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Sécurise le séjour et l'activité professionnelle par une attestation renouvelable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747516",
+    "numero": "R431-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Délimite les catégories pouvant séjourner sans demander de carte grâce à leur situation ou visa."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne de nombreuses entrées sous visa permettant un séjour sans carte immédiate."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Établit des dispenses de demande de carte de séjour au bénéfice des catégories définies."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806968",
+    "numero": "R431-17",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la formalité de validation des visas permettant le séjour prolongé sans carte."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les entrants munis des visas de long séjour visés par la disposition."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La déclaration en ligne sous trois mois conditionne la possibilité de rester au-delà de cette durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747510",
+    "numero": "R431-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Encadre le passage du visa dispensant de carte à une carte de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse régulièrement les titulaires de visas de long séjour souhaitant rester en France."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Subordonne la demande aux formalités de validation et, sauf dispense, à la justification des conditions sanitaires."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806964",
+    "numero": "D431-19",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Fixe le délai de décision et la signification du silence sur le visa de volontariat."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne une catégorie particulière de demandeurs de visa pour volontariat."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le silence au terme de quatre-vingt-dix jours vaut rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292812",
+    "numero": "R431-20",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité compétente pour délivrer le titre et organise l'information lors de sa remise."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "S'applique de façon transversale à la délivrance des titres de séjour."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose la signature de l'information relative aux conditions du titre et aux obligations de contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806958",
+    "numero": "R431-21",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le préfet compétent pour les demandes de séjour introduites dans le cadre prévu pour les demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne ceux qui sollicitent un titre sur un autre fondement pendant leur parcours d'asile."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une erreur de compétence territoriale peut compliquer l'orientation de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806946",
+    "numero": "R*432-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Établit le principe du rejet implicite des demandes de titre de séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne transversalement les demandeurs confrontés au silence de l'administration."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence administratif peut faire naître une décision défavorable sans notification expresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055026958",
+    "numero": "R432-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les échéances de décision expresse et de naissance du rejet implicite sur dossier complet."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Encadre le traitement de nombreuses demandes de cartes de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le rejet implicite naît normalement après quatre-vingt-dix jours même lorsque le délai de décision expresse peut être prolongé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747501",
+    "numero": "R432-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Énumère les motifs imposant le retrait du titre selon sa nature et les circonstances du titulaire."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne notamment les situations de changement des conditions de séjour ou d'absence prolongée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Prévoit la perte du document de séjour dans les situations obligatoires énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806938",
+    "numero": "R432-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les situations permettant à l'administration de retirer un titre de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intervient dans divers contentieux de maintien du séjour touchant la famille, le travail ou les contrôles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Autorise le retrait du titre pour des motifs nombreux, dont la menace à l'ordre public."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806936",
+    "numero": "R432-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le passage de la carte de résident à une carte temporaire pour certains étrangers protégés contre l'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne des résidents protégés répondant à des conditions pénales ou d'ordre public spécifiques."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Permet de perdre le statut de résident durable malgré une protection contre l'expulsion."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292821",
+    "numero": "R432-9",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la continuité documentaire et éventuellement professionnelle lors de la saisine de la commission du titre de séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Intéresse les demandeurs dont le refus envisagé nécessite l'intervention de la commission."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Assure un document renouvelable jusqu'à la décision et maintient le droit au travail antérieur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806916",
+    "numero": "R432-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Permet au demandeur de présenter ses motifs devant la commission et d'obtenir communication de son avis motivé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux procédures de refus soumises à la commission du titre de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des garanties d'audition et d'information de l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051908034",
+    "numero": "R433-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les exigences d'intégration et de validation linguistique et civique de la carte pluriannuelle."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les étrangers accédant à une carte pluriannuelle sans changement de motif."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut des justificatifs linguistiques ou civiques requis peut empêcher l'accès à la carte pluriannuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806886",
+    "numero": "R434-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Délimite les documents de séjour permettant de présenter une demande de regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les étrangers souhaitant faire venir leur famille par cette procédure."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'accès au regroupement est conditionné à la détention de l'un des documents énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806884",
+    "numero": "R434-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les documents permettant de comptabiliser l'ancienneté de séjour nécessaire au regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les candidats au regroupement ayant connu plusieurs situations de séjour régulier."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Permet de comptabiliser une diversité de documents dans l'ancienneté requise."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806878",
+    "numero": "R434-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe la date d'appréciation de l'âge des membres de famille pour le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne l'examen de l'éligibilité des conjoints et enfants dans les dossiers de regroupement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Stabilise l'appréciation de l'âge à la date de dépôt de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806876",
+    "numero": "R434-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les seuils de ressources exigés selon la taille de la famille et la période de référence."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intervient couramment dans l'examen des demandes de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance des ressources au regard du seuil correspondant peut faire obstacle au regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806874",
+    "numero": "R434-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les normes d'habitabilité et de surface du logement exigé pour la venue de la famille."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandeurs devant établir l'adéquation de leur logement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Des dimensions insuffisantes ou le défaut d'équipements requis peuvent empêcher le regroupement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806872",
+    "numero": "R434-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions particulières du regroupement familial de membres déjà présents en France."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les couples résidant régulièrement en France et leurs enfants mineurs dans la situation prévue."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Restreint le regroupement sur place aux conditions de séjour et de mariage énoncées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806868",
+    "numero": "R434-7",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le service auprès duquel introduire la demande de regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux démarches ordinaires de regroupement familial auprès de l'OFII."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une saisine inappropriée peut retarder le dépôt auprès du service compétent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806854",
+    "numero": "R434-12",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Établit le document déclenchant le délai de décision sur le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne l'enregistrement de chaque dossier complet de regroupement familial."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le délai de décision dépend de la réception d'un dossier complet."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806836",
+    "numero": "R434-19",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le contrôle physique du logement et précise l'effet du refus de visite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la vérification des logements dans les démarches de regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le refus de visite par l'occupant entraîne une présomption de non-respect des conditions de logement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806830",
+    "numero": "R434-22",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Permet l'examen des conditions de logement sur pièces lorsque le logement n'est pas encore disponible."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les familles préparant leur regroupement dans un logement futur."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Exige des documents signés établissant la disponibilité et les caractéristiques du futur logement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806816",
+    "numero": "R434-26",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai de décision préfectorale et l'effet du silence sur le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les demandes complètes d'entrée pour regroupement familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de décision au terme de six mois constitue un rejet de la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806814",
+    "numero": "R434-27",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise le contrôle du titre renouvelé lors d'une demande de regroupement déposée sous récépissé."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les demandeurs engagés simultanément dans le renouvellement de leur carte et le regroupement familial."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La décision de regroupement dépend de la vérification de la délivrance du titre renouvelé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806796",
+    "numero": "R434-34",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les conditions d'entrée de la famille et la durée de validité effective de l'autorisation de regroupement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne la phase d'introduction des proches ayant obtenu leur visa."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'autorisation devient caduque si la famille ne rejoint pas la France dans les trois mois suivant la délivrance du visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806790",
+    "numero": "R434-36",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine le document médical nécessaire et le titre remis aux membres admis par regroupement familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique aux familles lors de leur admission au séjour par regroupement."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Conditionne l'admission des mineurs et la délivrance des titres au certificat médical."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806784",
+    "numero": "R435-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise le choix des mentions de carte lors de l'admission exceptionnelle visée par L435-2."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sollicitant cette forme particulière de régularisation."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le type de titre délivré dépend de l'appréciation préfectorale des circonstances."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806754",
+    "numero": "R441-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les conditions et le circuit de demande du visa de déplacement depuis Mayotte."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les titulaires de titres locaux souhaitant rejoindre temporairement un autre territoire français."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Impose notamment des ressources et garanties de retour et limite normalement la durée du séjour à trois mois."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027516",
+    "numero": "R444-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Adapte les régimes du travail, du séjour médical, des titres et du regroupement familial à Wallis et Futuna."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les démarches de séjour et de famille relevant du régime territorial de Wallis et Futuna."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Supprime notamment des possibilités de séjour professionnel et des références ouvrant le travail sous récépissé prévues dans le régime général."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027494",
+    "numero": "R445-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Détermine les adaptations polynésiennes touchant les titres professionnels, le séjour pour soins et le regroupement familial."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers dont les démarches relèvent du régime de séjour polynésien."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Écarte notamment certaines catégories de titres talent et restreint les cas de droit au travail sous récépissé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000055027471",
+    "numero": "R446-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise les adaptations calédoniennes des régimes de séjour, du travail et des démarches familiales."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les étrangers engagés dans les procédures de séjour propres à la Nouvelle-Calédonie."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Supprime notamment les mentions professionnelles de l'admission exceptionnelle prévue par R435-2 et restreint les catégories de récépissés autorisant le travail."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054212374",
+    "numero": "R521-1 A",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie les organismes habilités à recevoir la demande d'asile dans le cadre procédural applicable depuis juin 2026."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes souhaitant présenter une demande d'asile sous le nouveau régime."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Élargit les interlocuteurs habilités à recevoir la demande et organise sa transmission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806656",
+    "numero": "R521-1",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie l'autorité chargée de l'enregistrement de la demande d'asile en France."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "S'applique à la démarche ordinaire d'enregistrement de l'asile sur le territoire."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une erreur d'orientation vers l'autorité compétente peut retarder l'enregistrement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806654",
+    "numero": "R*521-2",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Identifie le préfet compétent pour enregistrer la demande d'asile d'une personne placée en rétention."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers sollicitant l'asile au cours de leur rétention."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Le défaut d'orientation vers le préfet compétent peut compliquer l'accès à la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215297",
+    "numero": "R521-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise l'accès des personnes étrangères détenues à l'autorité chargée de la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne spécifiquement les démarches d'asile depuis le milieu pénitentiaire."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose à l'administration pénitentiaire d'informer et d'orienter le demandeur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215311",
+    "numero": "R521-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le contenu et l'actualisation de l'attestation établissant notamment les droits du demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne l'ensemble des demandeurs d'asile enregistrés sous le régime applicable."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'attestation ne permet pas la libre circulation dans les autres États membres de l'Union."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806634",
+    "numero": "R*521-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Précise l'effet du silence administratif sur les demandes relevant de R521-8."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les démarches relatives à l'attestation d'asile lorsqu'une demande demeure sans réponse."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le silence fait naître un rejet susceptible d'affecter la preuve du droit au maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806630",
+    "numero": "R521-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine l'adresse de notification des actes et l'obligation de signaler son changement."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne la correspondance administrative courante des demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une omission de déclaration peut rendre opposable une notification envoyée à une ancienne adresse."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000050014798",
+    "numero": "R521-15",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Organise le choix de la langue dans laquelle se déroulera l'entretien avec l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne habituellement les personnes préparant leur entretien d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le choix linguistique doit s'effectuer parmi les langues de la liste établie par l'office."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215323",
+    "numero": "R521-16",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la transmission intelligible des informations procédurales et prévoit un accompagnement d'accès numérique."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne les formalités d'information des demandeurs d'asile enregistrés sous le nouveau régime."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Prévoit des adaptations pour les demandeurs rencontrant des obstacles linguistiques ou numériques."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806616",
+    "numero": "R521-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Assure l'enregistrement initial et son complément avec le représentant légal pour les mineurs isolés."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne le parcours procédural spécifique des mineurs non accompagnés demandant l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve la possibilité d'enregistrer la demande même en l'absence initiale de représentant."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000054215334",
+    "numero": "R522-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai et la méthode d'évaluation des vulnérabilités des demandeurs d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les évaluations OFII des besoins particuliers dans le parcours d'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Organise une évaluation destinée à identifier les besoins liés à la vulnérabilité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221020",
+    "numero": "R523-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit les exigences d'individualisation de la décision d'assigner à résidence un demandeur d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs visés par une mesure d'assignation en lien avec l'ordre public."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Encadre une mesure importante de restriction de la liberté d'aller et venir."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221013",
+    "numero": "R523-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Garantit la remise d'une information traduite sur les droits et obligations de la personne assignée."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne spécifiquement les notifications d'assignation aux demandeurs d'asile."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Le formulaire expose les obligations de convocation et les sanctions encourues en cas de manquement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221008",
+    "numero": "R523-4",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Organise la convocation pour enregistrer l'asile lorsqu'une assignation précède cet enregistrement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs assignés avant l'accomplissement de la formalité d'enregistrement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Préserve l'accès à l'enregistrement malgré l'assignation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220992",
+    "numero": "R523-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les circonstances imposant la levée immédiate de l'assignation liée à la procédure d'asile."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs assignés bénéficiant d'une évolution favorable des conditions d'examen ou de la protection."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Impose la fin de la restriction de liberté dans les situations prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220978",
+    "numero": "R523-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les exigences d'évaluation individuelle et de gravité de la menace justifiant le placement en rétention."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs d'asile visés par une mesure de rétention pour menace à l'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Encadre le recours à une privation de liberté fondée sur une menace grave et actuelle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220966",
+    "numero": "R523-11",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Désigne l'autorité responsable de l'enregistrement de l'asile en cas de rétention initiale."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les personnes placées en rétention avant l'enregistrement de leur demande."
+      },
+      "danger": {
+        "valeur": 1,
+        "justification": "Une difficulté de saisine de l'autorité désignée peut retarder la démarche d'enregistrement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220931",
+    "numero": "R523-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Définit le régime procédural de la rétention des demandeurs d'asile et le délai de saisine judiciaire pour prolongation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les placements effectués sur le fondement particulier de L523-1."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la prolongation d'une privation de liberté sous contrôle judiciaire avec saisine avant quarante-huit heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220924",
+    "numero": "R523-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine le régime applicable après décision négative ou clôture de l'asile suivie d'une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne les demandeurs retenus faisant ensuite l'objet d'une mesure d'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Organise la poursuite de l'exécution de l'éloignement sous la compétence du préfet ayant décidé la rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053220921",
+    "numero": "R523-14",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Identifie le régime applicable aux demandeurs retenus relevant d'une prise ou reprise en charge par un autre État."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Concerne le cas particulier des demandes soumises au mécanisme européen de responsabilité pendant la rétention."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Soumet le demandeur au régime particulier de prise ou reprise en charge lié à sa rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000053221049",
+    "numero": "R531-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe les délais d'introduction de la demande d'asile auprès de l'OFPRA selon le mode de prise en charge."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne l'étape ordinaire d'introduction de l'asile ainsi que les modalités dérogatoires."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le dépôt complet doit intervenir sous vingt et un jours ou dans un délai particulièrement bref de cinq jours en rétention."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806564",
+    "numero": "R531-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai accordé pour compléter une demande d'asile incomplète auprès de l'OFPRA."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les dossiers d'asile nécessitant la production d'éléments manquants."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le délai de huit jours peut compromettre la poursuite de l'instruction si les éléments requis ne sont pas transmis."
+      }
+    }
+  }
+]

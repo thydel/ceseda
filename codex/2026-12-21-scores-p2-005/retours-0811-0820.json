@@ -1,0 +1,20 @@
+[
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "importance",
+    "motif": "Identifier les exigences du certificat, les délais de complément et les garanties d'assistance."
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de non-délivrance du récépissé de première demande."
+  },
+  {
+    "id": "LEGIARTI000043292792",
+    "numero": "R426-6",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai pour le conjoint et l'enfant entré mineur."
+  }
+]

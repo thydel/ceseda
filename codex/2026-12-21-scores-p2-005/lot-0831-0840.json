@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000043292780",
+    "numero": "R431-4",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Fixe le délai ordinaire de dépôt après l'entrée sur le territoire."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne de nombreuses premières demandes de titre soumises au délai commun."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Un dépôt après deux mois expose le demandeur aux difficultés liées à la tardiveté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292776",
+    "numero": "R431-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les échéances de renouvellement et celles applicables aux jeunes majeurs et aux personnes ayant perdu la nationalité française."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Encadre le calendrier habituel des renouvellements de titres."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le non-respect des fenêtres de dépôt peut compromettre la continuité du séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747479",
+    "numero": "R431-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Permet d'anticiper l'accès à une carte de résident dès acquisition de l'ancienneté exigée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "S'applique aux titulaires de cartes pluriannuelles remplissant les conditions de résidence durable."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Ouvre une faculté de dépôt anticipé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806994",
+    "numero": "D431-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Fixe le délai pour déposer une demande de titre sur un autre fondement pendant la demande d'asile."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les demandeurs d'asile susceptibles de solliciter une admission au séjour parallèle."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les délais de deux ou trois mois limitent fortement la possibilité de saisir l'administration."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000043292772",
+    "numero": "R431-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit les conditions de reprise d'une démarche après une longue expiration du document de séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Concerne les étrangers reprenant leurs formalités après six mois sans demande."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Peut imposer à nouveau de prouver les conditions d'entrée initiale."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806986",
+    "numero": "R431-10",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les justificatifs d'identité et de nationalité conditionnant l'instruction et le récépissé initial."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "S'applique transversalement aux demandes et renouvellements de titres."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de pièces peut empêcher la délivrance du récépissé et la décision sur le titre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747527",
+    "numero": "R431-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Définit la production des pièces justificatives et l'obligation de demander les compléments au dossier."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Concerne couramment les dossiers de séjour incomplets ou nécessitant des justificatifs."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "Impose de transmettre les éléments complémentaires dans un délai raisonnable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806980",
+    "numero": "R431-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Garantit un document autorisant la présence pendant l'instruction des demandes admises hors téléservice."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Concerne les procédures de dépôt non dématérialisé de titres de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition sécurise le séjour provisoire du demandeur admis au dépôt."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042806978",
+    "numero": "R431-13",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Précise la durée minimale du récépissé et sa possibilité de renouvellement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse les titulaires de récépissés dont le dossier reste en cours d'instruction."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Garantit une durée minimale et permet la prolongation du document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051747520",
+    "numero": "R431-14",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Détermine les premières demandes pour lesquelles le récépissé ouvre le droit au travail."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Intéresse de nombreux primo-demandeurs souhaitant exercer une activité pendant l'instruction."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Limite l'autorisation de travailler aux catégories et conditions énumérées."
+      }
+    }
+  }
+]

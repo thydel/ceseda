@@ -1,0 +1,176 @@
+[
+  {
+    "id": "LEGIARTI000042807808",
+    "numero": "R313-14",
+    "critere": "importance",
+    "motif": "Identifier les onze catégories exactes et les documents dont elles sont dispensées."
+  },
+  {
+    "id": "LEGIARTI000049774280",
+    "numero": "R342-10",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai d'appel en cas d'absence et les règles de prorogation."
+  },
+  {
+    "id": "LEGIARTI000054212024",
+    "numero": "R343-11-1",
+    "critere": "importance",
+    "motif": "Vérifier le périmètre des visites et la note transitoire relative au 12 juin 2026."
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "importance",
+    "motif": "Vérifier le champ, les dispenses et le contrat exact visé par la note transitoire."
+  },
+  {
+    "id": "LEGIARTI000049995937",
+    "numero": "R412-3",
+    "critere": "danger",
+    "motif": "Lire les conditions de signature au renouvellement et les exceptions."
+  },
+  {
+    "id": "LEGIARTI000049998841",
+    "numero": "R413-4",
+    "critere": "danger",
+    "motif": "Vérifier les conditions de résiliation, la présentation d'observations et le nota relatif au contrat d'engagement."
+  },
+  {
+    "id": "LEGIARTI000051908031",
+    "numero": "R413-15",
+    "critere": "danger",
+    "motif": "Lire les justificatifs B1, les aménagements ou dispenses pour handicap et la dispense d'examen des plus de 65 ans."
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "importance",
+    "motif": "Identifier les conditions de protection chômage, la prolongation liée aux infractions et le nouvel employeur."
+  },
+  {
+    "id": "LEGIARTI000055026947",
+    "numero": "R421-4",
+    "critere": "danger",
+    "motif": "Lire les durées exactes de protection contre le retrait et les cas de prolongation."
+  },
+  {
+    "id": "LEGIARTI000051747399",
+    "numero": "R421-11",
+    "critere": "importance",
+    "motif": "Vérifier la liste des cartes et les conditions de délivrance de l'autorisation provisoire."
+  },
+  {
+    "id": "LEGIARTI000051747411",
+    "numero": "R421-15-1",
+    "critere": "importance",
+    "motif": "Identifier les catégories précises de cartes talent soumises à la justification d'exercice réglementé."
+  },
+  {
+    "id": "LEGIARTI000055025230",
+    "numero": "R421-24 A",
+    "critere": "danger",
+    "motif": "Lire le point de départ du délai de six mois, les motifs liés à l'employeur et la prolongation liée aux droits d'assurance."
+  },
+  {
+    "id": "LEGIARTI000055027004",
+    "numero": "R421-37-7",
+    "critere": "danger",
+    "motif": "Lire les délais propres aux demandes conjointes, séparées et aux mobilités et leurs effets sur le rejet implicite."
+  },
+  {
+    "id": "LEGIARTI000042807244",
+    "numero": "R421-50",
+    "critere": "importance",
+    "motif": "Vérifier la mention mobile ICT famille, le renvoi à L421-28 et les conditions du visa."
+  },
+  {
+    "id": "LEGIARTI000042807236",
+    "numero": "R*421-52",
+    "critere": "danger",
+    "motif": "Lire la distinction entre silence sur la convention initiale et sur l'avenant de prolongation."
+  },
+  {
+    "id": "LEGIARTI000054301706",
+    "numero": "R422-2",
+    "critere": "danger",
+    "motif": "Lire le seuil basé sur le SMIC brut au jour du dépôt et le champ temporel de la nouvelle rédaction."
+  },
+  {
+    "id": "LEGIARTI000049998825",
+    "numero": "R423-5",
+    "critere": "danger",
+    "motif": "Lire les quatre catégories de justificatifs et la note relative au contrat d'engagement."
+  },
+  {
+    "id": "LEGIARTI000042807148",
+    "numero": "R424-4",
+    "critere": "danger",
+    "motif": "Vérifier la formulation du retrait et le point de départ des quatre mois pour un autre titre."
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "importance",
+    "motif": "Identifier les exigences du certificat, les délais de complément et les garanties d'assistance."
+  },
+  {
+    "id": "LEGIARTI000042807100",
+    "numero": "R425-12",
+    "critere": "danger",
+    "motif": "Lire les conditions exactes de non-délivrance du récépissé de première demande."
+  },
+  {
+    "id": "LEGIARTI000043292792",
+    "numero": "R426-6",
+    "critere": "danger",
+    "motif": "Vérifier le point de départ du délai pour le conjoint et l'enfant entré mineur."
+  },
+  {
+    "id": "LEGIARTI000046877495",
+    "numero": "R426-16",
+    "critere": "importance",
+    "motif": "Identifier les trois types de stage et leurs conditions précises."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "importance",
+    "motif": "Vérifier les conditions exactes du bénéfice de l'accompagnement et de la solution de substitution."
+  },
+  {
+    "id": "LEGIARTI000047333333",
+    "numero": "R431-2",
+    "critere": "danger",
+    "motif": "Lire les conditions cumulatives de l'impossibilité de téléservice et de l'accès à l'accueil physique."
+  },
+  {
+    "id": "LEGIARTI000055026958",
+    "numero": "R432-2",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation entre prolongation de la décision expresse et naissance du rejet implicite ainsi que leurs exceptions distinctes."
+  },
+  {
+    "id": "LEGIARTI000055027516",
+    "numero": "R444-3",
+    "critere": "danger",
+    "motif": "Vérifier les exclusions et suppressions concrètes concernant les titres et les récépissés omises du résumé des nombreuses adaptations."
+  },
+  {
+    "id": "LEGIARTI000055027494",
+    "numero": "R445-3",
+    "critere": "danger",
+    "motif": "Identifier les exclusions de catégories de titres et des droits au travail sous récépissé parmi les adaptations."
+  },
+  {
+    "id": "LEGIARTI000055027471",
+    "numero": "R446-3",
+    "critere": "danger",
+    "motif": "Préciser les suppressions affectant l'admission exceptionnelle et les récépissés dans les 66 points."
+  },
+  {
+    "id": "LEGIARTI000053220931",
+    "numero": "R523-12",
+    "critere": "danger",
+    "motif": "Vérifier le mécanisme de prolongation sous contrôle judiciaire et les exclusions du régime général de rétention."
+  }
+]
