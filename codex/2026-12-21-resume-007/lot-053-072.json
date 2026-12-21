@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000049043628",
+    "numero": "L823-3-1",
+    "local": {
+      "resume": "Diriger ou organiser un groupement destiné aux infractions de L823-1 et L823-2 est puni de vingt ans de réclusion criminelle et 1,5 million d’euros d’amende."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774511",
+    "numero": "L823-4",
+    "local": {
+      "resume": "Les personnes physiques condamnées selon L823-1 à L823-3 encourent en complément une interdiction de séjour ou suspension du permis jusqu’à cinq ans, suspension pouvant doubler en récidive, retrait temporaire ou définitif des autorisations de transport visées, confiscation des moyens ou produits de l’infraction à leurs frais et interdiction d’activité professionnelle ou sociale liée aux faits jusqu’à cinq ans. Violer cette dernière est puni de deux ans de prison et 30 000 euros."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774509",
+    "numero": "L823-5",
+    "local": {
+      "resume": "En plus de L823-4, une personne physique condamnée selon L823-3 risque la confiscation totale ou partielle de tous types de biens."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774507",
+    "numero": "L823-6",
+    "local": {
+      "resume": "L’étranger condamné selon L823-1 ou L823-2 encourt jusqu’à dix ans d’interdiction du territoire français, à titre définitif pour L823-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774503",
+    "numero": "L823-7",
+    "local": {
+      "resume": "Les personnes morales pénalement responsables selon L823-1 à L823-3 encourent l’amende de l’article 131-38 du code pénal et les peines des 1° à 5°, 8° et 9° de son article 131-39. L’interdiction d’activité vise celle liée à l’infraction."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774501",
+    "numero": "L823-8",
+    "local": {
+      "resume": "Les personnes morales condamnées selon L823-3 encourent la confiscation totale ou partielle de leurs biens de toute nature."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051048",
+    "numero": "L823-9",
+    "local": {
+      "resume": "L’aide à la circulation ou au séjour irréguliers est exemptée de poursuites selon L823-1 et L823-2 pour les proches familiaux ou conjugaux énumérés, sauf situations de polygamie précisées. Toute personne physique ou morale bénéficie aussi de l’exemption pour conseils ou accompagnements juridiques, linguistiques ou sociaux ou autre aide exclusivement humanitaire, sans contrepartie directe ou indirecte, y compris face à L823-3-1. Les réserves de L821-1 et L823-11 à L823-17 demeurent."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774495",
+    "numero": "L823-10",
+    "local": {
+      "resume": "Pour les faits visés à l’étranger par L823-1 et L823-2, l’irrégularité dépend du droit local et les poursuites exigent une dénonciation officielle ou attestation des autorités de l’État concerné. Nul ne peut être poursuivi s’il prouve un jugement définitif étranger pour les mêmes faits et, en cas de condamnation, une peine subie ou prescrite."
+    }
+  },
+  {
+    "id": "LEGIARTI000052092142",
+    "numero": "L823-11",
+    "local": {
+      "resume": "Contracter mariage ou reconnaître un enfant uniquement pour obtenir ou faire obtenir un titre, une protection contre l’éloignement ou la nationalité française est puni de cinq ans de prison et 75 000 euros d’amende, même si les intentions ont été cachées au conjoint. Organiser ou tenter d’organiser ces actes aux mêmes fins expose aux mêmes peines."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774487",
+    "numero": "L823-12",
+    "local": {
+      "resume": "Le délit de L823-11 commis en bande organisée est puni de dix ans de prison et 750 000 euros d’amende."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774481",
+    "numero": "L823-13",
+    "local": {
+      "resume": "Une personne physique condamnée selon L823-11 ou L823-12 encourt une interdiction de séjour et d’activité professionnelle ou sociale liée aux faits, chacune jusqu’à cinq ans, sous les réserves pénales citées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774479",
+    "numero": "L823-14",
+    "local": {
+      "resume": "Les personnes physiques condamnées selon L823-11 ou L823-12 encourent aussi la confiscation totale ou partielle de leurs biens de toute nature."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774477",
+    "numero": "L823-15",
+    "local": {
+      "resume": "L’étranger condamné selon L823-11 encourt jusqu’à dix ans d’interdiction du territoire, à titre définitif pour L823-12."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774473",
+    "numero": "L823-16",
+    "local": {
+      "resume": "Les personnes morales responsables selon le second alinéa de L823-11 ou L823-12 encourent l’amende de l’article 131-38 du code pénal et les peines des 1° à 5° et 9° de son article 131-39. L’interdiction d’activité vise l’activité liée aux faits."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774471",
+    "numero": "L823-17",
+    "local": {
+      "resume": "Les personnes morales condamnées selon L823-12 encourent la confiscation totale ou partielle de leurs biens de toute nature."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774465",
+    "numero": "L824-1",
+    "local": {
+      "resume": "Le défaut de documents de voyage ou des renseignements de remplacement nécessaires aux éloignements visés, ou des indications inexactes sur l’identité, est puni d’emprisonnement. Le texte comporte un chiffre trois sans unité de durée. L’étranger condamné encourt aussi dix ans d’interdiction du territoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774463",
+    "numero": "L824-2",
+    "local": {
+      "resume": "L’étranger visé par une décision d’éloignement refusant les empreintes et photos des 3° et 4° de L142-1 est puni selon L822-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774461",
+    "numero": "L824-3",
+    "local": {
+      "resume": "Le maintien irrégulier sans motif légitime après une rétention ou assignation régulière terminée sans pouvoir exécuter l’éloignement visé est puni d’un an de prison et 3 750 euros d’amende. Trois ans d’interdiction du territoire sont encourus en complément."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050980",
+    "numero": "L824-4",
+    "local": {
+      "resume": "Ne pas rejoindre à temps la résidence assignée selon L731-1 ou L731-3 à L731-5 ou la quitter sans autorisation administrative est puni de trois ans de prison et 15 000 euros d’amende."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050976",
+    "numero": "L824-5",
+    "local": {
+      "resume": "La personne assignée selon les 6° ou 7° de L731-3 ou L731-4 ou L731-5 qui manque aux présentations de L733-1 auprès de la police ou gendarmerie encourt un an de prison et 3 750 euros d’amende."
+    }
+  }
+]

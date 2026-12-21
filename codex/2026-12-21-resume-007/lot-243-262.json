@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042808262",
+    "numero": "R142-37",
+    "local": {
+      "resume": "Les agents préfectoraux et consulaires habilités et les organismes conventionnés par l’OFII pour leurs missions d’aide au retour peuvent recevoir les données de R142-35 hors biométrie."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808258",
+    "numero": "R142-38",
+    "local": {
+      "resume": "Les données d’aide au retour sont effacées immédiatement si refus ou renonciation avant décision, ou cinq ans après la décision d’attribution. L’intéressé reçoit par écrit dans une langue comprise les informations sur conservation, accès et destinataires."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808254",
+    "numero": "R142-39",
+    "local": {
+      "resume": "Les droits d’accès et de rectification des données d’aide au retour s’exercent auprès du directeur général de l’OFII."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808252",
+    "numero": "R142-40",
+    "local": {
+      "resume": "Le droit d’opposition au traitement d’aide au retour de R142-33 est exclu."
+    }
+  },
+  {
+    "id": "LEGIARTI000049469612",
+    "numero": "R142-41",
+    "local": {
+      "resume": "Le fichier automatisé des empreintes digitales de L142-2 relève de R40-38-1 à R40-38-11 du code de procédure pénale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808244",
+    "numero": "R142-42",
+    "local": {
+      "resume": "Le traitement AEM d’appui à l’évaluation de minorité des personnes se déclarant mineures privées de protection familiale relève de R221-15-1 à R221-15-9 du code de l’action sociale et des familles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808238",
+    "numero": "R142-43",
+    "local": {
+      "resume": "Le maire du lieu d’hébergement ou d’arrondissement à Paris, Lyon et Marseille peut traiter informatiquement les demandes de validation d’attestations d’accueil comme agent de l’État afin de lutter contre les détournements favorisant l’immigration irrégulière."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808234",
+    "numero": "R142-44",
+    "local": {
+      "resume": "L’annexe 6 énumère les données enregistrées dans les traitements de demandes d’attestation d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808230",
+    "numero": "R142-45",
+    "local": {
+      "resume": "Le maire compétent et ses agents individuellement habilités instruisant les demandes, ainsi que le préfet compétent et ses agents habilités traitant les recours ou exerçant son pouvoir hiérarchique, accèdent aux traitements des attestations d’accueil."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808228",
+    "numero": "R142-46",
+    "local": {
+      "resume": "Avant création du fichier d’attestations d’accueil, le maire adresse à la CNIL un engagement de conformité précisant implantation, exercice du droit d’accès, garanties de sécurité et confidentialité et habilitation individuelle des agents communaux."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808224",
+    "numero": "R142-47",
+    "local": {
+      "resume": "Les données des attestations d’accueil sont conservées cinq ans depuis validation ou refus par le maire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808220",
+    "numero": "R142-48",
+    "local": {
+      "resume": "Le droit d’accès s’exerce auprès de la mairie du lieu d’hébergement ou d’arrondissement à Paris, Lyon et Marseille. Le maire actualise les données et efface celles de l’hébergeant en cas de décès ou déménagement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808218",
+    "numero": "R142-49",
+    "local": {
+      "resume": "Le droit d’opposition aux traitements de demandes d’attestations d’accueil est exclu."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808215",
+    "numero": "R142-50",
+    "local": {
+      "resume": "Les fichiers d’attestations d’accueil ne peuvent être interconnectés, rapprochés ni mis en relation avec un autre traitement de données personnelles."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808208",
+    "numero": "R142-51",
+    "local": {
+      "resume": "L’OFII peut utiliser DNA pour recenser et coordonner les hébergements, évaluer les besoins et vulnérabilité, orienter les demandeurs selon les schémas, vérifier leur acceptation de l’accueil et gérer entrées, sorties et accompagnement. Il sert aussi à attribuer l’allocation aux demandeurs éligibles, titulaires de titres L425-1 et L425-3 et bénéficiaires de protection temporaire selon L581-9, et à informer sur intégration, retour et réinsertion."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808204",
+    "numero": "R142-52",
+    "local": {
+      "resume": "L’annexe 7 énumère les données sur les demandeurs d’asile enregistrées dans DNA."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808200",
+    "numero": "R142-53",
+    "local": {
+      "resume": "Les agents habilités de l’OFII, des ministères de l’intérieur et des affaires sociales et des structures citées accèdent à DNA selon leurs besoins et missions. Les agents des structures ne voient que les personnes suivies, hors données d’allocation des B à D du III de l’annexe 7, et les informations relatives à leur établissement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808196",
+    "numero": "R142-54",
+    "local": {
+      "resume": "Les agents habilités de l’Agence de services et de paiement et des services intégrés d’accueil et d’orientation peuvent recevoir certaines données DNA pour verser l’allocation ou orienter en cas de refus d’hébergement. Avec consentement, l’OFPRA reçoit les données visées en cas de vulnérabilité nécessitant un examen adapté. Les personnels de santé de l’OFII reçoivent les données d’état civil et administratives prévues. Consulter les rubriques exactes de l’annexe 7."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808192",
+    "numero": "R142-55",
+    "local": {
+      "resume": "Les données DNA sont conservées au maximum deux ans après notification de la décision définitive d’asile au sens de L542-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808190",
+    "numero": "R142-56",
+    "local": {
+      "resume": "DNA ne peut être cédé ou relié à d’autres traitements sauf exceptions prévues. L’état civil et la situation administrative arrivent à l’OFII via AGDREF2 et à ses personnels de santé via DNA si le médecin est saisi. Les transmissions de R142-54 sont électroniques sécurisées. L’OFPRA garde dans INEREC les données de vulnérabilité visées et les actualise lors de nouveaux éléments."
+    }
+  }
+]

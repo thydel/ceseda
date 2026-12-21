@@ -10,6 +10,7 @@
 - [Resume-004 du 20 décembre 2026 — Codex](#resume-004-du-20-décembre-2026--codex)
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 - [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
+- [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
 
 19 décembre 2026 — ChatGPT.
 
@@ -266,3 +267,35 @@ supposée. Les délais de L765-2 varient selon les îles. Les contrôles
 automatiques ne valent pas validation juridique indépendante.
 
 Arrêt à 1 000 sur 2 498 avant L766-1, `LEGIARTI000054527426`.
+
+## Resume-007 du 21 décembre 2026 — Codex
+
+[Lot validé](../codex/2026-12-21-resume-007/resume.json) de L766-1 à R313-17.
+Les 23 checkpoints couvrent les articles 1001 à 1400 (357 181 caractères
+de texte et notes). Le script commun a vérifié les versions du corpus
+`394b6764479dbef9fe9db095e82d73ea4ed82aea` et du YAML
+`0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155` au démarrage.
+
+Jalons contrôlés pendant l'exécution à 92, 192, 300 et 400 articles.
+Le script valide le schéma, les couples id/numero, l'ordre, l'unicité,
+les textes non vides et sans balises (100 mots au maximum). Contrôle
+indépendant des 400 couples ordonnés et identifiants distincts par jq,
+et identité par cmp du résultat avec les checkpoints concaténés.
+Les 158 résumés historiques ont été comparés par identifiant. Aucun
+article commun à cette tranche. Les résultats historiques sont conservés.
+
+Les notes d'entrée en vigueur commune du 1er mai 2021 sont consignées
+ici. Les autres dates, conditions d'application et la réserve du Conseil
+constitutionnel de L824-9 sont explicitées dans les résumés concernés.
+L824-1 contient « trois d'emprisonnement » sans unité de durée.
+R152-1 et R153-1 contiennent la borne R42-42, et R286-2 cite R223-4.
+R154-2, R155-2 et R156-2 citent l'annexe 7 via R142-44 alors que cet
+article renvoie à l'annexe 6. Ces références sont conservées.
+
+Les tableaux territoriaux et longues listes de destinataires de fichiers
+nécessitent de consulter le texte intégral. R284-2, R285-2 et R286-2
+précisent la validité de vingt ans de la carte de séjour permanent,
+après correction de la formulation initiale et nouvelle validation.
+Les contrôles automatiques ne valent pas validation juridique indépendante.
+
+Arrêt à 1 400 sur 2 498 avant R313-18, `LEGIARTI000042807798`.

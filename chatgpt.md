@@ -15,6 +15,7 @@
 - [Resume-005 du 20 décembre 2026 — Codex](#resume-005-du-20-décembre-2026--codex)
 - [Préparation du premier deck par priorité](#préparation-du-premier-deck-par-priorité)
 - [Resume-006 du 21 décembre 2026 — Codex](#resume-006-du-21-décembre-2026--codex)
+- [Resume-007 du 21 décembre 2026 — Codex](#resume-007-du-21-décembre-2026--codex)
 
 ## Réorganisation
 
@@ -603,3 +604,12 @@ Du premier relevé au contrôle de couverture, 11 min 28 s. Quota et crédits
 non observables. Le [bilan](md/resume.md) précise les contrôles, les
 42 comparaisons historiques et les lacunes du tableau de Saint-Martin.
 Arrêt à 1 000 sur 2 498 sans assemblage global.
+
+## Resume-007 du 21 décembre 2026 — Codex
+
+[Lot validé](codex/2026-12-21-resume-007/resume.json) de L766-1 à R313-17.
+Les 23 checkpoints couvrent 400 articles (357 181 caractères en entrée).
+Du premier relevé au contrôle final, 9 min 15 s. Quota et crédits
+non observables. Le [bilan](md/resume.md) documente les contrôles,
+les anomalies de référence et l'absence de recoupement historique.
+Arrêt à 1 400 sur 2 498.

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042807890",
+    "numero": "R311-2",
+    "local": {
+      "resume": "Pour un séjour prévu de trois mois maximum, l’étranger doit présenter les visas et documents des 1° et 2° de L311-1 pour entrer en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807888",
+    "numero": "R311-3",
+    "local": {
+      "resume": "En transit par la France, l’étranger doit prouver qu’il remplit les conditions d’entrée du pays de destination."
+    }
+  },
+  {
+    "id": "LEGIARTI000046000330",
+    "numero": "R312-1",
+    "local": {
+      "resume": "Le demandeur de visa fournit une photo d’identité et des empreintes pour le traitement de L142-1. Le demandeur d’autorisation de voyage suit le règlement ETIAS 2018/1240."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807880",
+    "numero": "R312-2",
+    "local": {
+      "resume": "La demande de visa de plus de trois mois donne lieu à une attestation diplomatique ou consulaire indiquant la date de dépôt. Les demandes de long séjour des conjoints de Français et étudiants sont traitées dans les meilleurs délais."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998672",
+    "numero": "D312-3",
+    "local": {
+      "resume": "Le refus de visa long séjour se conteste administrativement devant la commission interministérielle compétente, celui de court séjour devant le sous-directeur des visas. Ce recours préalable correspondant au type de visa est obligatoire pour la recevabilité du recours juridictionnel. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998669",
+    "numero": "D312-4",
+    "local": {
+      "resume": "Le recours administratif contre un refus de visa doit être formé sous trente jours à compter de sa notification. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998666",
+    "numero": "D312-5",
+    "local": {
+      "resume": "La commission des recours contre les refus de visa long séjour comprend un ancien chef de poste diplomatique ou consulaire comme président, un membre de la juridiction administrative et les trois représentants ministériels cités. Nomination par décret du Premier ministre pour trois ans, avec deux vice-présidents et deux suppléants par membre concerné. Les vice-présidents suppléent le président selon les modalités indiquées. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998263",
+    "numero": "D312-5-1",
+    "local": {
+      "resume": "La commission peut rejeter le recours ou recommander aux ministres compétents d’accorder le visa long séjour. Son président peut rejeter sans réunir la commission les recours manifestement irrecevables ou mal fondés. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998265",
+    "numero": "D312-5-2",
+    "local": {
+      "resume": "Le sous-directeur des visas peut rejeter le recours ou ordonner à l’autorité diplomatique ou consulaire initialement saisie de délivrer le visa court séjour. Il peut déléguer sa signature. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998267",
+    "numero": "D312-5-3",
+    "local": {
+      "resume": "Les autorités diplomatiques et consulaires et les services des ministères compétents fournissent les renseignements utiles à la commission et au sous-directeur des visas pour les recours. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045999066",
+    "numero": "R312-5-4",
+    "local": {
+      "resume": "Un arrêté conjoint des ministres des affaires étrangères et de l’immigration régit le fonctionnement de la commission."
+    }
+  },
+  {
+    "id": "LEGIARTI000052008247",
+    "numero": "R312-6",
+    "local": {
+      "resume": "Après rejet du recours administratif par le sous-directeur des visas, la commission ou les ministres malgré recommandation, l’annulation peut être demandée au tribunal administratif dans les délais de R421-1 et R421-2 du code de justice administrative. Pour les visas court séjour, le président ou magistrat désigné de grade ou ancienneté requis statue publiquement et peut dispenser le rapporteur public de conclusions sur sa proposition. Les exceptions procédurales citées s’appliquent."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998663",
+    "numero": "D312-7",
+    "local": {
+      "resume": "Le refus d’autorisation de voyage par l’unité nationale ETIAS doit être contesté devant le sous-directeur des visas sous trente jours après notification avant tout recours juridictionnel, sous peine d’irrecevabilité. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998269",
+    "numero": "D312-7-1",
+    "local": {
+      "resume": "Le service national des enquêtes d’autorisation de voyage fournit au sous-directeur des visas les renseignements nécessaires à l’examen des recours. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998271",
+    "numero": "D312-7-2",
+    "local": {
+      "resume": "Le sous-directeur des visas peut rejeter le recours ou ordonner à l’unité nationale ETIAS de délivrer l’autorisation. Il peut déléguer sa signature. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000052008237",
+    "numero": "R312-7-3",
+    "local": {
+      "resume": "Après rejet par le sous-directeur des visas, l’annulation peut être demandée au tribunal administratif selon les délais de R421-1 et R421-2 du code de justice administrative, sans application de R421-7. Le président ou magistrat désigné ayant le grade ou l’ancienneté requis statue publiquement et peut dispenser le rapporteur public de conclusions sur proposition de celui-ci."
+    }
+  },
+  {
+    "id": "LEGIARTI000046000346",
+    "numero": "R312-8",
+    "local": {
+      "resume": "Les recours administratifs contre refus de visa ou d’autorisation de voyage doivent être motivés et rédigés en français. Eux seuls conservent le délai du recours juridictionnel jusqu’aux décisions visées. La personne refusée, un mandataire dûment habilité ou une personne ayant un intérêt direct et certain peut saisir l’autorité compétente."
+    }
+  },
+  {
+    "id": "LEGIARTI000045998273",
+    "numero": "D312-8-1",
+    "local": {
+      "resume": "Sans décision explicite sous deux mois, le recours administratif devant les autorités de D312-3 et D312-7 est réputé rejeté pour les mêmes motifs que la décision contestée. L’accusé de réception l’indique à l’intéressé. Consulter les conditions d’application de l’article 3 du décret du 29 juin 2022."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807862",
+    "numero": "R312-9",
+    "local": {
+      "resume": "Le préfet peut abroger le visa de trois mois maximum en cas d’activité lucrative non autorisée, indices concordants de fraude ou d’entrée pour installation ou autre finalité que celle du visa, ou trouble à l’ordre public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042807860",
+    "numero": "R312-10",
+    "local": {
+      "resume": "Le préfet peut abroger un visa de plus de trois mois et d’un an maximum si des indices concordants font présumer une fraude ou une installation pour d’autres fins que celles du visa, ou si le comportement trouble l’ordre public."
+    }
+  }
+]

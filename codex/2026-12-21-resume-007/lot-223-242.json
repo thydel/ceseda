@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042808330",
+    "numero": "R142-17",
+    "local": {
+      "resume": "Le traitement d’authentification en ligne certifiée sur mobile prévu par le décret du 13 mai 2019 lit les données de la puce de R431-1 sauf les images des empreintes."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808328",
+    "numero": "R142-18",
+    "local": {
+      "resume": "Les services de police, gendarmerie et douanes chargés des contrôles d’identité et des titres peuvent consulter les empreintes des puces des documents visés. Les agents de R142-16, 6°, 7° a et 9°, ont accès aux empreintes du fichier et des puces pour les vérifications d’identité ou séjour citées, comme les agents du 3° pour remettre les cartes. Ceux du 4° chargés de la protection des réfugiés consultent les empreintes des puces de R414-5 et R431-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808326",
+    "numero": "R142-19",
+    "local": {
+      "resume": "Les données d’AGDREF2 et des puces peuvent être communiquées aux organismes internationaux de coopération contre l’immigration irrégulière selon les engagements de la France. Hors Union européenne, le transfert exige une protection suffisante des droits et libertés selon le chapitre V du RGPD."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808322",
+    "numero": "R142-20",
+    "local": {
+      "resume": "Les données sont regroupées dans un seul dossier électronique par étranger."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808320",
+    "numero": "R142-21",
+    "local": {
+      "resume": "Sans mise à jour significative ou demandée par l’intéressé, effacement après cinq ans depuis le premier enregistrement ou l’expiration du titre, de l’interdiction temporaire ou de retour. Pour expulsion ou interdiction définitive, trente ans depuis saisie et cinq ans sans actualisation. Effacement immédiat après notification de l’assistance éducative visée, délivrance d’une carte pour les données d’éloignement et fin d’assignation pour les données de l’hébergeant. Acquisition de nationalité française, un an après naturalisation ou six mois après enregistrement de déclaration. Données du bulletin B2 conservées trois ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808318",
+    "numero": "R142-22",
+    "local": {
+      "resume": "Les consultations d’AGDREF2 sont journalisées avec identité du consultant, date et heure pendant trois ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808314",
+    "numero": "R142-23",
+    "local": {
+      "resume": "À la remise du titre de séjour ou de voyage, une copie papier des données de la puce est fournie. Pour les empreintes, elle mentionne seulement leur nombre et nature."
+    }
+  },
+  {
+    "id": "LEGIARTI000043292832",
+    "numero": "R142-24",
+    "local": {
+      "resume": "Les droits d’information, accès, rectification et limitation selon le RGPD s’exercent auprès de l’autorité délivrant le titre de séjour ou de voyage ou, pour l’éloignement, du préfet chargé du dossier."
+    }
+  },
+  {
+    "id": "LEGIARTI000043292836",
+    "numero": "R142-25",
+    "local": {
+      "resume": "Le droit d’opposition au traitement AGDREF2 est exclu pour garantir le séjour régulier et lutter contre l’irrégularité."
+    }
+  },
+  {
+    "id": "LEGIARTI000048372361",
+    "numero": "R142-26",
+    "local": {
+      "resume": "Le ministère de l’intérieur peut mettre en œuvre GESTEL pour la gestion opérationnelle, matérielle et logistique des éloignements, les échanges dématérialisés et le suivi et contrôle des procédures. Entrée en vigueur le 1er décembre 2023."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808300",
+    "numero": "R142-27",
+    "local": {
+      "resume": "L’annexe 4 énumère les données enregistrées dans GESTEL. Le traitement ne comporte pas de reconnaissance faciale."
+    }
+  },
+  {
+    "id": "LEGIARTI000048372357",
+    "numero": "R142-28",
+    "local": {
+      "resume": "Les agents de la police aux frontières et des préfectures désignés et habilités par le directeur national de la police aux frontières ou ses délégataires accèdent aux données de GESTEL selon leurs missions et besoins. Entrée en vigueur le 1er décembre 2023."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808292",
+    "numero": "R142-29",
+    "local": {
+      "resume": "Le Contrôleur général des lieux de privation de liberté et les agents de gendarmerie, police, douanes et étrangers en France peuvent recevoir les données nécessaires aux contrôles et opérations d’éloignement. Les voyagistes agréés, autorités de transit ou destination et transporteurs aériens ou maritimes reçoivent uniquement les catégories de données énumérées pour leurs tâches, hors numéro AGDREF2 et photographie."
+    }
+  },
+  {
+    "id": "LEGIARTI000048372353",
+    "numero": "R142-30",
+    "local": {
+      "resume": "Les données de GESTEL sont conservées deux ans depuis enregistrement pour permettre l’éloignement et six mois après exécution effective. Puis conservation six ans avec accès réservé à la cellule opérationnelle de l’éloignement. En cas d’annulation, abrogation ou retrait, les données sont effacées dès que la police aux frontières en a connaissance. Entrée en vigueur le 1er décembre 2023."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808286",
+    "numero": "R142-31",
+    "local": {
+      "resume": "Les créations, mises à jour, suppressions et consultations de GESTEL sont journalisées avec auteur, date, heure et objet pendant six ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808282",
+    "numero": "R142-32",
+    "local": {
+      "resume": "Le droit d’opposition à GESTEL est écarté pour la sécurité publique. Les droits d’information, accès, rectification, effacement et limitation s’exercent auprès de la direction générale de la police nationale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808276",
+    "numero": "R142-33",
+    "local": {
+      "resume": "L’OFII est autorisé à traiter les données d’aide au retour pour détecter les demandes répétées même sous autre identité, liquider l’aide, suivre administrativement et financièrement les procédures et produire des statistiques."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808274",
+    "numero": "R142-34",
+    "local": {
+      "resume": "Lors du dépôt d’une demande d’aide au retour, les empreintes des dix doigts de chaque bénéficiaire concerné d’au moins douze ans sont relevées pour comparaison avec celles du fichier."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808270",
+    "numero": "R142-35",
+    "local": {
+      "resume": "Le fichier d’aide au retour conserve les empreintes numérisées des bénéficiaires et enfants mineurs d’au moins douze ans ou l’impossibilité de collecte et les données de l’annexe 5. Il ne permet ni identification nominative par empreinte ni reconnaissance faciale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808266",
+    "numero": "R142-36",
+    "local": {
+      "resume": "Les agents de l’OFII chargés de l’aide au retour, désignés et habilités individuellement par le directeur général, ont accès aux données hors biométrie."
+    }
+  }
+]

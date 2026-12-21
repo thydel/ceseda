@@ -6,7 +6,7 @@
 - Mesure Thierry : 31%
 - Quota restant avant / après : 100% / 69%
 - Heure de réinitialisation avant / après : Resets in 5h 1m / Resets in 4h 27m
-- Modèle, durée et crédits débités : GPT-6, 11 min 28 s
+- Modèle, durée et crédits débités : GPT-6-Astra default, 11 min 28 s
 
 Recalibrage sur les cinq premiers lots : 45 points pour 515 917 caractères,
 soit 8,72 points par 100 000 caractères. Les 411 727 caractères de ce lot

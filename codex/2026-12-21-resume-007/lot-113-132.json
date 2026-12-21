@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000054213298",
+    "numero": "L911-1",
+    "local": {
+      "resume": "Lorsque L911-1 s’applique, le recours et le jugement suivent les délais réglementaires. L’aide juridictionnelle peut être demandée au plus tard au dépôt du recours. Si en cours d’instance intervient une assignation selon L731-1 ou une rétention, le jugement doit intervenir sous quinze jours ou 144 heures respectivement depuis la notification au tribunal, selon le chapitre II du titre II. Pour les obligations de quitter la France du 4° de L611-1, le décret vise celles notifiées aux demandeurs d’asile ayant introduit leur demande à compter du 12 juin 2026."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050149",
+    "numero": "L921-1",
+    "local": {
+      "resume": "Pour la procédure de L921-1, le délai de recours au tribunal administratif est de sept jours depuis notification de la décision, avec jugement sous quinze jours depuis introduction sauf L921-4. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000054214355",
+    "numero": "L921-2",
+    "local": {
+      "resume": "Pour la procédure de L921-2, le délai de recours au tribunal administratif est fixé par décret en Conseil d’État. Le jugement intervient sous 96 heures après expiration de ce délai sauf L921-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050177",
+    "numero": "L921-3",
+    "local": {
+      "resume": "Si en cours de recours selon L921-2 survient une assignation de L731-1, le tribunal statue sous quinze jours depuis notification de l’assignation au tribunal par l’administration. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050183",
+    "numero": "L921-4",
+    "local": {
+      "resume": "Si en cours de recours selon L921-1 survient une rétention, le tribunal statue sous 144 heures depuis notification de celle-ci au tribunal par l’administration. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050189",
+    "numero": "L922-1",
+    "local": {
+      "resume": "Le chapitre II du titre II régit les recours du chapitre Ier ainsi que ceux de L911-1 dont le délai de jugement est abrégé en cas d’assignation ou rétention. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050197",
+    "numero": "L922-2",
+    "local": {
+      "resume": "Le président du tribunal administratif ou le magistrat désigné, y compris honoraire inscrit sur la liste prévue, statue en audience publique sans conclusions du rapporteur public. L’étranger peut demander interprète, dossier contenant les pièces de la décision et conseil d’office. Il comparaît sauf absence malgré convocation régulière, assisté de son conseil s’il en a un. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049050201",
+    "numero": "L922-3",
+    "local": {
+      "resume": "En rétention ou zone d’attente, l’audience se tient près du lieu de maintien. Le juge peut siéger au tribunal avec liaison vidéo directe confidentielle de qualité entre salles publiques. Conseil et représentant administratif choisissent leur salle, entretien confidentiel et dossier intégral sont garantis et un procès-verbal dressé dans chaque salle. Une mauvaise transmission gênant les explications peut entraîner une suspension. Sans salle disponible à proximité, audience au tribunal administratif compétent ou dans des locaux judiciaires proches. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049047821",
+    "numero": "L931-1",
+    "local": {
+      "resume": "Le livre IX sur les recours administratifs juridictionnels s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon sous réserve des adaptations du chapitre. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049047823",
+    "numero": "L931-2",
+    "local": {
+      "resume": "En Guadeloupe, seuls L922-3 et les dispositions hors titres I et II du livre IX s’appliquent. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049047825",
+    "numero": "L931-3",
+    "local": {
+      "resume": "En Guyane, seuls L922-3 et les dispositions hors titres I et II du livre IX s’appliquent. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000049047827",
+    "numero": "L931-4",
+    "local": {
+      "resume": "À Mayotte, seuls L922-3 et les dispositions hors titres I et II du livre IX s’appliquent. Application aux contestations de décisions prises à compter du 15 juillet 2024."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904051",
+    "numero": "L932-1",
+    "local": {
+      "resume": "Le livre IX sur les recours administratifs juridictionnels s’applique de plein droit à Saint-Barthélemy sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904053",
+    "numero": "L932-2",
+    "local": {
+      "resume": "À Saint-Barthélemy, les titres I et II du livre IX sont écartés sauf L922-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904057",
+    "numero": "L933-1",
+    "local": {
+      "resume": "Le livre IX sur les recours administratifs juridictionnels s’applique de plein droit à Saint-Martin sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904059",
+    "numero": "L933-2",
+    "local": {
+      "resume": "À Saint-Martin, les titres I et II du livre IX sont écartés sauf L922-3."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904063",
+    "numero": "L934-1",
+    "local": {
+      "resume": "À Wallis et Futuna, les articles L900-1 et L900-2, L911-1, L921-1 à L921-4 et L922-1 à L922-3 s’appliquent dans leur rédaction issue de la loi du 26 janvier 2024 sous réserve des adaptations locales."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904067",
+    "numero": "L935-1",
+    "local": {
+      "resume": "Le livre IX sur les recours administratifs juridictionnels s’applique de plein droit en Polynésie française sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000051904071",
+    "numero": "L936-1",
+    "local": {
+      "resume": "Le livre IX sur les recours administratifs juridictionnels s’applique de plein droit en Nouvelle-Calédonie sous réserve des adaptations du chapitre."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808566",
+    "numero": "D110-1",
+    "local": {
+      "resume": "Les accords et conventions bilatéraux listés en annexe 1 déterminent les conditions d’entrée et de séjour en France des ressortissants des États signataires."
+    }
+  }
+]

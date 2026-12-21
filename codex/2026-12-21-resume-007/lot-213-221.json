@@ -1,0 +1,65 @@
+[
+  {
+    "id": "LEGIARTI000042808362",
+    "numero": "R142-7",
+    "local": {
+      "resume": "Les données de VISABIO visées à R142-2 sont conservées cinq ans depuis leur enregistrement."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808358",
+    "numero": "R142-8",
+    "local": {
+      "resume": "Les droits d’information, accès, rectification et limitation concernant VISABIO s’exercent auprès des directions ministérielles désignées ou du service de dépôt de la demande de visa selon le RGPD et la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808356",
+    "numero": "R142-9",
+    "local": {
+      "resume": "Le droit d’opposition au traitement VISABIO est écarté pour garantir le séjour régulier et lutter contre l’entrée et le séjour irréguliers."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808354",
+    "numero": "R142-10",
+    "local": {
+      "resume": "Tous les trois ans, les ministères responsables évaluent VISABIO et transmettent un rapport à la CNIL."
+    }
+  },
+  {
+    "id": "LEGIARTI000043292825",
+    "numero": "R142-11",
+    "local": {
+      "resume": "AGDREF2 est autorisé pour garantir le séjour régulier et lutter contre l’irrégularité. Le fichier permet notamment instruction et fabrication des titres de séjour et voyage, coordination administrative, vérification des titres et identités, gestion des éloignements et statistiques. Il sert à identifier les demandeurs d’asile dans les collectivités outre-mer énumérées et les personnes se déclarant mineures privées de protection familiale. Il permet aussi certaines formalités électroniques de titres et de visas de long séjour."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808346",
+    "numero": "R142-12",
+    "local": {
+      "resume": "AGDREF2 peut être consulté et relié à d’autres traitements concernant les étrangers. Il transmet au fichier national de validité des titres numéro, type, dates de délivrance et expiration, statut et éventuels motifs d’invalidité."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808342",
+    "numero": "R142-13",
+    "local": {
+      "resume": "AGDREF2 contient photos et empreintes des dix doigts des demandeurs ou titulaires des titres de séjour, titres de voyage de plus d’un an ou carte de frontalier citée, étrangers en situation irrégulière ou visés par éloignement et demandeurs d’asile des collectivités outre-mer énumérées. Les impossibilités de collecte sont signalées et aucune reconnaissance faciale n’est prévue."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808340",
+    "numero": "R142-14",
+    "local": {
+      "resume": "L’annexe 3 énumère les autres catégories de données personnelles enregistrées dans AGDREF2."
+    }
+  },
+  {
+    "id": "LEGIARTI000048372344",
+    "numero": "R142-15",
+    "local": {
+      "resume": "En plus des gestionnaires du fichier et fabricants des titres, les agents habilités des ministères, préfectures, sous-préfectures, missions diplomatiques et consulats, services frontaliers, police et gendarmerie peuvent accéder à tout ou partie d’AGDREF2 et de la puce des documents visés selon leurs attributions et besoins. Consulter les catégories, finalités et autorités d’habilitation détaillées. Entrée en vigueur le 1er décembre 2023."
+    }
+  }
+]

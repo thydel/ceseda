@@ -13,7 +13,7 @@ peuvent être ajustées avant leur lancement.
 - [x] Résumé, articles 301 à 400 — [resume-004](tasks/resume-004.md)
 - [x] Résumé, articles 401 à 500 — [resume-005](tasks/resume-005.md)
 - [x] Résumé, articles 501 à 1000 — [resume-006](tasks/resume-006.md)
-- [ ] Résumé, articles 1001 à 1400 — [resume-007](tasks/resume-007.md)
+- [x] Résumé, articles 1001 à 1400 — [resume-007](tasks/resume-007.md)
 - [ ] Résumé, articles 1401 à 1800 — [resume-008](tasks/resume-008.md)
 - [ ] Résumé, articles 1801 à 2200 — [resume-009](tasks/resume-009.md)
 - [ ] Résumé, articles 2201 à 2495 — [resume-010](tasks/resume-010.md)

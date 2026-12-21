@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042808188",
+    "numero": "R142-57",
+    "local": {
+      "resume": "Dans DNA, consultations, créations et modifications sont journalisées avec identité, date, heure et objet pendant trois ans."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808184",
+    "numero": "R142-58",
+    "local": {
+      "resume": "Les droits d’accès et de rectification de DNA s’exercent auprès du directeur général de l’OFII. Le droit d’opposition est exclu."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991055",
+    "numero": "R142-59",
+    "local": {
+      "resume": "Les ministres de l’intérieur et des affaires étrangères peuvent mettre en œuvre France-Visas pour les demandes en ligne, les invitations d’entreprises ou institutions habilitées, l’instruction avec échanges nationaux et Schengen et la lutte contre fraude, usurpation d’identité et détournements de procédure."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991059",
+    "numero": "R142-60",
+    "local": {
+      "resume": "L’annexe 11 énumère les données de France-Visas, qui peuvent révéler directement ou indirectement les données sensibles visées par la loi Informatique et Libertés. Il est interdit de sélectionner des personnes uniquement sur cette base."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991063",
+    "numero": "R142-61",
+    "local": {
+      "resume": "Seuls les agents habilités des ministères cités, missions diplomatiques et consulats, préfectures, services frontaliers et prestataires chargés de vérifier la complétude du dossier et éventuellement collecter la biométrie accèdent à France-Visas selon leurs missions et besoins."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991065",
+    "numero": "R142-62",
+    "local": {
+      "resume": "Les agents de R142-61 et prestataires externes désignés sous responsabilité des autorités des visas peuvent recueillir les données de l’annexe 11. Les prestataires doivent offrir des garanties équivalentes au droit français, conformément au règlement 390/2009, avec habilitation individuelle."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991069",
+    "numero": "R142-63",
+    "local": {
+      "resume": "Les agents individuellement désignés et spécialement habilités des services de police et renseignement cités, des ministères gérant les recours en matière de visas et des organismes de sécurité sociale pour la lutte contre la fraude peuvent recevoir les données France-Visas selon leurs missions et besoins."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991073",
+    "numero": "R142-64",
+    "local": {
+      "resume": "France-Visas conserve généralement cinq ans depuis décision sur visa ou création du dossier clos ou interrompu. Empreintes, un mois après délivrance ou refus, ou collecte sans rattachement. Comptes inactifs un an, effacement après information. Données Schengen et recherchées visées, cinquante jours sauf numéros d’enregistrement, données EES cent jours depuis les événements du I. Données du V de l’annexe 11, cinq ans depuis ouverture ou décision visée. Demandes en ligne incomplètes, trois mois après dernière modification."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991075",
+    "numero": "R142-65",
+    "local": {
+      "resume": "Les opérations sur les données France-Visas sont journalisées pendant trois ans avec auteur, date, heure, motif et éventuels destinataires."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991079",
+    "numero": "R142-66",
+    "local": {
+      "resume": "Les droits d’accès, rectification et limitation concernant France-Visas s’exercent auprès de l’autorité délivrant le visa demandé."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991081",
+    "numero": "R142-67",
+    "local": {
+      "resume": "Pour la sécurité nationale ou la prévention et protection contre les menaces à la sécurité publique, les droits d’accès et rectification peuvent être restreints. L’intéressé les exerce alors auprès de la CNIL selon les articles 52 et 118 de la loi Informatique et Libertés."
+    }
+  },
+  {
+    "id": "LEGIARTI000049991083",
+    "numero": "R142-68",
+    "local": {
+      "resume": "Le droit d’opposition à France-Visas est exclu dans l’intérêt public de la gestion des visas et de la sécurité publique."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808178",
+    "numero": "R151-1",
+    "local": {
+      "resume": "Le livre I réglementaire s’applique de plein droit en Guadeloupe, Guyane, Martinique, à La Réunion, Mayotte et Saint-Pierre-et-Miquelon avec suppression des références aux frontières extérieures Schengen et adaptations des références aux commandants de gendarmerie territorialement compétents."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808176",
+    "numero": "R151-2",
+    "local": {
+      "resume": "En Guadeloupe, R142-16 vise la direction des entreprises, de la concurrence, de la consommation, du travail et de l’emploi et son directeur en remplacement des références régionales."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808174",
+    "numero": "R151-3",
+    "local": {
+      "resume": "En Guyane, le conseil départemental devient l’assemblée de Guyane, R142-15 vise le directeur du service territorial de police aux frontières et R142-16 la direction générale des populations et son directeur."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808172",
+    "numero": "R151-4",
+    "local": {
+      "resume": "À La Réunion, R142-16 vise la direction des entreprises, de la concurrence, de la consommation, du travail et de l’emploi et son directeur en remplacement des références régionales."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808170",
+    "numero": "R151-5",
+    "local": {
+      "resume": "En Martinique, R142-16 vise la direction des entreprises, de la concurrence, de la consommation, du travail et de l’emploi et son directeur. Les références au conseil départemental visent l’assemblée de la Martinique."
+    }
+  },
+  {
+    "id": "LEGIARTI000042808168",
+    "numero": "R151-6",
+    "local": {
+      "resume": "À Mayotte, les références à la cour d’appel visent la chambre de Mamoudzou, R142-15 le directeur territorial de police aux frontières et R142-16 les services locaux du travail et règles adaptées de sécurité sociale énumérées. La section 4 du chapitre II du titre IV est écartée."
+    }
+  },
+  {
+    "id": "LEGIARTI000049998603",
+    "numero": "R151-7",
+    "local": {
+      "resume": "À Saint-Pierre-et-Miquelon, les références administratives et judiciaires visent notamment conseil territorial, tribunal de première instance et tribunal supérieur d’appel. Le procureur près ce dernier établit annuellement la liste des interprètes, consultable au greffe. Vérifier les adaptations des autorités douanières, du travail et des données AGDREF2 ainsi que les renvois aux règles métropolitaines de protection des données."
+    }
+  },
+  {
+    "id": "LEGIARTI000049998565",
+    "numero": "R152-1",
+    "local": {
+      "resume": "Le tableau détermine les dispositions réglementaires du livre I applicables à Saint-Barthélemy pour les organismes, la CNDA, les procédures et fichiers, sous réserve des adaptations. Vérifier les versions dérogeant au décret du 16 décembre 2020 et les applications de plein droit. La plage commençant par R42-42 présente une référence atypique. Entrée en vigueur le 1er mai 2024."
+    }
+  }
+]

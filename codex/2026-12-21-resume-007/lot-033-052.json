@@ -1,0 +1,142 @@
+[
+  {
+    "id": "LEGIARTI000042774602",
+    "numero": "L813-16",
+    "local": {
+      "resume": "Les prescriptions du chapitre sur la retenue pour vérification sont obligatoires sous peine de nullité, sous réserve de L743-12."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774596",
+    "numero": "L814-1",
+    "local": {
+      "resume": "L’administration, la police et la gendarmerie peuvent retenir le passeport ou document de voyage de l’étranger en situation irrégulière. Elles remettent un récépissé justifiant l’identité et indiquant date de retenue et modalités de restitution."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774592",
+    "numero": "L820-1",
+    "local": {
+      "resume": "Les sanctions énumérées de L821-3 à L824-11 s’appliquent aux étrangers du livre II selon L270-1. Vérifier précisément les plages d’articles indiquées."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774586",
+    "numero": "L821-1",
+    "local": {
+      "resume": "L’entrée en métropole sans remplir les conditions Schengen visées et sans admission dérogatoire, ou malgré un signalement de non-admission fondé sur une décision exécutoire d’un autre État Schengen, est punie d’un an de prison et 3 750 euros d’amende. Trois ans d’interdiction du territoire sont encourus en complément. Les poursuites exigent une constatation selon l’article 53 du code de procédure pénale."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774582",
+    "numero": "L821-2",
+    "local": {
+      "resume": "L’étranger contrôlé au franchissement de la frontière venant d’un pays hors Schengen sans remplir les conditions d’entrée citées encourt un an de prison, 3 750 euros d’amende et trois ans d’interdiction du territoire s’il refuse les empreintes et photos prévues au 3° de L142-1."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774578",
+    "numero": "L821-3",
+    "local": {
+      "resume": "Ne pas présenter les documents de voyage pour exécuter un refus d’entrée ou, à défaut, les renseignements nécessaires, ou donner des renseignements inexacts sur son identité est puni de trois ans de prison. Dix ans d’interdiction du territoire sont encourus en complément."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774576",
+    "numero": "L821-4",
+    "local": {
+      "resume": "Se soustraire ou tenter de se soustraire à la zone d’attente est puni de trois ans de prison, cinq par violence, effraction ou corruption, sept en réunion ou sous menace d’arme ou de substance explosive, incendiaire ou toxique. Aider sciemment à préparer ou commettre ces faits expose aux mêmes peines. L’étranger condamné encourt aussi dix ans d’interdiction du territoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774574",
+    "numero": "L821-5",
+    "local": {
+      "resume": "Se soustraire ou tenter de se soustraire au refus d’entrée ou refuser les modalités de transport désignées pour son exécution forcée est puni de trois ans de prison et expose à dix ans d’interdiction du territoire en complément."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051088",
+    "numero": "L821-6",
+    "local": {
+      "resume": "Le transporteur aérien, maritime ou routier débarquant depuis un pays hors Schengen, ou en transit, un ressortissant hors Union européenne, Islande, Liechtenstein, Norvège et Suisse sans les documents de voyage, visas ou autorisations exigés encourt 10 000 euros d’amende administrative. Il doit utiliser les services internet des règlements EES et ETIAS cités pour les vérifications nécessaires."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051094",
+    "numero": "L821-7",
+    "local": {
+      "resume": "L821-6 concerne les lignes régulières, services occasionnels et navettes internationales routières depuis un État hors Schengen sauf trafic frontalier. Si le transporteur n’a pu vérifier les documents, il échappe à l’amende en prouvant un contrôle à l’entrée dans Schengen ou en le faisant effectuer par les services compétents à l’entrée en France."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774564",
+    "numero": "L821-8",
+    "local": {
+      "resume": "L’amende de L821-6 peut être répétée par passager mais exclut les faits de plus d’un an, l’admission pour demande d’asile non manifestement infondée et le cas où le transporteur prouve la présentation à l’embarquement des pièces requises sans irrégularité manifeste."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774562",
+    "numero": "L821-9",
+    "local": {
+      "resume": "Pour un mineur débarqué sans représentant légal, le transporteur consigne immédiatement 10 000 euros auprès de l’agent verbalisateur. La somme est restituée totalement ou partiellement selon l’amende finalement fixée. Sans consignation, l’amende passe à 20 000 euros."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774558",
+    "numero": "L821-10",
+    "local": {
+      "resume": "Le transporteur aérien, maritime, routier ou ferroviaire méconnaissant les obligations de réacheminement et prise en charge de L333-3 à L333-5 encourt 30 000 euros d’amende administrative."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774556",
+    "numero": "L821-11",
+    "local": {
+      "resume": "Un manquement au réacheminement datant de plus de quatre ans ne peut être sanctionné par l’amende de L821-10."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774552",
+    "numero": "L821-12",
+    "local": {
+      "resume": "Un agent habilité par catégorie réglementaire constate le manquement du transporteur par procès-verbal. L’entreprise reçoit copie, accède au dossier et dispose d’un mois pour présenter des observations écrites sur le projet de sanction."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774550",
+    "numero": "L821-13",
+    "local": {
+      "resume": "L’entreprise de transport verse son amende au Trésor public."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774544",
+    "numero": "L822-1",
+    "local": {
+      "resume": "L’étranger en situation irrégulière refusant les empreintes et photos prévues au 3° de L142-1 encourt un an de prison, 3 750 euros d’amende et trois ans d’interdiction du territoire."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774521",
+    "numero": "L823-1",
+    "local": {
+      "resume": "Sous réserve des exemptions de L823-9, aider directement ou indirectement à l’entrée, la circulation ou le séjour irréguliers en France ou tenter de le faire est puni de cinq ans de prison et 30 000 euros d’amende même depuis un autre État Schengen."
+    }
+  },
+  {
+    "id": "LEGIARTI000042774519",
+    "numero": "L823-2",
+    "local": {
+      "resume": "Sous réserve de L823-9, faciliter ou tenter de faciliter l’entrée, la circulation ou le séjour irréguliers dans un autre État Schengen ou partie au protocole contre le trafic de migrants de Palerme est puni de cinq ans de prison et 30 000 euros d’amende. Le second cas s’applique depuis publication du protocole au Journal officiel."
+    }
+  },
+  {
+    "id": "LEGIARTI000049051057",
+    "numero": "L823-3",
+    "local": {
+      "resume": "Les infractions de L823-1 et L823-2 sont punies de dix ans de prison et 750 000 euros d’amende en bande organisée, en cas de risque immédiat de mort ou blessures mutilantes ou invalidantes, de conditions indignes, d’usage d’habilitation ou titre de zone réservée portuaire ou aéroportuaire ou d’éloignement de mineurs de leur milieu familial ou traditionnel. Deux circonstances dont la bande organisée portent les peines à quinze ans de réclusion et un million d’euros."
+    }
+  }
+]
