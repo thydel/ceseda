@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777135",
+    "numero": "L332-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation écrite, la notification compréhensible et le droit de prévenir un conseil permettent de défendre les droits lors d'un refus d'entrée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Ces garanties concernent les refus d'entrée quelle que soit la catégorie de voyageur visée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les obligations d'information et d'attention à la vulnérabilité protègent l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'annulation partielle par le Conseil d'État limite le refus aux frontières intérieures et fournit un moyen de contestation essentiel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La procédure concerne les refus à la frontière Schengen et des vérifications intérieures dans des conditions particulières."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un refus d'entrée demeure possible aux frontières intérieures lors de contrôles rétablis dans les cas de réadmission admissibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777129",
+    "numero": "L333-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le caractère exécutoire d'office du refus d'entrée impose de mobiliser rapidement les garanties de la personne."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'exécution d'un refus d'entrée constitue une étape spécifique des procédures frontalières."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut procéder d'office au renvoi de la personne refusée à l'entrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777127",
+    "numero": "L333-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le jour franc et sa protection automatique pour les mineurs isolés imposent de vérifier si le rapatriement peut partir immédiatement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de délai intervient dans les procédures de refus aux frontières hors frontières terrestres."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exclusion des refus à la frontière terrestre supprime la garantie du jour franc et peut exposer à un renvoi rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les destinations autorisées et le recours exclusif aux autorités pour la contrainte permettent de défendre la régularité du réacheminement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le réacheminement par les transporteurs concerne des situations particulières de refus frontalier."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour sans délai et la possibilité de contrainte par les autorités peuvent conduire à un éloignement immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777111",
+    "numero": "L341-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cas d'arrivée, de transit et de groupe autorisant le placement définissent les conditions essentielles de privation de liberté en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le placement en zone d'attente concerne des arrivées ou transits problématiques plutôt que l'ensemble des démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les situations énumérées permettent un placement privatif de liberté en attente de départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086452",
+    "numero": "L341-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 96 heures, la motivation et l'enregistrement de la notification permettent de contrôler le placement initial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La décision initiale intervient dans les situations de placement en zone d'attente."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un placement administratif de 96 heures peut priver la personne de liberté avant la prolongation judiciaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086448",
+    "numero": "L342-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle judiciaire après 96 heures et la limite de huit jours sont déterminants pour défendre la liberté de la personne."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation concerne les personnes dont le placement initial en zone d'attente se poursuit."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le magistrat peut autoriser huit jours supplémentaires de maintien malgré le contrôle de l'exercice des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086416",
+    "numero": "L342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit jours supplémentaires et la prorogation liée à la demande d'asile déterminent la durée possible du maintien et les leviers judiciaires."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le renouvellement exceptionnel après douze jours et la demande tardive d'asile concernent des circonstances étroites."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le renouvellement puis la prorogation d'office de 144 heures peuvent prolonger la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446889",
+    "numero": "L342-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de jugement de 24 ou 48 heures et les modalités d'audition permettent de surveiller le contrôle judiciaire du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La procédure intervient lorsque le juge est saisi d'une demande de maintien en zone d'attente."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'allongement possible du délai à 48 heures et la décision après avis au conseil peuvent affecter l'effectivité du contrôle."
+      }
+    }
+  }
+]

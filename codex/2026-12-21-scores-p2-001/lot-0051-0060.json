@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777207",
+    "numero": "L312-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au visa de retour après vol des documents par le conjoint permet de protéger la continuité du séjour de la victime."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le vol conjugal des documents pendant un séjour à l'étranger avec un titre éligible constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation aux titres énumérés peut laisser hors de cette garantie une victime titulaire d'un autre document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777201",
+    "numero": "L312-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de voyage associé à un titre ou au document de circulation du mineur permet de justifier la dispense de visa au retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le retour en France de résidents et de mineurs disposant d'un document de circulation constitue une situation ordinaire de mobilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition simplifie les conditions d'admission des titulaires des documents visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777195",
+    "numero": "L312-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exigence d'autorisation de voyage pour les dispensés de visa oblige à vérifier les formalités applicables avant le déplacement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'autorisation vise la catégorie étendue des voyageurs exemptés de visa selon le règlement européen."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut d'autorisation de voyage lorsqu'elle est requise peut compromettre l'admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777189",
+    "numero": "L313-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exigence d'attestation d'accueil validée permet de préparer la preuve d'hébergement d'un visiteur privé ou familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La visite familiale ou privée de courte durée constitue une situation ordinaire de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence d'attestation d'accueil exigée peut compromettre l'admission du visiteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777175",
+    "numero": "L313-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les dispenses possibles pour urgence médicale, maladie grave ou obsèques permettent de rechercher une admission malgré l'absence de justificatif."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les exemptions pour circonstances humanitaires, échanges culturels ou urgence concernent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition prévoit des possibilités de dispense de justificatif d'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777167",
+    "numero": "L321-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'absence et de menace grave délimitent la possibilité de prononcer une interdiction du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'étranger non résident dont la présence constituerait une menace grave relève d'une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une interdiction administrative du territoire peut empêcher l'entrée en France pour les motifs graves énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité d'exécuter l'interdiction par un refus à la frontière oblige à vérifier l'existence de la mesure avant le voyage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le contrôle à l'entrée d'une personne sous interdiction administrative concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'interdiction administrative peut conduire au refus effectif d'entrée en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777159",
+    "numero": "L322-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exception applicable aux mineurs permet de contester une reconduite d'office fondée sur l'interdiction administrative."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La présence en France malgré une interdiction administrative est une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne majeure présente malgré l'interdiction peut être reconduite d'office à la frontière."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777155",
+    "numero": "L323-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un an pour demander l'abrogation et le rejet implicite après quatre mois permettent de préparer la démarche et sa contestation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de levée d'une interdiction administrative concerne un groupe circonscrit de personnes."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'attente d'un an et le rejet implicite après quatre mois peuvent prolonger l'obstacle à l'entrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777137",
+    "numero": "L332-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions relatives à l'asile ou à la protection internationale doivent être repérées avant d'accepter un refus d'entrée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés d'admission à la frontière concernent plusieurs catégories de demandes d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des conditions d'admission peut entraîner un refus immédiat d'entrée malgré les exceptions prévues."
+      }
+    }
+  }
+]

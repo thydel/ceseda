@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le défaut de justification du droit au séjour peut entraîner le refus ou retrait du titre et une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification du droit au séjour intervient couramment dans les démarches des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de justification peut entraîner la perte du séjour et l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777356",
+    "numero": "L236-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de circulation délivré de plein droit à certains mineurs de famille européenne permet de préparer leurs déplacements."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de document de circulation cible les mineurs résidents liés à un citoyen européen."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les conditions de filiation et de dépendance peuvent faire obstacle au document de circulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exclusions explicites du régime ordinaire d'asile pour les personnes relevant du livre II obligent à vérifier quelles règles leur sont applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de protection présentées par des personnes relevant du régime européen constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "La portée défavorable des multiples exclusions ne peut être appréciée complètement sans le contenu des dispositions auxquelles le texte renvoie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777340",
+    "numero": "L251-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs d'OQTF et l'examen obligatoire de la situation personnelle offrent des moyens essentiels de défense."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La perte du droit au séjour et les contestations d'OQTF sont des situations importantes dans l'accompagnement des résidents européens."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut prononcer l'éloignement pour défaut de droit, abus ou menace grave malgré l'examen individuel requis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777338",
+    "numero": "L251-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le séjour permanent exclut le recours à l'OQTF de L251-1 et fournit un moyen déterminant de contestation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La protection vise les résidents permanents européens ou leurs proches confrontés à une OQTF."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'OQTF fondée sur L251-1 pour les bénéficiaires du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777332",
+    "numero": "L251-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un mois après notification et sa réduction seulement en urgence permettent d'organiser la défense et le départ."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La gestion du délai de départ concerne les personnes européennes ou leurs proches faisant l'objet d'une OQTF."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La réduction en urgence peut accélérer fortement le départ imposé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777328",
+    "numero": "L251-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La décision motivée d'interdiction de circulation et sa limite de trois ans déterminent la portée des mesures accessoires à l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'interdiction de circulation vise les OQTF européennes fondées sur l'abus ou la menace d'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'interdiction de circulation peut empêcher le retour en France pendant trois ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777326",
+    "numero": "L251-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'abrogation et les exceptions à la résidence hors de France permettent de préparer une demande recevable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'abrogation d'une interdiction de circulation concerne un sous-ensemble des personnes frappées d'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La condition d'un an de résidence hors de France peut bloquer la demande d'abrogation sauf exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056365",
+    "numero": "L251-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de saisir le tribunal administratif contre les deux décisions et la date d'application permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'OQTF ou d'interdiction de circulation dans le régime européen est une démarche spécifique de défense du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article ouvre la voie de recours contre les deux décisions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777314",
+    "numero": "L252-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de menace grave et l'examen de la situation personnelle sont déterminants pour défendre une personne menacée d'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La procédure d'expulsion pour menace grave vise une catégorie plus circonscrite que les démarches ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le comportement personnel caractérisant la menace grave peut entraîner une expulsion malgré les garanties d'examen."
+      }
+    }
+  }
+]

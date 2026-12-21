@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000049050684",
+    "numero": "L252-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection renforcée du citoyen en séjour régulier depuis dix ans demeure applicable malgré les condamnations énumérées."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'expulsion d'un citoyen européen installé régulièrement depuis dix ans pour nécessité impérieuse constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une nécessité impérieuse de sûreté ou de sécurité publique peut néanmoins permettre l'expulsion du résident de longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777302",
+    "numero": "L261-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'indication obligatoire du pays de renvoi permet de vérifier et contester la destination de l'éloignement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La détermination du pays de renvoi intervient dans les procédures d'OQTF des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'obligation d'indiquer le pays et le renvoi aux règles de détermination offrent une garantie de connaissance de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777298",
+    "numero": "L262-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours à l'assignation après OQTF ou interdiction de circulation permet d'identifier le régime applicable à la personne concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation consécutive à une mesure d'éloignement européenne concerne une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'assignation à résidence restreint la liberté de déplacement des personnes concernées par les décisions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777294",
+    "numero": "L263-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de rétention sur le fondement des décisions visées commande de vérifier le cadre juridique du placement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention de personnes relevant du livre II vise une situation spécifique de défense contre l'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le placement en rétention peut priver de liberté le destinataire d'une OQTF ou d'une interdiction de circulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777224",
+    "numero": "L311-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les visas, justificatifs de séjour et documents professionnels déterminent les conditions essentielles d'entrée en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires d'entrée concernent de nombreuses catégories de voyageurs et de futurs résidents."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de visa requis ou de justificatifs exigés peut faire obstacle à l'admission sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777222",
+    "numero": "L311-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des motifs de non-admission permet de repérer une interdiction ou un signalement faisant obstacle à l'entrée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations de non-admission pour mesure antérieure ou ordre public concernent une fraction des demandes d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un signalement Schengen ou une interdiction en vigueur peut empêcher l'accès au territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve du départ après OQTF et les réserves constitutionnelles relatives à la vie familiale ou à la disparition de la mesure déterminent l'accès au visa."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le retour par visa après une OQTF récente concerne une situation particulière de réadmission."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de preuve d'exécution de l'OQTF peut entraîner jusqu'à cinq ans de refus de visas, sous réserve des exceptions humanitaires et de la disparition de la mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777216",
+    "numero": "L312-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La procédure de visa de court séjour auprès des autorités consulaires permet d'orienter correctement une demande de visite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les séjours de trois mois au plus concernent des demandes ordinaires de visite et de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exigence de visa lorsque celui-ci est requis peut empêcher l'entrée si la démarche consulaire n'aboutit pas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562134",
+    "numero": "L312-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le visa de long séjour et les différents motifs qu'il couvre déterminent la voie d'admission pour une installation de plus de trois mois."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les projets familiaux, étudiants et professionnels relèvent de demandes de visa de long séjour très diverses."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de demander le visa de long séjour peut bloquer l'admission pour une installation durable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777209",
+    "numero": "L312-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La délivrance de plein droit du visa au conjoint de Français et la limitation des motifs de refus permettent de défendre la réunification du couple."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de long séjour des conjoints de Français constituent une voie ordinaire de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La fraude, l'annulation du mariage ou la menace d'ordre public peuvent néanmoins faire obstacle au visa."
+      }
+    }
+  }
+]

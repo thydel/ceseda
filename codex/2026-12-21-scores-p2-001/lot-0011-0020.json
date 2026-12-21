@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777512",
+    "numero": "L141-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation d'interprétation pour la personne non francophone qui ne sait pas lire constitue une garantie essentielle de compréhension."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le besoin de communication dans une langue comprise traverse de nombreuses démarches des étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les modalités d'interprétation et la traçabilité écrite garantissent la compréhension de la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777432",
+    "numero": "L200-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La délimitation des quatre catégories permet d'identifier le régime applicable d'entrée et de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La qualification des citoyens européens et de leurs proches intervient dans les démarches ordinaires de séjour de ces publics."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article définit le champ du livre II sans mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nationalité d'un État membre ouvre un droit de libre circulation et de séjour déterminant pour orienter les démarches."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le droit de séjour des citoyens européens concerne un ensemble étendu de situations de mobilité et de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition consacre le principe de libre séjour sous les conditions du traité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777428",
+    "numero": "L200-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'assimilation des ressortissants suisses et de l'EEE hors Union permet de leur appliquer le régime de circulation européen."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assimilation concerne les ressortissants de quatre États déterminés."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend le bénéfice du régime européen aux ressortissants cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777426",
+    "numero": "L200-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La définition du conjoint et des ascendants ou descendants concernés permet d'établir l'accès au régime familial européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les liens conjugaux et de filiation représentent des configurations ordinaires de séjour familial."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les limites d'âge et de dépendance peuvent écarter certains proches du statut familial défini."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777424",
+    "numero": "L200-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les liens durables, la dépendance ou les besoins graves de soins ouvrent une voie d'examen individuel aux autres proches."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le partenariat non matrimonial ou les configurations de dépendance familiale concernent des dossiers spécifiques mais plausibles."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'examen individuel et la nécessité de justifier les critères exigés peuvent compromettre l'accès au régime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777422",
+    "numero": "L200-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence d'une menace personnelle réelle, actuelle et suffisamment grave permet de contester une restriction du séjour européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'une restriction pour ordre public concerne une fraction particulière des situations de séjour européen."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une menace répondant au seuil prévu peut justifier une restriction importante à la liberté de circulation ou au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777410",
+    "numero": "L221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit de prouver autrement la libre circulation avant refoulement permet de défendre l'accès au territoire malgré un document manquant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les difficultés documentaires à la frontière concernent des situations particulières de mobilité des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'obligation de donner des moyens raisonnables de preuve protège les personnes du refoulement immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777406",
+    "numero": "L222-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions personnelles de menace et d'absence de résidence habituelle déterminent la possibilité d'interdiction du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le cumul de l'absence de France et d'une menace grave d'ordre public vise des configurations étroites."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une interdiction administrative du territoire peut empêcher l'entrée malgré le bénéfice du régime européen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777404",
+    "numero": "L222-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai minimal de départ et l'interdiction de reconduite avant son terme permettent de défendre le départ volontaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La notification en France d'une interdiction visant une personne normalement absente correspond à un cas spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exception d'urgence au délai minimal de départ peut précipiter l'exécution de l'interdiction."
+      }
+    }
+  }
+]

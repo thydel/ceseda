@@ -129,3 +129,19 @@ restants sont différés et non marqués validés.
 Le YAML a été analysé et l'outil testé sur un corpus synthétique de
 2 498 objets : effectif filtré, contrôle positif et rejet d'une valeur
 booléenne. Le test sur le corpus réel reste à effectuer au lancement.
+
+
+## Scores-p2-001 du 21 décembre 2026 — Codex
+
+Le [premier lot](tasks/scores-p2-001.md) couvre les 100 premiers rangs de
+la [projection filtrée](codex/2026-12-21-scores-p2/projection.json), de
+L110-3 à L412-4, avec trois jugements distincts par article. Les dix
+checkpoints et les [300 valeurs](codex/2026-12-21-scores-p2-001/scores.json)
+ont passé la validation structurelle ; 19 retours au texte sur 15
+articles, un null motivé en danger. 35 720 caractères de résumé et
+15 168 caractères supplémentaires de texte et nota. Le
+[rapport](codex/2026-12-21-scores-p2-001/rapport.md) indique les
+distributions, les réserves et les contrôles. Du relevé initial à
+la validation assemblée, 4 min 44 s ; quotas et crédits non observés.
+Le [bilan de série](md/scores-p2.md) fixe le point de reprise à L412-5
+(rang 101). Arrêt au périmètre autorisé.

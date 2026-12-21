@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777075",
+    "numero": "L342-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office des irrégularités antérieures impose de soulever ces moyens dès la première audience de prolongation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La contestation tardive d'une irrégularité lors de la seconde prolongation concerne une étape procédurale spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office peut faire perdre un moyen déterminant de contestation du maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446877",
+    "numero": "L342-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures après notification au parquet permet de vérifier la légalité d'un maintien malgré l'ordonnance de libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le maintien après une ordonnance mettant fin à la zone d'attente concerne une phase procédurale particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne peut rester privée de liberté pendant dix heures malgré une décision favorable sauf décision contraire du procureur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048447003",
+    "numero": "L342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel sans formalité particulière et le jugement dans les 48 heures offrent une voie essentielle de contrôle du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel contre les ordonnances de maintien concerne des personnes engagées dans le contentieux de zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'appel et fixe un délai de décision rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777063",
+    "numero": "L342-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'effet suspensif dans les dix heures et ses conséquences imposent d'assurer une défense urgente après l'ordonnance."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'effet suspensif par le parquet concerne une configuration particulière du contentieux de la zone d'attente."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'effet suspensif peut prolonger la privation de liberté jusqu'à la décision au fond malgré une ordonnance favorable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446873",
+    "numero": "L342-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation d'un avocat d'office et l'assistance obligatoire du mineur non accompagné permettent de garantir la défense judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le besoin de conseil dans les procédures de maintien en zone d'attente concerne les étrangers dépourvus de leur propre avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La possibilité de désignation d'office et les garanties du mineur facilitent l'accès à la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446868",
+    "numero": "L342-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès au dossier et à l'interprète payé par l'État permet de préparer une défense effective devant le magistrat."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces droits concernent les personnes soumises au contrôle judiciaire de la zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La communication du dossier et l'interprète sans frais pour l'étranger protègent ses droits de défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777051",
+    "numero": "L342-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès à l'avocat, à un tiers, au médecin et à l'alimentation permet de réclamer le respect des besoins essentiels pendant le maintien judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les garanties concernent les personnes temporairement maintenues à disposition de la justice."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit les communications, les soins et l'alimentation pendant cette période."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777041",
+    "numero": "L343-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification compréhensible des droits à l'asile, à la communication et aux soins permet d'exiger leur exercice effectif en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces garanties concernent les personnes placées en zone d'attente quel que soit leur motif d'arrivée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les placements simultanés nombreux peuvent retarder l'information sur les droits compte tenu des moyens disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777039",
+    "numero": "L343-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation sans délai d'un administrateur ad hoc et la représentation du mineur dans toutes les procédures sont essentielles à sa protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus d'entrée visant des mineurs sans représentant légal constituent un groupe spécifique de situations."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article impose une représentation protectrice du mineur isolé pendant les procédures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777029",
+    "numero": "L343-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès des associations et des représentants du HCR permet d'organiser un accompagnement extérieur des personnes maintenues."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement associatif en zone d'attente concerne les personnes amenées à exercer leurs droits lors d'un placement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à des intervenants humanitaires et de défense des droits."
+      }
+    }
+  }
+]

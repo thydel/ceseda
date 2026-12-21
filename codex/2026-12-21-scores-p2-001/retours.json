@@ -1,0 +1,116 @@
+[
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "critere": "danger",
+    "motif": "Vérifier la portée et les exceptions à la garantie du délai minimal avant entretien."
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "critere": "importance",
+    "motif": "Vérifier si les décisions susceptibles de recours sont décrites ou seulement désignées par renvoi."
+  },
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les exclusions d'asile sont explicitées au-delà des renvois dans la source."
+  },
+  {
+    "id": "LEGIARTI000049056365",
+    "numero": "L251-7",
+    "critere": "importance",
+    "motif": "Vérifier les modalités de recours et l'applicabilité temporelle en nota."
+  },
+  {
+    "id": "LEGIARTI000049050684",
+    "numero": "L252-2",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation de la protection décennale et de la dérogation liée à la condamnation."
+  },
+  {
+    "id": "LEGIARTI000042777294",
+    "numero": "L263-1",
+    "critere": "danger",
+    "motif": "Vérifier le renvoi inhabituel au chapitre I du titre IV et la portée de la rétention."
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "critere": "importance",
+    "motif": "Vérifier la portée exacte des réserves constitutionnelles sur le visa après OQTF."
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "critere": "danger",
+    "motif": "Vérifier le délai d'exécution et les exceptions humanitaires à l'obstacle de cinq ans."
+  },
+  {
+    "id": "LEGIARTI000042777195",
+    "numero": "L312-7",
+    "critere": "frequence",
+    "motif": "Vérifier si la nota précise le calendrier ou le champ de mise en œuvre de l'autorisation ETIAS."
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "critere": "importance",
+    "motif": "Vérifier le dispositif exact de l'annulation partielle relatif aux refus aux frontières intérieures."
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "critere": "danger",
+    "motif": "Vérifier les conditions précises de réadmission dans lesquelles un refus reste possible."
+  },
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "critere": "danger",
+    "motif": "Vérifier si les cas autorisant exceptionnellement le maintien du mineur sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "critere": "importance",
+    "motif": "Vérifier si le délai de recours est précisé dans le texte et contrôler la note d'entrée en vigueur."
+  },
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation du délai d'appel, de son caractère non suspensif et de l'exécution d'office."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "importance",
+    "motif": "Vérifier la liste des documents admis et les visas conférant les droits attachés aux cartes."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "danger",
+    "motif": "Vérifier les réserves et la portée de l'obligation de document de séjour."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "importance",
+    "motif": "Consulter la liste exhaustive des douze catégories dispensées, condensée dans le résumé."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de séjour et de régularisation concernées."
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "critere": "importance",
+    "motif": "Vérifier les catégories et références exactes des visas ouvrant droit à la carte correspondante."
+  }
+]

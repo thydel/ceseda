@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "LEGIARTI000042777615",
+    "numero": "L110-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La définition par l'absence de nationalité française permet de déterminer qui relève du code, y compris les apatrides."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Cette définition traverse toutes les démarches concernant les personnes sans nationalité française."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La définition inclut les apatrides et ne prévoit aucune mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777613",
+    "numero": "L110-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La primauté du régime du livre II pour les citoyens de l'Union et leurs proches détermine les règles à mobiliser."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches des citoyens européens et de leurs proches constituent un champ familial et de séjour étendu."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'application conditionnelle des autres livres peut limiter le bénéfice d'une disposition invoquée hors de son champ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777611",
+    "numero": "L110-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exclusion des diplomates et consuls de carrière du régime ordinaire hors asile impose une orientation juridique spécifique."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le statut diplomatique ou consulaire de carrière délimite une catégorie très particulière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation du code aux dispositions d'asile écarte les voies ordinaires prévues par les autres livres."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777609",
+    "numero": "L110-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Le rappel de l'accès possible à la nationalité quelle que soit la catégorie de séjour permet d'orienter vers le code civil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'orientation vers la nationalité peuvent concerner toutes les catégories de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une perspective d'acquisition de nationalité sans restriction propre ajoutée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777599",
+    "numero": "L121-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les missions de l'OFII permettent d'orienter les démarches d'accueil, de regroupement, d'asile et de soins vers le service compétent."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'OFII intervient dans de nombreuses démarches usuelles d'accueil et de séjour."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La limite de cinq ans de l'action d'intégration peut restreindre l'accompagnement hors apprentissage du français."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777579",
+    "numero": "L121-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFPRA et son indépendance permettent d'orienter la demande de protection et d'en identifier les garanties."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La reconnaissance de l'asile ou de l'apatridie et la protection des bénéficiaires constituent des démarches importantes du public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'autonomie et l'impartialité de l'Office garantissent l'examen des demandes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777575",
+    "numero": "L121-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les pièces authentiques délivrées par l'OFPRA permettent de suppléer l'absence d'actes d'état civil du pays d'origine."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les documents d'état civil sont nécessaires à de nombreuses démarches civiles des personnes protégées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La délivrance de pièces authentiques et la dispense de droits facilitent les démarches des personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le regroupement des démarches France asile et la possibilité de compléter la demande jusqu'à l'entretien structurent la préparation du dossier."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les pôles concernent les démarches ordinaires de demande d'asile là où ils sont déployés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exceptions au délai minimal de vingt et un jours peuvent réduire le temps disponible pour compléter et préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de la CNDA pour les recours désignés permet d'identifier la juridiction à saisir."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de décisions dans le domaine de l'asile relèvent d'une démarche majeure d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article désigne la juridiction des recours sans fixer de restriction procédurale propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777514",
+    "numero": "L141-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La déclaration initiale de langue et sa valeur probante déterminent les conditions de compréhension des procédures sensibles."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés linguistiques concernent plusieurs procédures courantes de contrôle ou d'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'usage du français en cas de refus et le maintien de la langue déclarée peuvent compromettre la compréhension des actes ultérieurs."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777512",
+    "numero": "L141-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation d'interprétation pour la personne non francophone qui ne sait pas lire constitue une garantie essentielle de compréhension."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le besoin de communication dans une langue comprise traverse de nombreuses démarches des étrangers."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les modalités d'interprétation et la traçabilité écrite garantissent la compréhension de la procédure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777432",
+    "numero": "L200-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La délimitation des quatre catégories permet d'identifier le régime applicable d'entrée et de séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La qualification des citoyens européens et de leurs proches intervient dans les démarches ordinaires de séjour de ces publics."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article définit le champ du livre II sans mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777430",
+    "numero": "L200-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La nationalité d'un État membre ouvre un droit de libre circulation et de séjour déterminant pour orienter les démarches."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le droit de séjour des citoyens européens concerne un ensemble étendu de situations de mobilité et de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition consacre le principe de libre séjour sous les conditions du traité."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777428",
+    "numero": "L200-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'assimilation des ressortissants suisses et de l'EEE hors Union permet de leur appliquer le régime de circulation européen."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'assimilation concerne les ressortissants de quatre États déterminés."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition étend le bénéfice du régime européen aux ressortissants cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777426",
+    "numero": "L200-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La définition du conjoint et des ascendants ou descendants concernés permet d'établir l'accès au régime familial européen."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les liens conjugaux et de filiation représentent des configurations ordinaires de séjour familial."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les limites d'âge et de dépendance peuvent écarter certains proches du statut familial défini."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777424",
+    "numero": "L200-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les liens durables, la dépendance ou les besoins graves de soins ouvrent une voie d'examen individuel aux autres proches."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le partenariat non matrimonial ou les configurations de dépendance familiale concernent des dossiers spécifiques mais plausibles."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'examen individuel et la nécessité de justifier les critères exigés peuvent compromettre l'accès au régime."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777422",
+    "numero": "L200-6",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exigence d'une menace personnelle réelle, actuelle et suffisamment grave permet de contester une restriction du séjour européen."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'une restriction pour ordre public concerne une fraction particulière des situations de séjour européen."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Une menace répondant au seuil prévu peut justifier une restriction importante à la liberté de circulation ou au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777410",
+    "numero": "L221-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit de prouver autrement la libre circulation avant refoulement permet de défendre l'accès au territoire malgré un document manquant."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les difficultés documentaires à la frontière concernent des situations particulières de mobilité des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'obligation de donner des moyens raisonnables de preuve protège les personnes du refoulement immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777406",
+    "numero": "L222-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions personnelles de menace et d'absence de résidence habituelle déterminent la possibilité d'interdiction du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le cumul de l'absence de France et d'une menace grave d'ordre public vise des configurations étroites."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une interdiction administrative du territoire peut empêcher l'entrée malgré le bénéfice du régime européen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777404",
+    "numero": "L222-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai minimal de départ et l'interdiction de reconduite avant son terme permettent de défendre le départ volontaire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La notification en France d'une interdiction visant une personne normalement absente correspond à un cas spécialisé."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exception d'urgence au délai minimal de départ peut précipiter l'exécution de l'interdiction."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777394",
+    "numero": "L231-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La faculté de demander un titre sans obligation de le détenir permet de défendre le séjour du citoyen européen sans carte."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La question de la preuve du séjour concerne tous les citoyens de l'Union installés en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La dispense de titre et sa délivrance sur demande constituent une garantie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777392",
+    "numero": "L231-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'enregistrement dans les trois mois auprès du maire permet de prévenir une difficulté de preuve de la durée du séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'installation habituelle en France est une démarche ordinaire des citoyens européens résidents."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence d'enregistrement crée une présomption de résidence depuis moins de trois mois susceptible de compromettre des démarches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777386",
+    "numero": "L232-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le séjour de trois mois sous les seules formalités d'entrée et la condition relative à l'assistance sociale déterminent les droits du nouvel arrivant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les séjours de courte durée et l'arrivée des proches constituent des situations ordinaires de mobilité européenne."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La condition de ne pas devenir une charge déraisonnable peut limiter le droit de séjour de courte durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'activité, de ressources, d'assurance ou d'études déterminent le droit de séjour européen après trois mois, compte tenu de l'annulation partielle signalée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le séjour durable sous un des motifs énumérés concerne une grande diversité de situations d'installation européenne."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources ou de couverture maladie pour les catégories concernées peut compromettre le droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777380",
+    "numero": "L233-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rattachement familial à un citoyen remplissant les conditions de séjour ouvre un droit au séjour au proche ressortissant d'un pays tiers."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le séjour des conjoints et enfants de citoyens européens relève des démarches habituelles de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les conditions de rattachement et de séjour du citoyen peuvent faire obstacle au droit du proche, sous réserve de l'annulation concernant certains enfants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777378",
+    "numero": "L233-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La reconnaissance possible du droit de séjour des autres proches visés à L200-5 permet d'identifier une voie au-delà du statut familial ordinaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les liens privés durables ou de dépendance visés concernent des configurations familiales spécifiques."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le caractère conditionnel de la reconnaissance peut compromettre la démarche d'un proche qui ne satisfait pas aux exigences du renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777374",
+    "numero": "L233-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de titre à partir de dix-huit ans ou pour travailler dès seize ans et les droits de la carte déterminent le séjour et l'emploi du proche."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance de cartes aux proches adultes ou actifs de citoyens européens correspond à une démarche ordinaire de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La non-détention du titre requis peut compromettre le séjour ou l'activité professionnelle des proches concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777368",
+    "numero": "L234-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq années de résidence légale continue ouvrent le séjour permanent et la carte décennale renouvelable de plein droit pour les proches concernés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La stabilisation du séjour après plusieurs années concerne les familles européennes durablement installées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de résidence légale et ininterrompue pendant cinq ans peut faire obstacle à l'acquisition du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777366",
+    "numero": "L234-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de deux années consécutives d'absence permet d'anticiper la perte du droit au séjour permanent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les départs prolongés suivis d'un retour concernent certains résidents permanents mobiles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une absence dépassant deux ans entraîne la perte du droit au séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777364",
+    "numero": "L234-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dérogation liée à la cessation d'activité permet de rechercher une acquisition anticipée du séjour permanent pour le citoyen et sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La cessation d'activité avant satisfaction des conditions ordinaires de séjour permanent constitue un cas spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article prévoit une dérogation favorable aux conditions ordinaires d'acquisition du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777360",
+    "numero": "L235-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le défaut de justification du droit au séjour peut entraîner le refus ou retrait du titre et une mesure d'éloignement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La vérification du droit au séjour intervient couramment dans les démarches des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de justification peut entraîner la perte du séjour et l'éloignement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777356",
+    "numero": "L236-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de circulation délivré de plein droit à certains mineurs de famille européenne permet de préparer leurs déplacements."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de document de circulation cible les mineurs résidents liés à un citoyen européen."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les conditions de filiation et de dépendance peuvent faire obstacle au document de circulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les exclusions explicites du régime ordinaire d'asile pour les personnes relevant du livre II obligent à vérifier quelles règles leur sont applicables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les demandes de protection présentées par des personnes relevant du régime européen constituent une situation spécialisée."
+      },
+      "danger": {
+        "valeur": null,
+        "justification": "La portée défavorable des multiples exclusions ne peut être appréciée complètement sans le contenu des dispositions auxquelles le texte renvoie."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777340",
+    "numero": "L251-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs d'OQTF et l'examen obligatoire de la situation personnelle offrent des moyens essentiels de défense."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La perte du droit au séjour et les contestations d'OQTF sont des situations importantes dans l'accompagnement des résidents européens."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut prononcer l'éloignement pour défaut de droit, abus ou menace grave malgré l'examen individuel requis."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777338",
+    "numero": "L251-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le séjour permanent exclut le recours à l'OQTF de L251-1 et fournit un moyen déterminant de contestation."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La protection vise les résidents permanents européens ou leurs proches confrontés à une OQTF."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'OQTF fondée sur L251-1 pour les bénéficiaires du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777332",
+    "numero": "L251-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un mois après notification et sa réduction seulement en urgence permettent d'organiser la défense et le départ."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La gestion du délai de départ concerne les personnes européennes ou leurs proches faisant l'objet d'une OQTF."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La réduction en urgence peut accélérer fortement le départ imposé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777328",
+    "numero": "L251-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La décision motivée d'interdiction de circulation et sa limite de trois ans déterminent la portée des mesures accessoires à l'OQTF."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'interdiction de circulation vise les OQTF européennes fondées sur l'abus ou la menace d'ordre public."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'interdiction de circulation peut empêcher le retour en France pendant trois ans."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777326",
+    "numero": "L251-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'abrogation et les exceptions à la résidence hors de France permettent de préparer une demande recevable."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'abrogation d'une interdiction de circulation concerne un sous-ensemble des personnes frappées d'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La condition d'un an de résidence hors de France peut bloquer la demande d'abrogation sauf exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056365",
+    "numero": "L251-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de saisir le tribunal administratif contre les deux décisions et la date d'application permettent d'orienter le recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La contestation d'OQTF ou d'interdiction de circulation dans le régime européen est une démarche spécifique de défense du séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article ouvre la voie de recours contre les deux décisions."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777314",
+    "numero": "L252-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de menace grave et l'examen de la situation personnelle sont déterminants pour défendre une personne menacée d'expulsion."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La procédure d'expulsion pour menace grave vise une catégorie plus circonscrite que les démarches ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le comportement personnel caractérisant la menace grave peut entraîner une expulsion malgré les garanties d'examen."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049050684",
+    "numero": "L252-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La protection renforcée du citoyen en séjour régulier depuis dix ans demeure applicable malgré les condamnations énumérées."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "L'expulsion d'un citoyen européen installé régulièrement depuis dix ans pour nécessité impérieuse constitue une situation très particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une nécessité impérieuse de sûreté ou de sécurité publique peut néanmoins permettre l'expulsion du résident de longue durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777302",
+    "numero": "L261-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'indication obligatoire du pays de renvoi permet de vérifier et contester la destination de l'éloignement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La détermination du pays de renvoi intervient dans les procédures d'OQTF des personnes relevant du régime européen."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'obligation d'indiquer le pays et le renvoi aux règles de détermination offrent une garantie de connaissance de la décision."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777298",
+    "numero": "L262-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours à l'assignation après OQTF ou interdiction de circulation permet d'identifier le régime applicable à la personne concernée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'assignation consécutive à une mesure d'éloignement européenne concerne une situation spécifique d'accompagnement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'assignation à résidence restreint la liberté de déplacement des personnes concernées par les décisions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777294",
+    "numero": "L263-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité de rétention sur le fondement des décisions visées commande de vérifier le cadre juridique du placement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La rétention de personnes relevant du livre II vise une situation spécifique de défense contre l'éloignement."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le placement en rétention peut priver de liberté le destinataire d'une OQTF ou d'une interdiction de circulation."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777224",
+    "numero": "L311-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les visas, justificatifs de séjour et documents professionnels déterminent les conditions essentielles d'entrée en France."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les conditions documentaires d'entrée concernent de nombreuses catégories de voyageurs et de futurs résidents."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de visa requis ou de justificatifs exigés peut faire obstacle à l'admission sur le territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777222",
+    "numero": "L311-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste des motifs de non-admission permet de repérer une interdiction ou un signalement faisant obstacle à l'entrée."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les situations de non-admission pour mesure antérieure ou ordre public concernent une fraction des demandes d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un signalement Schengen ou une interdiction en vigueur peut empêcher l'accès au territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044647",
+    "numero": "L312-1 A",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La preuve du départ après OQTF et les réserves constitutionnelles relatives à la vie familiale ou à la disparition de la mesure déterminent l'accès au visa."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le retour par visa après une OQTF récente concerne une situation particulière de réadmission."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le défaut de preuve d'exécution de l'OQTF peut entraîner jusqu'à cinq ans de refus de visas, sous réserve des exceptions humanitaires et de la disparition de la mesure."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777216",
+    "numero": "L312-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La procédure de visa de court séjour auprès des autorités consulaires permet d'orienter correctement une demande de visite."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les séjours de trois mois au plus concernent des demandes ordinaires de visite et de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'exigence de visa lorsque celui-ci est requis peut empêcher l'entrée si la démarche consulaire n'aboutit pas."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562134",
+    "numero": "L312-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le visa de long séjour et les différents motifs qu'il couvre déterminent la voie d'admission pour une installation de plus de trois mois."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les projets familiaux, étudiants et professionnels relèvent de demandes de visa de long séjour très diverses."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de demander le visa de long séjour peut bloquer l'admission pour une installation durable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777209",
+    "numero": "L312-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La délivrance de plein droit du visa au conjoint de Français et la limitation des motifs de refus permettent de défendre la réunification du couple."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes de long séjour des conjoints de Français constituent une voie ordinaire de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La fraude, l'annulation du mariage ou la menace d'ordre public peuvent néanmoins faire obstacle au visa."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777207",
+    "numero": "L312-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le droit au visa de retour après vol des documents par le conjoint permet de protéger la continuité du séjour de la victime."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le vol conjugal des documents pendant un séjour à l'étranger avec un titre éligible constitue une configuration très particulière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation aux titres énumérés peut laisser hors de cette garantie une victime titulaire d'un autre document."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777201",
+    "numero": "L312-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le document de voyage associé à un titre ou au document de circulation du mineur permet de justifier la dispense de visa au retour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le retour en France de résidents et de mineurs disposant d'un document de circulation constitue une situation ordinaire de mobilité."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition simplifie les conditions d'admission des titulaires des documents visés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777195",
+    "numero": "L312-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exigence d'autorisation de voyage pour les dispensés de visa oblige à vérifier les formalités applicables avant le déplacement."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'autorisation vise la catégorie étendue des voyageurs exemptés de visa selon le règlement européen."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le défaut d'autorisation de voyage lorsqu'elle est requise peut compromettre l'admission."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777189",
+    "numero": "L313-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exigence d'attestation d'accueil validée permet de préparer la preuve d'hébergement d'un visiteur privé ou familial."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La visite familiale ou privée de courte durée constitue une situation ordinaire de mobilité."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence d'attestation d'accueil exigée peut compromettre l'admission du visiteur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777175",
+    "numero": "L313-8",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les dispenses possibles pour urgence médicale, maladie grave ou obsèques permettent de rechercher une admission malgré l'absence de justificatif."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les exemptions pour circonstances humanitaires, échanges culturels ou urgence concernent des situations spécialisées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition prévoit des possibilités de dispense de justificatif d'hébergement."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777167",
+    "numero": "L321-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'absence et de menace grave délimitent la possibilité de prononcer une interdiction du territoire."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'étranger non résident dont la présence constituerait une menace grave relève d'une configuration spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une interdiction administrative du territoire peut empêcher l'entrée en France pour les motifs graves énumérés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777161",
+    "numero": "L322-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La possibilité d'exécuter l'interdiction par un refus à la frontière oblige à vérifier l'existence de la mesure avant le voyage."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le contrôle à l'entrée d'une personne sous interdiction administrative concerne une situation spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'interdiction administrative peut conduire au refus effectif d'entrée en France."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777159",
+    "numero": "L322-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'exception applicable aux mineurs permet de contester une reconduite d'office fondée sur l'interdiction administrative."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La présence en France malgré une interdiction administrative est une circonstance spécialisée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne majeure présente malgré l'interdiction peut être reconduite d'office à la frontière."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777155",
+    "numero": "L323-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai d'un an pour demander l'abrogation et le rejet implicite après quatre mois permettent de préparer la démarche et sa contestation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande de levée d'une interdiction administrative concerne un groupe circonscrit de personnes."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'attente d'un an et le rejet implicite après quatre mois peuvent prolonger l'obstacle à l'entrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777137",
+    "numero": "L332-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les exceptions relatives à l'asile ou à la protection internationale doivent être repérées avant d'accepter un refus d'entrée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés d'admission à la frontière concernent plusieurs catégories de demandes d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le non-respect des conditions d'admission peut entraîner un refus immédiat d'entrée malgré les exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777135",
+    "numero": "L332-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La motivation écrite, la notification compréhensible et le droit de prévenir un conseil permettent de défendre les droits lors d'un refus d'entrée."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Ces garanties concernent les refus d'entrée quelle que soit la catégorie de voyageur visée."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "Les obligations d'information et d'attention à la vulnérabilité protègent l'intéressé."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777133",
+    "numero": "L332-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'annulation partielle par le Conseil d'État limite le refus aux frontières intérieures et fournit un moyen de contestation essentiel."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La procédure concerne les refus à la frontière Schengen et des vérifications intérieures dans des conditions particulières."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un refus d'entrée demeure possible aux frontières intérieures lors de contrôles rétablis dans les cas de réadmission admissibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777129",
+    "numero": "L333-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le caractère exécutoire d'office du refus d'entrée impose de mobiliser rapidement les garanties de la personne."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'exécution d'un refus d'entrée constitue une étape spécifique des procédures frontalières."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'administration peut procéder d'office au renvoi de la personne refusée à l'entrée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777127",
+    "numero": "L333-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le jour franc et sa protection automatique pour les mineurs isolés imposent de vérifier si le rapatriement peut partir immédiatement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande de délai intervient dans les procédures de refus aux frontières hors frontières terrestres."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'exclusion des refus à la frontière terrestre supprime la garantie du jour franc et peut exposer à un renvoi rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049048932",
+    "numero": "L333-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les destinations autorisées et le recours exclusif aux autorités pour la contrainte permettent de défendre la régularité du réacheminement."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le réacheminement par les transporteurs concerne des situations particulières de refus frontalier."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le retour sans délai et la possibilité de contrainte par les autorités peuvent conduire à un éloignement immédiat."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777111",
+    "numero": "L341-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cas d'arrivée, de transit et de groupe autorisant le placement définissent les conditions essentielles de privation de liberté en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le placement en zone d'attente concerne des arrivées ou transits problématiques plutôt que l'ensemble des démarches d'entrée."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Les situations énumérées permettent un placement privatif de liberté en attente de départ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086452",
+    "numero": "L341-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le plafond de 96 heures, la motivation et l'enregistrement de la notification permettent de contrôler le placement initial."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La décision initiale intervient dans les situations de placement en zone d'attente."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Un placement administratif de 96 heures peut priver la personne de liberté avant la prolongation judiciaire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086448",
+    "numero": "L342-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le contrôle judiciaire après 96 heures et la limite de huit jours sont déterminants pour défendre la liberté de la personne."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La prolongation concerne les personnes dont le placement initial en zone d'attente se poursuit."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le magistrat peut autoriser huit jours supplémentaires de maintien malgré le contrôle de l'exercice des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086416",
+    "numero": "L342-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les huit jours supplémentaires et la prorogation liée à la demande d'asile déterminent la durée possible du maintien et les leviers judiciaires."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le renouvellement exceptionnel après douze jours et la demande tardive d'asile concernent des circonstances étroites."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le renouvellement puis la prorogation d'office de 144 heures peuvent prolonger la privation de liberté."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446889",
+    "numero": "L342-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les délais de jugement de 24 ou 48 heures et les modalités d'audition permettent de surveiller le contrôle judiciaire du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La procédure intervient lorsque le juge est saisi d'une demande de maintien en zone d'attente."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'allongement possible du délai à 48 heures et la décision après avis au conseil peuvent affecter l'effectivité du contrôle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777075",
+    "numero": "L342-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office des irrégularités antérieures impose de soulever ces moyens dès la première audience de prolongation."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La contestation tardive d'une irrégularité lors de la seconde prolongation concerne une étape procédurale spécifique."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'irrecevabilité d'office peut faire perdre un moyen déterminant de contestation du maintien."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446877",
+    "numero": "L342-11",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le délai de dix heures après notification au parquet permet de vérifier la légalité d'un maintien malgré l'ordonnance de libération."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le maintien après une ordonnance mettant fin à la zone d'attente concerne une phase procédurale particulière."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La personne peut rester privée de liberté pendant dix heures malgré une décision favorable sauf décision contraire du procureur."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048447003",
+    "numero": "L342-12",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel sans formalité particulière et le jugement dans les 48 heures offrent une voie essentielle de contrôle du maintien."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel contre les ordonnances de maintien concerne des personnes engagées dans le contentieux de zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'appel et fixe un délai de décision rapide."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777063",
+    "numero": "L342-13",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La possibilité d'effet suspensif dans les dix heures et ses conséquences imposent d'assurer une défense urgente après l'ordonnance."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La demande d'effet suspensif par le parquet concerne une configuration particulière du contentieux de la zone d'attente."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'effet suspensif peut prolonger la privation de liberté jusqu'à la décision au fond malgré une ordonnance favorable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446873",
+    "numero": "L342-16",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation d'un avocat d'office et l'assistance obligatoire du mineur non accompagné permettent de garantir la défense judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Le besoin de conseil dans les procédures de maintien en zone d'attente concerne les étrangers dépourvus de leur propre avocat."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La possibilité de désignation d'office et les garanties du mineur facilitent l'accès à la défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048446868",
+    "numero": "L342-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'accès au dossier et à l'interprète payé par l'État permet de préparer une défense effective devant le magistrat."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces droits concernent les personnes soumises au contrôle judiciaire de la zone d'attente."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La communication du dossier et l'interprète sans frais pour l'étranger protègent ses droits de défense."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777051",
+    "numero": "L342-18",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès à l'avocat, à un tiers, au médecin et à l'alimentation permet de réclamer le respect des besoins essentiels pendant le maintien judiciaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les garanties concernent les personnes temporairement maintenues à disposition de la justice."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition garantit les communications, les soins et l'alimentation pendant cette période."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777041",
+    "numero": "L343-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification compréhensible des droits à l'asile, à la communication et aux soins permet d'exiger leur exercice effectif en zone d'attente."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Ces garanties concernent les personnes placées en zone d'attente quel que soit leur motif d'arrivée."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Les placements simultanés nombreux peuvent retarder l'information sur les droits compte tenu des moyens disponibles."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777039",
+    "numero": "L343-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La désignation sans délai d'un administrateur ad hoc et la représentation du mineur dans toutes les procédures sont essentielles à sa protection."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Les refus d'entrée visant des mineurs sans représentant légal constituent un groupe spécifique de situations."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article impose une représentation protectrice du mineur isolé pendant les procédures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777029",
+    "numero": "L343-6",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'accès des associations et des représentants du HCR permet d'organiser un accompagnement extérieur des personnes maintenues."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'accompagnement associatif en zone d'attente concerne les personnes amenées à exercer leurs droits lors d'un placement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre l'accès à des intervenants humanitaires et de défense des droits."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000048447011",
+    "numero": "L343-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La continuité du maintien lors du transfert et l'information des autorités judiciaires permettent de suivre la situation procédurale de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le transfert après une prolongation ou un renouvellement concerne une circonstance spécialisée de zone d'attente."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'administration peut transférer la personne sans interrompre la mesure privative de liberté en cours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777013",
+    "numero": "L350-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'application du régime d'asile à la frontière aux personnes du livre II sous exceptions permet d'orienter vers les règles appropriées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'asile à la frontière de personnes relevant du régime européen constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article étend la procédure d'asile à la frontière en excluant les mécanismes de détermination et de transfert cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777009",
+    "numero": "L351-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois objets limitatifs de vérification et l'exigence de durée strictement nécessaire permettent de contester un placement injustifié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile présentée à l'entrée sur le territoire constitue une procédure spécifique susceptible de se présenter."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une demande d'asile à la frontière peut donner lieu à un placement privatif de liberté pour les vérifications prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le caractère exceptionnel et les cas limitatifs du placement des mineurs isolés imposent une vérification particulièrement rigoureuse de sa légalité."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le placement exceptionnel d'un mineur isolé demandant l'asile à la frontière vise une combinaison de conditions restrictives."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le texte autorise dans certains cas la privation de liberté d'un mineur non accompagné malgré sa protection renforcée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777005",
+    "numero": "L351-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin du maintien lorsque les garanties procédurales l'exigent et le visa de huit jours permettent de protéger les demandeurs vulnérables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La nécessité de garanties incompatibles avec la zone d'attente concerne un groupe circonscrit de demandeurs à la frontière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le délai de huit jours pour demander l'attestation après régularisation impose une démarche rapide pour poursuivre l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777003",
+    "numero": "L351-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le visa immédiat de huit jours et la demande d'attestation permettent d'assurer la continuité de la démarche après admission au titre de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La régularisation vise les demandeurs admis à l'issue de la procédure d'asile à la frontière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La demande d'attestation doit intervenir dans le délai de huit jours prévu par la règle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776997",
+    "numero": "L352-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs limitatifs de refus d'entrée et la définition du caractère manifestement infondé permettent de contester ce refus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'examen des motifs de refus à la frontière concerne les personnes demandant à entrer au titre de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La compétence d'un autre État, l'irrecevabilité ou le caractère manifestement infondé peuvent faire obstacle à l'admission au titre de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776995",
+    "numero": "L352-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'avis conforme favorable de l'OFPRA, l'accompagnement à l'entretien et ses exceptions constituent des garanties essentielles."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La consultation de l'OFPRA intervient dans les procédures de refus d'entrée au titre de l'asile hors compétence d'un autre État."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La menace grave pour l'ordre public peut permettre au ministre de refuser l'entrée malgré l'avis favorable de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776993",
+    "numero": "L352-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification motivée et compréhensible des voies de recours et du jour franc permet d'organiser la défense contre le refus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification des droits est inhérente aux refus d'entrée au titre de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose des garanties de notification, de communication et d'attention aux vulnérabilités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours administratif juridictionnel contre le refus d'entrée et le transfert éventuel permet de contester les deux décisions."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre le refus d'entrée au titre de l'asile visent une catégorie particulière de contentieux."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article ouvre une voie de recours contre les décisions visées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prorogation de 96 heures à compter du recours et le pouvoir du magistrat d'y mettre fin permettent de surveiller la durée du maintien."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recours déposé dans les quatre derniers jours de la dernière période vise une circonstance procédurale étroite."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépôt du recours dans la période indiquée prolonge d'office le maintien de 96 heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776983",
+    "numero": "L352-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suspension de l'exécution pendant 48 heures puis jusqu'à la décision du juge saisi garantit l'effectivité du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La période d'attente concerne les demandeurs d'asile confrontés au refus d'entrée et au transfert éventuel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'exécution du refus pendant les délais protecteurs prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel dans les quinze jours, son absence d'effet suspensif et les conséquences de l'annulation nécessitent une orientation précise du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel ou l'exécution après jugement concerne une étape spécifique du contentieux d'asile frontalier."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel non suspensif et la possibilité d'exécution d'office après absence de contestation ou d'annulation peuvent conduire au renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de document de séjour au-delà de trois mois et la liste des titres admis permettent de déterminer comment justifier le séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La possession d'un document de séjour concerne les nombreuses catégories d'adultes souhaitant résider durablement en France."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de l'un des documents exigés peut faire obstacle au séjour durable sous réserve des exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776906",
+    "numero": "L411-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de partir après expiration, refus ou retrait du titre permet de repérer une menace directe pesant sur le maintien du séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'expiration et le renouvellement des documents de séjour concernent de nombreuses catégories de résidents étrangers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'expiration sans renouvellement, le refus ou le retrait impose le départ du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059458",
+    "numero": "L411-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les seuils d'absence et l'acquisition d'un statut de résident dans un autre État déterminent la conservation des cartes de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les absences de plusieurs années et les mobilités de résidents de longue durée concernent une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement des durées de résidence hors du territoire pertinent ou l'acquisition du statut ailleurs entraîne l'expiration de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776891",
+    "numero": "L412-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation préalable d'un visa de long séjour conditionne la première délivrance de nombreuses cartes sous réserve des exceptions."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La première délivrance d'une carte temporaire ou pluriannuelle concerne de nombreux motifs ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de visa préalable peut bloquer la première délivrance lorsqu'aucune exception ne s'applique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste précise des dispenses obligatoires de visa préalable permet de défendre notamment les admissions exceptionnelles et les cartes familiales visées."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les dispenses concernent plusieurs voies usuelles de séjour familial, professionnel et de régularisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article dispense de la présentation du visa préalable pour les premières délivrances précisément énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776882",
+    "numero": "L412-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dispense facultative de visa pour les trois cartes citées permet de rechercher une voie de délivrance malgré l'absence de visa préalable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les premières demandes des étudiants, stagiaires et étudiants en mobilité concernés constituent des situations spécifiques mais régulières possibles."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le caractère facultatif de la dérogation peut laisser subsister l'obstacle du visa préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation faite au préfet de délivrer la carte correspondant au visa de long séjour des catégories énumérées permet d'assurer la continuité du séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La délivrance de cartes talent, ICT et étudiant en mobilité après délivrance du visa correspondant concerne un ensemble spécialisé de démarches."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La délivrance obligatoire de la carte correspondante protège les titulaires des visas expressément cités."
+      }
+    }
+  }
+]

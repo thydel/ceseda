@@ -1,0 +1,38 @@
+[
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "critere": "danger",
+    "motif": "Vérifier l'articulation du délai d'appel, de son caractère non suspensif et de l'exécution d'office."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "importance",
+    "motif": "Vérifier la liste des documents admis et les visas conférant les droits attachés aux cartes."
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "critere": "danger",
+    "motif": "Vérifier les réserves et la portée de l'obligation de document de séjour."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "importance",
+    "motif": "Consulter la liste exhaustive des douze catégories dispensées, condensée dans le résumé."
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "critere": "frequence",
+    "motif": "Identifier les catégories précises de séjour et de régularisation concernées."
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "critere": "importance",
+    "motif": "Vérifier les catégories et références exactes des visas ouvrant droit à la carte correspondante."
+  }
+]

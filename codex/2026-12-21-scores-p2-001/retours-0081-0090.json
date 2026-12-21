@@ -1,0 +1,14 @@
+[
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "critere": "danger",
+    "motif": "Vérifier si les cas autorisant exceptionnellement le maintien du mineur sont précisés au-delà des renvois."
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "critere": "importance",
+    "motif": "Vérifier si le délai de recours est précisé dans le texte et contrôler la note d'entrée en vigueur."
+  }
+]

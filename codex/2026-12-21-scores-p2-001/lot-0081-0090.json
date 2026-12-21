@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000048447011",
+    "numero": "L343-11",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La continuité du maintien lors du transfert et l'information des autorités judiciaires permettent de suivre la situation procédurale de l'intéressé."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le transfert après une prolongation ou un renouvellement concerne une circonstance spécialisée de zone d'attente."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'administration peut transférer la personne sans interrompre la mesure privative de liberté en cours."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777013",
+    "numero": "L350-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'application du régime d'asile à la frontière aux personnes du livre II sous exceptions permet d'orienter vers les règles appropriées."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "L'asile à la frontière de personnes relevant du régime européen constitue une situation spécifique."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article étend la procédure d'asile à la frontière en excluant les mécanismes de détermination et de transfert cités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777009",
+    "numero": "L351-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois objets limitatifs de vérification et l'exigence de durée strictement nécessaire permettent de contester un placement injustifié."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La demande d'asile présentée à l'entrée sur le territoire constitue une procédure spécifique susceptible de se présenter."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une demande d'asile à la frontière peut donner lieu à un placement privatif de liberté pour les vérifications prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777007",
+    "numero": "L351-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le caractère exceptionnel et les cas limitatifs du placement des mineurs isolés imposent une vérification particulièrement rigoureuse de sa légalité."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le placement exceptionnel d'un mineur isolé demandant l'asile à la frontière vise une combinaison de conditions restrictives."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le texte autorise dans certains cas la privation de liberté d'un mineur non accompagné malgré sa protection renforcée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777005",
+    "numero": "L351-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La fin du maintien lorsque les garanties procédurales l'exigent et le visa de huit jours permettent de protéger les demandeurs vulnérables."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La nécessité de garanties incompatibles avec la zone d'attente concerne un groupe circonscrit de demandeurs à la frontière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le délai de huit jours pour demander l'attestation après régularisation impose une démarche rapide pour poursuivre l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777003",
+    "numero": "L351-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le visa immédiat de huit jours et la demande d'attestation permettent d'assurer la continuité de la démarche après admission au titre de l'asile."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La régularisation vise les demandeurs admis à l'issue de la procédure d'asile à la frontière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La demande d'attestation doit intervenir dans le délai de huit jours prévu par la règle."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776997",
+    "numero": "L352-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les trois motifs limitatifs de refus d'entrée et la définition du caractère manifestement infondé permettent de contester ce refus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'examen des motifs de refus à la frontière concerne les personnes demandant à entrer au titre de l'asile."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La compétence d'un autre État, l'irrecevabilité ou le caractère manifestement infondé peuvent faire obstacle à l'admission au titre de l'asile."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776995",
+    "numero": "L352-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'avis conforme favorable de l'OFPRA, l'accompagnement à l'entretien et ses exceptions constituent des garanties essentielles."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La consultation de l'OFPRA intervient dans les procédures de refus d'entrée au titre de l'asile hors compétence d'un autre État."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "La menace grave pour l'ordre public peut permettre au ministre de refuser l'entrée malgré l'avis favorable de l'OFPRA."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776993",
+    "numero": "L352-3",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La notification motivée et compréhensible des voies de recours et du jour franc permet d'organiser la défense contre le refus."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La notification des droits est inhérente aux refus d'entrée au titre de l'asile."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition impose des garanties de notification, de communication et d'attention aux vulnérabilités."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049056371",
+    "numero": "L352-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le recours administratif juridictionnel contre le refus d'entrée et le transfert éventuel permet de contester les deux décisions."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les recours contre le refus d'entrée au titre de l'asile visent une catégorie particulière de contentieux."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article ouvre une voie de recours contre les décisions visées."
+      }
+    }
+  }
+]

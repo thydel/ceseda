@@ -30,7 +30,7 @@ Pilotes différés (non exécutés, non validés) :
 
 ## Production du premier deck — P2 hors outre_mer
 
-- [ ] Trois critères, rangs filtrés 1 à 100 — [scores-p2-001](tasks/scores-p2-001.md)
+- [x] Trois critères, rangs filtrés 1 à 100 — [scores-p2-001](tasks/scores-p2-001.md)
 
 Les rangs 101 à 1 136 seront répartis en tâches scores-p2-002 et suivantes
 après mesure du premier lot de production. Une passe par article pour

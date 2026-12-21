@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000052086438",
+    "numero": "L352-7",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La prorogation de 96 heures à compter du recours et le pouvoir du magistrat d'y mettre fin permettent de surveiller la durée du maintien."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "Le recours déposé dans les quatre derniers jours de la dernière période vise une circonstance procédurale étroite."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépôt du recours dans la période indiquée prolonge d'office le maintien de 96 heures."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776983",
+    "numero": "L352-8",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La suspension de l'exécution pendant 48 heures puis jusqu'à la décision du juge saisi garantit l'effectivité du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La période d'attente concerne les demandeurs d'asile confrontés au refus d'entrée et au transfert éventuel."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition interdit l'exécution du refus pendant les délais protecteurs prévus."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776981",
+    "numero": "L352-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'appel dans les quinze jours, son absence d'effet suspensif et les conséquences de l'annulation nécessitent une orientation précise du recours."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "L'appel ou l'exécution après jugement concerne une étape spécifique du contentieux d'asile frontalier."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'appel non suspensif et la possibilité d'exécution d'office après absence de contestation ou d'annulation peuvent conduire au renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562113",
+    "numero": "L411-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de document de séjour au-delà de trois mois et la liste des titres admis permettent de déterminer comment justifier le séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La possession d'un document de séjour concerne les nombreuses catégories d'adultes souhaitant résider durablement en France."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'absence de l'un des documents exigés peut faire obstacle au séjour durable sous réserve des exceptions prévues."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776906",
+    "numero": "L411-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de partir après expiration, refus ou retrait du titre permet de repérer une menace directe pesant sur le maintien du séjour."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'expiration et le renouvellement des documents de séjour concernent de nombreuses catégories de résidents étrangers."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "L'expiration sans renouvellement, le refus ou le retrait impose le départ du territoire."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049059458",
+    "numero": "L411-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les seuils d'absence et l'acquisition d'un statut de résident dans un autre État déterminent la conservation des cartes de résident."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les absences de plusieurs années et les mobilités de résidents de longue durée concernent une situation spécifique de séjour."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Le dépassement des durées de résidence hors du territoire pertinent ou l'acquisition du statut ailleurs entraîne l'expiration de la carte."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776891",
+    "numero": "L412-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La présentation préalable d'un visa de long séjour conditionne la première délivrance de nombreuses cartes sous réserve des exceptions."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La première délivrance d'une carte temporaire ou pluriannuelle concerne de nombreux motifs ordinaires de séjour."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Le défaut de visa préalable peut bloquer la première délivrance lorsqu'aucune exception ne s'applique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049052720",
+    "numero": "L412-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La liste précise des dispenses obligatoires de visa préalable permet de défendre notamment les admissions exceptionnelles et les cartes familiales visées."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Les dispenses concernent plusieurs voies usuelles de séjour familial, professionnel et de régularisation."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article dispense de la présentation du visa préalable pour les premières délivrances précisément énumérées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042776882",
+    "numero": "L412-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dispense facultative de visa pour les trois cartes citées permet de rechercher une voie de délivrance malgré l'absence de visa préalable."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les premières demandes des étudiants, stagiaires et étudiants en mobilité concernés constituent des situations spécifiques mais régulières possibles."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le caractère facultatif de la dérogation peut laisser subsister l'obstacle du visa préalable."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000051562108",
+    "numero": "L412-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation faite au préfet de délivrer la carte correspondant au visa de long séjour des catégories énumérées permet d'assurer la continuité du séjour."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "La délivrance de cartes talent, ICT et étudiant en mobilité après délivrance du visa correspondant concerne un ensemble spécialisé de démarches."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La délivrance obligatoire de la carte correspondante protège les titulaires des visas expressément cités."
+      }
+    }
+  }
+]

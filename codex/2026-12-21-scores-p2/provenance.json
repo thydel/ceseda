@@ -1,0 +1,10 @@
+{
+  "sources": {
+    "out/ceseda-text+local.json": "e21300f83912bea2ff5a211f778bb3f8b7ce531f",
+    "src/ceseda-prompt.yaml": "0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155",
+    "src/ceseda-p2-prompt.yaml": "780c9cba61f1e39ad8afdc56baf3510dc7122f15"
+  },
+  "effectif": 1136,
+  "projection": "e1f968c1ab70a040b6e89000b5d6f7539937abba",
+  "manifest": "328121b51ab9370d39a9196a6dc58f8abaa39138"
+}

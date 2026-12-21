@@ -1,0 +1,14 @@
+[
+  {
+    "id": "LEGIARTI000042777348",
+    "numero": "L240-1",
+    "critere": "danger",
+    "motif": "Vérifier si les exclusions d'asile sont explicitées au-delà des renvois dans la source."
+  },
+  {
+    "id": "LEGIARTI000049056365",
+    "numero": "L251-7",
+    "critere": "importance",
+    "motif": "Vérifier les modalités de recours et l'applicabilité temporelle en nota."
+  }
+]

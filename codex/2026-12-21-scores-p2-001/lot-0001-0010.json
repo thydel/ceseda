@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777615",
+    "numero": "L110-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La définition par l'absence de nationalité française permet de déterminer qui relève du code, y compris les apatrides."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Cette définition traverse toutes les démarches concernant les personnes sans nationalité française."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La définition inclut les apatrides et ne prévoit aucune mesure défavorable spécifique."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777613",
+    "numero": "L110-4",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La primauté du régime du livre II pour les citoyens de l'Union et leurs proches détermine les règles à mobiliser."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les démarches des citoyens européens et de leurs proches constituent un champ familial et de séjour étendu."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "L'application conditionnelle des autres livres peut limiter le bénéfice d'une disposition invoquée hors de son champ."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777611",
+    "numero": "L110-5",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'exclusion des diplomates et consuls de carrière du régime ordinaire hors asile impose une orientation juridique spécifique."
+      },
+      "frequence": {
+        "valeur": 1,
+        "justification": "Le statut diplomatique ou consulaire de carrière délimite une catégorie très particulière."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La limitation du code aux dispositions d'asile écarte les voies ordinaires prévues par les autres livres."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777609",
+    "numero": "L110-6",
+    "local": {
+      "importance": {
+        "valeur": 3,
+        "justification": "Le rappel de l'accès possible à la nationalité quelle que soit la catégorie de séjour permet d'orienter vers le code civil."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les demandes d'orientation vers la nationalité peuvent concerner toutes les catégories de séjour."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La disposition ouvre une perspective d'acquisition de nationalité sans restriction propre ajoutée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777599",
+    "numero": "L121-1",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "Les missions de l'OFII permettent d'orienter les démarches d'accueil, de regroupement, d'asile et de soins vers le service compétent."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "L'OFII intervient dans de nombreuses démarches usuelles d'accueil et de séjour."
+      },
+      "danger": {
+        "valeur": 2,
+        "justification": "La limite de cinq ans de l'action d'intégration peut restreindre l'accompagnement hors apprentissage du français."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777579",
+    "numero": "L121-7",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de l'OFPRA et son indépendance permettent d'orienter la demande de protection et d'en identifier les garanties."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La reconnaissance de l'asile ou de l'apatridie et la protection des bénéficiaires constituent des démarches importantes du public."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'autonomie et l'impartialité de l'Office garantissent l'examen des demandes."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777575",
+    "numero": "L121-9",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les pièces authentiques délivrées par l'OFPRA permettent de suppléer l'absence d'actes d'état civil du pays d'origine."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les documents d'état civil sont nécessaires à de nombreuses démarches civiles des personnes protégées."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La délivrance de pièces authentiques et la dispense de droits facilitent les démarches des personnes protégées."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000049044762",
+    "numero": "L121-17",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le regroupement des démarches France asile et la possibilité de compléter la demande jusqu'à l'entretien structurent la préparation du dossier."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les pôles concernent les démarches ordinaires de demande d'asile là où ils sont déployés."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les exceptions au délai minimal de vingt et un jours peuvent réduire le temps disponible pour compléter et préparer la demande."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777541",
+    "numero": "L131-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La compétence de la CNDA pour les recours désignés permet d'identifier la juridiction à saisir."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les contestations de décisions dans le domaine de l'asile relèvent d'une démarche majeure d'accompagnement."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article désigne la juridiction des recours sans fixer de restriction procédurale propre."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777514",
+    "numero": "L141-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La déclaration initiale de langue et sa valeur probante déterminent les conditions de compréhension des procédures sensibles."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les difficultés linguistiques concernent plusieurs procédures courantes de contrôle ou d'éloignement."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'usage du français en cas de refus et le maintien de la langue déclarée peuvent compromettre la compréhension des actes ultérieurs."
+      }
+    }
+  }
+]

@@ -71,7 +71,7 @@ le téléchargement wget, et pour le PDF pdftotext (poppler-utils).
 
 Si la base SQLite n'existe pas, installer et utiliser
 [legi.py](https://github.com/Legilibre/legi.py), conformément aux commandes
-du [journal](../chatgpt.md#installation-de-legilibre-et-premier-import--reconstitution-a-posteriori).
+du [journal](../2026-12-21-chatgpt.md#installation-de-legilibre-et-premier-import--reconstitution-a-posteriori).
 La version employée est le commit
 `3f29cf3640a6f837fdd83f7ab6d5661aac1d470d`.
 

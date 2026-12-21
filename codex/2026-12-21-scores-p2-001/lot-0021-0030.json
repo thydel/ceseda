@@ -1,0 +1,182 @@
+[
+  {
+    "id": "LEGIARTI000042777394",
+    "numero": "L231-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "La faculté de demander un titre sans obligation de le détenir permet de défendre le séjour du citoyen européen sans carte."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "La question de la preuve du séjour concerne tous les citoyens de l'Union installés en France."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "La dispense de titre et sa délivrance sur demande constituent une garantie de séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777392",
+    "numero": "L231-2",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "L'enregistrement dans les trois mois auprès du maire permet de prévenir une difficulté de preuve de la durée du séjour."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "L'installation habituelle en France est une démarche ordinaire des citoyens européens résidents."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "L'absence d'enregistrement crée une présomption de résidence depuis moins de trois mois susceptible de compromettre des démarches."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777386",
+    "numero": "L232-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le séjour de trois mois sous les seules formalités d'entrée et la condition relative à l'assistance sociale déterminent les droits du nouvel arrivant."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Les séjours de courte durée et l'arrivée des proches constituent des situations ordinaires de mobilité européenne."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "La condition de ne pas devenir une charge déraisonnable peut limiter le droit de séjour de courte durée."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777382",
+    "numero": "L233-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les conditions d'activité, de ressources, d'assurance ou d'études déterminent le droit de séjour européen après trois mois, compte tenu de l'annulation partielle signalée."
+      },
+      "frequence": {
+        "valeur": 5,
+        "justification": "Le séjour durable sous un des motifs énumérés concerne une grande diversité de situations d'installation européenne."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'insuffisance de ressources ou de couverture maladie pour les catégories concernées peut compromettre le droit au séjour."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777380",
+    "numero": "L233-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le rattachement familial à un citoyen remplissant les conditions de séjour ouvre un droit au séjour au proche ressortissant d'un pays tiers."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "Le séjour des conjoints et enfants de citoyens européens relève des démarches habituelles de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "Les conditions de rattachement et de séjour du citoyen peuvent faire obstacle au droit du proche, sous réserve de l'annulation concernant certains enfants."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777378",
+    "numero": "L233-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La reconnaissance possible du droit de séjour des autres proches visés à L200-5 permet d'identifier une voie au-delà du statut familial ordinaire."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les liens privés durables ou de dépendance visés concernent des configurations familiales spécifiques."
+      },
+      "danger": {
+        "valeur": 3,
+        "justification": "Le caractère conditionnel de la reconnaissance peut compromettre la démarche d'un proche qui ne satisfait pas aux exigences du renvoi."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777374",
+    "numero": "L233-5",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "L'obligation de titre à partir de dix-huit ans ou pour travailler dès seize ans et les droits de la carte déterminent le séjour et l'emploi du proche."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La délivrance de cartes aux proches adultes ou actifs de citoyens européens correspond à une démarche ordinaire de séjour familial."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "La non-détention du titre requis peut compromettre le séjour ou l'activité professionnelle des proches concernés."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777368",
+    "numero": "L234-1",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Les cinq années de résidence légale continue ouvrent le séjour permanent et la carte décennale renouvelable de plein droit pour les proches concernés."
+      },
+      "frequence": {
+        "valeur": 4,
+        "justification": "La stabilisation du séjour après plusieurs années concerne les familles européennes durablement installées."
+      },
+      "danger": {
+        "valeur": 4,
+        "justification": "L'exigence de résidence légale et ininterrompue pendant cinq ans peut faire obstacle à l'acquisition du séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777366",
+    "numero": "L234-2",
+    "local": {
+      "importance": {
+        "valeur": 5,
+        "justification": "Le seuil de deux années consécutives d'absence permet d'anticiper la perte du droit au séjour permanent."
+      },
+      "frequence": {
+        "valeur": 3,
+        "justification": "Les départs prolongés suivis d'un retour concernent certains résidents permanents mobiles."
+      },
+      "danger": {
+        "valeur": 5,
+        "justification": "Une absence dépassant deux ans entraîne la perte du droit au séjour permanent."
+      }
+    }
+  },
+  {
+    "id": "LEGIARTI000042777364",
+    "numero": "L234-3",
+    "local": {
+      "importance": {
+        "valeur": 4,
+        "justification": "La dérogation liée à la cessation d'activité permet de rechercher une acquisition anticipée du séjour permanent pour le citoyen et sa famille."
+      },
+      "frequence": {
+        "valeur": 2,
+        "justification": "La cessation d'activité avant satisfaction des conditions ordinaires de séjour permanent constitue un cas spécialisé."
+      },
+      "danger": {
+        "valeur": 0,
+        "justification": "L'article prévoit une dérogation favorable aux conditions ordinaires d'acquisition du séjour permanent."
+      }
+    }
+  }
+]

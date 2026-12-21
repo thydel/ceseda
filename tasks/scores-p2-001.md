@@ -80,3 +80,24 @@ Use targeted full-text fallback only when needed and record its reason.
 No exploratory or repeat passes. Stop after the 100 validated articles.
 Do not start another task, merge, or run git add, commit or push.
 ```
+
+
+## Bilan du 21 décembre 2026
+
+100 articles, 300 valeurs motivées et validées, dix checkpoints.
+Rangs filtrés 1 à 100, L110-3 (LEGIARTI000042777615) à
+L412-4 (LEGIARTI000051562108). Prochain id LEGIARTI000042776874
+(L412-5, rang 101). Dossier commun `codex/2026-12-21-scores-p2/`,
+[provenance](../codex/2026-12-21-scores-p2/provenance.json),
+[projection](../codex/2026-12-21-scores-p2/projection.json) et
+[manifeste](../codex/2026-12-21-scores-p2/manifest.json).
+Dossier individuel `codex/2026-12-21-scores-p2-001/` :
+[scores](../codex/2026-12-21-scores-p2-001/scores.json),
+[retours](../codex/2026-12-21-scores-p2-001/retours.json),
+[rapport](../codex/2026-12-21-scores-p2-001/rapport.md).
+
+35 720 caractères de résumé, 15 168 de texte et nota en retour ciblé.
+19 retours par critère sur 15 articles, un null justifié en danger.
+Durée jusqu'à la validation assemblée : 4 min 44 s. Quotas 5 h et
+hebdomadaire avant/après, reset, configuration exacte du modèle et
+crédits à compléter si observables. Arrêt après validation du lot.
