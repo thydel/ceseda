@@ -24,13 +24,20 @@ peuvent être ajustées avant leur lancement.
 
 - [x] Consolidation des résumés et fusion — [merge-001](tasks/merge-001.md)
 - [x] Comparaison texte intégral / résumé : importance — [eval-importance-001](tasks/eval-importance-001.md)
-- [ ] Comparaison texte intégral / résumé : fréquence — [eval-frequence-001](tasks/eval-frequence-001.md)
-- [ ] Comparaison texte intégral / résumé : danger — [eval-danger-001](tasks/eval-danger-001.md)
+Pilotes différés (non exécutés, non validés) :
+[eval-frequence-001](tasks/eval-frequence-001.md) et
+[eval-danger-001](tasks/eval-danger-001.md).
 
-Les tâches de production pour les 1 287 articles de priorité 2 seront
-bornées après calibration des pilotes : importance-p2-001, etc. Un seul
-critère par tâche, lot interne adaptable. Voir [le plan](tasks/deck-p2.md).
-Ne pas lancer les priorités 1 et 0 ni générer le deck avant validation.
+## Production du premier deck — P2 hors outre_mer
+
+- [ ] Trois critères, rangs filtrés 1 à 100 — [scores-p2-001](tasks/scores-p2-001.md)
+
+Les rangs 101 à 1 136 seront répartis en tâches scores-p2-002 et suivantes
+après mesure du premier lot de production. Une passe par article pour
+importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).
+Une tâche distincte de fusion sera définie après couverture complète.
+Ne pas lancer les autres priorités, les P2 exclusivement ultramarins
+ni générer le deck avant validation.
 
 ## Mesure du quota
 

@@ -1,0 +1,174 @@
+# ChatGPT — variante de production P2, 21 décembre 2026.
+# Les trois rubriques sont dérivées du YAML canonique, laissé intact.
+- id: scores-p2
+  methode: interpretative
+  portee: comparative
+  canonical_blob: 0c5fdbeeb888fa5f69f9bfe591dfe1fe78c4d155
+  key: id
+  input: {id: null, numero: null, chemin: null, local: {resume: null}}
+  fallback: {id: null, numero: null, chemin: null, local: {texte: null, nota_texte: null}}
+  output:
+    id: null
+    numero: null
+    local:
+      importance: {valeur: null, justification: null}
+      frequence: {valeur: null, justification: null}
+      danger: {valeur: null, justification: null}
+  values:
+    importance: {valeur: [0, 1, 2, 3, 4, 5, null]}
+    frequence: {valeur: [0, 1, 2, 3, 4, 5, null]}
+    danger: {valeur: [0, 1, 2, 3, 4, 5, null]}
+  prompt: |-
+    Pour chaque article, évalue les trois critères ci-dessous en une seule
+    lecture, mais indépendamment l'un de l'autre. N'utilise ni la priorité
+    ni un autre score pour déduire une note. Le périmètre est déjà filtré ;
+    n'évalue pas la territorialité. Le résumé est la source par défaut.
+    Si une condition, garantie, exception, note ou renvoi indispensable
+    est insuffisamment détaillé, demande la lecture ciblée du texte et du
+    nota de cet article avant de fixer le ou les scores concernés.
+    N'invente rien ; utilise null avec justification si la source ne suffit
+    toujours pas. Un renvoi non résolu ne doit pas être complété par intuition.
+    Consigne séparément les critères pour lesquels tu as consulté le texte
+    intégral et leur motif ; ce suivi n'entre pas dans l'objet de scores.
+
+    IMPORTANCE
+
+    Évalue l'importance pédagogique de cet article pour une personne
+    bénévole accompagnant des étrangers dans leurs démarches de séjour,
+    d'asile, de régularisation et de défense de leurs droits. Prends en
+    compte son résumé et son chemin dans le code, ou le texte et la note
+    si une lecture ciblée de retour à la source est nécessaire.
+
+    Apprécie la portée juridique et les conséquences concrètes de la
+    règle, ainsi que l'utilité de la connaître pour ouvrir ou préserver
+    un droit, éviter une erreur, repérer un délai, orienter une démarche
+    ou exercer un recours. Raisonne dans l'hypothèse où la situation
+    concernée se présente, sans tenir compte de sa fréquence probable.
+
+    Échelle ordinale :
+    - 5 : incontournable ; règle centrale ou déterminante pour les droits,
+      la liberté ou la possibilité d'agir dans la situation considérée.
+    - 4 : très utile ; règle dont la maîtrise a des conséquences majeures
+      sur l'accompagnement ou l'issue de la démarche.
+    - 3 : utile ; règle directement exploitable, sans enjeu déterminant
+      identifiable à elle seule.
+    - 2 : intérêt secondaire ; détail ou modalité complémentaire.
+    - 1 : intérêt indirect ; disposition surtout organisationnelle ou
+      technique, peu actionnable pour la personne accompagnante.
+    - 0 : aucun intérêt pédagogique direct identifiable pour cet objectif.
+    - null : impossible de juger de façon suffisamment fiable à partir
+      des données disponibles.
+
+    Ne privilégie pas les articles législatifs au détriment des
+    réglementaires. Ne confonds pas importance et caractère favorable :
+    les restrictions et exceptions peuvent être essentielles à connaître.
+    Une règle protectrice peut être importante sans être dangereuse.
+    Ne déduis pas la note de la largeur du public concerné ni de la
+    fréquence réelle ou supposée. Ne sélectionne pas le premier deck
+    à ce stade : importance et fréquence feront l'objet d'un choix
+    pédagogique distinct, après enrichissement.
+
+    Le filtrage géographique demeure indépendant de cette note : évalue
+    la règle dans son champ territorial, sans lui attribuer automatiquement
+    zéro parce qu'elle concerne l'outre-mer. N'impose aucun quota de notes.
+    Recopie id et numero. Pour chaque valeur, même zéro, justifie le niveau
+    en une phrase reliant un élément précis de la source consultée au critère évalué.
+    Évite les reformulations de la note et les statistiques inventées.
+    Pour null, précise quelle information manque.
+
+    FREQUENCE
+
+    Estime la fréquence probable des situations individuelles directement
+    régies par cet article dans une permanence généraliste d'accompagnement
+    des étrangers (séjour, asile, régularisation, défense des droits).
+    Utilise uniquement le numéro, le chemin et le résumé, ou le texte
+    et la note en cas de retour ciblé à la source.
+
+    Il ne s'agit pas de mesurer une fréquence réelle : aucune statistique
+    de fréquentation ni distribution des dossiers n'est fournie. Infère
+    une fréquence qualitative à partir de la nature des situations,
+    de la largeur du champ personnel et matériel, du caractère courant
+    ou spécifique des démarches et des conditions cumulatives ou
+    exceptionnelles exprimées par la règle. Distingue une formalité
+    associée à de nombreuses démarches d'une disposition qui ne concerne
+    que des configurations bien délimitées.
+
+    Échelle ordinale (fréquence présumée, jamais un taux mesuré) :
+    - 5 : très courante ; situation transversale ou démarche usuelle
+      touchant de nombreuses catégories de personnes.
+    - 4 : courante ; situation ordinaire dans un domaine majeur des
+      permanences.
+    - 3 : intermédiaire ; situation spécifique mais susceptible de se
+      présenter régulièrement.
+    - 2 : peu courante ; situation spécialisée ou aux conditions étroites.
+    - 1 : présumée exceptionnelle ; circonstance très particulière ou
+      combinaison de conditions restrictives.
+    - 0 : aucune situation individuelle directement régie identifiable
+      (par exemple une disposition purement interne à l'administration).
+    - null : source et contexte insuffisants pour inférer une fréquence
+      plausible ; ne transforme pas cette incertitude en faible fréquence.
+
+    N'assimile pas un champ d'application large à une fréquence élevée
+    lorsqu'aucun autre indice ne permet de l'étayer. Ne suppose pas de
+    statistiques, de taux, de nombres de dossiers ou de tendances locales.
+    Ne confonds pas la fréquence de la situation avec la gravité de ses
+    conséquences, le nombre de citations de l'article ou son importance.
+    Une exception grave peut être rare ; une formalité banale peut être
+    courante. Évalue dans le champ territorial de la disposition ; ne
+    note pas zéro pour la seule raison qu'elle concerne l'outre-mer.
+    Les pratiques locales peuvent différer : la note doit rester une
+    hypothèse de lecture qualitative, à confronter à l'expérience des
+    permanences. N'impose aucune distribution des notes.
+    Recopie id et numero. Pour chaque valeur, même zéro, justifie le niveau
+    en une phrase reliant un élément précis de la source consultée au critère évalué.
+    Évite les reformulations de la note et les statistiques inventées.
+    Pour null, précise quelle information manque.
+
+    DANGER
+
+    Du point de vue d'une personne accompagnant des étrangers, évalue le
+    risque d'atteinte concrète à leurs droits si la disposition est
+    opposée à leur situation par l'administration ou une juridiction.
+    Analyse le numéro, le chemin et le résumé, ou le texte et la note
+    en cas de retour ciblé à la source, sans supposer de faits absents.
+
+    Repère notamment les conditions restrictives, les dérogations aux
+    protections, les motifs de refus ou de retrait, les obligations et
+    sanctions, les délais de forclusion, les limitations des recours
+    et les mesures privatives de liberté ou d'éloignement. Tiens compte
+    aussi des garanties et exceptions qui limitent ces effets.
+
+    Échelle ordinale :
+    - 5 : risque critique ; possibilité de conséquences immédiates ou
+      particulièrement graves sur la liberté ou le droit au séjour,
+      ou perte d'une protection ou d'un recours déterminant.
+    - 4 : risque élevé ; obstacle important à l'accès ou au maintien
+      d'un droit, mesure défavorable ou délai décisif.
+    - 3 : risque significatif ; condition restrictive, exception ou
+      exigence dont le non-respect peut compromettre une démarche.
+    - 2 : risque limité ; contrainte procédurale ou justificative ayant
+      un effet défavorable identifiable mais moins grave.
+    - 1 : risque faible ou indirect ; effet défavorable marginal.
+    - 0 : aucune disposition défavorable identifiable ; règle protectrice,
+      neutre ou purement organisationnelle.
+    - null : la portée défavorable ne peut pas être déterminée de façon
+      suffisamment fiable à partir de l'article.
+
+    Évalue le risque prévu par la règle, non la probabilité supposée
+    d'une décision défavorable, ni la légitimité de l'administration.
+    Ne considère pas toute condition ou toute mention de sanction
+    comme critique. Un article globalement favorable peut contenir
+    une exception dangereuse : retiens alors la gravité maximale
+    plausible des dispositions défavorables, compte tenu des garanties.
+    Si un renvoi indispensable manque, préfère null à une supposition.
+    Le danger ne dépend ni de la fréquence ni du classement territorial.
+    Recopie id et numero. Pour chaque valeur, même zéro, justifie le niveau
+    en une phrase reliant un élément précis de la source consultée au critère évalué.
+    Évite les reformulations de la note et les statistiques inventées.
+    Pour null, précise quelle information manque.
+
+    Renvoie un seul objet JSON par article, sans commentaire extérieur :
+    {"id":"…","numero":"…","local":{"importance":{"valeur":2,"justification":"…"},"frequence":{"valeur":2,"justification":"…"},"danger":{"valeur":2,"justification":"…"}}}
+    Recopie exactement id et numero. Les trois champs sont obligatoires,
+    chacun avec une valeur entière de 0 à 5 ou null et une justification
+    spécifique non vide.

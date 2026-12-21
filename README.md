@@ -60,10 +60,11 @@ jq 'group_by(.local.priorite.valeur) | map({priorite: .[0].local.priorite.valeur
   commandes, provenance et distinction entre les opérations déjà testées
   et celles à venir.
 - [Spécification des enrichissements](src/ceseda-prompt.yaml) : projections,
-  schémas de sortie, critères et prompts rejouables.
-- [Suivi des tâches](tasks.md) et [plan initial du premier deck](tasks/deck-p2.md) :
-  état des traitements. La réorientation récente est consignée dans le
-  journal courant ; les fiches et directives restent à adapter.
+  schémas de sortie, critères et prompts rejouables ;
+  [variante de production P2](src/ceseda-p2-prompt.yaml) sur les résumés.
+- [Suivi des tâches](tasks.md) et [plan du premier deck](tasks/deck-p2.md) :
+  état des traitements et plan révisé. La prochaine tâche de production
+  est [scores-p2-001](tasks/scores-p2-001.md).
 - [Instructions pour les agents](AGENTS.md) et [artefacts Codex](codex/) :
   déroulement des traitements supervisés et reprise par lots.
 

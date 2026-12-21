@@ -12,9 +12,11 @@ canonique. Ne pas charger les autres entrées inutilement.
 Le registre [tasks.md](tasks.md) définit les tâches autorisées et leurs
 fiches dans tasks/. Exécuter uniquement l'id demandé, dans les bornes de
 sa fiche. Un enrichissement complet peut nécessiter plusieurs tâches.
-Achever resume sur le corpus complet. Après consolidation et validation
-explicite de l'entrée résumé, traiter les critères comparatifs d'abord sur
-les articles de priorité 2 ; voir [le plan](tasks/deck-p2.md). Les tailles
+Les résumés sont consolidés. Pour la production scores-p2, appliquer la
+variante [ceseda-p2-prompt.yaml](src/ceseda-p2-prompt.yaml) : trois critères
+par article à partir du résumé, avec retour ciblé au texte si nécessaire.
+Traiter les P2 non exclusivement ultramarins ; voir [le plan](tasks/deck-p2.md).
+Les critères et échelles canoniques restent inchangés. Les tailles
 et périmètres des tâches sont définis dans tasks.md et dans leurs fiches.
 Type, territorialité et priorité sont déjà produits ; les préserver.
 Ne pas régénérer le corpus ni télécharger les archives LEGI.
@@ -55,7 +57,8 @@ dupliquer le code ou les données. Les checkpoints et résultats propres
   statistiques. Sélectionner la priorité uniquement si la fiche définit
   ce périmètre ; ne jamais déduire une note de ce classement. Les rangs
   sont alors ceux de la projection filtrée, conservée dans l'ordre source.
-  Ne pas filtrer selon la territorialité avant la sélection du deck.
+  Exception explicite : les tâches scores-p2 excluent outre_mer dès la
+  projection, sans déduire aucun score de cette sélection.
 - Utiliser des contrôles programmatiques réutilisables, sans réécrire les
   mêmes scripts ni relire l'ensemble des résultats à chaque petit lot.
 - Sauvegarder chaque lot validé dans le dossier de travail de la tâche, avec écriture
@@ -92,7 +95,9 @@ cocher la tâche dans tasks.md seulement après validation de son périmètre.
 ## Validation finale et arrêt
 
 Pour chaque tâche, produire son JSON de lot dans le dossier codex, dans
-l'ordre source, avec une entrée par article du périmètre. Ne produire le
+l'ordre source, avec une entrée par article du périmètre. Pour scores-p2,
+chaque entrée contient les trois scores et justifications ; documenter
+séparément les retours au texte par id et critère. Ne produire le
 fichier final indiqué par file dans le YAML qu'après couverture complète,
 assemblage et contrôle de tous les lots. Contrôler globalement les couples
 id/numero, l'unicité, la couverture, la structure, les valeurs autorisées,
@@ -101,8 +106,8 @@ Pour les tâches à périmètre P2, vérifier la couverture exacte de la
 projection, sans exiger celle du corpus complet à ce stade.
 Distinguer absence de résultat, null autorisé et zéro. Vérifier la cohérence
 sémantique entre lots et signaler les limites, notamment pour les annexes.
-Comparer les 158 résultats historiques du critère, s'ils existent, et
-documenter les révisions sans écraser les fichiers historiques.
+Pour scores-p2, reporter les comparaisons historiques au bilan global
+plutôt que les répéter à chaque lot. Ne pas écraser les fichiers historiques.
 
 À la fin de l'enrichissement complet, finaliser le bilan indiqué par result dans le YAML : méthode, provenance,
 effectifs, distribution, contrôles, exemples, révisions et limites.

@@ -113,3 +113,19 @@ encore adaptés. Ne lancer aucune tâche de production selon cette nouvelle
 stratégie avant mise en cohérence de ces fichiers. Préserver les pilotes
 et les journaux antérieurs, ainsi que les quatre fichiers historiques
 partiels.
+
+## Préparation de la production — 21 décembre 2026
+
+Le [plan P2 révisé](tasks/deck-p2.md) et les directives sont en cohérence
+avec la nouvelle stratégie. Le YAML canonique demeure inchangé ; la
+[variante de production](src/ceseda-p2-prompt.yaml) spécifie les trois
+critères en passe unique et le retour ciblé au texte. L'outil
+[scores-p2.py](src/scores-p2.py) projette le périmètre et valide les
+triplets en réutilisant les contrôles existants. La première tâche
+[scores-p2-001](tasks/scores-p2-001.md) couvre les 100 premiers rangs
+filtrés. Les autres bornes seront fixées après mesure du quota. Aucun
+score n'a été produit lors de cette préparation. Les deux pilotes
+restants sont différés et non marqués validés.
+Le YAML a été analysé et l'outil testé sur un corpus synthétique de
+2 498 objets : effectif filtré, contrôle positif et rejet d'une valeur
+booléenne. Le test sur le corpus réel reste à effectuer au lancement.
