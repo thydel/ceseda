@@ -9,6 +9,9 @@ comparatif. Les volumes, justifications et contextes ne sont pas identiques.
 Relever quotas 5 h et hebdomadaire avant/après, reset, modèle, durée,
 crédits éventuels. Ne pas engager de crédits supplémentaires.
 
+- 5-hour limit 20% left
+- Weekly limit 28% left
+
 ## Sources et projection
 
 Suivre [AGENTS.md](../AGENTS.md) et [le plan révisé](deck-p2.md).
