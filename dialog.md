@@ -17,9 +17,23 @@ date -Iminutes
 
 - This MD section are store newest first
 
+# Deck
+
+## 2026-12-22T22:56+01:00 THIS
+
+### ME
+
+- new task
+- use ceseda-deck-001.json to generate first desk
+- for recto change `.chemin` to `.chemin[3:]` (first 3 elts are common to all items)
+- propose a way to map json ton two text only entry
+- use basic CSV `"Line 1\nLine 2";"Line 1\nLine 2"`
+
+### You
+
 # Conventions
 
-## 2026-12-22T21:31+01:00 THIS
+## 2026-12-22T21:31+01:00
 
 ### Me
 
