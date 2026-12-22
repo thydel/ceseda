@@ -3,6 +3,8 @@
 **TL;DR :** Extraire les 298 articles du livre IV, titre II, déjà évalués
 dans le corpus P2 léger, puis produire une carte par article. Aucun LLM.
 
+Responsable : user. Préparation : [deck-001-prepare](deck-001-prepare.md).
+
 ## Exécution
 
 Depuis la racine du dépôt :
@@ -34,6 +36,7 @@ Attendu sur l'instantané actuel : 298 articles distincts, 298 cartes dans
 le même ordre, une fréquence indéterminée. Pas de filtrage supplémentaire,
 pas de pondération ni de génération du paquet Anki (.apkg) à ce stade.
 Les cibles Make reposent sur les dépendances de fichiers et n'écrasent
-les sorties qu'après réussite de jq. Test sur le JSON réel du dépôt : 298 identifiants uniques, 298 cartes,
-ordre identique au filtre de Thierry, un null en fréquence ; deuxième
-make deck sans recette. La production sur le poste de Thierry reste à faire.
+les sorties qu'après réussite de jq. Tests de préparation : voir la fiche
+liée ci-dessus. Production effectuée par Thierry ; les deux sorties
+[extraction](../out/ceseda-deck-001-extract.json) et
+[cartes](../out/ceseda-deck-001.json) sont présentes dans le dépôt.

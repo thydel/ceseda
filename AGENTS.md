@@ -1,5 +1,38 @@
 # CESEDA — Instructions de reprise pour Codex
 
+## Conventions de dialogue et de tâches
+
+Le [dialogue courant](dialog.md) est une boucle de discussion : lire la
+section pertinente, analyser, commenter (y compris les critiques et
+suggestions), puis proposer une mise en œuvre sous `### You`. Compléter
+cette réponse et la committer/pousser ne constitue pas une tâche et ne
+requiert aucune approbation supplémentaire. Cette exception est limitée
+à la réponse de dialogue, pas à l'exécution de la proposition.
+Attendre l'accord de Thierry avant cette exécution.
+
+Toute demande approuvée (web ou dialogue) qui conduit à un changement
+du dépôt donne lieu à une ou plusieurs tâches selon les livrables
+distincts. Les inscrire dans [tasks.md](tasks.md) et créer leurs fiches :
+objectif, entrées, sorties, critères de validation et dépendances utiles.
+Indiquer le responsable dans le registre :
+
+- (chatgpt) : modifications du dépôt par ChatGPT.
+- (codex) : fiche contenant les directives ou le prompt à exécuter par Codex.
+- (user) : commande à lancer ou autre production à réaliser par Thierry.
+
+Séparer préparation et exécution lorsqu'elles relèvent de responsables
+différents. Les tâches relatives aux conventions, directives et à la
+structure du dépôt sont des méta-tâches ; les déduire des demandes
+approuvées et les inscrire dans la section dédiée. La tenue du registre,
+des fiches et du journal fait partie de la tâche correspondante, sans
+créer de tâches récursives. Ne pas reconstituer artificiellement une
+liste exhaustive des tâches historiques.
+
+Pour chaque nouvelle tâche, actualiser le journal courant, ajouter si
+utile une cible au Makefile principal et la documentation nécessaire.
+Les tâches sans traitement d'articles n'ont pas à produire de JSON ni
+à créer de dossier codex/.
+
 ## Sources et périmètre
 
 Lire la section pertinente de [chatgpt.md](chatgpt.md), l'entrée demandée
@@ -23,7 +56,7 @@ Ne pas régénérer le corpus ni télécharger les archives LEGI.
 
 ## Espace de travail
 
-Pour chaque tâche, créer codex/YYYY-MM-DD-<task_id>/ à la date de son
+Pour chaque tâche Codex d'enrichissement, créer codex/YYYY-MM-DD-<task_id>/ à la date de son
 premier lancement. Y conserver scripts, notes, projections utiles,
 checkpoints et résultat du lot ; réutiliser ce dossier lors des reprises.
 Indiquer son chemin dans la fiche. Ces artefacts sont destinés à Git,
@@ -109,13 +142,17 @@ Pour faciliter la supervision de Thierry, documenter à deux niveaux :
   aussi pour les comptes rendus de fin de tâche ; n'ajouter aucune inférence
   ou lecture du corpus uniquement pour fabriquer le TL;DR.
 
+Lorsqu'un Markdown possède déjà une table des matières, la mettre à jour
+si ses titres changent ou si une section est ajoutée (convention Pandoc
+indiquée dans les documents concernés). Ne pas en imposer une aux autres.
+
 Après modification de liens, de titres ou réorganisation des fichiers,
 exécuter `make check-links` depuis le projet. Corriger les liens locaux
 invalides avant de présenter le bilan ; contrôle hors ligne, sans LLM.
 
 ## Budget et arrêt par tâche
 
-Lire l'estimation de quota de la fiche avant exécution. Ne pas acheter
+Lire l'estimation de quota de la fiche avant exécution, si applicable. Ne pas acheter
 de crédits ni autoriser de dépenses supplémentaires. Thierry relève
 le quota avant/après ; ne pas inventer ces mesures. Consigner durée,
 effectif, volume traité et éventuel blocage. Arrêter à la borne de la
@@ -124,7 +161,7 @@ cocher la tâche dans tasks.md seulement après validation de son périmètre.
 
 ## Validation finale et arrêt
 
-Pour chaque tâche, produire son JSON de lot dans le dossier codex, dans
+Pour chaque tâche d'enrichissement par lots, produire son JSON de lot dans le dossier codex, dans
 l'ordre source, avec une entrée par article du périmètre. Pour scores-p2,
 chaque entrée contient les trois scores et justifications ; documenter
 séparément les retours au texte par id et critère. Ne produire le
@@ -146,5 +183,6 @@ sans les inventer. Présenter le bilan et s'arrêter, même si d'autres
 enrichissements restent à produire.
 
 Respecter la politique Git de la racine : demander avant git add et commit,
-et avant tout push. Ne fusionner les enrichissements que sur demande
+et avant tout push, sauf pour la réponse de dialogue sous You, autorisée
+sans approbation supplémentaire. Cette exception ne couvre aucun autre fichier. Ne fusionner les enrichissements que sur demande
 explicite d'une tâche de fusion ; ne pas produire le deck sans autorisation.

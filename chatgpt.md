@@ -27,6 +27,7 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
     -   [Fusion finale P2 et mesure de compression — 21 décembre 2026](#fusion-finale-p2-et-mesure-de-compression--21-décembre-2026)
     -   [Projection légère et lien Légifrance — 21 décembre 2026](#projection-légère-et-lien-légifrance--21-décembre-2026)
     -   [Premier deck : livre IV, titre II — 22 décembre 2026](#premier-deck--livre-iv-titre-ii--22-décembre-2026)
+    -   [Conventions de dialogue et de tâches — 22 décembre 2026](#conventions-de-dialogue-et-de-tâches--22-décembre-2026)
 
 # CESEDA — Journal de travail
 
@@ -359,3 +360,17 @@ différée ; les résumés restent des aides pédagogiques expérimentales.
 Test sur le corpus réel : 298 articles et cartes, ordre identique au
 filtre original, une fréquence null préservée. Make ne relance rien au
 second passage. Les sorties ne sont pas commitées : à produire localement.
+
+## Conventions de dialogue et de tâches — 22 décembre 2026
+
+**TL;DR :** La boucle de dialogue sous You peut être publiée sans accord
+supplémentaire et n'est pas une tâche. Les modifications de fond restent
+soumises à approbation. Chaque tâche a un responsable explicite :
+chatgpt, codex ou user ; les méta-tâches sont également enregistrées.
+
+La [méta-tâche meta-conventions-001](tasks/meta-conventions-001.md)
+formalise dans [AGENTS.md](AGENTS.md) les conventions approuvées.
+Le [registre](tasks.md) distingue la préparation du premier deck
+par ChatGPT et sa production locale, achevée par Thierry. Actualiser
+les TOC existantes lors de l'ajout de sections. Aucun changement de
+données ni nouvelle inférence.

@@ -103,3 +103,9 @@ task register by owner (without rewriting historical results), split
 the current deck preparation from the user's local production if
 needed, and update chatgpt.md. Verify the Markdown links. No new
 enrichment and no generated JSON changes.
+
+**Clarification accepted:** the dialog loop (answering under You),
+including committing and pushing that answer, is not a task and does
+not require approval. Implementation of the proposed changes does.
+Thierry approved the implementation; see
+[meta-conventions-001](tasks/meta-conventions-001.md).
