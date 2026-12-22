@@ -8,10 +8,14 @@ date -Iminutes
 -->
 
 -   [Notes](#notes)
--   [Conventions](#conventions)
-    -   [2026-12-22T21:31+01:00 THIS](#2026-12-22t21310100-this)
-        -   [Me](#me)
+-   [Deck](#deck)
+    -   [2026-12-22T22:56+01:00 THIS](#2026-12-22t22560100-this)
+        -   [ME](#me)
         -   [You](#you)
+-   [Conventions](#conventions)
+    -   [2026-12-22T21:31+01:00](#2026-12-22t21310100)
+        -   [Me](#me-1)
+        -   [You](#you-1)
 
 # Notes
 
@@ -30,6 +34,51 @@ date -Iminutes
 - use basic CSV `"Line 1\nLine 2";"Line 1\nLine 2"`
 
 ### You
+
+**TL;DR:** Yes: export a two-column UTF-8 semicolon CSV, one record per
+card, ready for Anki Basic. One correction before shortening the path:
+the 298 selected articles actually span two titles.
+
+The original regex match("Titre II") also matches "Titre III". The
+existing deck contains:
+
+- 211 cards: Titre II — CATÉGORIES DE TITRES DE SÉJOUR.
+- 87 cards: Titre III — PROCÉDURE ADMINISTRATIVE.
+
+The first component also differs between legislative and regulatory
+articles, although the article number usually identifies the part.
+Livre IV is common. All 298 paths have more than three components.
+
+I suggest retaining the 298 already selected for this first test,
+unless you intended only the 211 Title II articles. If retaining both
+titles, include the title as a short label on the front (or omit it
+if you explicitly prefer chemin[3:]). Leave the source JSON intact.
+
+Proposed mapping:
+
+- Front: article number, then one line per selected path component.
+- Back: summary, newline, "Importance : 5 | Danger : 4 | Fréquence : 5"
+  (display null as "indéterminée", not zero), newline, Légifrance URL.
+
+Use real LF characters inside quoted fields rather than literal
+backslash-n. Escape embedded double quotes by doubling them.
+A standard CSV writer (Python csv, delimiter semicolon, QUOTE_ALL)
+handles this automatically. Anki supports multiline quoted fields;
+HTML is unnecessary for this first version. See
+[Anki text import documentation](https://docs.ankiweb.net/importing/text-files.html).
+Import as Basic, map columns to Front and Back, choose semicolon, and
+verify the preview. No .apkg or extra dependency at this stage.
+
+Proposed tasks after approval:
+
+- deck-001-csv-prepare (chatgpt): exporter, Make target deck-csv,
+  journal, task files, automated CSV round-trip and count check.
+- deck-001-csv (user): make deck-csv, then import
+  out/ceseda-deck-001.csv into Anki and test the cards.
+
+Decision requested: retain the 298 cards, or restrict to the 211
+Title II cards? If retaining 298, keep the short title label, or
+strictly use chemin[3:] as requested?
 
 # Conventions
 
