@@ -80,6 +80,11 @@ Decision requested: retain the 298 cards, or restrict to the 211
 Title II cards? If retaining 298, keep the short title label, or
 strictly use chemin[3:] as requested?
 
+**Decision:** Thierry confirms Title II only (211 cards). The correction
+is tracked in [deck-001-fix-001](tasks/deck-001-fix-001.md);
+regenerate with make deck before exporting CSV. The original proposal
+for the CSV remains to be approved.
+
 # Conventions
 
 ## 2026-12-22T21:31+01:00

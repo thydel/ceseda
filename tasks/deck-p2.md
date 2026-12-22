@@ -67,3 +67,7 @@ Thierry retient les 298 articles du livre IV, titre II, dans la projection
 P2 légère, sans autre seuil de scores. Voir [deck-001](deck-001.md) pour
 l'extraction et le format du premier JSON de cartes. La production du paquet
 Anki constitue une étape distincte.
+
+**Rectificatif :** le motif initial incluait aussi 87 articles du titre III.
+Thierry confirme le titre II uniquement, soit 211 articles. Voir
+[deck-001-fix-001](deck-001-fix-001.md).

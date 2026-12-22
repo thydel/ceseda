@@ -28,6 +28,7 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
     -   [Projection légère et lien Légifrance — 21 décembre 2026](#projection-légère-et-lien-légifrance--21-décembre-2026)
     -   [Premier deck : livre IV, titre II — 22 décembre 2026](#premier-deck--livre-iv-titre-ii--22-décembre-2026)
     -   [Conventions de dialogue et de tâches — 22 décembre 2026](#conventions-de-dialogue-et-de-tâches--22-décembre-2026)
+    -   [Correction du périmètre du premier deck — 22 décembre 2026](#correction-du-périmètre-du-premier-deck--22-décembre-2026)
 
 # CESEDA — Journal de travail
 
@@ -374,3 +375,16 @@ Le [registre](tasks.md) distingue la préparation du premier deck
 par ChatGPT et sa production locale, achevée par Thierry. Actualiser
 les TOC existantes lors de l'ajout de sections. Aucun changement de
 données ni nouvelle inférence.
+
+## Correction du périmètre du premier deck — 22 décembre 2026
+
+**TL;DR :** Le motif Titre II sélectionnait également le titre III :
+211 + 87 = 298 articles. Thierry confirme l'exclusion du titre III.
+Le filtre corrigé délimite les numéros par le deux-points. Relancer
+`make deck` pour produire 211 cartes.
+
+La [tâche de correction](tasks/deck-001-fix-001.md) modifie uniquement
+le filtre et la documentation ; les JSON existants sont obsolètes
+jusqu'à la régénération locale. Le premier test contrôlait l'identité
+avec le filtre initial, mais pas le titre exact : c'était insuffisant.
+Aucun nouveau traitement LLM et aucun export CSV à ce stade.

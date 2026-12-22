@@ -11,3 +11,7 @@
 
 Tâche achevée par ChatGPT dans le commit initial d6905d1. Les sorties
 de production sont du ressort de [deck-001](deck-001.md) (user).
+
+**Rectificatif :** le contrôle initial reproduisait le motif trop large
+et ne distinguait pas le titre II du titre III. Voir la
+[correction](deck-001-fix-001.md) ; 211 cartes attendues après reprise.
