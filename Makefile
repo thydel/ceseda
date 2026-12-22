@@ -51,3 +51,10 @@ out/ceseda-deck-001-extract.json: out/ceseda-p2.json src/deck-001-extract.jq
 out/ceseda-deck-001.json: out/ceseda-deck-001-extract.json src/deck-001.jq
 	jq -e -f src/deck-001.jq $< > $@.tmp
 	mv $@.tmp $@
+
+.PHONY: deck-csv
+deck-csv: out/ceseda-deck-001.csv
+
+out/ceseda-deck-001.csv: out/ceseda-deck-001.json src/deck-001-csv.jq
+	jq -er -f src/deck-001-csv.jq $< > $@.tmp
+	mv $@.tmp $@

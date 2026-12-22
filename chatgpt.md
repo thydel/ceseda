@@ -29,6 +29,7 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
     -   [Premier deck : livre IV, titre II — 22 décembre 2026](#premier-deck--livre-iv-titre-ii--22-décembre-2026)
     -   [Conventions de dialogue et de tâches — 22 décembre 2026](#conventions-de-dialogue-et-de-tâches--22-décembre-2026)
     -   [Correction du périmètre du premier deck — 22 décembre 2026](#correction-du-périmètre-du-premier-deck--22-décembre-2026)
+    -   [Export CSV pour Anki — 22 décembre 2026](#export-csv-pour-anki--22-décembre-2026)
 
 # CESEDA — Journal de travail
 
@@ -388,3 +389,18 @@ le filtre et la documentation ; les JSON existants sont obsolètes
 jusqu'à la régénération locale. Le premier test contrôlait l'identité
 avec le filtre initial, mais pas le titre exact : c'était insuffisant.
 Aucun nouveau traitement LLM et aucun export CSV à ce stade.
+
+## Export CSV pour Anki — 22 décembre 2026
+
+**TL;DR :** Thierry choisit jq @csv plutôt qu'un exporteur Python.
+`make deck-csv` produit un CSV à virgules de 211 cartes, avec deux
+champs multilignes et sans HTML. Il reste à générer et importer le
+fichier sur son poste.
+
+La [préparation](tasks/deck-001-csv-prepare.md) ajoute
+[le filtre jq](src/deck-001-csv.jq) et une cible au [Makefile](Makefile).
+Le chemin est raccourci uniquement à l'export (chemin[3:]).
+Le [JSON structuré](out/ceseda-deck-001.json) reste la source ; le
+verso conserve les trois scores, le résumé et l'URL. Le filtre refuse
+le deck obsolète qui incluait le titre III. La
+[tâche utilisateur](tasks/deck-001-csv.md) décrit l'import Basic.

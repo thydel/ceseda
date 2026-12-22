@@ -33,7 +33,7 @@ La seconde utilise [la projection des cartes](../src/deck-001.jq) et produit
 
 ## Contrôles et périmètre
 
-Attendu sur l'instantané actuel : 298 articles distincts, 211 cartes dans
+Attendu sur l'instantané actuel : 211 articles distincts, 211 cartes dans
 le même ordre, une fréquence indéterminée. Pas de filtrage supplémentaire,
 pas de pondération ni de génération du paquet Anki (.apkg) à ce stade.
 Les cibles Make reposent sur les dépendances de fichiers et n'écrasent

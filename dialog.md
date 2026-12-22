@@ -85,6 +85,11 @@ is tracked in [deck-001-fix-001](tasks/deck-001-fix-001.md);
 regenerate with make deck before exporting CSV. The original proposal
 for the CSV remains to be approved.
 
+**CSV decision:** use jq @csv with commas, no Python for production.
+The front uses chemin[3:], the two fields contain real line breaks.
+Implementation approved: [preparation](tasks/deck-001-csv-prepare.md)
+and [user import](tasks/deck-001-csv.md).
+
 # Conventions
 
 ## 2026-12-22T21:31+01:00
