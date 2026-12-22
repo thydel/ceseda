@@ -66,3 +66,40 @@ date -Iminutes
     requests
 
 ### You
+
+**TL;DR:** Agreed. I propose a single meta-task to implement the
+conventions, with distinct ownership for preparation and execution,
+and no recursive tasks for routine bookkeeping.
+
+1. TOC: keep the current Markdown/Pandoc convention. Update an existing
+   TOC whenever its headings change, then run the local link checker.
+   Do not add a TOC to every document by default.
+
+2. Dialog: read the relevant newest section, analyze it, point out
+   ambiguities or possible improvements, and write the proposal under
+   You. Ask for approval before implementation, and respect the
+   existing Git approval policy. Approval to write a proposal is not
+   approval to implement it.
+
+3. Tasks: register each distinct, repository-changing deliverable in
+   tasks.md, with a linked task file, its owner, inputs, outputs,
+   acceptance checks and dependencies as appropriate. Split preparation
+   and production when different actors are responsible.
+   Use (chatgpt), (codex) or (user) for the actor responsible for the
+   task; optionally retain technical details such as Make or no LLM
+   separately. Add a Make target when useful, not for documentation-only
+   changes. Update chatgpt.md at meaningful task milestones.
+
+4. Meta-tasks: add a dedicated section in tasks.md and use task IDs
+   such as meta-conventions-001. Infer these from approved requests
+   for changes to conventions, AGENTS.md or the file tree.
+   Routine task bookkeeping, journal updates and dialog responses
+   are part of the parent task or discussion; they do not themselves
+   create a recursive chain of tasks.
+
+**Implementation proposed, pending approval:** create
+tasks/meta-conventions-001.md, revise AGENTS.md, classify the existing
+task register by owner (without rewriting historical results), split
+the current deck preparation from the user's local production if
+needed, and update chatgpt.md. Verify the Markdown links. No new
+enrichment and no generated JSON changes.
