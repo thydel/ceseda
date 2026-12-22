@@ -41,7 +41,7 @@ Pilotes différés (non exécutés, non validés) :
 
 Une passe par article pour importance, frequence et danger. Voir [le plan révisé](tasks/deck-p2.md).
 - [x] Fusion des scores et statistiques — [merge-p2-001](tasks/merge-p2-001.md) (Make, sans LLM).
-- [ ] Extraction et JSON du premier deck — [deck-001](tasks/deck-001.md) (Make, sans LLM).
+- [x] Extraction et JSON du premier deck — [deck-001](tasks/deck-001.md) (Make, sans LLM).
 Ne pas lancer les autres priorités ni les P2 exclusivement ultramarins.
 
 ## Mesure du quota

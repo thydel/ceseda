@@ -1,3 +1,33 @@
+<!-- markdown-toc-generate-toc -->
+<!-- https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1036359 -->
+<!--
+mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
+< chatgpt.md pandoc -f gfm -t gfm --toc --toc-depth=6 --template tmp/toc.md --columns=196 | grep -v Table.of.Contents
+-->
+
+-   [CESEDA — Journal de travail](#ceseda--journal-de-travail)
+    -   [Journaux précédents](#journaux-précédents)
+    -   [21 décembre 2026 — Réorientation vers le premier deck](#21-décembre-2026--réorientation-vers-le-premier-deck)
+        -   [État acquis](#état-acquis)
+        -   [Décision](#décision)
+        -   [Nouveau périmètre](#nouveau-périmètre)
+        -   [Production proposée](#production-proposée)
+        -   [Prochaine étape](#prochaine-étape)
+    -   [Préparation de la production — 21 décembre 2026](#préparation-de-la-production--21-décembre-2026)
+    -   [Scores-p2-001 du 21 décembre 2026 — Codex](#scores-p2-001-du-21-décembre-2026--codex)
+    -   [Découpage des lots restants — 21 décembre 2026](#découpage-des-lots-restants--21-décembre-2026)
+    -   [Idempotence des tâches — 21 décembre 2026](#idempotence-des-tâches--21-décembre-2026)
+    -   [Scores-p2-002 du 21 décembre 2026 — Codex](#scores-p2-002-du-21-décembre-2026--codex)
+    -   [Documentation à deux niveaux — 21 décembre 2026](#documentation-à-deux-niveaux--21-décembre-2026)
+    -   [Scores-p2-003 du 21 décembre 2026 — Codex](#scores-p2-003-du-21-décembre-2026--codex)
+    -   [Scores-p2-004 du 21 décembre 2026 — Codex](#scores-p2-004-du-21-décembre-2026--codex)
+    -   [Scores-p2-005 du 21 décembre 2026 — Codex](#scores-p2-005-du-21-décembre-2026--codex)
+    -   [Scores-p2-006 du 21 décembre 2026 — Codex](#scores-p2-006-du-21-décembre-2026--codex)
+    -   [Scores-p2-007 du 21 décembre 2026 — Codex](#scores-p2-007-du-21-décembre-2026--codex)
+    -   [Fusion finale P2 et mesure de compression — 21 décembre 2026](#fusion-finale-p2-et-mesure-de-compression--21-décembre-2026)
+    -   [Projection légère et lien Légifrance — 21 décembre 2026](#projection-légère-et-lien-légifrance--21-décembre-2026)
+    -   [Premier deck : livre IV, titre II — 22 décembre 2026](#premier-deck--livre-iv-titre-ii--22-décembre-2026)
+
 # CESEDA — Journal de travail
 
 ## Journaux précédents
