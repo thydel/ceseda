@@ -7,6 +7,12 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
 date -Iminutes
 -->
 
+-   [Notes](#notes)
+-   [Conventions](#conventions)
+    -   [2026-12-22T21:31+01:00 THIS](#2026-12-22t21310100-this)
+        -   [Me](#me)
+        -   [You](#you)
+
 # Notes
 
 - This MD section are store newest first
