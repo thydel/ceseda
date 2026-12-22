@@ -38,3 +38,16 @@ p2-light: out/ceseda-p2.json
 out/ceseda-p2.json: out/ceseda-text+local-p2.json src/p2-light.jq $(p2_manifest) Makefile
 	jq -e --slurpfile manifest $(p2_manifest) -f src/p2-light.jq $< > $@.tmp
 	mv $@.tmp $@
+
+# Premier deck : livre IV, titre II.
+.PHONY: deck-extract deck
+deck-extract: out/ceseda-deck-001-extract.json
+deck: out/ceseda-deck-001.json
+
+out/ceseda-deck-001-extract.json: out/ceseda-p2.json src/deck-001-extract.jq
+	jq -e -f src/deck-001-extract.jq $< > $@.tmp
+	mv $@.tmp $@
+
+out/ceseda-deck-001.json: out/ceseda-deck-001-extract.json src/deck-001.jq
+	jq -e -f src/deck-001.jq $< > $@.tmp
+	mv $@.tmp $@

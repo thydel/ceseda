@@ -312,3 +312,20 @@ ni d'actualité juridique. Les métadonnées date_debut/date_fin sont gardées.
 Le format LEGIARTI est conforme pour les 1 136 identifiants du manifeste.
 Test synthétique de la cible : projection conforme, null préservé,
 seconde exécution Make sans recette. Test réel à effectuer localement.
+
+## Premier deck : livre IV, titre II — 22 décembre 2026
+
+**TL;DR :** Thierry choisit les 298 articles du livre IV, titre II, présents
+dans la projection P2. Une carte par article : numéro et chemin au recto,
+résumé, trois scores et lien Légifrance au verso. Répétition espacée dans
+Anki, sans nouveau classement ni inférence.
+
+La [tâche deck-001](tasks/deck-001.md) décrit les deux cibles Make :
+`make deck-extract` conserve les articles sélectionnés avec leurs
+enrichissements ; `make deck` produit le JSON recto/verso. Les filtres jq
+sont séparés et les sorties sont indentées. Génération du paquet Anki
+différée ; les résumés restent des aides pédagogiques expérimentales.
+
+Test sur le corpus réel : 298 articles et cartes, ordre identique au
+filtre original, une fréquence null préservée. Make ne relance rien au
+second passage. Les sorties ne sont pas commitées : à produire localement.

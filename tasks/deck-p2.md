@@ -60,3 +60,10 @@ pondération ou un seuil définitif. Thierry choisira les critères, thèmes
 et format des cartes. Les règles, garanties et exceptions seront revues
 dans le texte source avant diffusion. Aucun deck avant autorisation
 explicite. Les populations différées pourront être traitées ensuite.
+
+## Décision du 22 décembre 2026
+
+Thierry retient les 298 articles du livre IV, titre II, dans la projection
+P2 légère, sans autre seuil de scores. Voir [deck-001](deck-001.md) pour
+l'extraction et le format du premier JSON de cartes. La production du paquet
+Anki constitue une étape distincte.
