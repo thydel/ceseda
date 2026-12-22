@@ -33,6 +33,26 @@ utile une cible au Makefile principal et la documentation nécessaire.
 Les tâches sans traitement d'articles n'ont pas à produire de JSON ni
 à créer de dossier codex/.
 
+
+Exception `=fix` : une demande explicitement marquée =fix, limitée à une
+correction mineure et circonscrite (oubli simple, coquille, ligne manquante),
+peut être traitée sans créer de tâche ni d'entrée au journal. Le commit
+reste explicite et soumis aux règles habituelles d'approbation et de
+synchronisation. Si la correction dépasse ce périmètre, demander une
+validation avant de créer une tâche.
+
+Avant tout commit ChatGPT, consulter le registre distant et vérifier
+que les tâches (user) préalables annoncées comme terminées sont cochées
+et que leurs livrables attendus ont effectivement été poussés. Si une
+tâche préalable reste ouverte ou si un livrable annoncé manque,
+signaler le risque de commit concurrent et suspendre toute écriture
+sur le dépôt, même si Thierry a déjà approuvé le commit. Attendre la
+confirmation du push (ou une clarification explicite de la situation),
+relire le nouvel état distant et reprendre à partir de celui-ci.
+Ne pas prétendre connaître l'état non publié du poste de Thierry.
+Vérifier également la tête de branche avant publication et ne jamais
+écraser un commit concurrent.
+
 ## Sources et périmètre
 
 Lire la section pertinente de [chatgpt.md](chatgpt.md), l'entrée demandée
