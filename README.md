@@ -2,6 +2,11 @@
 
 ## TL;DR — données disponibles
 
+- **[Premier deck Anki (CSV)](out/ceseda-deck-001.csv)** : 211 fiches du
+  livre IV, titre II (catégories de titres de séjour). Importer dans Anki
+  avec le type de note Basic, en choisissant le séparateur **Comma**
+  (virgule), et les colonnes Front / Back. [Instructions](tasks/deck-001-csv.md).
+
 - **[ceseda-text+local-p2.json](out/ceseda-text+local-p2.json)** : corpus complet
   de 2 498 articles et annexes, avec textes, notes, résumés et enrichissements.
   Les trois scores (importance, fréquence, danger) sont renseignés ou
@@ -18,7 +23,7 @@ bénévole accompagnant des étrangers en métropole, dans le contexte de la
 Cimade. L'objectif initial est un jeu d'environ 100 fiches Anki, sélectionnées
 pour leur utilité pratique, plutôt qu'une mémorisation exhaustive du code.
 
-**Travail en cours : le premier deck n'est pas encore disponible.**
+**Un premier deck expérimental est disponible au format CSV.**
 C'est une initiative personnelle, et non une publication officielle de la Cimade.
 
 ## Ce qui est déjà produit
@@ -51,8 +56,8 @@ résumé sur 158 articles sont conservés à titre historique dans
    (hors dispositions exclusivement ultramarines) sont terminés. Le pilote
    [importance](tasks/eval-importance-001.md) motive le recours aux résumés
    pour la suite ; les autres critères n'ont pas fait l'objet du même test.
-5. Sélectionner les premières fiches en combinant importance, fréquence
-   présumée, danger et champ territorial. La règle finale reste à définir.
+5. Le premier deck retient les 211 articles P2 du livre IV, titre II.
+   La sélection combinant les scores reste une piste pour les futurs decks.
 
 Le corpus a été comparé au PDF Légifrance du 15 décembre 2026 : les 2 498
 numéros et leur ordre concordent. Les différences de textualisation
@@ -76,8 +81,7 @@ jq 'group_by(.local.priorite.valeur) | map({priorite: .[0].local.priorite.valeur
   schémas de sortie, critères et prompts rejouables ;
   [variante de production P2](src/ceseda-p2-prompt.yaml) sur les résumés.
 - [Suivi des tâches](tasks.md) et [plan du premier deck](tasks/deck-p2.md) :
-  état des traitements et plan révisé. Les scores sont fusionnés ; la
-  prochaine étape est la sélection des fiches.
+  état des traitements et plan révisé. Le premier deck CSV est disponible.
 - [Instructions pour les agents](AGENTS.md) et [artefacts Codex](codex/) :
   déroulement des traitements supervisés et reprise par lots.
 
