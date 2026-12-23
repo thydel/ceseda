@@ -59,7 +59,7 @@ Ne pas lancer les autres priorités ni les P2 exclusivement ultramarins.
 ## Deuxième deck — P2 complet
 
 - [x] Préparation de l'export HTML et tags — [deck-002-csv-prepare](tasks/deck-002-csv-prepare.md) (chatgpt).
-- [ ] Génération CSV et import Anki — [deck-002-csv](tasks/deck-002-csv.md) (user).
+- [x] Génération CSV et import Anki — [deck-002-csv](tasks/deck-002-csv.md) (user).
 
 ## Mesure du quota
 
