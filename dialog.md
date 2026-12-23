@@ -23,7 +23,28 @@ date -Iminutes
 
 # Deck
 
-## 2026-12-22T22:56+01:00 THIS
+## 2026-12-23T19:58+01:00 THIS
+
+### ME
+
+- new task
+- new deck format
+- keep full `ceseda-p2.json`
+- use
+
+```
+#separator:comma
+#html:true
+#tags column:3
+```
+
+- ne pas inclure importance, danger et fréquence
+- put url in href (.e.g `"jq manual","See <a href='https://jqlang.org/manual/'>docs</a>",jq`)
+- add tag hierarchy for Livre et Titre (.e.g. "Livre-II::Titre-III") and tag for partie `législative` or `réglementaire`
+
+### You
+
+## 2026-12-22T22:56+01:00
 
 ### ME
 
