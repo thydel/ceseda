@@ -58,3 +58,11 @@ deck-csv: out/ceseda-deck-001.csv
 out/ceseda-deck-001.csv: out/ceseda-deck-001.json src/deck-001-csv.jq
 	jq -er -f src/deck-001-csv.jq $< > $@.tmp
 	mv $@.tmp $@
+
+# Second deck : toutes les entrées de la projection P2.
+.PHONY: deck-002-csv
+deck-002-csv: out/ceseda-deck-002.csv
+
+out/ceseda-deck-002.csv: out/ceseda-p2.json src/deck-002-csv.jq
+	jq -er -f src/deck-002-csv.jq $< > $@.tmp
+	mv $@.tmp $@

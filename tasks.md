@@ -56,6 +56,11 @@ Une passe par article pour importance, frequence et danger. Voir [le plan révis
 - [x] Génération CSV et premier import Anki — [deck-001-csv](tasks/deck-001-csv.md) (user).
 Ne pas lancer les autres priorités ni les P2 exclusivement ultramarins.
 
+## Deuxième deck — P2 complet
+
+- [x] Préparation de l'export HTML et tags — [deck-002-csv-prepare](tasks/deck-002-csv-prepare.md) (chatgpt).
+- [ ] Génération CSV et import Anki — [deck-002-csv](tasks/deck-002-csv.md) (user).
+
 ## Mesure du quota
 
 Relever le pourcentage restant de la fenêtre de cinq heures avant et après

@@ -7,6 +7,10 @@
   avec le type de note Basic, en choisissant le séparateur **Comma**
   (virgule), et les colonnes Front / Back. [Instructions](tasks/deck-001-csv.md).
 
+- **[Deuxième deck Anki (préparation terminée)](tasks/deck-002-csv.md)** :
+  1 136 fiches P2, HTML, liens cliquables et tags Livre/Titre/partie.
+  Générer avec `make deck-002-csv` ; import à valider.
+
 - **[ceseda-text+local-p2.json](out/ceseda-text+local-p2.json)** : corpus complet
   de 2 498 articles et annexes, avec textes, notes, résumés et enrichissements.
   Les trois scores (importance, fréquence, danger) sont renseignés ou

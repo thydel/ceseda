@@ -30,6 +30,7 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
     -   [Conventions de dialogue et de tâches — 22 décembre 2026](#conventions-de-dialogue-et-de-tâches--22-décembre-2026)
     -   [Correction du périmètre du premier deck — 22 décembre 2026](#correction-du-périmètre-du-premier-deck--22-décembre-2026)
     -   [Export CSV pour Anki — 22 décembre 2026](#export-csv-pour-anki--22-décembre-2026)
+    -   [Deuxième deck P2 complet — 23 décembre 2026](#deuxième-deck-p2-complet--23-décembre-2026)
 
 # CESEDA — Journal de travail
 
@@ -404,3 +405,18 @@ Le [JSON structuré](out/ceseda-deck-001.json) reste la source ; le
 verso conserve les trois scores, le résumé et l'URL. Le filtre refuse
 le deck obsolète qui incluait le titre III. La
 [tâche utilisateur](tasks/deck-001-csv.md) décrit l'import Basic.
+
+## Deuxième deck P2 complet — 23 décembre 2026
+
+**TL;DR :** Thierry choisit le corpus P2 léger entier, soit 1 136 cartes.
+Le nouveau CSV possède trois colonnes : recto et verso HTML, tags
+hiérarchiques. Les scores ne sont pas affichés ; le lien Légifrance
+est cliquable. Le premier deck et les données restent inchangés.
+
+La [préparation](tasks/deck-002-csv-prepare.md) ajoute le
+[filtre jq](src/deck-002-csv.jq) et `make deck-002-csv` pour produire
+out/ceseda-deck-002.csv. Les directives Anki fixent virgule, HTML
+et colonne 3 pour les tags. Les exceptions de hiérarchie (six articles
+sans titre, deux annexes et Titre Ier) sont prises en compte.
+La [tâche utilisateur](tasks/deck-002-csv.md) documente la génération
+et l'import, qui restent à faire sur le poste de Thierry.

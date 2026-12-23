@@ -86,6 +86,10 @@ Proposed tasks after approval:
 
 No LLM processing of the articles; no changes to ceseda-p2.json.
 
+**Approved:** implementation prepared; see
+[deck-002-csv-prepare](tasks/deck-002-csv-prepare.md) and
+[deck-002-csv](tasks/deck-002-csv.md) for generation and import.
+
 ## 2026-12-22T22:56+01:00
 
 ### ME
