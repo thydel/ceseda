@@ -7,7 +7,7 @@ def tags:
   (.chemin[0] | sub("^Partie "; "") | sub("\\s+$"; ""));
 
 if length == 0 then error("projection P2 vide") else . end
-| "#separator:comma", "#html:true", "#tags column:3",
+| "#separator:comma", "#html:true", "#deck:ceseda", "#tags column:3",
   (.[] |
     [
       ([.numero] + .chemin[1:] | map(html) | join("<br>")),
