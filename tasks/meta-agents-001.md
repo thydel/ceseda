@@ -59,3 +59,29 @@ cette première tâche.
 - Quota hebdomadaire annoncé par Thierry : environ 4 % au moment de la
   demande ; consommation non mesurée. Proposition prioritaire, aucune
   dépense supplémentaire. Respecter les règles d'approbation Git.
+
+## Mise en œuvre — 23 décembre 2026
+
+Le point d'entrée passe de 208 à 39 lignes. Les règles sont réparties
+comme suit :
+
+- Dialogue et tâches : [dialogue](../agents/common/dialogue.md),
+  [task](../agents/common/task.md), politique Git dans [AGENTS.md](../AGENTS.md).
+- Sources, périmètre et espace de travail : [CESEDA](../agents/ceseda.md),
+  task pour les bornes.
+- Lots et reprise : task pour l'idempotence et l'arrêt ; CESEDA pour les articles.
+- Documentation : [Markdown](../agents/common/markdown.md).
+- Budget et arrêt : task.
+- Validation finale : CESEDA pour les résultats ; task pour la clôture ;
+  AGENTS.md pour Git.
+
+Les liens entre modules sont explicites ; aucun mécanisme d'inclusion propre
+à un moteur n'est requis. Le module task conserve volontairement les noms
+(tasks.md, tasks/, ChatGPT, Codex, user) et les conventions Make et checkpoint.
+Leur généralisation éventuelle est différée. Aucun changement de données
+ni des règles de validation et de publication.
+
+Contrôle : `make check-links` sur l'instantané du dépôt reconstruit localement
+(au contenu Markdown vérifié), 70 fichiers et 835 liens locaux, aucune erreur.
+La consommation de quota n'est pas mesurable ici. Aucun test de moteur
+supplémentaire : la portabilité repose sur la lecture explicite des modules.

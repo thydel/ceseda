@@ -431,4 +431,11 @@ spécifiques au CESEDA et proposer une architecture portable entre moteurs.
 La [méta-tâche meta-agents-001](tasks/meta-agents-001.md) propose un point d'entrée
 court et des modules Markdown ordinaires. Priorité à la proposition compte
 tenu du quota hebdomadaire annoncé (environ 4 %). La réorganisation des
-instructions reste à effectuer ; aucun enrichissement ou deck à relancer.
+instructions est réalisée ; aucun enrichissement ou deck à relancer.
+
+Le point d'entrée [AGENTS.md](AGENTS.md) passe de 208 à 39 lignes.
+Les conventions communes sont réparties en trois fichiers sous agents/common/ ;
+les instructions propres au projet sont dans [agents/ceseda.md](agents/ceseda.md).
+La fiche de tâche détaille la correspondance. Les règles Git essentielles
+restent dans le point d'entrée ; aucun traitement de données effectué.
+Contrôle des liens : 70 Markdown, 835 liens locaux, aucune erreur.

@@ -1,0 +1,93 @@
+# CESEDA — Instructions spécifiques
+
+Les chemins texte (hors liens Markdown) sont relatifs à la racine du dépôt.
+
+## Sources et périmètre
+
+Lire la section pertinente de [chatgpt.md](../chatgpt.md), l'entrée demandée
+dans [src/ceseda-prompt.yaml](../src/ceseda-prompt.yaml) et son bilan dans md/
+s'il existe. Le YAML fait autorité pour la projection, les consignes, les
+valeurs et les sorties. Une tâche de comparaison explicitement autorisée
+peut tester une projection et un prompt dérivés, sans modifier le YAML
+canonique. Ne pas charger les autres entrées inutilement.
+
+Les résumés sont consolidés. Pour la production scores-p2, appliquer la
+variante [ceseda-p2-prompt.yaml](../src/ceseda-p2-prompt.yaml) : trois critères
+par article à partir du résumé, avec retour ciblé au texte si nécessaire.
+Traiter les P2 non exclusivement ultramarins ; voir [le plan](../tasks/deck-p2.md).
+Les critères et échelles canoniques restent inchangés. Les tailles
+et périmètres des tâches sont définis dans tasks.md et dans leurs fiches.
+Type, territorialité et priorité sont déjà produits ; les préserver.
+Ne pas régénérer le corpus ni télécharger les archives LEGI.
+
+## Espace de travail
+
+Pour chaque tâche Codex d'enrichissement, créer codex/YYYY-MM-DD-<task_id>/
+à la date de son premier lancement. Y conserver scripts, notes, projections utiles,
+checkpoints et résultat du lot ; réutiliser ce dossier lors des reprises.
+Indiquer son chemin dans la fiche. Ces artefacts sont destinés à Git,
+sous réserve de la politique Git de la racine. tmp/ reste jetable.
+Réserver out/ aux résultats finaux complets et conserver les anciens
+artefacts historiques à leur emplacement pour ne pas casser les liens.
+Les résultats d'un seul niveau de priorité restent dans codex/. Un
+instantané du corpus entier portant des champs partiels, explicitement
+nommé et autorisé par une tâche de fusion, peut être placé dans out/.
+
+Pour un enrichissement réparti en plusieurs tâches, créer si nécessaire
+un dossier commun codex/YYYY-MM-DD-<enrichissement>/, daté du début de
+la série, en plus des dossiers individuels. Par exemple :
+codex/2026-12-20-resume/ et codex/2026-12-20-resume-001/.
+Le dossier commun reçoit les scripts réutilisables, données partagées,
+informations de provenance, contrôles et rapports transversaux.
+Réutiliser ce dossier pour les tâches suivantes, même à une autre date ;
+indiquer son chemin dans les fiches concernées. Mutualiser plutôt que
+dupliquer le code ou les données. Les checkpoints et résultats propres
+à chaque tâche restent dans son dossier individuel.
+
+## Lots et reprise
+
+- Vérifier une fois au démarrage les versions du corpus et du YAML, les
+  identifiants et les éventuels résultats de reprise du critère demandé.
+- Projeter uniquement les champs d'entrée requis par le YAML. Traiter les
+  articles dans l'ordre source, par lots adaptés à leur longueur et à la
+  capacité de contexte ; isoler les annexes volumineuses si nécessaire.
+- Analyser réellement chaque article. Aucun classement lexical, par chapitre
+  ou par déduction des autres notes. Ne pas inventer de contenu ou de
+  statistiques. Sélectionner la priorité uniquement si la fiche définit
+  ce périmètre ; ne jamais déduire une note de ce classement. Les rangs
+  sont alors ceux de la projection filtrée, conservée dans l'ordre source.
+  Exception explicite : les tâches scores-p2 excluent outre_mer dès la
+  projection, sans déduire aucun score de cette sélection.
+- Sauvegarder chaque lot validé dans le dossier de travail de la tâche, avec
+  écriture atomique, formatage jq et contrôle des nouveaux couples id/numero,
+  de leur unicité, structure et valeurs. Reprendre par id, sans retraiter
+  les articles déjà validés. Préserver les anciens fichiers *-partiel.json.
+- Tenir md/<id>.md à jour aux jalons significatifs : versions des sources,
+  nombre traité/total, prochain id, anomalies et décisions. Ne pas multiplier
+  les entrées de journal pour chaque petit lot ; chatgpt.md reçoit le bilan
+  de fin de tâche ou d'interruption.
+
+Les tâches sans traitement d'articles n'ont pas à produire de JSON ni
+à créer de dossier codex/.
+
+## Validation finale
+
+Pour chaque tâche d'enrichissement par lots, produire son JSON de lot dans
+le dossier codex, dans l'ordre source, avec une entrée par article du
+périmètre. Pour scores-p2,
+chaque entrée contient les trois scores et justifications ; documenter
+séparément les retours au texte par id et critère. Ne produire le
+fichier final indiqué par file dans le YAML qu'après couverture complète,
+assemblage et contrôle de tous les lots. Contrôler globalement les couples
+id/numero, l'unicité, la couverture, la structure, les valeurs autorisées,
+les justifications spécifiques non vides et les résumés selon la consigne.
+Pour les tâches à périmètre P2, vérifier la couverture exacte de la
+projection, sans exiger celle du corpus complet à ce stade.
+Distinguer absence de résultat, null autorisé et zéro. Vérifier la cohérence
+sémantique entre lots et signaler les limites, notamment pour les annexes.
+Pour scores-p2, reporter les comparaisons historiques au bilan global
+plutôt que les répéter à chaque lot. Ne pas écraser les fichiers historiques.
+
+À la fin de l'enrichissement complet, finaliser le bilan indiqué par result
+dans le YAML : méthode, provenance, effectifs, distribution, contrôles,
+exemples, révisions et limites.

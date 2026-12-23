@@ -12,7 +12,7 @@ production distinctes peuvent avoir leurs propres tâches.
 
 - [x] Conventions de dialogue, tâches et TOC — [meta-conventions-001](tasks/meta-conventions-001.md) (chatgpt).
 
-- [ ] Modularisation des instructions — [meta-agents-001](tasks/meta-agents-001.md) (chatgpt).
+- [x] Modularisation des instructions — [meta-agents-001](tasks/meta-agents-001.md) (chatgpt).
 
 ## Résumés du corpus complet
 
