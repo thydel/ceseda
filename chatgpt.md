@@ -31,6 +31,7 @@ mkdir -p tmp; echo '$table-of-contents$' > tmp/toc.md
     -   [Correction du périmètre du premier deck — 22 décembre 2026](#correction-du-périmètre-du-premier-deck--22-décembre-2026)
     -   [Export CSV pour Anki — 22 décembre 2026](#export-csv-pour-anki--22-décembre-2026)
     -   [Deuxième deck P2 complet — 23 décembre 2026](#deuxième-deck-p2-complet--23-décembre-2026)
+    -   [Modularisation des instructions — 23 décembre 2026](#modularisation-des-instructions--23-décembre-2026)
 
 # CESEDA — Journal de travail
 
@@ -420,3 +421,14 @@ et colonne 3 pour les tags. Les exceptions de hiérarchie (six articles
 sans titre, deux annexes et Titre Ier) sont prises en compte.
 La [tâche utilisateur](tasks/deck-002-csv.md) documente la génération
 et l'import, qui restent à faire sur le poste de Thierry.
+
+## Modularisation des instructions — 23 décembre 2026
+
+**TL;DR :** Thierry souhaite réduire AGENTS.md et isoler les conventions
+réutilisables, notamment Markdown, dialogue et task. Préserver les règles
+spécifiques au CESEDA et proposer une architecture portable entre moteurs.
+
+La [méta-tâche meta-agents-001](tasks/meta-agents-001.md) propose un point d'entrée
+court et des modules Markdown ordinaires. Priorité à la proposition compte
+tenu du quota hebdomadaire annoncé (environ 4 %). La réorganisation des
+instructions reste à effectuer ; aucun enrichissement ou deck à relancer.
