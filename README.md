@@ -2,14 +2,20 @@
 
 ## TL;DR — données disponibles
 
-- **[Premier deck Anki (CSV)](out/ceseda-deck-001.csv)** : 211 fiches du
-  livre IV, titre II (catégories de titres de séjour). Importer dans Anki
-  avec le type de note Basic, en choisissant le séparateur **Comma**
-  (virgule), et les colonnes Front / Back. [Instructions](tasks/deck-001-csv.md).
+- **[Deck Anki complet (CSV)](out/ceseda-deck-002.csv)** : 1 136 cartes P2,
+  à importer dans Anki (type Basic). Le CSV configure le séparateur virgule,
+  le HTML, le deck `ceseda` et la colonne des tags.
+  - Recto : numéro et chemin de l'article.
+  - Verso : résumé et lien Légifrance cliquable, sans scores.
+  - Tags hiérarchiques Livre/Titre et partie législative ou réglementaire.
+    Un seul deck permet de créer des sessions d'étude filtrées sans dupliquer
+    les cartes : par exemple `tag:Livre-IV::Titre-II`, limite 100, ordre
+    aléatoire. [Instructions](tasks/deck-002-csv.md).
 
-- **[Deuxième deck Anki (préparation terminée)](tasks/deck-002-csv.md)** :
-  1 136 fiches P2, HTML, liens cliquables et tags Livre/Titre/partie.
-  Générer avec `make deck-002-csv` ; import à valider.
+- **[Premier deck Anki (CSV)](out/ceseda-deck-001.csv)** : 211 fiches du
+  livre IV, titre II, conservées comme première expérimentation. Choisir
+  le séparateur **Comma** et les colonnes Front / Back.
+  [Instructions](tasks/deck-001-csv.md).
 
 - **[ceseda-text+local-p2.json](out/ceseda-text+local-p2.json)** : corpus complet
   de 2 498 articles et annexes, avec textes, notes, résumés et enrichissements.
@@ -27,7 +33,7 @@ bénévole accompagnant des étrangers en métropole, dans le contexte de la
 Cimade. L'objectif initial est un jeu d'environ 100 fiches Anki, sélectionnées
 pour leur utilité pratique, plutôt qu'une mémorisation exhaustive du code.
 
-**Un premier deck expérimental est disponible au format CSV.**
+**Le deck P2 complet et le premier deck expérimental sont disponibles en CSV.**
 C'est une initiative personnelle, et non une publication officielle de la Cimade.
 
 ## Ce qui est déjà produit
